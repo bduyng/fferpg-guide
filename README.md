@@ -8,5 +8,9 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 
 ## Status
 
-- [ ] `GUIDE.md`: optimal play guide (Vietnamese), every claim cites a wiki page title.
-- Open gaps in the draft: per-area level ranges (try pages like Locations, Bestiary, each area page), unlock rules for T3–T6 jobs (each job page).
+- [x] `GUIDE.md`: optimal play guide (Vietnamese), every claim cites a wiki page title (2026-12-18). Sections: 0 summary route, 1 jobs, 2 leveling/map, 3 quests, 4 bosses, 5 gear/farming/NG+, 6 gaps.
+- Remaining gaps (wiki has no data; see GUIDE.md section 6):
+  - monster levels for Galbados, Ancient Forest, Naga Islands, Dark Dragon Marsh, Icy Realm;
+  - the Dark Knight job page (redirect only), Necromancer unlock conflict, Freelancer's "mastered" definition;
+  - HP/levels of several secret bosses, how to uncurse Cursed Gear, the BP exchange rate, NG+ stat-gain conflict;
+  - job strategy sections are mostly empty. No "Mastery" page in the dump.
