@@ -1,0 +1,31 @@
+{{infobox
+|Box title= Version {{Dmapp FFERPG (map)|pst2|vr}}
+|image= file:Wordmark.png
+|link= #
+|Row 1 title= Release Date:
+|Row 1= '''{{Dmapp FFERPG (map)|pst2|rd}}'''
+|Row 2 title= '''Download Link #1:'''
+|Row 2= '''{{Dmapp FFERPG (map)|pst2|d1}}'''
+|Row 3 title= '''Download Link #2:'''
+|Row 3= '''{{Dmapp FFERPG (map)|pst2|d2}}'''
+|Row 4 title= '''Download Link #3:'''
+|Row 4= '''{{Dmapp FFERPG (map)|pst2|d3}}'''
+|Row 5 title= '''Additional Info:'''
+|Row 5= '''{{Dmapp FFERPG (map)|pst2|xx1}}'''
+|Row 6 title= '''Update Data:'''
+|Row 6= '''[http://fferpg.wikia.com/wiki/Template:Dmapp_FFERPG_(map)?action=edit Click here]'''
+}}<strong>Credits</strong>
+Karifean
+psxlover
+
+Special Thanks to Pfeffer and ILYAS (original map creator)!
+Special Thanks to Yunalesca, Andrenden, Forest_Speyer and Fommels for extensively helping out with beta testing this version!
+
+''Want to discuss the map?''
+
+Join our Discord server at '''https://discord.gg/gYR4t3m3hK'''
+
+
+There is now a fixed version of the map on the Discord.{{lz nav}}
+[[Category:Browse]]
+[[Category:Main page]]
