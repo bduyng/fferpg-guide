@@ -6,6 +6,10 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 - `notes-draft.md`: first draft from context-mode (ctx_index + ctx_search). Gaps: per-area level ranges, unlock rules for upper jobs.
 - Query the data via context-mode (`ctx_index data/fferpg-wiki.md`, then `ctx_search`), never Read the whole file.
 
+## Web version
+
+Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` in that repo, commit and push (Vercel deploys on push to main).
+
 ## Status
 
 - [x] `GUIDE.md`: optimal play guide (Vietnamese), every claim cites a wiki page title (2026-12-18). Sections: 0 summary route, 1 jobs, 2 leveling/map, 3 quests, 4 bosses, 5 gear/farming/NG+, 6 gaps.
