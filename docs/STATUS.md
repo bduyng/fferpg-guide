@@ -18,5 +18,10 @@ Server: FFERPG, https://discord.com/channels/937987376008024104 (user is logged 
 - Gotchas: `-gearhotkeys` reported not working (ptr 2026-12-11, maybe classic only); alt-tab breaks it, change job and back. Patch-notes channel id 1558547038319157331, Q&A 937987453904637993, general 938178960750161991.
 - Unverified: Reforged Quick Cast for items; exact `-hotkey x l` syntax (dev's shorthand).
 
-## Open
-- None.
+## Open: two-way crafting tree from map 0.9.8.0 (decompile)
+Goal: for every craftable item, list what it is made from (ingredients, where: Bazaar recipe, Bali Forgefire, Loki Smith/Blacksmiths, Cooking…) and, the other way, what each item is used to make. Source of truth: the map file, not the 2021 wiki.
+- Map: Discord `#map-download` (channel 1527498506254815344), message 1580088547145293878 (2026-12-09), attachment `FFERPG-0.9.8.0.w3x`. CDN links need signed params: download through the browse tab `discord-fferpg` (logged in). Keep it in `data/map/` (gitignore the .w3x).
+- Warning: the map may be protected/encrypted. Discord general 2026-09-17 has a thread about it (messages 1550146942267301930, 1550246707302760459, 1550249174992424971: someone recovered a key; "making it editable again"). Read those first. 2024-09-06 msg 1281745581059866658: a player decompiled it before.
+- Likely data: item names in `war3map.w3t` / `war3map.wts`, recipes in triggers `war3map.j` (or Lua). Cross-check a few against wiki pages *Bazaar Goods*, *Armory*, *Blacksmiths*, *Bali Forgefire*, *Cooking*.
+- Output: `data/crafting.json` (item → ingredients[], station) + generated reverse index; a Vietnamese section in `GUIDE.md` (or a separate page) the web build can show; script under `scripts/` so it reruns on a new map version.
+Done when: crafting.json + reverse index exist from the 0.9.8.0 map, spot-checked against ≥5 wiki recipes, GUIDE section added, web data regenerated and pushed, this file updated.
