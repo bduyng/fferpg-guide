@@ -12,7 +12,11 @@ Server: FFERPG, https://discord.com/channels/937987376008024104 (user is logged 
 - Dev tests on classic 1.29.2. Reforged also runs custom maps; Forsaken Kingdom is only needed for the campaign.
 - There is a `-damagetext off` command fix (r11) and "custom hotkeys" for the backpack (mentioned, not yet looked up).
 
-## Open: fast use of items in the 6 hero slots (e.g. drinking potions)
-Goal: for the newest map version on **Reforged**, find the hotkeys, map commands (`-` commands) and any tools (WC3 Reforged inventory hotkey settings, Grid/custom keys, the map's custom hotkeys) for using items in the 6 hero slots quickly.
-Sources, in order: the Discord server (search "hotkey", "inventory hotkey", "quickcast", "potion", "custom hotkeys"; channels question-and-answer, bugs-and-oddities, ptr-testing-discussion; pinned messages and changelogs), then `data/fferpg-wiki.md` page "Game Mechanics, and commands" (use ctx_execute, print only matches).
-Done when: a short Vietnamese section is added to `GUIDE.md` (each fact citing a Discord message link/date or wiki page), the web data is regenerated in `~/Developer/web/dota-wiki` (`bun scripts/build-fferpg-guide.ts`, commit, push), and this file is updated.
+## Done: fast item use on Reforged (2026-12-20)
+- `GUIDE.md` section 7 "Dùng item nhanh trên Reforged (hotkey)", each fact linked to a Discord message; web data regenerated and pushed in `~/Developer/web/dota-wiki`.
+- Key facts: map has no command for the 6 hero slots (rebind in Reforged Options → Hotkeys; default numpad). Map keys: skills QWERDT, weapon/offhand F/G (`-gearhotkeys x x`), backpack B, teleporter Esc/A/D. Keep potions/tomes in the 6 hero slots; "Move to Hero" button.
+- Gotchas: `-gearhotkeys` reported not working (ptr 2026-12-11, maybe classic only); alt-tab breaks it, change job and back. Patch-notes channel id 1558547038319157331, Q&A 937987453904637993, general 938178960750161991.
+- Unverified: Reforged Quick Cast for items; exact `-hotkey x l` syntax (dev's shorthand).
+
+## Open
+- None.

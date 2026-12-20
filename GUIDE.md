@@ -17,6 +17,7 @@ Quy ước:
 4. Boss
 5. Gear, materia, farm tiền/EXP/BP, endgame và New Game Plus
 6. Tổng hợp khoảng trống
+7. Dùng item nhanh trên Reforged (hotkey)
 
 ---
 
@@ -1377,3 +1378,31 @@ Danh sách đầy đủ nằm cuối mỗi phần. Đây là các khoảng trố
 - **New Game Plus:** mỗi lần NG+ tăng "+0.1 growth/level" theo một trang, "+1 stat mỗi 5 cấp" theo trang khác (*New Game Plus*, *Game Mechanics, and commands*).
 - **Chiến thuật:** mục Strategy/Team Play của gần như mọi job ghi "To be filled by community members". Trang "Mastery" (task Legendary Master) không có trong dữ liệu.
 - **Trang không tồn tại:** Melania, Liniel, Yukake, Feanor, Huntress.
+
+---
+
+## 7. Dùng item nhanh trên Reforged (hotkey)
+
+Nguồn: Discord FFERPG (bản 0.9.8.0, patch 24/11/2026) và trang *Game Mechanics, and commands*. Wiki không có lệnh hotkey nào cho item.
+
+### Phím 6 ô hero
+
+- Mặc định WC3 dùng phím numpad cho 6 ô item; laptop không có numpad sẽ phải click ([suggestions, 14/01/2023](https://discord.com/channels/937987376008024104/938097325488877578/1063814719821053985), [Q&A, 11/07/2026](https://discord.com/channels/937987376008024104/937987453904637993/1525496944519155794)). Map không có lệnh đổi phím 6 ô.
+- Cách đổi: menu **Options → Hotkeys** của Reforged cho gán phím riêng cho từng ô inventory (tính năng của WC3, không phải của map). Người chơi dùng ví dụ `T, Y, G, H, B, N` ([Q&A, 03/07/2026](https://discord.com/channels/937987376008024104/937987453904637993/1522396689175154818)).
+- Tránh trùng phím map đã dùng: skill nằm ở `Q W E R D T` ([suggestions, 14/01/2023](https://discord.com/channels/937987376008024104/938097325488877578/1063815054622990458)), vũ khí/offhand `F`/`G`, backpack `B`, teleporter `A`/`D` (xem dưới). Bộ `T…N` ở trên trùng `T` (skill) và `G`, `B`; câu hỏi này trên Discord chưa ai trả lời. Gợi ý (suy luận): dùng phím số `1–6` hoặc `Z X C V` nếu không dùng control group đó.
+- Potion/food luôn vào 6 ô hero, không vào ô gear. Thứ tự nhặt: gear tự mặc → 6 ô hero → backpack ([general, 10/12/2026](https://discord.com/channels/937987376008024104/938178960750161991/1580657982029697117)).
+- Item trong backpack phải click tay, dễ chết hoặc ngắt nhịp; item cần dùng nhanh nên để ở 6 ô hero ([Q&A, 05/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1578752307535945879)). Tome trong backpack hiện chưa hoạt động, để ở 6 ô ([Q&A, 03/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1578093901179261080)).
+- Nút **Move to Hero** chuyển gear từ backpack sang 6 ô để có hotkey ([patch 0.9.7.5](https://discord.com/channels/937987376008024104/1558547038319157331/1562241203347656755)).
+
+### Phím gear của map
+
+- Vũ khí và offhand có skill (staff, wand…) hiện nút riêng bên phải dãy skill, phím `F` (vũ khí) và `G` (offhand): bấm phím rồi click mục tiêu; đi bộ sẽ hủy ([patch 0.9.7.5d](https://discord.com/channels/937987376008024104/1558547038319157331/1563284193335844885), [Q&A, 05/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1578751826248077356)).
+- Đổi phím: `-gearhotkeys x x` (phím vũ khí, phím offhand), ví dụ `-gearhotkeys z x`. Icon không hiện phím mới ([patch 0.9.7.5d](https://discord.com/channels/937987376008024104/1558547038319157331/1563284193335844885)). Dev cũng viết ngắn `-hotkey x l` ([Q&A, 05/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1578751947320856769)); nếu không ăn thì dùng `-gearhotkeys`.
+- Lỗi đã biết: phím gear có thể không chạy trên 1.29.2 (classic thiếu nút) ([ptr-testing, 11/12/2026](https://discord.com/channels/937987376008024104/1580664430079770656/1580945243899953203)); alt-tab làm hỏng phím, sửa bằng đổi job rồi đổi lại ([general, 28/10/2026](https://discord.com/channels/937987376008024104/938178960750161991/1565092216693723259)).
+- `B` mở backpack ([general, 28/11/2026](https://discord.com/channels/937987376008024104/938178960750161991/1576249621548638209)). Màn teleporter: `Esc` thoát, `A`/`D` lùi/tới trang ([patch 0.9.7.5d](https://discord.com/channels/937987376008024104/1558547038319157331/1563284193335844885)).
+
+### Mẹo khác
+
+- Gán macro/phím chuột phụ (ví dụ chuỗi `F2 + I + F1`) để tay trái không rời phím ([general, 15/09/2026](https://discord.com/channels/937987376008024104/938178960750161991/1549343174550364212)).
+- Chơi solo: numpad `-`/`+` giảm/tăng tốc game, chậm lại ở trận boss khó ([general, 29/05/2023](https://discord.com/channels/937987376008024104/938178960750161991/1112735917254377662)).
+- Tách stack: double right-click (*Game Mechanics, and commands*).
