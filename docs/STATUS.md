@@ -38,3 +38,11 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Gaps: bosses of early story quests (Find Mid/Stop Cid/Necrophobe, Cid Berserk) live in story modules not linked; stock WC3 hunt units show raw ids (nspg, nogr...); area = nearest of 13 travel waypoints.
 - Web: https://dota-wiki-chi.vercel.app/vi/fferpg/quests (dota-wiki commit dffd10a; data via `bun scripts/build-fferpg-quests.ts` after re-running build_quests.py). Checked live: 94 cards, `?quest=<id>` selects a quest and shows the chain tree.
 - Nits open: chain tree "Cần trước" repeats ancestors reached by several paths (no dedupe); clicks in a hidden browse tab do nothing, test with DOM click or a keepVisible tab.
+
+## Open: hero skills explained in Vietnamese
+Goal: for every job (hero) in FFERPG, list all its skills (innate, regular, ultimate, and any extra/learned ones) and explain each in Vietnamese: what it does, numbers per level (damage, MP, cooldown, duration, range), key, and short practical notes (when to use, combos).
+- Current state: `GUIDE.md` section 1 "Hệ thống job" only has each job's innate + ult in one table row. Don't bloat that table; add a new section (e.g. "## 8. Skill từng job") with one `###` per job so the web build gives each job its own chunk, and link to it from section 1.
+- Source: `data/fferpg-wiki.md`, one page per job (job list in `data/fferpg-map-links.json`, tiers I–VI). Read only via ctx_execute printing the skill blocks. Cite each job as `(*Page*)`, exact wiki title, so `build-fferpg-guide.ts` links it.
+- Newer map (0.9.8.0) may have changed skills: check Discord `#patch-notes` (channel 1558547038319157331, browse tab `discord-fferpg`, read-only) for skill changes since 0.9.7.3 and note them with message links. Talents (Priest test, 0.9.7.4) are in the backpack: mention if documented.
+- Keep skill names in English (game text), explanation in Vietnamese.
+Done when: every job in the wiki has its skills section, Discord skill changes noted, web data regenerated in `~/Developer/web/dota-wiki` (`bun scripts/build-fferpg-guide.ts`, commit, push), this file updated.
