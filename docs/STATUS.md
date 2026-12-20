@@ -47,3 +47,8 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Own page `/fferpg/skills` (dota-wiki `src/routes/fferpg_.skills.tsx`, data `bun scripts/build-fferpg-skills.ts`): job avatars + skill icons from `scripts/build_skills.py` -> `data/skills.json`. Stock WC3 icons not in the map were fetched from warcraft.wiki.gg `Special:FilePath/<BTN>.png` via the browse tab (rate-limited: ~1 request / 2.5s). Drakesbane (Dragoon W) has no icon (base AHsw, default art unknown). Dark Knight listed under Special (tier unknown).
 - WC3 look (2026-12-20): textures from wc3ui.banteg.xyz `/assets` BLPs (paletted BLP1; Pillow drops alpha, decode by hand), backdrop borders = 8 pieces in a row (L,R,T,B,TL,TR,BL,BR; top/bottom rotate 270) turned into 9-slice PNGs in dota-wiki `public/fferpg/ui/`, CSS `.wc3-*` in `src/styles.css`. Hero grid fixed at the bottom, command card + tooltip on top.
 - Open: Legendary Mastery special task per job could be added from the wiki pages; re-check talents when other jobs get them.
+
+## Done: WC3 UI on all FFERPG pages (2026-12-20)
+- Shared kit `src/components/wc3.tsx` in dota-wiki (Wc3Page/Panel/Tooltip/Button/IconButton/CommandCard/Gold/EditBox) + `.wc3-*` CSS in `src/styles.css`; textures in `public/fferpg/ui/`.
+- Skills page: 4x3 command card (QWER row 1, Innate slot 6, Ult slot 7, extras row 3), fixed-height tooltip (no flicker), hero bar fixed at bottom, no scroll on job change. Quests + crafting restyled, gold shown with the tooltip coin.
+- Open: Friz Quadrata may lack Vietnamese glyphs in headings (browser falls back per glyph; check); crafting page still shows the EN/VI switcher; only 21/94 quests have icons.
