@@ -19,6 +19,7 @@ Quy ước:
 6. Tổng hợp khoảng trống
 7. Dùng item nhanh trên Reforged (hotkey)
 8. Cây chế tạo (từ file map 0.9.8.0)
+9. Danh sách quest, quan hệ quest, job khắc chế boss (từ file map 0.9.8.0)
 
 ---
 
@@ -1427,3 +1428,311 @@ Nguồn: giải nén và đọc script của file map `FFERPG-0.9.8.0.w3x` (Disc
 - Đối chiếu với wiki (*Bazaar Goods*, *Cooking*, *Blacksmiths*): khớp các công thức Zeio Nut, Shadow Stone, Masamune, Lion Heart/Canister Shot, Pack of Potions, Wild Bowl, Fish Soup, Icebrand, Trident, Mjolnir, Fel Axe và các cặp Celestial (Mina, Ancient Axe, Storm Lance, Masamune C, Excalibur II).
 - Danh sách "gear nào Loki/Celestial nhận" là ước lượng: map chỉ kiểm tra loại và tier của gear, loại được suy từ tooltip.
 - Script dựng lại: `python3 -I scripts/build_crafting.py`, `python3 -I scripts/icons.py` (repo fferpg-guide), rồi `bun scripts/build-fferpg-crafting.ts` (repo web).
+
+## 9. Danh sách quest, quan hệ quest và job khắc chế boss (từ file map 0.9.8.0)
+
+Nguồn: `war3map.j` (JASS đã decompile) của map 0.9.8.0, mỗi quest là một lệnh `Quest_Define` của quest engine. Dữ liệu đầy đủ: `data/quests.json` (`scripts/build_quests.py`). Trang web: /fferpg/quests.
+
+- **Điều kiện mở** lấy bằng cách lần ngược đồ thị gọi hàm/trigger từ chỗ quest được mở (`Quest_MakeAvailable`/`Quest_Start`) tới bước của quest khác. Nhiều điều kiện = một trong các đường (thường là bản Epilogue/NG+ mở lại).
+- **Khu vực** = waypoint gần nhất với vị trí NPC đặt trên map (suy luận, chỉ để định hướng).
+- **Boss**: unit của bước Kill, unit bị đưa vào `udg_BossUnits` trong module của quest, và module boss mà quest kích hoạt. Hệ yếu/kháng đọc từ ability Weakness/Resistance/Immunity/Absorption mà damage engine dùng (yếu: +30% sát thương).
+- **Job khắc chế = suy luận**: job có skill gây sát thương đúng hệ boss yếu (hệ của skill đọc từ tooltip "X damage" và code skill). Không tính gear/enchant/materia.
+
+### 9.1 Main chain
+
+| # | Quest | NPC giao | Khu vực | Mở khi | Thưởng | Boss |
+|---|---|---|---|---|---|---|
+| 1 | Find Mid | Cid (Engineer) | Kalm | có sẵn / sự kiện trên map | — | — |
+| 2 | Find Artifact | — | — | xong **Find Mid** | — | — |
+| 3 | Stop Cid | — | — | xong **Find Artifact** | — | — |
+| 4 | Ao Madoushi | — | — | xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | — | — |
+| 5 | Eye of Jenova | — | — | xong **Ao Madoushi** | — | — |
+| 6 | Night Elves | Cid (Engineer) | Kalm | xong **Eye of Jenova** | — | — |
+| 7 | Dark Knight | — | — | xong **Night Elves** | — | — |
+| 7 | Necrophobe | — | — | xong **Night Elves** | — | — |
+| 8 | World Liberation | — | — | xong **Night Elves**; mở cùng lúc khi bắt đầu **Dark Knight** | — | — |
+| 9 | Kalm Siege | Cid (Engineer) | Kalm | xong **Night Elves**; mở cùng lúc khi bắt đầu **Dark Knight** | — | — |
+| 10 | Kalm Siege II | Meliadoul (First Ranger) | Kalm | xong **Kalm Siege** | — | — |
+| 11 | Kalm Siege III | Meliadoul (First Ranger) | Kalm | xong **Kalm Siege II** | — | — |
+| 12 | Voice of the Forest | Galadriel (Priestess of Elune) | Lothlorien | có sẵn / sự kiện trên map | — | Chaos |
+| 13 | Corrupted Orcs | — | — | xong **Kalm Siege III** | — | nbfl |
+| 14 | Last Rites | Zack | Farm | xong **Gnoll Hunt** | — | Exodus |
+| 15 | Illusions to Illusions | Dana | Naga Islands | code của **End of Zodiac Age** | — | Famfrit |
+| 16 | Light of Judgment | Ramza (Eill) | Northern Mountain | xong **Holy Knight** | — | Ultima |
+| 17 | God Dragon | Montblanc | Kalm | xong **Dragon Hunt** | — | Shinryu, Zodiark |
+| 18 | End of Zodiac Age | — | — | xong **Ao Madoushi**; xong **World Liberation**; xong **Night Elves**; mở cùng lúc khi bắt đầu **Dark Knight** | — | — |
+| 19 | Advent of Ice Age | — | — | xong **Ao Madoushi**; xong **World Liberation** | — | — |
+| 20 | True Ice Age | — | — | có sẵn / sự kiện trên map | — | — |
+
+### 9.2 Quest phụ
+
+| # | Quest | NPC giao | Khu vực | Mở khi | Thưởng | Boss |
+|---|---|---|---|---|---|---|
+| 1 | Find Shimmerweed | Elena | Kalm | mở cùng lúc khi bắt đầu **Find Mid** | 400g / 300 xp | — |
+| 2 | Arachnophobia | Kollin | Kalm | mở cùng lúc khi bắt đầu **Find Mid** | 600g / 400 xp | — |
+| 3 | Kill Setag | Halaster (Archwizard) | Kalm | mở lại ở Epilogue; xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | — | Setag |
+| 4 | Phoenix | Alma (Cleric) | Kalm | mở cùng lúc khi bắt đầu **Ao Madoushi**; sau 6 quest cốt truyện | 2,000g / 2,000 xp | — |
+| 5 | Caravan | Dio | Farm | xong **Save Timmy** | — | — |
+| 6 | Kill Elmdor | Biggs | Kalm | mở lại ở Epilogue; xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | 1,500g / 1,500 xp | Elmdor |
+| 7 | Fire Golem's Heart | Alma (Cleric) | Kalm | xong **Phoenix** | — | Fire Golem |
+| 8 | Brothers | Izlude (Blade Knight) | Kalm | xong **Kill Elmdor** | 3,000g / 2,500 xp | Sacred |
+| 9 | Save Timmy | Katya | Farm | có sẵn / sự kiện trên map | — | — |
+| 10 | Deliver Letter | Wedge | Kalm | mở lại ở Epilogue; xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | 500g / 500 xp | — |
+| 11 | Find Beastslayer | Jessie | Kalm | mở lại ở Epilogue; xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | 1,500g / 1,000 xp | — |
+| 12 | Lady Nashj | Lenna | Lothlorien | mở lại ở Epilogue; xong **Night Elves** | 3,000g / 2,500 xp | Lady Nashj, Famfrit |
+| 13 | Arcanium | Bali Forgefire (Smith) | Barrens | mở lại ở Epilogue; mở cùng lúc khi bắt đầu **Kalm Siege** | — | — |
+| 14 | Target Practice | Aisha | Naga Islands | xong **Lady Nashj** | — | — |
+| 15 | Healing Waters | Zalmo (High Priest) | Kalm | mở cùng lúc khi bắt đầu **Night Elves**; mở cùng lúc khi bắt đầu **True Ice Age** | — | — |
+| 16 | Mithril Golem's Heart | Alma (Cleric) | Kalm | xong **Fire Golem's Heart** | — | — |
+| 18 | Hydra Egg | Jack (Captain) | Shipyard | có sẵn / sự kiện trên map | — | — |
+| 19 | Elixir | Fire the Pandaren Merchant | Kalm | sau 4 quest cốt truyện | 4,000g / 500 xp | — |
+| 20 | Mystical Glyph | Storm the Pandaren Spiritualist | Kalm | mở cùng lúc khi bắt đầu **Find Mid** | 0g / 2,000 xp | — |
+| 21 | Save Nimphrodel | Kenarius (Glade Warden) | Farm | mở lại ở Epilogue; xong **Night Elves** | — | — |
+| 22 | Mysterious Curse | Link | Northern Mountain | có sẵn / sự kiện trên map | — | — |
+| 23 | Defiled Fountain | — | — | mở lại ở Epilogue; xong **Night Elves** | — | — |
+| 24 | Ogre Hunt | Monica | Kalm | mở lại ở Epilogue; xong **Stop Cid**; xong **Find Mid**; xong **Find Artifact** | 2,000g / 2,000 xp | — |
+| 25 | Seek and Destroy | Clemydar | Northern Mountain | có sẵn / sự kiện trên map | 2,500g / 2,500 xp | — |
+| 26 | Wolf Fangs | Valera | Kalm | mở cùng lúc khi bắt đầu **Find Mid** | 1,000g / 500 xp | — |
+| 27 | Greed is Good | Melaniya | Northern Mountain | có sẵn / sự kiện trên map | 2,500g / 2,500 xp | nmgv |
+| 28 | Fallen Ranger | Liniel | Lothlorien | mở lại ở Epilogue; xong **Night Elves** | — | Yukale |
+| 29 | Spirit of Water | Priscilla | Kalm | xong **Kalm Siege**; xong **True Ice Age** | — | Vodyan |
+| 30 | Tower of Summoning | Ramuh | Dark Dragon Marsh | có sẵn / sự kiện trên map | — | Quezacotl |
+| 31 | Holy Knight | Agrias (Holy Knight) | Central Islands | xong **Dimensional Boundary** | — | Shadow Queen Lilith |
+| 32 | Eidolon Challenge | Minotaur (Brother) | Northern Mountain | xong **Brothers** | 4,000g / 4,000 xp | Titan, Typhon, Pandemona, Leviathan |
+| 33 | The Strongest Eidolon | Priscilla | Kalm | xong **Spirit of Water**; xong **Ultima Weapon** | — | — |
+| 34 | Rematch | Minotaur (Brother) | Northern Mountain | xong **Eidolon Challenge** | — | Sacred |
+| 35 | The Northern God | — | — | xong **Divine Order** | 80,000g / 0 xp | — |
+| 36 | Annoying Monster | Lady Curse | Kalm | mở cùng lúc khi bắt đầu **Ao Madoushi**; sau 6 quest cốt truyện | 0g / 2,000 xp | — |
+| 37 | Arena Resources | Limma | Lothlorien | mở lại ở Epilogue; xong **Night Elves** | — | Night Elf Supply Ship |
+| 38 | Arena Expansion | Limma | Lothlorien | xong **Arena Resources** | — | — |
+| 39 | Haunted Tree | Oaka IV | Icy Realm | xong **Dwarf Disappearance** | 3,000g / 2,500 xp | — |
+| 40 | Dimensional Boundary | Shinra | Kalm | sau 8 quest cốt truyện | — | Zeromus |
+| 41 | The Bridge-Battle | Mae'chen | Kalm | mở lại ở Epilogue; xong **Night Elves** | 10,000g / 10,000 xp | Gilgamesh |
+| 42 | Shinra's Plan | Shinra | Kalm | mở lại ở Epilogue; xong **True Ice Age**; xong **Night Elves**; xong **Dimensional Boundary**; xong **World Liberation** | — | — |
+| 43 | Almighty Shinra | — | — | xong **Omega Weapon**; xong **Shinra's Plan** | — | — |
+| 44 | Lost Memories | Relm | Lothlorien | xong **Night Elves**; mở lại ở Epilogue | — | — |
+| 45 | Harpy Hunt | Caroline | Kalm | xong **Arachnophobia** | 1,500g / 1,500 xp | — |
+| 46 | Ultima Weapon | Ultima Weapon (Weapon) | Elysium | có sẵn / sự kiện trên map | — | Ultima Weapon |
+| 47 | Omega Weapon | Omega Weapon (Weapon) | Shipyard | xong **Ultima Weapon** | — | Omega Weapon |
+| 48 | King of the Sea | Nebra King | Lothlorien | có sẵn / sự kiện trên map | — | Nebra King |
+| 49 | Nebra Angler | Anabel | Lothlorien | có sẵn / sự kiện trên map | 6,000g / 3,000 xp | — |
+| 50 | Trial By Fire | McBurn | Naga Islands | xong **Almighty Shinra** | — | — |
+| 51 | Blazing Demon | — | — | có sẵn / sự kiện trên map | — | McBurn |
+| 52 | Scorched Earth | — | — | xong **Blazing Demon** | — | McBurn |
+| 53 | Adamant Hunt | Bansat | Shipyard | có sẵn / sự kiện trên map | 4,000g / 4,000 xp | — |
+| 54 | Gnoll Hunt | Kiros | Farm | xong **Save Timmy** | 3,500g / 2,500 xp | — |
+| 55 | Flan Hunt | Olga | Lothlorien | xong **Lady Nashj** | — | — |
+| 56 | Ancient Hunt | Krjn | Lothlorien | mở lại ở Epilogue; xong **Night Elves** | 3,000g / 3,000 xp | — |
+| 57 | Wendigo Hunt | Ward | Kalm | code của **End of Zodiac Age** | 6,000g / 5,000 xp | — |
+| 58 | Tentacles | Sarai | Naga Islands | xong **Lady Nashj** | — | — |
+| 59 | Dragon Egg | Kiemarl | Lothlorien | xong **Lady Nashj** | — | — |
+| 60 | Name Diary | — | — | xong **Save Timmy** | — | — |
+| 61 | Cartographer | — | — | có sẵn / sự kiện trên map | — | — |
+| 62 | Hunt Festival | Montblanc | Kalm | xong **Kalm Siege III**; xong **True Ice Age** | — | — |
+| 63 | Dragon Hunt | Ma'kenroh | Kalm | xong **Cartographer** | 8,000g / 8,000 xp | — |
+| 64 | Chocobo Rider | Billy | Farm | mở cùng lúc khi bắt đầu **True Ice Age**; xong **True Ice Age** | — | — |
+| 65 | Impervious Beast | Ziegfried (Thunder Striker) | Barrens | xong **Arcanium**; xong **Dwarf Disappearance** | — | — |
+| 66 | Dwarf Disappearance | — | — | mở cùng lúc khi bắt đầu **True Ice Age** | — | Valigarmanda |
+| 67 | Ore Supplies | Loki Smith (Forgefire) | Barrens | mở lại ở Epilogue; mở cùng lúc khi bắt đầu **Kalm Siege** | — | — |
+| 68 | Fiery Wings | Zone and Watts | Barrens | mở lại ở Epilogue; mở cùng lúc khi bắt đầu **Kalm Siege** | 4,000g / 2,000 xp | — |
+| 69 | Cooking Choices | — | — | có sẵn / sự kiện trên map | — | — |
+| 70 | Divine Order | Siegfried (Divine Knight) | Barrens | xong **Impervious Beast** | — | Ziegfried |
+| 71 | Monstrum of the Sea | udg_NebraMonstrum | — | code của **Tentacles** | — | — |
+| 72 | Young Engineer | udg_Mid | — | mở lại ở Epilogue; mở cùng lúc khi bắt đầu **Kalm Siege** | — | — |
+| 73 | Spirit Hunt | Frakir | Kalm | xong **Dimensional Boundary** | 6,500g / 6,000 xp | — |
+| 74 | Fishy Deals | Ruksel | Farm | có sẵn / sự kiện trên map | — | — |
+
+### 9.3 Chuỗi quest (A → B: xong A thì mở B)
+
+- **Find Mid** → Find Artifact, Find Beastslayer, Deliver Letter, Kill Elmdor, Kill Setag, Ogre Hunt, Ao Madoushi
+- **Find Artifact** → Stop Cid, Find Beastslayer, Deliver Letter, Kill Elmdor, Kill Setag, Ogre Hunt, Ao Madoushi
+- **Stop Cid** → Find Beastslayer, Deliver Letter, Kill Elmdor, Kill Setag, Ogre Hunt, Ao Madoushi
+- **Ao Madoushi** → Advent of Ice Age, Eye of Jenova, End of Zodiac Age
+- **Eye of Jenova** → Night Elves
+- **Night Elves** → Ancient Hunt, Arena Resources, The Bridge-Battle, Kalm Siege, Save Nimphrodel, Dark Knight, Necrophobe, Fallen Ranger, Defiled Fountain, Lady Nashj, Lost Memories, World Liberation, End of Zodiac Age, Shinra's Plan
+- **World Liberation** → Advent of Ice Age, End of Zodiac Age, Shinra's Plan
+- **Kalm Siege** → Kalm Siege II, Spirit of Water
+- **Kalm Siege II** → Kalm Siege III
+- **Kalm Siege III** → Hunt Festival, Corrupted Orcs
+- **End of Zodiac Age** → Illusions to Illusions, Wendigo Hunt
+- **True Ice Age** → Chocobo Rider, Hunt Festival, Spirit of Water, Shinra's Plan
+- **Arachnophobia** → Harpy Hunt
+- **Phoenix** → Fire Golem's Heart
+- **Kill Elmdor** → Brothers
+- **Fire Golem's Heart** → Mithril Golem's Heart
+- **Brothers** → Eidolon Challenge
+- **Save Timmy** → Gnoll Hunt, Name Diary, Caravan
+- **Lady Nashj** → Dragon Egg, Flan Hunt, Target Practice, Tentacles
+- **Arcanium** → Impervious Beast
+- **Spirit of Water** → The Strongest Eidolon
+- **Holy Knight** → Light of Judgment
+- **Eidolon Challenge** → Rematch
+- **Arena Resources** → Arena Expansion
+- **Dimensional Boundary** → Holy Knight, Spirit Hunt, Shinra's Plan
+- **Shinra's Plan** → Almighty Shinra
+- **Almighty Shinra** → Trial By Fire
+- **Ultima Weapon** → Omega Weapon, The Strongest Eidolon
+- **Omega Weapon** → Almighty Shinra
+- **Blazing Demon** → Scorched Earth
+- **Gnoll Hunt** → Last Rites
+- **Tentacles** → Monstrum of the Sea
+- **Cartographer** → Dragon Hunt
+- **Dragon Hunt** → God Dragon
+- **Impervious Beast** → Divine Order
+- **Dwarf Disappearance** → Haunted Tree, Impervious Beast
+- **Divine Order** → The Northern God
+
+### 9.4 Boss và job khắc chế
+
+**Voice of the Forest**
+- Chaos (Zodiac Brave of Wind), 20,000 HP; yếu Đất, miễn Gió → job khắc chế (suy luận): Knight, Monk, Oracle, Sorcerer, Summoner, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Corrupted Orcs**
+- nbfl [unit gốc WC3], 30,000 HP
+
+**Last Rites**
+- Exodus (Zodiac Brave of Aether), 20,000 HP · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Illusions to Illusions**
+- Famfrit (Zodiac Brave of Water), 20,000 HP; yếu Sét, miễn Nước → job khắc chế (suy luận): Calculator, Knight, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Light of Judgment**
+- Ultima (Zodiac Brave of Holy), 40,000 HP; kháng mọi hệ · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**God Dragon**
+- Shinryu, 50,000 HP; yếu Sét, kháng Đất, miễn Nước → job khắc chế (suy luận): Calculator, Knight, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+- Zodiark (Zodiac Brave of Darkness), 40,000 HP; miễn Đất/Sét · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Arachnophobia**
+- Mục tiêu săn (7 loại): không có hệ đặc biệt
+
+**Kill Setag**
+- Setag (Warlock)
+
+**Kill Elmdor**
+- Elmdor (Corrupted Samurai), 3,000 HP
+
+**Fire Golem's Heart**
+- Fire Golem, 14,000 HP; yếu Băng, miễn Lửa → job khắc chế (suy luận): Calculator, Holy Swordsman, Wizard
+
+**Brothers**
+- Sacred (Brother), 750 HP; yếu Gió, kháng Đất → job khắc chế (suy luận): Holy Swordsman, Samurai, Wizard
+
+**Lady Nashj**
+- Lady Nashj (Serpent Witch), 8,000 HP; miễn Nước
+- Famfrit (Zodiac Brave of Water), 20,000 HP; yếu Sét, miễn Nước → job khắc chế (suy luận): Calculator, Knight, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Ogre Hunt**
+- Mục tiêu săn (6 loại): không có hệ đặc biệt
+
+**Greed is Good**
+- nmgv [unit gốc WC3]
+
+**Fallen Ranger**
+- Yukale (Phantom Ranger), 6,150 HP
+- Yukale (Dark Ranger), 11,150 HP
+
+**Spirit of Water**
+- Vodyan, 30,000 HP; yếu Đất/Sét, kháng Nước/Gió → job khắc chế (suy luận): Calculator, Knight, Monk, Oracle, Sorcerer, Summoner, Wizard
+
+**Tower of Summoning**
+- Quezacotl, 4,000 HP; yếu Nước/Gió, kháng Đất/Sét → job khắc chế (suy luận): Holy Swordsman, Ninja, Samurai, Wizard
+
+**Holy Knight**
+- Shadow Queen Lilith, 60,000 HP · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Eidolon Challenge**
+- Titan (Friend of Brothers), 5,000 HP; yếu Gió, kháng Đất → job khắc chế (suy luận): Holy Swordsman, Samurai, Wizard
+- Typhon (Friend of Brothers), 13,000 HP; yếu Đất, kháng Gió → job khắc chế (suy luận): Knight, Monk, Oracle, Sorcerer, Summoner, Wizard
+- Pandemona (Friend of Brothers), 2,750 HP; yếu Đất, kháng Gió → job khắc chế (suy luận): Knight, Monk, Oracle, Sorcerer, Summoner, Wizard
+- Leviathan (Friend of Brothers), 15,000 HP; yếu Sét, kháng Nước → job khắc chế (suy luận): Calculator, Knight, Wizard
+
+**Rematch**
+- Sacred (Brother), 750 HP; yếu Gió, kháng Đất → job khắc chế (suy luận): Holy Swordsman, Samurai, Wizard
+
+**Arena Resources**
+- Night Elf Supply Ship, 1,000 HP
+
+**Dimensional Boundary**
+- Zeromus (Zodiac Brave of Gravity), 60,000 HP · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**The Bridge-Battle**
+- Gilgamesh (Mighty Swordsman) · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Harpy Hunt**
+- Mục tiêu săn (7 loại): yếu Băng/Gió; kháng Lửa; miễn Đất → job (suy luận): Calculator, Holy Swordsman, Samurai, Wizard
+
+**Ultima Weapon**
+- Ultima Weapon (Weapon), 100,000 HP; kháng mọi hệ · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Omega Weapon**
+- Omega Weapon (Weapon), 168,500 HP; kháng mọi hệ · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**King of the Sea**
+- Nebra King, 300,000 HP; kháng mọi hệ · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Blazing Demon**
+- McBurn (Blazing Demon), 65,000 HP; yếu Băng, hút Lửa → job khắc chế (suy luận): Calculator, Holy Swordsman, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+- McBurn (Otherworldly King), 210,000 HP; yếu Băng, hút Lửa → job khắc chế (suy luận): Calculator, Holy Swordsman, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Scorched Earth**
+- McBurn (Otherworldly King), 210,000 HP; yếu Băng, hút Lửa → job khắc chế (suy luận): Calculator, Holy Swordsman, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Adamant Hunt**
+- Mục tiêu săn (5 loại): yếu Đất/Sét; kháng Nước/Gió → job (suy luận): Calculator, Knight, Monk, Oracle, Sorcerer, Summoner, Wizard
+
+**Gnoll Hunt**
+- Mục tiêu săn (5 loại): yếu Nước; kháng Sét → job (suy luận): Holy Swordsman, Ninja
+
+**Flan Hunt**
+- Mục tiêu săn (5 loại): yếu Sét; kháng Nước → job (suy luận): Calculator, Knight, Wizard
+
+**Ancient Hunt**
+- Mục tiêu săn (6 loại): yếu Đất; kháng Gió → job (suy luận): Knight, Monk, Oracle, Sorcerer, Summoner, Wizard
+
+**Wendigo Hunt**
+- Mục tiêu săn (4 loại): yếu Lửa; kháng Băng → job (suy luận): Calculator, Chemist, Dragoon, Geomancer, Wizard
+
+**Dragon Hunt**
+- Mục tiêu săn (4 loại): yếu Gió; miễn Đất → job (suy luận): Holy Swordsman, Samurai, Wizard
+
+**Dwarf Disappearance**
+- Valigarmanda, 50,000 HP; yếu Lửa, kháng Nước, hút Băng → job khắc chế (suy luận): Calculator, Chemist, Dragoon, Geomancer, Wizard · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Divine Order**
+- Ziegfried (Thunder Striker), 40,000 HP · có "Magicdamage Reduction" → ưu tiên sát thương vật lý (suy luận)
+
+**Spirit Hunt**
+- Mục tiêu săn (2 loại): kháng mọi hệ
+
+### 9.5 Hệ của skill job (đọc từ tooltip/code, suy luận)
+
+- **Squire**: Knot of Rust, Cover, Accumulate, Move Burst, Sentinel
+- **Knight**: Armor Breaker, Runic Shield, Shock (Sét), Damage Burst, Assault (Đất)
+- **Archer**: Rapid Fire, Arrowwave, Animal Companion, Aim, Myriad Arrows
+- **Monk**: Wave Fist, Chakra, Rave Kick (Đất), Strength Burst, Inner Fire
+- **Thief**: Steal, Fan of Knives, Stealth, Agility Burst, 1000 Cuts
+- **Geomancer**: Enfire (Lửa), Gaya Rage, Blitz, Defense Burst, MP Attack
+- **Samurai**: Mineuchi, Tatsumaki (Gió), Mirage, Renzokuken, Iainuki
+- **Dragoon**: Sonic Thrust, Drakesbane, Dragon Ally, Jump, Rise of the Dragon (Lửa)
+- **Ninja**: Ambush, Battle Ward, Yuffie's Shuriken (Nước), Rage, Trance
+- **Holy Swordsman**: Curaga, Liquid Steel (Nước/Gió), Eclipse (Băng), Finisher, Holy Power
+- **Chemist**: Alchemy, Noxious Mixture, Molotov Cocktail (Lửa), Oil Barrel, Goliath Tonic
+- **Wizard**: Bolt (Sét), Ice (Băng), Fire (Lửa), Intelligence Burst, Tornado (Đất/Gió)
+- **Priest**: Cure, Regen, Protect, Shell, Tranquility
+- **Summoner**: Shiva, Ifrit, Golem, Cyclops (Đất), Bahamut (Đất)
+- **Time Mage**: Haste, Slow, Meteor, Immobilize, Quick
+- **Mediator**: Spell Shot, Invitation, Sharp Eye, Balance, Mark for Death
+- **Oracle**: Blind, Predict Strength, Predict Magic, Scourge, Neo Bahamut (Đất)
+- **Calculator**: Firaga (Lửa), Thundaga (Sét), Blizzaga (Băng), Frog, Imperil
+- **Prophet**: Holy Blast, Blessing of Light, Blessing of Might, Divine Shield, Infinity
+- **Sorcerer**: Flare, Holy, Mass Cripple, MP Regeneration Burst, Bahamut Zero (Đất)
+- **Dark Knight**: Darkness, Minus Strike, Drain Attack, HP Regeneration Burst, Dark Power
+- **Necromancer**: Raise Dead, Death Screech, Drain, Osmose, Oblivion
+
+### 9.6 Đối chiếu wiki (spot-check)
+
+- Khớp: Kill Elmdor (Biggs, 1500g/1500xp), Phoenix (Alma, 2000/2000), Wendigo Hunt (Ward, 6000g/5000xp), Harpy Hunt (Caroline, 1500/1500), Dragon Hunt (8000/8000), Brothers mở sau Kill Elmdor.
+- Lệch (map mới hơn wiki): Lady Nashj và Brothers thưởng 3000g/2500xp trong map, wiki ghi 2000/2000.
+- Main quest có nhiều bước "custom" (cinematic), boss của Find Mid/Stop Cid/Necrophobe... nằm trong module cốt truyện chưa gắn được tự động; xem mục 4 (Boss).
+
