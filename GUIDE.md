@@ -18,6 +18,7 @@ Quy ước:
 5. Gear, materia, farm tiền/EXP/BP, endgame và New Game Plus
 6. Tổng hợp khoảng trống
 7. Dùng item nhanh trên Reforged (hotkey)
+8. Cây chế tạo (từ file map 0.9.8.0)
 
 ---
 
@@ -1406,3 +1407,23 @@ Nguồn: Discord FFERPG (bản 0.9.8.0, patch 24/11/2026) và trang *Game Mechan
 - Gán macro/phím chuột phụ (ví dụ chuỗi `F2 + I + F1`) để tay trái không rời phím ([general, 15/09/2026](https://discord.com/channels/937987376008024104/938178960750161991/1549343174550364212)).
 - Chơi solo: numpad `-`/`+` giảm/tăng tốc game, chậm lại ở trận boss khó ([general, 29/05/2023](https://discord.com/channels/937987376008024104/938178960750161991/1112735917254377662)).
 - Tách stack: double right-click (*Game Mechanics, and commands*).
+
+## 8. Cây chế tạo (từ file map 0.9.8.0)
+
+Nguồn: giải nén và đọc script của file map `FFERPG-0.9.8.0.w3x` (Discord #map-download, 09/12/2026), không phải wiki 2021. Bảng đầy đủ hai chiều (món đồ → làm từ gì, ở đâu; món đồ → dùng để làm gì) có icon và tìm kiếm ở trang **Cây chế tạo** (`/fferpg/crafting`). Tổng: 171 công thức, 333 món đồ, 10 nơi chế.
+
+### Các nơi chế
+
+- **Bazaar** (68 công thức): bán (pawn) nguyên liệu cho Bazaar, nguyên liệu dồn vào kho chung; đủ phần thì "chuẩn bị" công thức trong bảng Bazaar rồi mua phần thưởng (gold + Crystal Shard). Ví dụ: Zeio Nut = 1 Carob Nut + 1 Luchil Nut + 1 Pram Nut (6.000 gold); Masamune = 1 Scarletite + 1 Nethril + 2 Dark Gem (100.000 gold, 16 shard); 15 Potion = 6 Spider Leg + 1 Goblin Warrior's Head (60 gold).
+- **Loki reforge** → **Bali Forgefire**: Loki đổi gear thường thành gear "Shimmering" (kiếm, giáo, rìu, katana, khiên, mũ, giáp), tốn 1–3 Crystal Shard (gear tier càng cao càng rẻ: 1 shard tier 30–44, 2 shard 20–29, 3 shard dưới 20; tier ≥ 45 bị từ chối). Bali ghép gear Shimmering + 1 gem (tốn 1 charge) thành vũ khí nguyên tố, ví dụ Shimmering Sword + Ice Gem = Icebrand, Shimmering Spear + Water Gem = Trident, Shimmering Axe + Lightning Gem = Mjolnir (33 công thức).
+- **Vũ khí Celestial** (Bali): 1 Celestial Psypher + 1 vũ khí tier 99 chưa bind, loại vũ khí quyết định kết quả: kiếm → Durandal, katana (Masamune C…) → Zanmatou, rìu (Ancient Axe…) → Scorpio, giáo (Storm Lance…) → Longinus, dao (Mina) → Zwill Crossblade, cung → Sagittarius, tay không → Ehrgeiz, Excalibur II → Ragnarok, Formalhaut → Exeter. Celestial Psypher = đổi 3 Celestium (1 chồng).
+- **Cuộn Curse** (22): dùng cuộn "Curse: X" khi đang cầm X → bản cursed (ví dụ Crusher's Mace → Doom Mace, Death Skull → Death Skull X → Genji Gloves).
+- **Nấu ăn** (10): đốt lò sưởi bằng Firewood, mua "Recipe: …" khi có đủ nguyên liệu; được 3 phần (5 nếu có title đầu bếp). Ví dụ Wild Bowl = 3 Gnoll Head + 2 Light Meat; Fish Soup = 2 Small Fish + 1 Strong Fish.
+- **Book of Elements** + gem → sách nguyên tố (Fire Gem → Book of Flames… Dark Gem → Akashic Records).
+- **Materia lên cấp**: dùng hết charge thì Water → Watera → Wateraga (tương tự Quake, Demi, Aero); đặt 4 materia cấp cuối lên 4 bàn thờ Materia → Aire Tam Enib Moc.
+
+### Lưu ý
+
+- Đối chiếu với wiki (*Bazaar Goods*, *Cooking*, *Blacksmiths*): khớp các công thức Zeio Nut, Shadow Stone, Masamune, Lion Heart/Canister Shot, Pack of Potions, Wild Bowl, Fish Soup, Icebrand, Trident, Mjolnir, Fel Axe và các cặp Celestial (Mina, Ancient Axe, Storm Lance, Masamune C, Excalibur II).
+- Danh sách "gear nào Loki/Celestial nhận" là ước lượng: map chỉ kiểm tra loại và tier của gear, loại được suy từ tooltip.
+- Script dựng lại: `python3 -I scripts/build_crafting.py`, `python3 -I scripts/icons.py` (repo fferpg-guide), rồi `bun scripts/build-fferpg-crafting.ts` (repo web).

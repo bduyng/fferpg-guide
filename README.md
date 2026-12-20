@@ -6,6 +6,8 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 - `notes-draft.md`: first draft from context-mode (ctx_index + ctx_search). Gaps: per-area level ranges, unlock rules for upper jobs.
 - Query the data via context-mode (`ctx_index data/fferpg-wiki.md`, then `ctx_search`), never Read the whole file.
 
+- `data/crafting.json` / `data/crafting-reverse.json`: two-way crafting tree decompiled from map 0.9.8.0 (`scripts/build_crafting.py`), icons in `data/icons/`. See `docs/STATUS.md`.
+
 ## Web version
 
 Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` in that repo, commit and push (Vercel deploys on push to main).

@@ -18,10 +18,11 @@ Server: FFERPG, https://discord.com/channels/937987376008024104 (user is logged 
 - Gotchas: `-gearhotkeys` reported not working (ptr 2026-12-11, maybe classic only); alt-tab breaks it, change job and back. Patch-notes channel id 1558547038319157331, Q&A 937987453904637993, general 938178960750161991.
 - Unverified: Reforged Quick Cast for items; exact `-hotkey x l` syntax (dev's shorthand).
 
-## Open: two-way crafting tree from map 0.9.8.0 (decompile)
-Goal: for every craftable item, list what it is made from (ingredients, where: Bazaar recipe, Bali Forgefire, Loki Smith/Blacksmiths, Cooking…) and, the other way, what each item is used to make. Source of truth: the map file, not the 2021 wiki.
-- Map: Discord `#map-download` (channel 1527498506254815344), message 1580088547145293878 (2026-12-09), attachment `FFERPG-0.9.8.0.w3x`. CDN links need signed params: download through the browse tab `discord-fferpg` (logged in). Keep it in `data/map/` (gitignore the .w3x).
-- Warning: the map may be protected/encrypted. Discord general 2026-09-17 has a thread about it (messages 1550146942267301930, 1550246707302760459, 1550249174992424971: someone recovered a key; "making it editable again"). Read those first. 2024-09-06 msg 1281745581059866658: a player decompiled it before.
-- Likely data: item names in `war3map.w3t` / `war3map.wts`, recipes in triggers `war3map.j` (or Lua). Cross-check a few against wiki pages *Bazaar Goods*, *Armory*, *Blacksmiths*, *Bali Forgefire*, *Cooking*.
-- Output: `data/crafting.json` (item → ingredients[], station) + generated reverse index; a Vietnamese section in `GUIDE.md` (or a separate page) the web build can show; script under `scripts/` so it reruns on a new map version.
-Done when: crafting.json + reverse index exist from the 0.9.8.0 map, spot-checked against ≥5 wiki recipes, GUIDE section added, web data regenerated and pushed, this file updated.
+## Done: two-way crafting tree from map 0.9.8.0 (2026-12-20)
+- Map from Discord #map-download (msg 1580088547145293878) in `data/map/` (gitignored). Not protected: MPQ v1, all 944 files extract; only `Units\UnitSkin.txt` was ever encrypted (ElDarkRevenger, general 2026-09-17). `war3map.j` is decompiled JASS with readable names and item-name comments.
+- Scripts: `scripts/mpq.py` (MPQ reader), `scripts/w3obj.py` (w3t/w3u parser), `scripts/build_crafting.py` → `data/crafting.json` + `data/crafting-reverse.json`, `scripts/icons.py` → `data/icons/*.png`.
+- Names/tooltips are in `war3mapSkin.w3t` + `war3map.wts` (not `war3map.w3t`). Recipe sources in JASS: `Recipe_InitTables` (curse scrolls + cooking), `Trig_Bazaar_Recipes_Actions` (hashtable: key1 n parts, key2 n results, (qty, material idx) pairs, then result idx/charges), `Trig_Forge_Bali_Init_Actions`, `Trig_Loki_Reforge_Offer_Actions`, `Trig_Book_TransformGem_Actions`, `Trig_Item_Upgrade_*`, `Trig_Materia_Altar_Ritual_Actions`, `Trig_Celestium_Trade_Actions`.
+- Icons: 101 from map BLPs (Pillow), 151 stock WC3 icons from warcraft.wiki.gg `Special:FilePath/<BTN>.png` fetched in real Chrome (curl 403, Cloudflare). Missing: 2 stock (`data/icons-missing.txt`) + 36 items with no `iico` (use base-item default, needs game data).
+- GUIDE section 8; web page `/fferpg/crafting` in `~/Developer/web/dota-wiki` (`bun scripts/build-fferpg-crafting.ts`).
+- Gotchas: gear level/class are often inherited from base items (absent in w3t) — inferred from tooltip type; Loki/Celestial candidate lists are marked `approx`. Item `ihtp` ("life") is the gear tier used by Loki/Bali.
+- Open: item drop sources only as JASS trigger names (`sources.script`); enemy drop tables not mapped to monsters/areas.

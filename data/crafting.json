@@ -1,0 +1,7942 @@
+{
+ "map": "FFERPG-0.9.8.0.w3x",
+ "stations": [
+  "Bali Forgefire",
+  "Bali Forgefire (Celestial)",
+  "Bazaar",
+  "Book of Elements (use on a gem)",
+  "Celestium trade",
+  "Cooking (lit fireplace)",
+  "Curse scroll (use on the gear)",
+  "Loki reforge",
+  "Materia altars",
+  "Materia growth"
+ ],
+ "recipes": [
+  {
+   "result": "I04E",
+   "result_name": "Doom Mace",
+   "ingredients": [
+    {
+     "item": "I14K",
+     "name": "Curse: Crusher's Mace",
+     "qty": 1
+    },
+    {
+     "item": "I02Y",
+     "name": "Crusher's Mace",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Crusher's Mace\" while holding Crusher's Mace",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04F",
+   "result_name": "Shadow Bow",
+   "ingredients": [
+    {
+     "item": "I04P",
+     "name": "Curse: Dark Bow",
+     "qty": 1
+    },
+    {
+     "item": "I036",
+     "name": "Dark Bow",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Dark Bow\" while holding Dark Bow",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04G",
+   "result_name": "Death Claw",
+   "ingredients": [
+    {
+     "item": "I14B",
+     "name": "Curse: Dark Claw",
+     "qty": 1
+    },
+    {
+     "item": "I02P",
+     "name": "Dark Claw",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Dark Claw\" while holding Dark Claw",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04H",
+   "result_name": "Ancient Axe",
+   "ingredients": [
+    {
+     "item": "I14D",
+     "name": "Curse: Fel Axe",
+     "qty": 1
+    },
+    {
+     "item": "I00O",
+     "name": "Fel Axe",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Fel Axe\" while holding Fel Axe",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04I",
+   "result_name": "Demon Claw",
+   "ingredients": [
+    {
+     "item": "I14E",
+     "name": "Curse: Unholy Claw",
+     "qty": 1
+    },
+    {
+     "item": "I02Q",
+     "name": "Unholy Claw",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Unholy Claw\" while holding Unholy Claw",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04J",
+   "result_name": "Reflect Shield",
+   "ingredients": [
+    {
+     "item": "I14C",
+     "name": "Curse: Unholy Shield",
+     "qty": 1
+    },
+    {
+     "item": "I02T",
+     "name": "Unholy Shield",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Unholy Shield\" while holding Unholy Shield",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04L",
+   "result_name": "Necklace of the Necromancer",
+   "ingredients": [
+    {
+     "item": "I04K",
+     "name": "Curse: Necklace of the Sorcerer",
+     "qty": 1
+    },
+    {
+     "item": "I02W",
+     "name": "Necklace of the Sorcerer",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Necklace of the Sorcerer\" while holding Necklace of the Sorcerer",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04M",
+   "result_name": "Stalwart Collar",
+   "ingredients": [
+    {
+     "item": "I04N",
+     "name": "Curse: Crusher's Collar",
+     "qty": 1
+    },
+    {
+     "item": "I031",
+     "name": "Crusher's Collar",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Crusher's Collar\" while holding Crusher's Collar",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I04C",
+   "result_name": "Berserker's Helmet",
+   "ingredients": [
+    {
+     "item": "I04S",
+     "name": "Curse: Barbarian's Helmet",
+     "qty": 1
+    },
+    {
+     "item": "I02Z",
+     "name": "Barbarian's Helmet",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Barbarian's Helmet\" while holding Barbarian's Helmet",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I065",
+   "result_name": "Ensanguined Shield",
+   "ingredients": [
+    {
+     "item": "I07W",
+     "name": "Curse: Zodiac Escutcheon",
+     "qty": 1
+    },
+    {
+     "item": "I064",
+     "name": "Zodiac Escutcheon",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Zodiac Escutcheon\" while holding Zodiac Escutcheon",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0DM",
+   "result_name": "Masamune C",
+   "ingredients": [
+    {
+     "item": "I0DT",
+     "name": "Curse: Masamune",
+     "qty": 1
+    },
+    {
+     "item": "I019",
+     "name": "Masamune",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Masamune\" while holding Masamune",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I03O",
+   "result_name": "Wyrmhero Blade",
+   "ingredients": [
+    {
+     "item": "I0H2",
+     "name": "Curse: Ryuujin no Ken",
+     "qty": 1
+    },
+    {
+     "item": "I0C7",
+     "name": "Ryuujin no Ken",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Ryuujin no Ken\" while holding Ryuujin no Ken",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0ER",
+   "result_name": "Caladbolg",
+   "ingredients": [
+    {
+     "item": "I0ES",
+     "name": "Curse: Ultimate Weapon",
+     "qty": 1
+    },
+    {
+     "item": "I00S",
+     "name": "Ultimate Weapon",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Ultimate Weapon\" while holding Ultimate Weapon",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0JU",
+   "result_name": "Scourge Wand",
+   "ingredients": [
+    {
+     "item": "I0JV",
+     "name": "Curse: Poison Wand",
+     "qty": 1
+    },
+    {
+     "item": "I01D",
+     "name": "Poison Wand",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Poison Wand\" while holding Poison Wand",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I02F",
+   "result_name": "Fire Wand K",
+   "ingredients": [
+    {
+     "item": "I0E0",
+     "name": "Curse: Fire Wand",
+     "qty": 1
+    },
+    {
+     "item": "I01E",
+     "name": "Fire Wand",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Fire Wand\" while holding Fire Wand",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0DY",
+   "result_name": "Ice Wand U",
+   "ingredients": [
+    {
+     "item": "I0E1",
+     "name": "Curse: Ice Wand",
+     "qty": 1
+    },
+    {
+     "item": "I01G",
+     "name": "Ice Wand",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Ice Wand\" while holding Ice Wand",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0DZ",
+   "result_name": "Thunder Wand J",
+   "ingredients": [
+    {
+     "item": "I0E2",
+     "name": "Curse: Thunder Wand",
+     "qty": 1
+    },
+    {
+     "item": "I01F",
+     "name": "Thunder Wand",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Thunder Wand\" while holding Thunder Wand",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0E6",
+   "result_name": "Magus Rod A",
+   "ingredients": [
+    {
+     "item": "I0E7",
+     "name": "Curse: Magus Rod",
+     "qty": 1
+    },
+    {
+     "item": "I0E8",
+     "name": "Magus Rod",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Magus Rod\" while holding Magus Rod",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "IP17",
+   "result_name": "Twinstar Pipe",
+   "ingredients": [
+    {
+     "item": "I0ED",
+     "name": "Curse: Heady Pipe",
+     "qty": 1
+    },
+    {
+     "item": "I01X",
+     "name": "Heady Pipe",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Heady Pipe\" while holding Heady Pipe",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0FD",
+   "result_name": "Jackboots",
+   "ingredients": [
+    {
+     "item": "I0FE",
+     "name": "Curse: Germinas Boots",
+     "qty": 1
+    },
+    {
+     "item": "I00I",
+     "name": "Germinas Boots",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Germinas Boots\" while holding Germinas Boots",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0GD",
+   "result_name": "Death Skull X",
+   "ingredients": [
+    {
+     "item": "I0GE",
+     "name": "Curse: Death Skull",
+     "qty": 1
+    },
+    {
+     "item": "I039",
+     "name": "Death Skull",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Death Skull\" while holding Death Skull",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0B0",
+   "result_name": "Genji Gloves",
+   "ingredients": [
+    {
+     "item": "I0BA",
+     "name": "Curse: Death Skull X",
+     "qty": 1
+    },
+    {
+     "item": "I0GD",
+     "name": "Death Skull X",
+     "qty": 1
+    }
+   ],
+   "station": "Curse scroll (use on the gear)",
+   "how": "Use \"Curse: Death Skull X\" while holding Death Skull X",
+   "evidence": "Recipe_InitTables + Curse_Make"
+  },
+  {
+   "result": "I0KF",
+   "result_name": "Wild Bowl",
+   "ingredients": [
+    {
+     "item": "I06Q",
+     "name": "Gnoll Head",
+     "qty": 3
+    },
+    {
+     "item": "I0CJ",
+     "name": "Light Meat",
+     "qty": 2
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Wild Bowl\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KG",
+   "result_name": "Triton Pot",
+   "ingredients": [
+    {
+     "item": "I07E",
+     "name": "Triton Head",
+     "qty": 2
+    },
+    {
+     "item": "I06L",
+     "name": "Hydra Toxin",
+     "qty": 2
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Triton Pot\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KH",
+   "result_name": "Tropical Dish",
+   "ingredients": [
+    {
+     "item": "I0CK",
+     "name": "Strong Meat",
+     "qty": 3
+    },
+    {
+     "item": "I0JN",
+     "name": "Dark Goblin's Head",
+     "qty": 2
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Tropical Dish\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KI",
+   "result_name": "Fish Soup",
+   "ingredients": [
+    {
+     "item": "I0GS",
+     "name": "Small Fish",
+     "qty": 2
+    },
+    {
+     "item": "I0GU",
+     "name": "Strong Fish",
+     "qty": 1
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Fish Soup\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KJ",
+   "result_name": "Energy Brew",
+   "ingredients": [
+    {
+     "item": "I0JO",
+     "name": "Flan Fluid",
+     "qty": 2
+    },
+    {
+     "item": "I0FM",
+     "name": "Shimmerweed",
+     "qty": 1
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Energy Brew\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KK",
+   "result_name": "Swift Drink",
+   "ingredients": [
+    {
+     "item": "I06I",
+     "name": "Lizard Skin",
+     "qty": 3
+    },
+    {
+     "item": "I082",
+     "name": "Serpent Skin",
+     "qty": 3
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Swift Drink\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KL",
+   "result_name": "Spiced Salad",
+   "ingredients": [
+    {
+     "item": "I0FN",
+     "name": "Thunderbloom Bulb",
+     "qty": 1
+    },
+    {
+     "item": "I06V",
+     "name": "Treant Leaves",
+     "qty": 2
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Spiced Salad\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KM",
+   "result_name": "Nebra Bread",
+   "ingredients": [
+    {
+     "item": "I0GT",
+     "name": "Nebra Fish",
+     "qty": 2
+    },
+    {
+     "item": "I0JP",
+     "name": "Slime Oil",
+     "qty": 1
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Nebra Bread\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KN",
+   "result_name": "First Class Meat Plate",
+   "ingredients": [
+    {
+     "item": "I0CL",
+     "name": "Great Meat",
+     "qty": 3
+    },
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 4
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: First Class Meat Plate\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I0KO",
+   "result_name": "Adamant Stew",
+   "ingredients": [
+    {
+     "item": "I07D",
+     "name": "Turtle Tail",
+     "qty": 2
+    },
+    {
+     "item": "I0CM",
+     "name": "Salamander Fragment",
+     "qty": 3
+    }
+   ],
+   "station": "Cooking (lit fireplace)",
+   "how": "Buy \"Recipe: Adamant Stew\" at a fireplace lit with Firewood with the ingredients (charges) in hero inventory; gives 3 (5 with the cook title)",
+   "evidence": "Recipe_InitTables + Trig_Craft_Recipe_Actions",
+   "result_qty": 3
+  },
+  {
+   "result": "I05O",
+   "result_name": "Perfect Mark of Darkness",
+   "ingredients": [
+    {
+     "item": "I051",
+     "name": "Mark of Darkness: Bahamut",
+     "qty": 1
+    },
+    {
+     "item": "I04Z",
+     "name": "Mark of Darkness: Bahamut Zero",
+     "qty": 1
+    },
+    {
+     "item": "I057",
+     "name": "Mark of Darkness: Cyclops",
+     "qty": 1
+    },
+    {
+     "item": "I05N",
+     "name": "Mark of Darkness: Eden",
+     "qty": 1
+    },
+    {
+     "item": "I056",
+     "name": "Mark of Darkness: Golem",
+     "qty": 1
+    },
+    {
+     "item": "I052",
+     "name": "Mark of Darkness: Ifrit",
+     "qty": 1
+    },
+    {
+     "item": "I059",
+     "name": "Mark of Darkness: Leviathan",
+     "qty": 1
+    },
+    {
+     "item": "I05M",
+     "name": "Mark of Darkness: Minotaur",
+     "qty": 1
+    },
+    {
+     "item": "I050",
+     "name": "Mark of Darkness: Neo-Bahamut",
+     "qty": 1
+    },
+    {
+     "item": "I054",
+     "name": "Mark of Darkness: Pandemona",
+     "qty": 1
+    },
+    {
+     "item": "I05K",
+     "name": "Mark of Darkness: Phoenix",
+     "qty": 1
+    },
+    {
+     "item": "I05J",
+     "name": "Mark of Darkness: Quezacotl",
+     "qty": 1
+    },
+    {
+     "item": "I05L",
+     "name": "Mark of Darkness: Sacred",
+     "qty": 1
+    },
+    {
+     "item": "I053",
+     "name": "Mark of Darkness: Shiva",
+     "qty": 1
+    },
+    {
+     "item": "I058",
+     "name": "Mark of Darkness: Titan",
+     "qty": 1
+    },
+    {
+     "item": "I055",
+     "name": "Mark of Darkness: Typhon",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 250000,
+    "crystal_shards": 10
+   }
+  },
+  {
+   "result": "I07H",
+   "result_name": "Zeio Nut",
+   "ingredients": [
+    {
+     "item": "I07G",
+     "name": "Carob Nut",
+     "qty": 1
+    },
+    {
+     "item": "I07F",
+     "name": "Luchil Nut",
+     "qty": 1
+    },
+    {
+     "item": "I045",
+     "name": "Pram Nut",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 6000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I05Q",
+   "result_name": "Shadow Stone",
+   "ingredients": [
+    {
+     "item": "I06O",
+     "name": "Enchanted Rock",
+     "qty": 1
+    },
+    {
+     "item": "I073",
+     "name": "Scroll of Shadows",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 7000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I019",
+   "result_name": "Masamune",
+   "ingredients": [
+    {
+     "item": "I06P",
+     "name": "Scarletite",
+     "qty": 1
+    },
+    {
+     "item": "I07C",
+     "name": "Nethril",
+     "qty": 1
+    },
+    {
+     "item": "I0G8",
+     "name": "Dark Gem",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 100000,
+    "crystal_shards": 16
+   }
+  },
+  {
+   "result": "I066",
+   "result_name": "Lion Heart",
+   "ingredients": [
+    {
+     "item": "I084",
+     "name": "Adamantite",
+     "qty": 4
+    },
+    {
+     "item": "I0B7",
+     "name": "Grand Crystal",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 100000,
+    "crystal_shards": 20
+   }
+  },
+  {
+   "result": "I0BC",
+   "result_name": "Canister Shot",
+   "ingredients": [
+    {
+     "item": "I084",
+     "name": "Adamantite",
+     "qty": 4
+    },
+    {
+     "item": "I0B7",
+     "name": "Grand Crystal",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 100000,
+    "crystal_shards": 20
+   }
+  },
+  {
+   "result": "I081",
+   "result_name": "Tournesol",
+   "ingredients": [
+    {
+     "item": "I08B",
+     "name": "Serpent Gem",
+     "qty": 3
+    },
+    {
+     "item": "I07C",
+     "name": "Nethril",
+     "qty": 3
+    },
+    {
+     "item": "I08A",
+     "name": "Empyreal Soul",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 600000,
+    "crystal_shards": 22
+   }
+  },
+  {
+   "result": "phea",
+   "result_name": "Potion",
+   "ingredients": [
+    {
+     "item": "I06F",
+     "name": "Spider Leg",
+     "qty": 6
+    },
+    {
+     "item": "I06C",
+     "name": "Goblin Warrior's Head",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 60,
+    "crystal_shards": 0
+   },
+   "result_qty": 15
+  },
+  {
+   "result": "pghe",
+   "result_name": "Hi-Potion",
+   "ingredients": [
+    {
+     "item": "I06C",
+     "name": "Goblin Warrior's Head",
+     "qty": 2
+    },
+    {
+     "item": "I06D",
+     "name": "Goblin Wizard's Head",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 200,
+    "crystal_shards": 0
+   },
+   "result_qty": 15
+  },
+  {
+   "result": "ankh",
+   "result_name": "Dispel Tonic",
+   "ingredients": [
+    {
+     "item": "I0FM",
+     "name": "Shimmerweed",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 300,
+    "crystal_shards": 0
+   },
+   "result_qty": 3
+  },
+  {
+   "result": "I05I",
+   "result_name": "Spirit Potion",
+   "ingredients": [
+    {
+     "item": "I0FN",
+     "name": "Thunderbloom Bulb",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 3500,
+    "crystal_shards": 0
+   },
+   "result_qty": 5
+  },
+  {
+   "result": "pman",
+   "result_name": "Ether",
+   "ingredients": [
+    {
+     "item": "I06E",
+     "name": "Goblin Staff",
+     "qty": 2
+    },
+    {
+     "item": "I07E",
+     "name": "Triton Head",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 60,
+    "crystal_shards": 0
+   },
+   "result_qty": 15
+  },
+  {
+   "result": "pgma",
+   "result_name": "Hi-Ether",
+   "ingredients": [
+    {
+     "item": "I071",
+     "name": "Power Sphere",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 80,
+    "crystal_shards": 0
+   },
+   "result_qty": 4
+  },
+  {
+   "result": "I02V",
+   "result_name": "Nectar",
+   "ingredients": [
+    {
+     "item": "I06G",
+     "name": "Forest Essence",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 450,
+    "crystal_shards": 0
+   },
+   "result_qty": 5
+  },
+  {
+   "result": "I02X",
+   "result_name": "Greater Nectar",
+   "ingredients": [
+    {
+     "item": "I06V",
+     "name": "Treant Leaves",
+     "qty": 2
+    },
+    {
+     "item": "I06Q",
+     "name": "Gnoll Head",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 1000,
+    "crystal_shards": 0
+   },
+   "result_qty": 10
+  },
+  {
+   "result": "pdiv",
+   "result_name": "Hero Drink",
+   "ingredients": [
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 3
+    },
+    {
+     "item": "I07E",
+     "name": "Triton Head",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 200,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I05H",
+   "result_name": "Blood Ether",
+   "ingredients": [
+    {
+     "item": "I02G",
+     "name": "Scroll of Rejuvenation",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 3000,
+    "crystal_shards": 0
+   },
+   "result_qty": 4
+  },
+  {
+   "result": "sror",
+   "result_name": "Spirit of Lowtown",
+   "ingredients": [
+    {
+     "item": "I08H",
+     "name": "Wolf Fang",
+     "qty": 4
+    },
+    {
+     "item": "I06J",
+     "name": "Centaur Head",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 90,
+    "crystal_shards": 0
+   },
+   "result_qty": 5
+  },
+  {
+   "result": "I00M",
+   "result_name": "Poison Spear",
+   "ingredients": [
+    {
+     "item": "I075",
+     "name": "Abomination Eye",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 4000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I085",
+   "result_name": "Wild Cry",
+   "ingredients": [
+    {
+     "item": "I083",
+     "name": "Eye of Xhauron",
+     "qty": 1
+    },
+    {
+     "item": "I06M",
+     "name": "Crab Claw",
+     "qty": 2
+    },
+    {
+     "item": "I06Y",
+     "name": "Ogre Head",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 11000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I085",
+   "result_name": "Wild Cry",
+   "ingredients": [
+    {
+     "item": "I06W",
+     "name": "Icy Claw",
+     "qty": 2
+    },
+    {
+     "item": "I06Q",
+     "name": "Gnoll Head",
+     "qty": 3
+    },
+    {
+     "item": "I06N",
+     "name": "Tropical Essence",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 10000,
+    "crystal_shards": 1
+   },
+   "result_qty": 2
+  },
+  {
+   "result": "I07C",
+   "result_name": "Nethril",
+   "ingredients": [
+    {
+     "item": "I06O",
+     "name": "Enchanted Rock",
+     "qty": 3
+    },
+    {
+     "item": "I06K",
+     "name": "Barrens' Sand",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 15000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I07C",
+   "result_name": "Nethril",
+   "ingredients": [
+    {
+     "item": "I0JN",
+     "name": "Dark Goblin's Head",
+     "qty": 1
+    },
+    {
+     "item": "I077",
+     "name": "Demon's Blood",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 28000,
+    "crystal_shards": 3
+   },
+   "result_qty": 2
+  },
+  {
+   "result": "I06P",
+   "result_name": "Scarletite",
+   "ingredients": [
+    {
+     "item": "I074",
+     "name": "Mine Mineral",
+     "qty": 2
+    },
+    {
+     "item": "I07C",
+     "name": "Nethril",
+     "qty": 1
+    },
+    {
+     "item": "I06R",
+     "name": "Wild Soul",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 21000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I07C",
+   "result_name": "Nethril",
+   "ingredients": [
+    {
+     "item": "I076",
+     "name": "Arcanium Imitate",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 35000,
+    "crystal_shards": 3
+   }
+  },
+  {
+   "result": "I06P",
+   "result_name": "Scarletite",
+   "ingredients": [
+    {
+     "item": "I076",
+     "name": "Arcanium Imitate",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 35000,
+    "crystal_shards": 3
+   }
+  },
+  {
+   "result": "I0LK",
+   "result_name": "Artemis Arrows",
+   "ingredients": [
+    {
+     "item": "I06P",
+     "name": "Scarletite",
+     "qty": 3
+    },
+    {
+     "item": "I06L",
+     "name": "Hydra Toxin",
+     "qty": 2
+    },
+    {
+     "item": "I0DX",
+     "name": "Satyr's Hoof",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 60000,
+    "crystal_shards": 4
+   }
+  },
+  {
+   "result": "I084",
+   "result_name": "Adamantite",
+   "ingredients": [
+    {
+     "item": "I07D",
+     "name": "Turtle Tail",
+     "qty": 3
+    },
+    {
+     "item": "I06T",
+     "name": "Theurgic Water",
+     "qty": 3
+    },
+    {
+     "item": "I06S",
+     "name": "Damaged Adamantite",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 50000,
+    "crystal_shards": 6
+   }
+  },
+  {
+   "result": "I084",
+   "result_name": "Adamantite",
+   "ingredients": [
+    {
+     "item": "I06P",
+     "name": "Scarletite",
+     "qty": 1
+    },
+    {
+     "item": "I067",
+     "name": "Death Seeker",
+     "qty": 1
+    },
+    {
+     "item": "I08K",
+     "name": "Sharp Rock",
+     "qty": 2
+    },
+    {
+     "item": "I06S",
+     "name": "Damaged Adamantite",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 90000,
+    "crystal_shards": 8
+   },
+   "result_qty": 2
+  },
+  {
+   "result": "I0DI",
+   "result_name": "Remedy",
+   "ingredients": [
+    {
+     "item": "I06I",
+     "name": "Lizard Skin",
+     "qty": 2
+    },
+    {
+     "item": "I06J",
+     "name": "Centaur Head",
+     "qty": 2
+    },
+    {
+     "item": "I06K",
+     "name": "Barrens' Sand",
+     "qty": 2
+    },
+    {
+     "item": "I06C",
+     "name": "Goblin Warrior's Head",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 600,
+    "crystal_shards": 0
+   },
+   "result_qty": 5
+  },
+  {
+   "result": "I087",
+   "result_name": "Book of Suffering",
+   "ingredients": [
+    {
+     "item": "I067",
+     "name": "Death Seeker",
+     "qty": 2
+    },
+    {
+     "item": "I06Z",
+     "name": "Tome of Cursing",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 4000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I088",
+   "result_name": "Magic Scroll",
+   "ingredients": [
+    {
+     "item": "I070",
+     "name": "Gran Grimoire-Fake",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 3000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I089",
+   "result_name": "Soul Powder",
+   "ingredients": [
+    {
+     "item": "I088",
+     "name": "Magic Scroll",
+     "qty": 1
+    },
+    {
+     "item": "I06U",
+     "name": "Gas of Corruption",
+     "qty": 2
+    },
+    {
+     "item": "I087",
+     "name": "Book of Suffering",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 25000,
+    "crystal_shards": 3
+   }
+  },
+  {
+   "result": "I08A",
+   "result_name": "Empyreal Soul",
+   "ingredients": [
+    {
+     "item": "I089",
+     "name": "Soul Powder",
+     "qty": 1
+    },
+    {
+     "item": "I085",
+     "name": "Wild Cry",
+     "qty": 1
+    },
+    {
+     "item": "I06X",
+     "name": "Unique Ice Shard",
+     "qty": 1
+    },
+    {
+     "item": "I068",
+     "name": "Ancient Spirit",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 30000,
+    "crystal_shards": 4
+   }
+  },
+  {
+   "result": "I08B",
+   "result_name": "Serpent Gem",
+   "ingredients": [
+    {
+     "item": "I06L",
+     "name": "Hydra Toxin",
+     "qty": 2
+    },
+    {
+     "item": "I08J",
+     "name": "Damaged Turtle Tail",
+     "qty": 2
+    },
+    {
+     "item": "I082",
+     "name": "Serpent Skin",
+     "qty": 3
+    },
+    {
+     "item": "I06I",
+     "name": "Lizard Skin",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 18000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I03P",
+   "result_name": "Megalixir",
+   "ingredients": [
+    {
+     "item": "I084",
+     "name": "Adamantite",
+     "qty": 1
+    },
+    {
+     "item": "I08L",
+     "name": "Healing Herb",
+     "qty": 1
+    },
+    {
+     "item": "I0G8",
+     "name": "Dark Gem",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 62000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I0DR",
+   "result_name": "Cameo Belt",
+   "ingredients": [
+    {
+     "item": "I0H8",
+     "name": "Chef's Knife",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 9000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I0GB",
+   "result_name": "Matamune",
+   "ingredients": [
+    {
+     "item": "I0GY",
+     "name": "Naga Hide",
+     "qty": 3
+    },
+    {
+     "item": "I0GX",
+     "name": "Nebra Ore",
+     "qty": 1
+    },
+    {
+     "item": "I07D",
+     "name": "Turtle Tail",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 25000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I08L",
+   "result_name": "Healing Herb",
+   "ingredients": [
+    {
+     "item": "I06V",
+     "name": "Treant Leaves",
+     "qty": 1
+    },
+    {
+     "item": "I06I",
+     "name": "Lizard Skin",
+     "qty": 2
+    },
+    {
+     "item": "I06H",
+     "name": "Harpy Feather",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 33333,
+    "crystal_shards": 3
+   }
+  },
+  {
+   "result": "I00V",
+   "result_name": "Mithril Sword",
+   "ingredients": [
+    {
+     "item": "I0K0",
+     "name": "Quality Mithril",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8200,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I014",
+   "result_name": "Mithril Shield",
+   "ingredients": [
+    {
+     "item": "I0K0",
+     "name": "Quality Mithril",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8200,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I01I",
+   "result_name": "Mithril Helmet",
+   "ingredients": [
+    {
+     "item": "I0K0",
+     "name": "Quality Mithril",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8200,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I01R",
+   "result_name": "Mithril Mail",
+   "ingredients": [
+    {
+     "item": "I0K0",
+     "name": "Quality Mithril",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8200,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I0BN",
+   "result_name": "Book of Elements",
+   "ingredients": [
+    {
+     "item": "I072",
+     "name": "Book of Death",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 10000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I08F",
+   "result_name": "Iron Duke",
+   "ingredients": [
+    {
+     "item": "I084",
+     "name": "Adamantite",
+     "qty": 3
+    },
+    {
+     "item": "I089",
+     "name": "Soul Powder",
+     "qty": 2
+    },
+    {
+     "item": "I062",
+     "name": "Aire Tam Enib Moc",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 250000,
+    "crystal_shards": 28
+   }
+  },
+  {
+   "result": "I035",
+   "result_name": "Platinum Dagger",
+   "ingredients": [
+    {
+     "item": "I08K",
+     "name": "Sharp Rock",
+     "qty": 3
+    },
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 15000,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I016",
+   "result_name": "Platinum Shield",
+   "ingredients": [
+    {
+     "item": "I08K",
+     "name": "Sharp Rock",
+     "qty": 3
+    },
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 15000,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I01K",
+   "result_name": "Platinum Helmet",
+   "ingredients": [
+    {
+     "item": "I08K",
+     "name": "Sharp Rock",
+     "qty": 3
+    },
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 15000,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I01T",
+   "result_name": "Platinum Mail",
+   "ingredients": [
+    {
+     "item": "I08K",
+     "name": "Sharp Rock",
+     "qty": 3
+    },
+    {
+     "item": "I08I",
+     "name": "Dragon Snout",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 15000,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I0B8",
+   "result_name": "Pulsar Shot",
+   "ingredients": [
+    {
+     "item": "I0B7",
+     "name": "Grand Crystal",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 40000,
+    "crystal_shards": 20
+   }
+  },
+  {
+   "result": "I02Z",
+   "result_name": "Barbarian's Helmet",
+   "ingredients": [
+    {
+     "item": "I06Y",
+     "name": "Ogre Head",
+     "qty": 3
+    },
+    {
+     "item": "I06J",
+     "name": "Centaur Head",
+     "qty": 2
+    },
+    {
+     "item": "I082",
+     "name": "Serpent Skin",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 5300,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I031",
+   "result_name": "Crusher's Collar",
+   "ingredients": [
+    {
+     "item": "I06Y",
+     "name": "Ogre Head",
+     "qty": 3
+    },
+    {
+     "item": "I06J",
+     "name": "Centaur Head",
+     "qty": 2
+    },
+    {
+     "item": "I082",
+     "name": "Serpent Skin",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 5300,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I0DH",
+   "result_name": "Strange Vision",
+   "ingredients": [
+    {
+     "item": "I0H9",
+     "name": "Bundle of Needles",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 3500,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I03G",
+   "result_name": "Quake Materia",
+   "ingredients": [
+    {
+     "item": "I06K",
+     "name": "Barrens' Sand",
+     "qty": 3
+    },
+    {
+     "item": "I06W",
+     "name": "Icy Claw",
+     "qty": 2
+    },
+    {
+     "item": "I08H",
+     "name": "Wolf Fang",
+     "qty": 5
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 12000,
+    "crystal_shards": 1
+   },
+   "result_qty": 20
+  },
+  {
+   "result": "I023",
+   "result_name": "Water Materia",
+   "ingredients": [
+    {
+     "item": "I06T",
+     "name": "Theurgic Water",
+     "qty": 2
+    },
+    {
+     "item": "I08G",
+     "name": "Troll Head",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 4000,
+    "crystal_shards": 1
+   },
+   "result_qty": 20
+  },
+  {
+   "result": "I07N",
+   "result_name": "Aero Materia",
+   "ingredients": [
+    {
+     "item": "I06N",
+     "name": "Tropical Essence",
+     "qty": 2
+    },
+    {
+     "item": "I06R",
+     "name": "Wild Soul",
+     "qty": 2
+    },
+    {
+     "item": "I06H",
+     "name": "Harpy Feather",
+     "qty": 4
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8000,
+    "crystal_shards": 1
+   },
+   "result_qty": 20
+  },
+  {
+   "result": "I03L",
+   "result_name": "Demi Materia",
+   "ingredients": [
+    {
+     "item": "I032",
+     "name": "Flask of Darkness",
+     "qty": 3
+    },
+    {
+     "item": "I087",
+     "name": "Book of Suffering",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 10000,
+    "crystal_shards": 1
+   },
+   "result_qty": 20
+  },
+  {
+   "result": "I0G7",
+   "result_name": "Omni Gem",
+   "ingredients": [
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 40000,
+    "crystal_shards": 3
+   }
+  },
+  {
+   "result": "I0CX",
+   "result_name": "Magic God Token",
+   "ingredients": [
+    {
+     "item": "I062",
+     "name": "Aire Tam Enib Moc",
+     "qty": 3
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 33333,
+    "crystal_shards": 33
+   }
+  },
+  {
+   "result": "I03H",
+   "result_name": "Quakera Materia",
+   "ingredients": [
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 75000,
+    "crystal_shards": 5
+   },
+   "result_qty": 30
+  },
+  {
+   "result": "I024",
+   "result_name": "Watera Materia",
+   "ingredients": [
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 75000,
+    "crystal_shards": 5
+   },
+   "result_qty": 30
+  },
+  {
+   "result": "I07O",
+   "result_name": "Aerora Materia",
+   "ingredients": [
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 75000,
+    "crystal_shards": 5
+   },
+   "result_qty": 30
+  },
+  {
+   "result": "I03M",
+   "result_name": "Demira Materia",
+   "ingredients": [
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 75000,
+    "crystal_shards": 5
+   },
+   "result_qty": 30
+  },
+  {
+   "result": "I0CO",
+   "result_name": "Silver Glasses",
+   "ingredients": [
+    {
+     "item": "I0HA",
+     "name": "Malboro Tentacle",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 1000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I01O",
+   "result_name": "Storm Wyrm Hide Armor",
+   "ingredients": [
+    {
+     "item": "I0IP",
+     "name": "Storm Wyrm Hide",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 2800,
+    "crystal_shards": 1
+   }
+  },
+  {
+   "result": "I0JW",
+   "result_name": "Dark Staff",
+   "ingredients": [
+    {
+     "item": "I0JO",
+     "name": "Flan Fluid",
+     "qty": 4
+    },
+    {
+     "item": "I0JP",
+     "name": "Slime Oil",
+     "qty": 2
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 14000,
+    "crystal_shards": 2
+   }
+  },
+  {
+   "result": "I0A9",
+   "result_name": "Blank Orb",
+   "ingredients": [
+    {
+     "item": "I05Q",
+     "name": "Shadow Stone",
+     "qty": 1
+    },
+    {
+     "item": "I0G2",
+     "name": "Holy Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 8000,
+    "crystal_shards": 0
+   }
+  },
+  {
+   "result": "I0GT",
+   "result_name": "Nebra Fish",
+   "ingredients": [
+    {
+     "item": "I0GV",
+     "name": "Great Fish",
+     "qty": 2
+    },
+    {
+     "item": "I0GW",
+     "name": "Gold Fish",
+     "qty": 1
+    }
+   ],
+   "station": "Bazaar",
+   "how": "Sell (pawn) the parts to the Bazaar (shared stock), prepare the recipe in the Bazaar browser, then buy the reward",
+   "evidence": "Trig_Bazaar_Recipes_Actions + Bazaar_CraftRecipe",
+   "cost": {
+    "gold": 10000,
+    "crystal_shards": 0
+   },
+   "result_qty": 5
+  },
+  {
+   "result": "I0F2",
+   "result_name": "Icebrand",
+   "ingredients": [
+    {
+     "item": "I0L7",
+     "name": "Shimmering Sword",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I033",
+   "result_name": "Trident",
+   "ingredients": [
+    {
+     "item": "I0L6",
+     "name": "Shimmering Spear",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0F6",
+   "result_name": "Wildfire Spear",
+   "ingredients": [
+    {
+     "item": "I0L6",
+     "name": "Shimmering Spear",
+     "qty": 1
+    },
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I05S",
+   "result_name": "Holy Lance",
+   "ingredients": [
+    {
+     "item": "I0L6",
+     "name": "Shimmering Spear",
+     "qty": 1
+    },
+    {
+     "item": "I0G2",
+     "name": "Holy Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0F3",
+   "result_name": "Mjolnir",
+   "ingredients": [
+    {
+     "item": "I0L8",
+     "name": "Shimmering Axe",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I00O",
+   "result_name": "Fel Axe",
+   "ingredients": [
+    {
+     "item": "I0L8",
+     "name": "Shimmering Axe",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0F8",
+   "result_name": "Ame-no-Murakumo",
+   "ingredients": [
+    {
+     "item": "I0L9",
+     "name": "Shimmering Katana",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0LQ",
+   "result_name": "Chunchunmaru",
+   "ingredients": [
+    {
+     "item": "I0L9",
+     "name": "Shimmering Katana",
+     "qty": 1
+    },
+    {
+     "item": "I0G8",
+     "name": "Dark Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I04H",
+   "result_name": "Ancient Axe",
+   "ingredients": [
+    {
+     "item": "I0L8",
+     "name": "Shimmering Axe",
+     "qty": 1
+    },
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FA",
+   "result_name": "Flame Shield",
+   "ingredients": [
+    {
+     "item": "I0LN",
+     "name": "Shimmering Shield",
+     "qty": 1
+    },
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I03A",
+   "result_name": "Frost Shield",
+   "ingredients": [
+    {
+     "item": "I0LN",
+     "name": "Shimmering Shield",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I01J",
+   "result_name": "Diamond Helmet",
+   "ingredients": [
+    {
+     "item": "I0LO",
+     "name": "Shimmering Helmet",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FB",
+   "result_name": "Serpent Helmet",
+   "ingredients": [
+    {
+     "item": "I0LO",
+     "name": "Shimmering Helmet",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I05G",
+   "result_name": "Gaia Gear",
+   "ingredients": [
+    {
+     "item": "I0LM",
+     "name": "Shimmering Cloth",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0K9",
+   "result_name": "Vishnu Vest",
+   "ingredients": [
+    {
+     "item": "I0LM",
+     "name": "Shimmering Cloth",
+     "qty": 1
+    },
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0F9",
+   "result_name": "Windbreaker",
+   "ingredients": [
+    {
+     "item": "I01S",
+     "name": "Shimmering Mail",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0A6",
+   "result_name": "Adamant Armor",
+   "ingredients": [
+    {
+     "item": "I01S",
+     "name": "Shimmering Mail",
+     "qty": 1
+    },
+    {
+     "item": "I084",
+     "name": "Adamantite",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0L1",
+   "result_name": "Ice Hat",
+   "ingredients": [
+    {
+     "item": "I0L4",
+     "name": "Glimmering Hat",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0L3",
+   "result_name": "Earth Hat",
+   "ingredients": [
+    {
+     "item": "I0L4",
+     "name": "Glimmering Hat",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0L2",
+   "result_name": "Green Hat",
+   "ingredients": [
+    {
+     "item": "I0L4",
+     "name": "Glimmering Hat",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0KR",
+   "result_name": "Red Robe",
+   "ingredients": [
+    {
+     "item": "I0KQ",
+     "name": "Glimmering Robe",
+     "qty": 1
+    },
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0KS",
+   "result_name": "Light Robe",
+   "ingredients": [
+    {
+     "item": "I0KQ",
+     "name": "Glimmering Robe",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0KT",
+   "result_name": "Azure Robe",
+   "ingredients": [
+    {
+     "item": "I0KQ",
+     "name": "Glimmering Robe",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FW",
+   "result_name": "Orb of Fire",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FX",
+   "result_name": "Orb of Frost",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FY",
+   "result_name": "Orb of Lightning",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FZ",
+   "result_name": "Orb of Water",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0G0",
+   "result_name": "Orb of Earth",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0G1",
+   "result_name": "Orb of Wind",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0C8",
+   "result_name": "Orb of Cetra",
+   "ingredients": [
+    {
+     "item": "I0A9",
+     "name": "Blank Orb",
+     "qty": 1
+    },
+    {
+     "item": "I0G7",
+     "name": "Omni Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I011",
+   "result_name": "Excalibur",
+   "ingredients": [
+    {
+     "item": "I0L7",
+     "name": "Shimmering Sword",
+     "qty": 1
+    },
+    {
+     "item": "I0G2",
+     "name": "Holy Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0D2",
+   "result_name": "White Robe",
+   "ingredients": [
+    {
+     "item": "I0KQ",
+     "name": "Glimmering Robe",
+     "qty": 1
+    },
+    {
+     "item": "I0G2",
+     "name": "Holy Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0FK",
+   "result_name": "Invert Shield",
+   "ingredients": [
+    {
+     "item": "I0LN",
+     "name": "Shimmering Shield",
+     "qty": 1
+    },
+    {
+     "item": "I0G8",
+     "name": "Dark Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire",
+   "how": "Give Bali the gear and the material (1 charge used), cast Forge",
+   "evidence": "Trig_Forge_Bali_Init_Actions + Trig_Forge_Bali_Craft_Actions"
+  },
+  {
+   "result": "I0LC",
+   "result_name": "Ehrgeiz",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 0 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I0C5",
+     "name": "Rock Punch"
+    },
+    {
+     "item": "I0K8",
+     "name": "Buddha Fist"
+    }
+   ]
+  },
+  {
+   "result": "I0LJ",
+   "result_name": "Chainsaw",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 1 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I0C6",
+     "name": "Edgar's Drill"
+    },
+    {
+     "item": "I0G5",
+     "name": "Masakados"
+    },
+    {
+     "item": "I0GC",
+     "name": "Lu Shang"
+    }
+   ]
+  },
+  {
+   "result": "I0LE",
+   "result_name": "Durandal",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 2 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I0BP",
+     "name": "Executioner Sword"
+    },
+    {
+     "item": "I0BT",
+     "name": "Brotherhood"
+    },
+    {
+     "item": "I0ER",
+     "name": "Caladbolg"
+    },
+    {
+     "item": "I0FF",
+     "name": "Omega Weapon"
+    },
+    {
+     "item": "I0HU",
+     "name": "Angbar"
+    }
+   ]
+  },
+  {
+   "result": "I0LA",
+   "result_name": "Sagittarius",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 3 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I080",
+     "name": "Artemis Bow"
+    }
+   ]
+  },
+  {
+   "result": "I0LG",
+   "result_name": "Zwill Crossblade",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 4 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I03D",
+     "name": "Gladius"
+    },
+    {
+     "item": "I0H1",
+     "name": "Mina"
+    }
+   ]
+  },
+  {
+   "result": "I0LB",
+   "result_name": "Longinus",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 5 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I07Z",
+     "name": "Zodiac Spear"
+    },
+    {
+     "item": "I0D1",
+     "name": "Storm Lance"
+    },
+    {
+     "item": "I0IO",
+     "name": "Seitengrat"
+    }
+   ]
+  },
+  {
+   "result": "I0LD",
+   "result_name": "Scorpio",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 6 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I04H",
+     "name": "Ancient Axe"
+    },
+    {
+     "item": "I0DF",
+     "name": "Final Sentence"
+    },
+    {
+     "item": "I0LP",
+     "name": "True Ice Axe"
+    }
+   ]
+  },
+  {
+   "result": "I0LI",
+   "result_name": "Zanmatou",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 7 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I03O",
+     "name": "Wyrmhero Blade"
+    },
+    {
+     "item": "I0C7",
+     "name": "Ryuujin no Ken"
+    },
+    {
+     "item": "I0DM",
+     "name": "Masamune C"
+    }
+   ]
+  },
+  {
+   "result": "I0LF",
+   "result_name": "Ragnarok",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 8 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I07M",
+     "name": "Excalibur II"
+    },
+    {
+     "item": "I081",
+     "name": "Tournesol"
+    }
+   ]
+  },
+  {
+   "result": "I0LH",
+   "result_name": "Exeter",
+   "ingredients": [
+    {
+     "item": "I0A8",
+     "name": "Celestial Psypher",
+     "qty": 1
+    }
+   ],
+   "station": "Bali Forgefire (Celestial)",
+   "how": "Give Bali a Celestial Psypher + any unbound weapon with item level 11 and tier 99 (consumed), cast Forge",
+   "evidence": "Trig_Forge_Bali_Craft_Actions (CelestialWeapon[GetItemLevel(gear)])",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I0C3",
+     "name": "Formalhaut"
+    }
+   ]
+  },
+  {
+   "result": "I0L7",
+   "result_name": "Shimmering Sword",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any permanent-class gear with item level 2 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I00U",
+     "name": "Long Sword",
+     "shards": 3
+    },
+    {
+     "item": "I00V",
+     "name": "Mithril Sword",
+     "shards": 3
+    },
+    {
+     "item": "I00W",
+     "name": "Ancient Sword",
+     "shards": 2
+    },
+    {
+     "item": "I0EQ",
+     "name": "Deathbringer",
+     "shards": 1
+    }
+   ]
+  },
+  {
+   "result": "I0L6",
+   "result_name": "Shimmering Spear",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any permanent-class gear with item level 5 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I00M",
+     "name": "Poison Spear",
+     "shards": 3
+    },
+    {
+     "item": "I0FO",
+     "name": "Short Lance",
+     "shards": 3
+    },
+    {
+     "item": "I0JY",
+     "name": "Heroic Lance",
+     "shards": 2
+    }
+   ]
+  },
+  {
+   "result": "I0L8",
+   "result_name": "Shimmering Axe",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any permanent-class gear with item level 6 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I01A",
+     "name": "Battle Axe",
+     "shards": 3
+    },
+    {
+     "item": "I01B",
+     "name": "Mithril Axe",
+     "shards": 3
+    },
+    {
+     "item": "I01C",
+     "name": "Giant Axe",
+     "shards": 1
+    },
+    {
+     "item": "I02Y",
+     "name": "Crusher's Mace",
+     "shards": 2
+    }
+   ]
+  },
+  {
+   "result": "I0L9",
+   "result_name": "Shimmering Katana",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any permanent-class gear with item level 7 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I00N",
+     "name": "Kotetsu",
+     "shards": 3
+    },
+    {
+     "item": "I05T",
+     "name": "Kiku-Ichimonji",
+     "shards": 2
+    }
+   ]
+  },
+  {
+   "result": "I0LN",
+   "result_name": "Shimmering Shield",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any powerup-class gear with item level 1 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I012",
+     "name": "Round Shield",
+     "shards": 3
+    },
+    {
+     "item": "I013",
+     "name": "Iron Shield",
+     "shards": 3
+    },
+    {
+     "item": "I014",
+     "name": "Mithril Shield",
+     "shards": 3
+    },
+    {
+     "item": "I015",
+     "name": "Aegis Shield",
+     "shards": 3
+    },
+    {
+     "item": "I016",
+     "name": "Platinum Shield",
+     "shards": 2
+    },
+    {
+     "item": "I02T",
+     "name": "Unholy Shield",
+     "shards": 1
+    }
+   ]
+  },
+  {
+   "result": "I0LN",
+   "result_name": "Shimmering Shield",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any powerup-class gear with item level 2 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": []
+  },
+  {
+   "result": "I0LO",
+   "result_name": "Shimmering Helmet",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any artifact-class gear with item level 1 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I01H",
+     "name": "Iron Helmet",
+     "shards": 3
+    },
+    {
+     "item": "I01I",
+     "name": "Mithril Helmet",
+     "shards": 3
+    },
+    {
+     "item": "I01K",
+     "name": "Platinum Helmet",
+     "shards": 2
+    },
+    {
+     "item": "I026",
+     "name": "Helm of the Magi",
+     "shards": 2
+    },
+    {
+     "item": "I02R",
+     "name": "Headgear of the Damned",
+     "shards": 3
+    },
+    {
+     "item": "I0FC",
+     "name": "Enchanted Helmet",
+     "shards": 1
+    }
+   ]
+  },
+  {
+   "result": "I0L4",
+   "result_name": "Glimmering Hat",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any artifact-class gear with item level 2 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": []
+  },
+  {
+   "result": "I0LM",
+   "result_name": "Shimmering Cloth",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any purchasable-class gear with item level 1 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": [
+    {
+     "item": "I01M",
+     "name": "Studded Leather Armor",
+     "shards": 3
+    },
+    {
+     "item": "I01N",
+     "name": "Reinforced Leather Armor",
+     "shards": 3
+    },
+    {
+     "item": "I01O",
+     "name": "Storm Wyrm Hide Armor",
+     "shards": 2
+    },
+    {
+     "item": "I030",
+     "name": "Fur Armor",
+     "shards": 1
+    }
+   ]
+  },
+  {
+   "result": "I01S",
+   "result_name": "Shimmering Mail",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any purchasable-class gear with item level 2 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": []
+  },
+  {
+   "result": "I0KQ",
+   "result_name": "Glimmering Robe",
+   "ingredients": [
+    {
+     "item": "crystal_shard",
+     "name": "crystal_shard",
+     "qty": 1
+    }
+   ],
+   "station": "Loki reforge",
+   "how": "Give Loki any purchasable-class gear with item level 3 and tier < 45; costs 1 shard (tier 30-44), 2 (20-29), 3 (<20)",
+   "evidence": "Trig_Loki_Reforge_Offer_Actions",
+   "approx": true,
+   "any_of": []
+  },
+  {
+   "result": "I05U",
+   "result_name": "Book of Flames",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FQ",
+     "name": "Fire Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I05V",
+   "result_name": "Book of Glaciers",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FR",
+     "name": "Ice Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I05W",
+   "result_name": "Book of Storms",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FS",
+     "name": "Lightning Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I05X",
+   "result_name": "Book of Depths",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FT",
+     "name": "Water Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I05Y",
+   "result_name": "Book of Tremors",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FU",
+     "name": "Earth Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I05Z",
+   "result_name": "Book of Winds",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0FV",
+     "name": "Wind Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I086",
+   "result_name": "Akashic Records",
+   "ingredients": [
+    {
+     "item": "I0BN",
+     "name": "Book of Elements",
+     "qty": 1
+    },
+    {
+     "item": "I0G8",
+     "name": "Dark Gem",
+     "qty": 1
+    }
+   ],
+   "station": "Book of Elements (use on a gem)",
+   "how": "Use Book of Elements on the gem",
+   "evidence": "Trig_Book_TransformGem_Actions"
+  },
+  {
+   "result": "I024",
+   "result_name": "Watera Materia",
+   "ingredients": [
+    {
+     "item": "I023",
+     "name": "Water Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Watera_Actions"
+  },
+  {
+   "result": "I025",
+   "result_name": "Wateraga Materia",
+   "ingredients": [
+    {
+     "item": "I024",
+     "name": "Watera Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Wateraga_Actions"
+  },
+  {
+   "result": "I03H",
+   "result_name": "Quakera Materia",
+   "ingredients": [
+    {
+     "item": "I03G",
+     "name": "Quake Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Quakera_Actions"
+  },
+  {
+   "result": "I03F",
+   "result_name": "Quakeraga Materia",
+   "ingredients": [
+    {
+     "item": "I03H",
+     "name": "Quakera Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Quakeraga_Actions"
+  },
+  {
+   "result": "I03M",
+   "result_name": "Demira Materia",
+   "ingredients": [
+    {
+     "item": "I03L",
+     "name": "Demi Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Demira_Actions"
+  },
+  {
+   "result": "I03N",
+   "result_name": "Demiga Materia",
+   "ingredients": [
+    {
+     "item": "I03M",
+     "name": "Demira Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Demiga_Actions"
+  },
+  {
+   "result": "I07O",
+   "result_name": "Aerora Materia",
+   "ingredients": [
+    {
+     "item": "I07N",
+     "name": "Aero Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Aerora_Actions"
+  },
+  {
+   "result": "I07P",
+   "result_name": "Aeroga Materia",
+   "ingredients": [
+    {
+     "item": "I07O",
+     "name": "Aerora Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia growth",
+   "how": "Use the materia until its charges reach 0",
+   "evidence": "Trig_Item_Upgrade_Aeroga_Actions"
+  },
+  {
+   "result": "I062",
+   "result_name": "Aire Tam Enib Moc",
+   "ingredients": [
+    {
+     "item": "I03N",
+     "name": "Demiga Materia",
+     "qty": 1
+    },
+    {
+     "item": "I025",
+     "name": "Wateraga Materia",
+     "qty": 1
+    },
+    {
+     "item": "I03F",
+     "name": "Quakeraga Materia",
+     "qty": 1
+    },
+    {
+     "item": "I07P",
+     "name": "Aeroga Materia",
+     "qty": 1
+    }
+   ],
+   "station": "Materia altars",
+   "how": "Drop each master materia on its altar",
+   "evidence": "Trig_Materia_Altar_Ritual_Actions"
+  },
+  {
+   "result": "I0A8",
+   "result_name": "Celestial Psypher",
+   "ingredients": [
+    {
+     "item": "I0LL",
+     "name": "Celestium",
+     "qty": 3
+    }
+   ],
+   "station": "Celestium trade",
+   "how": "Hold 3 stacked Celestium and use the trade item",
+   "evidence": "Trig_Celestium_Trade_Actions"
+  }
+ ],
+ "items": {
+  "I00I": {
+   "name": "Germinas Boots",
+   "slot": "Boots",
+   "made_from": [],
+   "used_in": [
+    19
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm",
+     "QuestLadyNashj Slain"
+    ]
+   },
+   "icon": "BTNBoots.png"
+  },
+  "I00M": {
+   "name": "Poison Spear",
+   "slot": "Weapon",
+   "made_from": [
+    50
+   ],
+   "used_in": [
+    144
+   ],
+   "sources": {
+    "script": [
+     "Loot Cuchulainn EyeDrop"
+    ]
+   },
+   "icon": "BTNEnvenomedSpear.png"
+  },
+  "I00N": {
+   "name": "Kotetsu",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    146
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "QuestKillElmdor ElmdorSlain"
+    ]
+   },
+   "icon": "BTNInv_sword_41.png"
+  },
+  "I00O": {
+   "name": "Fel Axe",
+   "slot": "Weapon",
+   "made_from": [
+    105
+   ],
+   "used_in": [
+    3
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Axe_15.png"
+  },
+  "I00S": {
+   "name": "Ultimate Weapon",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    12
+   ],
+   "sources": {
+    "script": [
+     "QuestUltimaWeapon Slain"
+    ]
+   },
+   "icon": "BTNINV_Sword_17.png"
+  },
+  "I00U": {
+   "name": "Long Sword",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    143
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ]
+   },
+   "icon": "BTNSteelMelee.png"
+  },
+  "I00V": {
+   "name": "Mithril Sword",
+   "slot": "Weapon",
+   "made_from": [
+    71
+   ],
+   "used_in": [
+    143
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "Sale MithrilSword",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNThoriumMelee.png"
+  },
+  "I00W": {
+   "name": "Ancient Sword",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    143
+   ],
+   "sources": {
+    "shops": [
+     "eaom"
+    ]
+   },
+   "icon": "BTNArcaniteMelee.png"
+  },
+  "I011": {
+   "name": "Excalibur",
+   "slot": "Weapon",
+   "made_from": [
+    130
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Gilgamesh Summon",
+     "Gilgamesh Phase2"
+    ]
+   },
+   "icon": "BTNINV_Sword_21.png"
+  },
+  "I012": {
+   "name": "Round Shield",
+   "slot": "Offhand",
+   "made_from": [],
+   "used_in": [
+    147
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNSteelArmor.png"
+  },
+  "I013": {
+   "name": "Iron Shield",
+   "slot": "Offhand",
+   "made_from": [],
+   "used_in": [
+    147
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Mid Freed",
+     "Spawn KalmDefenders",
+     "Story13 PrepareMid"
+    ]
+   },
+   "icon": "BTNHumanArmorUpOne.png"
+  },
+  "I014": {
+   "name": "Mithril Shield",
+   "slot": "Offhand",
+   "made_from": [
+    72
+   ],
+   "used_in": [
+    147
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Boss Echele SpawnForm",
+     "Sale MithrilShield",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNHumanArmorUpTwo.png"
+  },
+  "I015": {
+   "name": "Aegis Shield",
+   "slot": "Offhand",
+   "made_from": [],
+   "used_in": [
+    147
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNThoriumArmor.png"
+  },
+  "I016": {
+   "name": "Platinum Shield",
+   "slot": "Offhand",
+   "made_from": [
+    78
+   ],
+   "used_in": [
+    147
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Boss Echele SpawnForm",
+     "KalmSiege3 DemonArrive",
+     "Spawn Gafgarion"
+    ]
+   },
+   "icon": "BTNHumanArmorUpThree.png"
+  },
+  "I019": {
+   "name": "Masamune",
+   "slot": "Weapon",
+   "made_from": [
+    35
+   ],
+   "used_in": [
+    10
+   ],
+   "sources": {},
+   "icon": "BTNINV_Sword_10.png"
+  },
+  "I01A": {
+   "name": "Battle Axe",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    145
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "Mid Freed",
+     "Story13 PrepareMid"
+    ]
+   },
+   "icon": "BTNOrcMeleeUpOne.png"
+  },
+  "I01B": {
+   "name": "Mithril Axe",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    145
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "Sale MithrilAxe",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNOrcMeleeUpTwo.png"
+  },
+  "I01C": {
+   "name": "Giant Axe",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    145
+   ],
+   "sources": {
+    "shops": [
+     "eaom"
+    ],
+    "script": [
+     "KalmSiege3 DemonArrive"
+    ]
+   },
+   "icon": "BTNOrcMeleeUpThree.png"
+  },
+  "I01D": {
+   "name": "Poison Wand",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    13
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNWandSkull.png"
+  },
+  "I01E": {
+   "name": "Fire Wand",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    14
+   ],
+   "sources": {
+    "shops": [
+     "eaom"
+    ],
+    "script": [
+     "QuestFireGolem HeartDropped"
+    ]
+   },
+   "icon": "BTNStaffOfSanctuary.png"
+  },
+  "I01F": {
+   "name": "Thunder Wand",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    16
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ],
+    "script": [
+     "Quest TowerSummoning Complete",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNStarWand.png"
+  },
+  "I01G": {
+   "name": "Ice Wand",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    15
+   ],
+   "sources": {
+    "script": [
+     "MysteriousCurse AdriaRestored",
+     "MysteriousCurse AdriaWitchDead",
+     "MysteriousCurse BabaYagaDead",
+     "MysteriousCurse LinkRestored"
+    ]
+   },
+   "icon": "BTNStaffOfNegation.png"
+  },
+  "I01H": {
+   "name": "Iron Helmet",
+   "slot": "Helm",
+   "made_from": [],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Mid Freed",
+     "Spawn KalmDefenders",
+     "Story13 PrepareMid"
+    ]
+   },
+   "icon": "BTNINV_Helmet_20.png"
+  },
+  "I01I": {
+   "name": "Mithril Helmet",
+   "slot": "Helm",
+   "made_from": [
+    73
+   ],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Sale MithrilHelmet",
+     "Spawn KalmDefenders"
+    ]
+   }
+  },
+  "I01J": {
+   "name": "Diamond Helmet",
+   "slot": "Helm",
+   "made_from": [
+    111
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Helmet_13.png"
+  },
+  "I01K": {
+   "name": "Platinum Helmet",
+   "slot": "Helm",
+   "made_from": [
+    79
+   ],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "KalmSiege3 DemonArrive",
+     "Spawn Gafgarion"
+    ]
+   },
+   "icon": "BTNINV_Helmet_19.png"
+  },
+  "I01M": {
+   "name": "Studded Leather Armor",
+   "slot": "Chest",
+   "made_from": [],
+   "used_in": [
+    151
+   ],
+   "sources": {
+    "shops": [
+     "Armor Vendor"
+    ]
+   },
+   "icon": "BTNLeatherUpgradeOne.png"
+  },
+  "I01N": {
+   "name": "Reinforced Leather Armor",
+   "slot": "Chest",
+   "made_from": [],
+   "used_in": [
+    151
+   ],
+   "sources": {
+    "shops": [
+     "Armor Vendor"
+    ],
+    "script": [
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNLeatherUpgradeTwo.png"
+  },
+  "I01O": {
+   "name": "Storm Wyrm Hide Armor",
+   "slot": "Chest",
+   "made_from": [
+    96
+   ],
+   "used_in": [
+    151
+   ],
+   "sources": {
+    "shops": [
+     "Armor Vendor"
+    ],
+    "script": [
+     "Mid Freed",
+     "Story13 PrepareMid"
+    ]
+   },
+   "icon": "BTNLeatherUpgradeThree.png"
+  },
+  "I01R": {
+   "name": "Mithril Mail",
+   "slot": "Chest",
+   "made_from": [
+    74
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Armor Vendor"
+    ],
+    "script": [
+     "Sale MithrilMail",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNImprovedMoonArmor.png"
+  },
+  "I01S": {
+   "name": "Shimmering Mail",
+   "slot": "Chest",
+   "made_from": [
+    152
+   ],
+   "used_in": [
+    115,
+    116
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNAdvancedMoonArmor.png"
+  },
+  "I01T": {
+   "name": "Platinum Mail",
+   "slot": "Chest",
+   "made_from": [
+    80
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Armor Vendor"
+    ],
+    "script": [
+     "KalmSiege3 DemonArrive",
+     "Spawn Gafgarion",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNINV_Chest_Plate09.png"
+  },
+  "I01X": {
+   "name": "Heady Pipe",
+   "slot": "Trinket",
+   "made_from": [],
+   "used_in": [
+    18
+   ],
+   "sources": {},
+   "icon": "BTNPipeOfInsight.png"
+  },
+  "I023": {
+   "name": "Water Materia",
+   "made_from": [
+    86
+   ],
+   "used_in": [
+    161
+   ],
+   "sources": {
+    "script": [
+     "HydraEgg Deliver GiveWaterMateria"
+    ]
+   },
+   "icon": "BTNIceCrystalElement.png"
+  },
+  "I024": {
+   "name": "Watera Materia",
+   "made_from": [
+    92,
+    161
+   ],
+   "used_in": [
+    162
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Watera"
+    ]
+   },
+   "icon": "BTNIceCrystalElement.png"
+  },
+  "I025": {
+   "name": "Wateraga Materia",
+   "made_from": [
+    162
+   ],
+   "used_in": [
+    169
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Wateraga"
+    ]
+   },
+   "icon": "BTNIceCrystalElement.png"
+  },
+  "I026": {
+   "name": "Helm of the Magi",
+   "slot": "Helm",
+   "made_from": [],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ]
+   },
+   "icon": "BTNHelmOfValor.png"
+  },
+  "I02F": {
+   "name": "Fire Wand K",
+   "slot": "Weapon",
+   "made_from": [
+    14
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNStaffOfSanctuary.png"
+  },
+  "I02G": {
+   "name": "Scroll of Rejuvenation",
+   "made_from": [],
+   "used_in": [
+    48
+   ],
+   "sources": {},
+   "icon": "BTNSnazzyScrollGreen.png"
+  },
+  "I02P": {
+   "name": "Dark Claw",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    2
+   ],
+   "sources": {
+    "script": [
+     "GrandVampire Death"
+    ]
+   },
+   "icon": "BTNUnholyStrength.png"
+  },
+  "I02Q": {
+   "name": "Unholy Claw",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    4
+   ],
+   "sources": {
+    "script": [
+     "GrandVampire Death"
+    ]
+   },
+   "icon": "BTNImprovedUnholyStrength.png"
+  },
+  "I02R": {
+   "name": "Headgear of the Damned",
+   "slot": "Helm",
+   "made_from": [],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "script": [
+     "Quest KillSetag Complete"
+    ]
+   },
+   "icon": "BTNRevenant.png"
+  },
+  "I02T": {
+   "name": "Unholy Shield",
+   "slot": "Offhand",
+   "made_from": [],
+   "used_in": [
+    5,
+    147
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNImprovedUnholyArmor.png"
+  },
+  "I02V": {
+   "name": "Nectar",
+   "made_from": [
+    45
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Kalm News Init",
+     "KalmSiege3 DemonArrive",
+     "News Morning",
+     "Sale Nectar",
+     "Spawn Gafgarion",
+     "Spawn KalmDefenders"
+    ]
+   },
+   "icon": "BTNLesserInvulneralbility.png"
+  },
+  "I02W": {
+   "name": "Necklace of the Sorcerer",
+   "slot": "Ring",
+   "made_from": [],
+   "used_in": [
+    6
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Jewelry_Necklace_04.png"
+  },
+  "I02X": {
+   "name": "Greater Nectar",
+   "made_from": [
+    46
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss DarkFact Summon",
+     "Boss Echele SpawnForm",
+     "Fire Pawn Nectar"
+    ]
+   },
+   "icon": "BTNGreaterInvulneralbility.png"
+  },
+  "I02Y": {
+   "name": "Crusher's Mace",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    0,
+    145
+   ],
+   "sources": {
+    "script": [
+     "Boss Drop CrushersMace"
+    ]
+   },
+   "icon": "BTNINV_Mace_01.png"
+  },
+  "I02Z": {
+   "name": "Barbarian's Helmet",
+   "slot": "Helm",
+   "made_from": [
+    82
+   ],
+   "used_in": [
+    8
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Helmet_09.png"
+  },
+  "I030": {
+   "name": "Fur Armor",
+   "slot": "Chest",
+   "made_from": [],
+   "used_in": [
+    151
+   ],
+   "sources": {
+    "script": [
+     "Boss Drop FurArmor",
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Chest_Fur.png"
+  },
+  "I031": {
+   "name": "Crusher's Collar",
+   "slot": "Ring",
+   "made_from": [
+    83
+   ],
+   "used_in": [
+    7
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Belt_02.png"
+  },
+  "I032": {
+   "name": "Flask of Darkness",
+   "made_from": [],
+   "used_in": [
+    88
+   ],
+   "sources": {},
+   "icon": "BTNMinorRejuvPotion.png"
+  },
+  "I033": {
+   "name": "Trident",
+   "slot": "Weapon",
+   "made_from": [
+    101
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNNagaWeaponUp1.png"
+  },
+  "I035": {
+   "name": "Platinum Dagger",
+   "slot": "Weapon",
+   "made_from": [
+    77
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "eaom"
+    ]
+   },
+   "icon": "BTN_Platinum_Dagger.png"
+  },
+  "I036": {
+   "name": "Dark Bow",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    1
+   ],
+   "sources": {
+    "script": [
+     "Boss DarkRanger Death"
+    ]
+   },
+   "icon": "BTNINV_Weapon_Bow_09.png"
+  },
+  "I039": {
+   "name": "Death Skull",
+   "slot": "Trinket",
+   "made_from": [],
+   "used_in": [
+    20
+   ],
+   "sources": {
+    "script": [
+     "Boss Zalera Death"
+    ]
+   },
+   "icon": "BTNSacrificialSkull.png"
+  },
+  "I03A": {
+   "name": "Frost Shield",
+   "slot": "Offhand",
+   "made_from": [
+    110
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNFrostShield.png"
+  },
+  "I03D": {
+   "name": "Gladius",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    137
+   ],
+   "sources": {},
+   "icon": "BTNINV_ThrowingKnife_04.png"
+  },
+  "I03F": {
+   "name": "Quakeraga Materia",
+   "made_from": [
+    164
+   ],
+   "used_in": [
+    169
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Quakeraga"
+    ]
+   },
+   "icon": "BTNEarthCrystalElement.png"
+  },
+  "I03G": {
+   "name": "Quake Materia",
+   "made_from": [
+    85
+   ],
+   "used_in": [
+    163
+   ],
+   "sources": {
+    "script": [
+     "Quest Rematch Complete Enum GiveMateria"
+    ]
+   },
+   "icon": "BTNEarthCrystalElement.png"
+  },
+  "I03H": {
+   "name": "Quakera Materia",
+   "made_from": [
+    91,
+    163
+   ],
+   "used_in": [
+    164
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Quakera"
+    ]
+   },
+   "icon": "BTNEarthCrystalElement.png"
+  },
+  "I03L": {
+   "name": "Demi Materia",
+   "made_from": [
+    88
+   ],
+   "used_in": [
+    165
+   ],
+   "sources": {
+    "script": [
+     "Quest EyeOfJenova Deliver GiveDemiMateria"
+    ]
+   },
+   "icon": "BTNAirCrystalElement.png"
+  },
+  "I03M": {
+   "name": "Demira Materia",
+   "made_from": [
+    94,
+    165
+   ],
+   "used_in": [
+    166
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Demira"
+    ]
+   },
+   "icon": "BTNAirCrystalElement.png"
+  },
+  "I03N": {
+   "name": "Demiga Materia",
+   "made_from": [
+    166
+   ],
+   "used_in": [
+    169
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Demiga"
+    ]
+   },
+   "icon": "BTNAirCrystalElement.png"
+  },
+  "I03O": {
+   "name": "Wyrmhero Blade",
+   "slot": "Weapon",
+   "made_from": [
+    11
+   ],
+   "used_in": [
+    140
+   ],
+   "sources": {},
+   "icon": "BTNDragonBlade.png"
+  },
+  "I03P": {
+   "name": "Megalixir",
+   "made_from": [
+    67
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Judges Death",
+     "Boss Judges Summon ActivateJudge",
+     "Boss Odin Death",
+     "Fire Reward Megalixir",
+     "TrueIceAge Victory"
+    ]
+   },
+   "icon": "BTNVialFull.png"
+  },
+  "I045": {
+   "name": "Pram Nut",
+   "made_from": [],
+   "used_in": [
+    33
+   ],
+   "sources": {
+    "script": [
+     "ChocoboRider Start",
+     "ChocoboRider StartWithChocobo"
+    ]
+   },
+   "icon": "BTNPhoenixEgg.png"
+  },
+  "I04C": {
+   "name": "Berserker's Helmet",
+   "slot": "Helm",
+   "made_from": [
+    8
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNINV_Helmet_09.png"
+  },
+  "I04E": {
+   "name": "Doom Mace",
+   "slot": "Weapon",
+   "made_from": [
+    0
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Mace_01.png"
+  },
+  "I04F": {
+   "name": "Shadow Bow",
+   "slot": "Weapon",
+   "made_from": [
+    1
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNINV_Weapon_Bow_09.png"
+  },
+  "I04G": {
+   "name": "Death Claw",
+   "slot": "Weapon",
+   "made_from": [
+    2
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNUnholyStrength.png"
+  },
+  "I04H": {
+   "name": "Ancient Axe",
+   "slot": "Weapon",
+   "made_from": [
+    3,
+    108
+   ],
+   "used_in": [
+    139
+   ],
+   "sources": {},
+   "icon": "BTNAxe2.png"
+  },
+  "I04I": {
+   "name": "Demon Claw",
+   "slot": "Weapon",
+   "made_from": [
+    4
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNImprovedUnholyStrength.png"
+  },
+  "I04J": {
+   "name": "Reflect Shield",
+   "slot": "Offhand",
+   "made_from": [
+    5
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNImprovedUnholyArmor.png"
+  },
+  "I04K": {
+   "name": "Curse: Necklace of the Sorcerer",
+   "made_from": [],
+   "used_in": [
+    6
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I04L": {
+   "name": "Necklace of the Necromancer",
+   "slot": "Ring",
+   "made_from": [
+    6
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNINV_Jewelry_Necklace_04.png"
+  },
+  "I04M": {
+   "name": "Stalwart Collar",
+   "slot": "Ring",
+   "made_from": [
+    7
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNINV_Belt_02.png"
+  },
+  "I04N": {
+   "name": "Curse: Crusher's Collar",
+   "made_from": [],
+   "used_in": [
+    7
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I04P": {
+   "name": "Curse: Dark Bow",
+   "made_from": [],
+   "used_in": [
+    1
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I04S": {
+   "name": "Curse: Barbarian's Helmet",
+   "made_from": [],
+   "used_in": [
+    8
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I04Z": {
+   "name": "Mark of Darkness: Bahamut Zero",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNBronzeDragon.png"
+  },
+  "I050": {
+   "name": "Mark of Darkness: Neo-Bahamut",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNAzureDragon.png"
+  },
+  "I051": {
+   "name": "Mark of Darkness: Bahamut",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNBlackDragon.png"
+  },
+  "I052": {
+   "name": "Mark of Darkness: Ifrit",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNHeroAvatarOfFlame.png"
+  },
+  "I053": {
+   "name": "Mark of Darkness: Shiva",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNAvengingWatcher.png"
+  },
+  "I054": {
+   "name": "Mark of Darkness: Pandemona",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNDranaiMage.png"
+  },
+  "I055": {
+   "name": "Mark of Darkness: Typhon",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNBanshee.png"
+  },
+  "I056": {
+   "name": "Mark of Darkness: Golem",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNMountainGiant.png"
+  },
+  "I057": {
+   "name": "Mark of Darkness: Cyclops",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNArmoredOge.png"
+  },
+  "I058": {
+   "name": "Mark of Darkness: Titan",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNOneHeadedOgre.png"
+  },
+  "I059": {
+   "name": "Mark of Darkness: Leviathan",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNSnapDragon.png"
+  },
+  "I05G": {
+   "name": "Gaia Gear",
+   "slot": "Chest",
+   "made_from": [
+    113
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNNatureArmor.png"
+  },
+  "I05H": {
+   "name": "Blood Ether",
+   "made_from": [
+    48
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Belias Death Final",
+     "Boss Chaos Death",
+     "Boss Exodus Death",
+     "Boss Famfrit Death",
+     "Boss GodDragon Death",
+     "Boss Hashmalum Death Final",
+     "Boss Mateus Death",
+     "Boss Mateus Death Final",
+     "Boss Shemhazai Death",
+     "Boss Ultima Death",
+     "Boss Zalera Death",
+     "Cuchulainn Soul Death"
+    ]
+   },
+   "icon": "BTNLesserInvisibility.png"
+  },
+  "I05I": {
+   "name": "Spirit Potion",
+   "made_from": [
+    42
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Belias Death Final",
+     "Boss Chaos Death",
+     "Boss Exodus Death",
+     "Boss Famfrit Death",
+     "Boss GodDragon Death",
+     "Boss Hashmalum Death Final",
+     "Boss Mateus Death",
+     "Boss Mateus Death Final",
+     "Boss Shemhazai Death",
+     "Boss Ultima Death",
+     "Boss Zalera Death",
+     "Cuchulainn Soul Death"
+    ]
+   },
+   "icon": "BTNLesserClarityPotion.png"
+  },
+  "I05J": {
+   "name": "Mark of Darkness: Quezacotl",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNWindSerpent.png"
+  },
+  "I05K": {
+   "name": "Mark of Darkness: Phoenix",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNMarkOfFire.png"
+  },
+  "I05L": {
+   "name": "Mark of Darkness: Sacred",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNTauren.png"
+  },
+  "I05M": {
+   "name": "Mark of Darkness: Minotaur",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNHeroTaurenChieftain.png"
+  },
+  "I05N": {
+   "name": "Mark of Darkness: Eden",
+   "made_from": [],
+   "used_in": [
+    32
+   ],
+   "sources": {},
+   "icon": "BTNChimaera.png"
+  },
+  "I05O": {
+   "name": "Perfect Mark of Darkness",
+   "made_from": [
+    32
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNObsidianStatue.png"
+  },
+  "I05Q": {
+   "name": "Shadow Stone",
+   "made_from": [
+    34
+   ],
+   "used_in": [
+    98
+   ],
+   "sources": {
+    "script": [
+     "ArenaExpansion ShadowStoneSpawn"
+    ]
+   },
+   "icon": "BTNThunderLizardEgg.png"
+  },
+  "I05S": {
+   "name": "Holy Lance",
+   "slot": "Weapon",
+   "made_from": [
+    103
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNSearingArrows.png"
+  },
+  "I05T": {
+   "name": "Kiku-Ichimonji",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    146
+   ],
+   "sources": {},
+   "icon": "BTNInv_sword_42.png"
+  },
+  "I05U": {
+   "name": "Book of Flames",
+   "slot": "Offhand",
+   "made_from": [
+    154
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookFire.png"
+  },
+  "I05V": {
+   "name": "Book of Glaciers",
+   "slot": "Offhand",
+   "made_from": [
+    155
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookIce.png"
+  },
+  "I05W": {
+   "name": "Book of Storms",
+   "slot": "Offhand",
+   "made_from": [
+    156
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookThunder.png"
+  },
+  "I05X": {
+   "name": "Book of Depths",
+   "slot": "Offhand",
+   "made_from": [
+    157
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookWater.png"
+  },
+  "I05Y": {
+   "name": "Book of Tremors",
+   "slot": "Offhand",
+   "made_from": [
+    158
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookEarth.png"
+  },
+  "I05Z": {
+   "name": "Book of Winds",
+   "slot": "Offhand",
+   "made_from": [
+    159
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookWind.png"
+  },
+  "I062": {
+   "name": "Aire Tam Enib Moc",
+   "made_from": [
+    169
+   ],
+   "used_in": [
+    76,
+    90
+   ],
+   "sources": {
+    "script": [
+     "Materia Altar Ritual"
+    ]
+   },
+   "icon": "BTNElementFury.png"
+  },
+  "I064": {
+   "name": "Zodiac Escutcheon",
+   "slot": "Offhand",
+   "made_from": [],
+   "used_in": [
+    9
+   ],
+   "sources": {},
+   "icon": "BTNInvulnerable.png"
+  },
+  "I065": {
+   "name": "Ensanguined Shield",
+   "slot": "Offhand",
+   "made_from": [
+    9
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNLightningShield.png"
+  },
+  "I066": {
+   "name": "Lion Heart",
+   "slot": "Weapon",
+   "made_from": [
+    36
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNSpell_Holy_RighteousnessAura.png"
+  },
+  "I067": {
+   "name": "Death Seeker",
+   "made_from": [],
+   "used_in": [
+    60,
+    62
+   ],
+   "sources": {
+    "script": [
+     "Boss Zalera Death",
+     "DeathSeeker Give"
+    ]
+   },
+   "icon": "BTNDoom.png"
+  },
+  "I068": {
+   "name": "Ancient Spirit",
+   "made_from": [],
+   "used_in": [
+    65
+   ],
+   "sources": {},
+   "icon": "BTNWisp.png"
+  },
+  "I06C": {
+   "name": "Goblin Warrior's Head",
+   "made_from": [],
+   "used_in": [
+    39,
+    40,
+    61
+   ],
+   "sources": {},
+   "icon": "BTNForestTroll.png"
+  },
+  "I06D": {
+   "name": "Goblin Wizard's Head",
+   "made_from": [],
+   "used_in": [
+    40
+   ],
+   "sources": {},
+   "icon": "BTNForestTrollShadowPriest.png"
+  },
+  "I06E": {
+   "name": "Goblin Staff",
+   "made_from": [],
+   "used_in": [
+    43
+   ],
+   "sources": {},
+   "icon": "BTNWandSkull.png"
+  },
+  "I06F": {
+   "name": "Spider Leg",
+   "made_from": [],
+   "used_in": [
+    39
+   ],
+   "sources": {},
+   "icon": "BTNSpiderGreen.png"
+  },
+  "I06G": {
+   "name": "Forest Essence",
+   "made_from": [],
+   "used_in": [
+    45
+   ],
+   "sources": {},
+   "icon": "BTNPotionOfClarity.png"
+  },
+  "I06H": {
+   "name": "Harpy Feather",
+   "made_from": [],
+   "used_in": [
+    70,
+    87
+   ],
+   "sources": {},
+   "icon": "BTNHarpy.png"
+  },
+  "I06I": {
+   "name": "Lizard Skin",
+   "made_from": [],
+   "used_in": [
+    27,
+    61,
+    66,
+    70
+   ],
+   "sources": {},
+   "icon": "BTNThunderLizard.png"
+  },
+  "I06J": {
+   "name": "Centaur Head",
+   "made_from": [],
+   "used_in": [
+    49,
+    61,
+    82,
+    83
+   ],
+   "sources": {},
+   "icon": "BTNCentaurKhan.png"
+  },
+  "I06K": {
+   "name": "Barrens' Sand",
+   "made_from": [],
+   "used_in": [
+    53,
+    61,
+    85
+   ],
+   "sources": {},
+   "icon": "BTNFarSight.png"
+  },
+  "I06L": {
+   "name": "Hydra Toxin",
+   "made_from": [],
+   "used_in": [
+    23,
+    58,
+    66
+   ],
+   "sources": {},
+   "icon": "BTNCorrosiveBreath.png"
+  },
+  "I06M": {
+   "name": "Crab Claw",
+   "made_from": [],
+   "used_in": [
+    51
+   ],
+   "sources": {},
+   "icon": "BTNLobstrokkRed.png"
+  },
+  "I06N": {
+   "name": "Tropical Essence",
+   "made_from": [],
+   "used_in": [
+    52,
+    87
+   ],
+   "sources": {},
+   "icon": "BTNGreaterInvisibility.png"
+  },
+  "I06O": {
+   "name": "Enchanted Rock",
+   "made_from": [],
+   "used_in": [
+    34,
+    53
+   ],
+   "sources": {},
+   "icon": "BTNThunderLizardEgg.png"
+  },
+  "I06P": {
+   "name": "Scarletite",
+   "made_from": [
+    55,
+    57
+   ],
+   "used_in": [
+    35,
+    58,
+    60
+   ],
+   "sources": {},
+   "icon": "BTNImbuedMasonry.png"
+  },
+  "I06Q": {
+   "name": "Gnoll Head",
+   "made_from": [],
+   "used_in": [
+    22,
+    46,
+    52
+   ],
+   "sources": {},
+   "icon": "BTNGnollKing.png"
+  },
+  "I06R": {
+   "name": "Wild Soul",
+   "made_from": [],
+   "used_in": [
+    55,
+    87
+   ],
+   "sources": {},
+   "icon": "BTNCommand.png"
+  },
+  "I06S": {
+   "name": "Damaged Adamantite",
+   "made_from": [],
+   "used_in": [
+    59,
+    60
+   ],
+   "sources": {},
+   "icon": "BTNReinforcedHides.png"
+  },
+  "I06T": {
+   "name": "Theurgic Water",
+   "made_from": [],
+   "used_in": [
+    59,
+    86
+   ],
+   "sources": {},
+   "icon": "BTNSummonWaterElemental.png"
+  },
+  "I06U": {
+   "name": "Gas of Corruption",
+   "made_from": [],
+   "used_in": [
+    64
+   ],
+   "sources": {},
+   "icon": "BTNPlagueCloud.png"
+  },
+  "I06V": {
+   "name": "Treant Leaves",
+   "made_from": [],
+   "used_in": [
+    28,
+    46,
+    70
+   ],
+   "sources": {},
+   "icon": "BTNNatureTouchGrow.png"
+  },
+  "I06W": {
+   "name": "Icy Claw",
+   "made_from": [],
+   "used_in": [
+    52,
+    85
+   ],
+   "sources": {},
+   "icon": "BTNAdvancedStrengthOfTheWild.png"
+  },
+  "I06X": {
+   "name": "Unique Ice Shard",
+   "made_from": [],
+   "used_in": [
+    65
+   ],
+   "sources": {
+    "script": [
+     "IceCache Open"
+    ]
+   },
+   "icon": "BTNFrost.png"
+  },
+  "I06Y": {
+   "name": "Ogre Head",
+   "made_from": [],
+   "used_in": [
+    51,
+    82,
+    83
+   ],
+   "sources": {},
+   "icon": "BTNOneHeadedOgre.png"
+  },
+  "I06Z": {
+   "name": "Tome of Cursing",
+   "made_from": [],
+   "used_in": [
+    62
+   ],
+   "sources": {},
+   "icon": "BTNTomeOfRetraining.png"
+  },
+  "I070": {
+   "name": "Gran Grimoire-Fake",
+   "made_from": [],
+   "used_in": [
+    63
+   ],
+   "sources": {},
+   "icon": "BTNSpellBookBLS.png"
+  },
+  "I071": {
+   "name": "Power Sphere",
+   "made_from": [],
+   "used_in": [
+    44
+   ],
+   "sources": {}
+  },
+  "I072": {
+   "name": "Book of Death",
+   "made_from": [],
+   "used_in": [
+    75
+   ],
+   "sources": {
+    "script": [
+     "Nightmare Death"
+    ]
+   },
+   "icon": "BTNManual.png"
+  },
+  "I073": {
+   "name": "Scroll of Shadows",
+   "made_from": [],
+   "used_in": [
+    34
+   ],
+   "sources": {}
+  },
+  "I074": {
+   "name": "Mine Mineral",
+   "made_from": [],
+   "used_in": [
+    55
+   ],
+   "sources": {},
+   "icon": "BTNHeartOfSearinox.png"
+  },
+  "I075": {
+   "name": "Abomination Eye",
+   "made_from": [],
+   "used_in": [
+    50
+   ],
+   "sources": {},
+   "icon": "BTNSentryWard.png"
+  },
+  "I076": {
+   "name": "Arcanium Imitate",
+   "made_from": [],
+   "used_in": [
+    56,
+    57
+   ],
+   "sources": {},
+   "icon": "BTNPhilosophersStone.png"
+  },
+  "I077": {
+   "name": "Demon's Blood",
+   "made_from": [],
+   "used_in": [
+    54
+   ],
+   "sources": {},
+   "icon": "BTNLiquidFire.png"
+  },
+  "I07C": {
+   "name": "Nethril",
+   "made_from": [
+    53,
+    54,
+    56
+   ],
+   "used_in": [
+    35,
+    38,
+    55
+   ],
+   "sources": {},
+   "icon": "BTNHelmutPurple.png"
+  },
+  "I07D": {
+   "name": "Turtle Tail",
+   "made_from": [],
+   "used_in": [
+    31,
+    59,
+    69
+   ],
+   "sources": {},
+   "icon": "BTNDOTAdeptTraining.png"
+  },
+  "I07E": {
+   "name": "Triton Head",
+   "made_from": [],
+   "used_in": [
+    23,
+    43,
+    47
+   ],
+   "sources": {},
+   "icon": "BTNMurlocMutant.png"
+  },
+  "I07F": {
+   "name": "Luchil Nut",
+   "made_from": [],
+   "used_in": [
+    33
+   ],
+   "sources": {
+    "script": [
+     "Arena BuyPrize"
+    ]
+   }
+  },
+  "I07G": {
+   "name": "Carob Nut",
+   "made_from": [],
+   "used_in": [
+    33
+   ],
+   "sources": {}
+  },
+  "I07H": {
+   "name": "Zeio Nut",
+   "made_from": [
+    33
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Chocobo Drop Nut"
+    ]
+   },
+   "icon": "BTNOrbofSlowness.png"
+  },
+  "I07M": {
+   "name": "Excalibur II",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    141
+   ],
+   "sources": {
+    "script": [
+     "ExcaliburII Drop"
+    ]
+   },
+   "icon": "BTNINV_Sword_21.png"
+  },
+  "I07N": {
+   "name": "Aero Materia",
+   "made_from": [
+    87
+   ],
+   "used_in": [
+    167
+   ],
+   "sources": {
+    "script": [
+     "MithrilGolem Activate GiveAeroMateria"
+    ]
+   },
+   "icon": "BTNForestEmerald.png"
+  },
+  "I07O": {
+   "name": "Aerora Materia",
+   "made_from": [
+    93,
+    167
+   ],
+   "used_in": [
+    168
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Aerora"
+    ]
+   },
+   "icon": "BTNForestEmerald.png"
+  },
+  "I07P": {
+   "name": "Aeroga Materia",
+   "made_from": [
+    168
+   ],
+   "used_in": [
+    169
+   ],
+   "sources": {
+    "script": [
+     "Item Upgrade Aeroga"
+    ]
+   },
+   "icon": "BTNForestEmerald.png"
+  },
+  "I07W": {
+   "name": "Curse: Zodiac Escutcheon",
+   "made_from": [],
+   "used_in": [
+    9
+   ],
+   "sources": {}
+  },
+  "I07Z": {
+   "name": "Zodiac Spear",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    138
+   ],
+   "sources": {
+    "script": [
+     "IceCache Open"
+    ]
+   },
+   "icon": "BTNStrengthOfTheMoon.png"
+  },
+  "I080": {
+   "name": "Artemis Bow",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    136
+   ],
+   "sources": {
+    "script": [
+     "TargetPractice TargetHit"
+    ]
+   },
+   "icon": "BTNINV_Weapon_Bow_06.png"
+  },
+  "I081": {
+   "name": "Tournesol",
+   "slot": "Weapon",
+   "made_from": [
+    38
+   ],
+   "used_in": [
+    141
+   ],
+   "sources": {},
+   "icon": "BTNSpell_Holy_RetributionAura.png"
+  },
+  "I082": {
+   "name": "Serpent Skin",
+   "made_from": [],
+   "used_in": [
+    27,
+    66,
+    82,
+    83
+   ],
+   "sources": {},
+   "icon": "BTNSerpentWard.png"
+  },
+  "I083": {
+   "name": "Eye of Xhauron",
+   "made_from": [],
+   "used_in": [
+    51
+   ],
+   "sources": {},
+   "icon": "BTNSentryWard.png"
+  },
+  "I084": {
+   "name": "Adamantite",
+   "made_from": [
+    59,
+    60
+   ],
+   "used_in": [
+    36,
+    37,
+    67,
+    76,
+    116
+   ],
+   "sources": {},
+   "icon": "BTNAdvancedReinforcedHides.png"
+  },
+  "I085": {
+   "name": "Wild Cry",
+   "made_from": [
+    51,
+    52
+   ],
+   "used_in": [
+    65
+   ],
+   "sources": {},
+   "icon": "BTNReincarnation.png"
+  },
+  "I086": {
+   "name": "Akashic Records",
+   "slot": "Offhand",
+   "made_from": [
+    160
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBookAkashic.png"
+  },
+  "I087": {
+   "name": "Book of Suffering",
+   "made_from": [
+    62
+   ],
+   "used_in": [
+    64,
+    88
+   ],
+   "sources": {},
+   "icon": "BTNManual3.png"
+  },
+  "I088": {
+   "name": "Magic Scroll",
+   "made_from": [
+    63
+   ],
+   "used_in": [
+    64
+   ],
+   "sources": {}
+  },
+  "I089": {
+   "name": "Soul Powder",
+   "made_from": [
+    64
+   ],
+   "used_in": [
+    65,
+    76
+   ],
+   "sources": {},
+   "icon": "BTNDarkSummoning.png"
+  },
+  "I08A": {
+   "name": "Empyreal Soul",
+   "made_from": [
+    65
+   ],
+   "used_in": [
+    38
+   ],
+   "sources": {},
+   "icon": "BTNResurrection.png"
+  },
+  "I08B": {
+   "name": "Serpent Gem",
+   "made_from": [
+    66
+   ],
+   "used_in": [
+    38
+   ],
+   "sources": {
+    "script": [
+     "Boss GodDragon Death"
+    ]
+   },
+   "icon": "BTNGem.png"
+  },
+  "I08F": {
+   "name": "Iron Duke",
+   "slot": "Ring",
+   "made_from": [
+    76
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNRingSkull.png"
+  },
+  "I08G": {
+   "name": "Troll Head",
+   "made_from": [],
+   "used_in": [
+    86
+   ],
+   "sources": {},
+   "icon": "BTNIceTrollShadowPriest.png"
+  },
+  "I08H": {
+   "name": "Wolf Fang",
+   "made_from": [],
+   "used_in": [
+    49,
+    85
+   ],
+   "sources": {},
+   "icon": "BTNINV_Misc_Bone_06.png"
+  },
+  "I08I": {
+   "name": "Dragon Snout",
+   "made_from": [],
+   "used_in": [
+    30,
+    47,
+    77,
+    78,
+    79,
+    80
+   ],
+   "sources": {},
+   "icon": "BTNGreenDragon.png"
+  },
+  "I08J": {
+   "name": "Damaged Turtle Tail",
+   "made_from": [],
+   "used_in": [
+    66
+   ],
+   "sources": {},
+   "icon": "BTNDOTMasterTraining.png"
+  },
+  "I08K": {
+   "name": "Sharp Rock",
+   "made_from": [],
+   "used_in": [
+    60,
+    77,
+    78,
+    79,
+    80
+   ],
+   "sources": {},
+   "icon": "BTNGolemStormBolt.png"
+  },
+  "I08L": {
+   "name": "Healing Herb",
+   "made_from": [
+    70
+   ],
+   "used_in": [
+    67
+   ],
+   "sources": {},
+   "icon": "BTNManaFlareOff.png"
+  },
+  "I0A6": {
+   "name": "Adamant Armor",
+   "slot": "Chest",
+   "made_from": [
+    116
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNNagaArmorUp2.png"
+  },
+  "I0A8": {
+   "name": "Celestial Psypher",
+   "made_from": [
+    170
+   ],
+   "used_in": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ],
+   "sources": {
+    "script": [
+     "Celestium Trade"
+    ]
+   },
+   "icon": "BTNPsypher.png"
+  },
+  "I0A9": {
+   "name": "Blank Orb",
+   "slot": "Trinket",
+   "made_from": [
+    98
+   ],
+   "used_in": [
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+   ],
+   "sources": {},
+   "icon": "BTNSoulGem.png"
+  },
+  "I0B0": {
+   "name": "Genji Gloves",
+   "slot": "Gloves",
+   "made_from": [
+    21
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Gilgamesh Death",
+     "Gilgamesh Defeat"
+    ]
+   },
+   "icon": "BTNAdvancedUnholyStrength.png"
+  },
+  "I0B7": {
+   "name": "Grand Crystal",
+   "made_from": [],
+   "used_in": [
+    36,
+    37,
+    81
+   ],
+   "sources": {
+    "shops": [
+     "Spiritual Trader"
+    ]
+   },
+   "icon": "BTNEnchantedGemstone.png"
+  },
+  "I0B8": {
+   "name": "Pulsar Shot",
+   "slot": "Offhand",
+   "made_from": [
+    81
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBullet_06.png"
+  },
+  "I0BA": {
+   "name": "Curse: Death Skull X",
+   "made_from": [],
+   "used_in": [
+    21
+   ],
+   "sources": {}
+  },
+  "I0BC": {
+   "name": "Canister Shot",
+   "slot": "Offhand",
+   "made_from": [
+    37
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBullet_05.png"
+  },
+  "I0BN": {
+   "name": "Book of Elements",
+   "made_from": [
+    75
+   ],
+   "used_in": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+   ],
+   "sources": {},
+   "icon": "BTNTomeBrown.png"
+  },
+  "I0BP": {
+   "name": "Executioner Sword",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    135
+   ],
+   "sources": {
+    "script": [
+     "Nightmare Death"
+    ]
+   },
+   "icon": "BTNRegenerationAura.png"
+  },
+  "I0BT": {
+   "name": "Brotherhood",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    135
+   ],
+   "sources": {},
+   "icon": "BTNCrystalBlade.png"
+  },
+  "I0C3": {
+   "name": "Formalhaut",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    142
+   ],
+   "sources": {},
+   "icon": "BTNHumanMissileUpThree.png"
+  },
+  "I0C5": {
+   "name": "Rock Punch",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    133
+   ],
+   "sources": {},
+   "icon": "BTNGolemThunderclap.png"
+  },
+  "I0C6": {
+   "name": "Edgar's Drill",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    134
+   ],
+   "sources": {
+    "script": [
+     "Arena Duel Victory"
+    ]
+   },
+   "icon": "BTNScrewDriver_02.png"
+  },
+  "I0C7": {
+   "name": "Ryuujin no Ken",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    11,
+    140
+   ],
+   "sources": {
+    "script": [
+     "Arena Duel Victory"
+    ]
+   },
+   "icon": "BTNDragonBlade.png"
+  },
+  "I0C8": {
+   "name": "Orb of Cetra",
+   "slot": "Trinket",
+   "made_from": [
+    129
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNUsedSoulGem.png"
+  },
+  "I0CJ": {
+   "name": "Light Meat",
+   "made_from": [],
+   "used_in": [
+    22
+   ],
+   "sources": {},
+   "icon": "BTNMLight.png"
+  },
+  "I0CK": {
+   "name": "Strong Meat",
+   "made_from": [],
+   "used_in": [
+    24
+   ],
+   "sources": {},
+   "icon": "BTNMStrong.png"
+  },
+  "I0CL": {
+   "name": "Great Meat",
+   "made_from": [],
+   "used_in": [
+    30
+   ],
+   "sources": {},
+   "icon": "BTNMGreat.png"
+  },
+  "I0CM": {
+   "name": "Salamander Fragment",
+   "made_from": [],
+   "used_in": [
+    31
+   ],
+   "sources": {},
+   "icon": "BTNSalamanderLoot.png"
+  },
+  "I0CO": {
+   "name": "Silver Glasses",
+   "slot": "Trinket",
+   "made_from": [
+    95
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNTelescope.png"
+  },
+  "I0CX": {
+   "name": "Magic God Token",
+   "made_from": [
+    90
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNStone.png"
+  },
+  "I0D1": {
+   "name": "Storm Lance",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    138
+   ],
+   "sources": {},
+   "icon": "BTNThunderArrow.png"
+  },
+  "I0D2": {
+   "name": "White Robe",
+   "slot": "Chest",
+   "made_from": [
+    131
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTN_ENIGMA.png"
+  },
+  "I0DF": {
+   "name": "Final Sentence",
+   "made_from": [],
+   "used_in": [
+    139
+   ],
+   "sources": {
+    "script": [
+     "Boss Judges Summon"
+    ]
+   }
+  },
+  "I0DH": {
+   "name": "Strange Vision",
+   "slot": "Weapon",
+   "made_from": [
+    84
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNAbility_Rogue_KidneyShot.png"
+  },
+  "I0DI": {
+   "name": "Remedy",
+   "made_from": [
+    61
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ]
+   }
+  },
+  "I0DM": {
+   "name": "Masamune C",
+   "slot": "Weapon",
+   "made_from": [
+    10
+   ],
+   "used_in": [
+    140
+   ],
+   "sources": {},
+   "icon": "BTNINV_Sword_10.png"
+  },
+  "I0DR": {
+   "name": "Cameo Belt",
+   "slot": "Trinket",
+   "made_from": [
+    68
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Judges Summon"
+    ]
+   },
+   "icon": "BTNMagicLariet.png"
+  },
+  "I0DT": {
+   "name": "Curse: Masamune",
+   "made_from": [],
+   "used_in": [
+    10
+   ],
+   "sources": {
+    "script": [
+     "Boss Gilgamesh Death"
+    ]
+   }
+  },
+  "I0DX": {
+   "name": "Satyr's Hoof",
+   "made_from": [],
+   "used_in": [
+    58
+   ],
+   "sources": {},
+   "icon": "BTNWarStomp.png"
+  },
+  "I0DY": {
+   "name": "Ice Wand U",
+   "slot": "Weapon",
+   "made_from": [
+    15
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNStaffOfNegation.png"
+  },
+  "I0DZ": {
+   "name": "Thunder Wand J",
+   "slot": "Weapon",
+   "made_from": [
+    16
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNStarWand.png"
+  },
+  "I0E0": {
+   "name": "Curse: Fire Wand",
+   "made_from": [],
+   "used_in": [
+    14
+   ],
+   "sources": {
+    "script": [
+     "Boss Belias Death Final"
+    ]
+   }
+  },
+  "I0E1": {
+   "name": "Curse: Ice Wand",
+   "made_from": [],
+   "used_in": [
+    15
+   ],
+   "sources": {
+    "script": [
+     "Boss Mateus Death",
+     "Boss Mateus Death Final"
+    ]
+   }
+  },
+  "I0E2": {
+   "name": "Curse: Thunder Wand",
+   "made_from": [],
+   "used_in": [
+    16
+   ],
+   "sources": {
+    "script": [
+     "KalmSiege3 Complete"
+    ]
+   }
+  },
+  "I0E6": {
+   "name": "Magus Rod A",
+   "slot": "Weapon",
+   "made_from": [
+    17
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWitchDoctorAdept.png"
+  },
+  "I0E7": {
+   "name": "Curse: Magus Rod",
+   "made_from": [],
+   "used_in": [
+    17
+   ],
+   "sources": {}
+  },
+  "I0E8": {
+   "name": "Magus Rod",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    17
+   ],
+   "sources": {
+    "script": [
+     "Boss Chaos Death"
+    ]
+   },
+   "icon": "BTNWitchDoctorAdept.png"
+  },
+  "I0ED": {
+   "name": "Curse: Heady Pipe",
+   "made_from": [],
+   "used_in": [
+    18
+   ],
+   "sources": {}
+  },
+  "I0EQ": {
+   "name": "Deathbringer",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    143
+   ],
+   "sources": {
+    "script": [
+     "Nightmare Death",
+     "Spawn Gafgarion"
+    ]
+   },
+   "icon": "BTNRegenerationAura.png"
+  },
+  "I0ER": {
+   "name": "Caladbolg",
+   "slot": "Weapon",
+   "made_from": [
+    12
+   ],
+   "used_in": [
+    135
+   ],
+   "sources": {},
+   "icon": "BTNINV_Sword_17.png"
+  },
+  "I0ES": {
+   "name": "Curse: Ultimate Weapon",
+   "made_from": [],
+   "used_in": [
+    12
+   ],
+   "sources": {
+    "script": [
+     "QuestOmegaWeapon Slain"
+    ]
+   }
+  },
+  "I0F2": {
+   "name": "Icebrand",
+   "slot": "Weapon",
+   "made_from": [
+    100
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNFrostSword.png"
+  },
+  "I0F3": {
+   "name": "Mjolnir",
+   "slot": "Weapon",
+   "made_from": [
+    104
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNStormHammer.png"
+  },
+  "I0F6": {
+   "name": "Wildfire Spear",
+   "slot": "Weapon",
+   "made_from": [
+    102
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNArcaniteRanged.png"
+  },
+  "I0F8": {
+   "name": "Ame-no-Murakumo",
+   "slot": "Weapon",
+   "made_from": [
+    106
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNAncientKatana.png"
+  },
+  "I0F9": {
+   "name": "Windbreaker",
+   "slot": "Chest",
+   "made_from": [
+    115
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNWindArmor.png"
+  },
+  "I0FA": {
+   "name": "Flame Shield",
+   "slot": "Offhand",
+   "made_from": [
+    109
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNFireShield.png"
+  },
+  "I0FB": {
+   "name": "Serpent Helmet",
+   "slot": "Helm",
+   "made_from": [
+    112
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNWaterBattleHelmet.png"
+  },
+  "I0FC": {
+   "name": "Enchanted Helmet",
+   "slot": "Helm",
+   "made_from": [],
+   "used_in": [
+    149
+   ],
+   "sources": {
+    "shops": [
+     "Shield and Helmet Vendor"
+    ],
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNSpell_Magic_MageArmor.png"
+  },
+  "I0FD": {
+   "name": "Jackboots",
+   "slot": "Boots",
+   "made_from": [
+    19
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBoots.png"
+  },
+  "I0FE": {
+   "name": "Curse: Germinas Boots",
+   "made_from": [],
+   "used_in": [
+    19
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I0FF": {
+   "name": "Omega Weapon",
+   "made_from": [],
+   "used_in": [
+    135
+   ],
+   "sources": {},
+   "icon": "BTNINV_Sword_17.png"
+  },
+  "I0FK": {
+   "name": "Invert Shield",
+   "slot": "Offhand",
+   "made_from": [
+    132
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNBlessingOfProtection.png"
+  },
+  "I0FM": {
+   "name": "Shimmerweed",
+   "made_from": [],
+   "used_in": [
+    26,
+    41
+   ],
+   "sources": {
+    "script": [
+     "Shimmerweed Spawn"
+    ]
+   },
+   "icon": "BTNShimmerWeed.png"
+  },
+  "I0FN": {
+   "name": "Thunderbloom Bulb",
+   "made_from": [],
+   "used_in": [
+    28,
+    42
+   ],
+   "sources": {
+    "script": [
+     "Thunderbloom Spawn"
+    ]
+   },
+   "icon": "BTNManaFlareOff.png"
+  },
+  "I0FO": {
+   "name": "Short Lance",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    144
+   ],
+   "sources": {
+    "shops": [
+     "Weapon Vendor"
+    ]
+   },
+   "icon": "BTNSteelRanged.png"
+  },
+  "I0FQ": {
+   "name": "Fire Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    102,
+    109,
+    120,
+    123,
+    154
+   ],
+   "sources": {},
+   "icon": "BTNOrbOfFire.png"
+  },
+  "I0FR": {
+   "name": "Ice Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    100,
+    110,
+    117,
+    124,
+    155
+   ],
+   "sources": {},
+   "icon": "BTNOrbOfFrost.png"
+  },
+  "I0FS": {
+   "name": "Lightning Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    104,
+    111,
+    121,
+    125,
+    156
+   ],
+   "sources": {},
+   "icon": "BTNOrbOfLightning.png"
+  },
+  "I0FT": {
+   "name": "Water Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    101,
+    112,
+    122,
+    126,
+    157
+   ],
+   "sources": {},
+   "icon": "BTNNeutralManaShield.png"
+  },
+  "I0FU": {
+   "name": "Earth Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    105,
+    113,
+    118,
+    127,
+    158
+   ],
+   "sources": {},
+   "icon": "BTNFireRocks.png"
+  },
+  "I0FV": {
+   "name": "Wind Gem",
+   "made_from": [],
+   "used_in": [
+    89,
+    106,
+    115,
+    119,
+    128,
+    159
+   ],
+   "sources": {},
+   "icon": "BTNOrbOfVenom.png"
+  },
+  "I0FW": {
+   "name": "Orb of Fire",
+   "slot": "Trinket",
+   "made_from": [
+    123
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNOrbOfFire.png"
+  },
+  "I0FX": {
+   "name": "Orb of Frost",
+   "slot": "Trinket",
+   "made_from": [
+    124
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm"
+    ]
+   },
+   "icon": "BTNOrbOfFrost.png"
+  },
+  "I0FY": {
+   "name": "Orb of Lightning",
+   "slot": "Trinket",
+   "made_from": [
+    125
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNOrbOfLightning.png"
+  },
+  "I0FZ": {
+   "name": "Orb of Water",
+   "slot": "Trinket",
+   "made_from": [
+    126
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNNeutralManaShield.png"
+  },
+  "I0G0": {
+   "name": "Orb of Earth",
+   "slot": "Trinket",
+   "made_from": [
+    127
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNFireRocks.png"
+  },
+  "I0G1": {
+   "name": "Orb of Wind",
+   "slot": "Trinket",
+   "made_from": [
+    128
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNOrbOfVenom.png"
+  },
+  "I0G2": {
+   "name": "Holy Gem",
+   "made_from": [],
+   "used_in": [
+    98,
+    103,
+    130,
+    131
+   ],
+   "sources": {},
+   "icon": "BTNWispSplode.png"
+  },
+  "I0G5": {
+   "name": "Masakados",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    134
+   ],
+   "sources": {
+    "script": [
+     "Boss DemiFiend Death"
+    ]
+   },
+   "icon": "BTNCurse.png"
+  },
+  "I0G7": {
+   "name": "Omni Gem",
+   "made_from": [
+    89
+   ],
+   "used_in": [
+    91,
+    92,
+    93,
+    94,
+    108,
+    114,
+    129
+   ],
+   "sources": {
+    "script": [
+     "DarkEden Death"
+    ]
+   },
+   "icon": "BTNUsedSoulGem.png"
+  },
+  "I0G8": {
+   "name": "Dark Gem",
+   "made_from": [],
+   "used_in": [
+    35,
+    67,
+    107,
+    132,
+    160
+   ],
+   "sources": {},
+   "icon": "BTNOrbOfDarkness.png"
+  },
+  "I0GB": {
+   "name": "Matamune",
+   "slot": "Weapon",
+   "made_from": [
+    69
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNinv_fishingpole_02.png"
+  },
+  "I0GC": {
+   "name": "Lu Shang",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    134
+   ],
+   "sources": {},
+   "icon": "BTNinv_fishingpole_01.png"
+  },
+  "I0GD": {
+   "name": "Death Skull X",
+   "slot": "Trinket",
+   "made_from": [
+    20
+   ],
+   "used_in": [
+    21
+   ],
+   "sources": {},
+   "icon": "BTNSacrificialSkull.png"
+  },
+  "I0GE": {
+   "name": "Curse: Death Skull",
+   "made_from": [],
+   "used_in": [
+    20
+   ],
+   "sources": {
+    "script": [
+     "MagicUrn Boss Death"
+    ]
+   }
+  },
+  "I0GS": {
+   "name": "Small Fish",
+   "made_from": [],
+   "used_in": [
+    25
+   ],
+   "sources": {},
+   "icon": "BTNINV_Misc_Fish_06.png"
+  },
+  "I0GT": {
+   "name": "Nebra Fish",
+   "made_from": [
+    99
+   ],
+   "used_in": [
+    29
+   ],
+   "sources": {},
+   "icon": "BTNINV_Misc_Fish_04.png"
+  },
+  "I0GU": {
+   "name": "Strong Fish",
+   "made_from": [],
+   "used_in": [
+    25
+   ],
+   "sources": {},
+   "icon": "BTNMurloc.png"
+  },
+  "I0GV": {
+   "name": "Great Fish",
+   "made_from": [],
+   "used_in": [
+    99
+   ],
+   "sources": {},
+   "icon": "BTNINV_Misc_Fish_02.png"
+  },
+  "I0GW": {
+   "name": "Gold Fish",
+   "made_from": [],
+   "used_in": [
+    99
+   ],
+   "sources": {
+    "script": [
+     "Fishing Catch"
+    ]
+   },
+   "icon": "BTNINV_Misc_Fish_03.png"
+  },
+  "I0GX": {
+   "name": "Nebra Ore",
+   "made_from": [],
+   "used_in": [
+    69
+   ],
+   "sources": {},
+   "icon": "BTNRune.png"
+  },
+  "I0GY": {
+   "name": "Naga Hide",
+   "made_from": [],
+   "used_in": [
+    69
+   ],
+   "sources": {},
+   "icon": "BTNSirenMaster.png"
+  },
+  "I0H1": {
+   "name": "Mina",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    137
+   ],
+   "sources": {},
+   "icon": "BTNSpecialDagger5.png"
+  },
+  "I0H2": {
+   "name": "Curse: Ryuujin no Ken",
+   "made_from": [],
+   "used_in": [
+    11
+   ],
+   "sources": {}
+  },
+  "I0H8": {
+   "name": "Chef's Knife",
+   "made_from": [],
+   "used_in": [
+    68
+   ],
+   "sources": {},
+   "icon": "BTNSacrifice.png"
+  },
+  "I0H9": {
+   "name": "Bundle of Needles",
+   "made_from": [],
+   "used_in": [
+    84
+   ],
+   "sources": {},
+   "icon": "BTNThornShield.png"
+  },
+  "I0HA": {
+   "name": "Malboro Tentacle",
+   "made_from": [],
+   "used_in": [
+    95
+   ],
+   "sources": {},
+   "icon": "BTNQuillSprayOff.png"
+  },
+  "I0HU": {
+   "name": "Angbar",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    135
+   ],
+   "sources": {
+    "script": [
+     "Quest ScorchedEarth End"
+    ]
+   },
+   "icon": "BTNUpgradeRegenerationAura.png"
+  },
+  "I0IO": {
+   "name": "Seitengrat",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    138
+   ],
+   "sources": {
+    "script": [
+     "MagicVault Death"
+    ]
+   },
+   "icon": "BTNINV_Weapon_Bow_06.png"
+  },
+  "I0IP": {
+   "name": "Storm Wyrm Hide",
+   "made_from": [],
+   "used_in": [
+    96
+   ],
+   "sources": {},
+   "icon": "BTNThunderLizardVizier.png"
+  },
+  "I0JN": {
+   "name": "Dark Goblin's Head",
+   "made_from": [],
+   "used_in": [
+    24,
+    54
+   ],
+   "sources": {},
+   "icon": "BTNDarkTroll.png"
+  },
+  "I0JO": {
+   "name": "Flan Fluid",
+   "made_from": [],
+   "used_in": [
+    26,
+    97
+   ],
+   "sources": {},
+   "icon": "BTNSludgeCreature.png"
+  },
+  "I0JP": {
+   "name": "Slime Oil",
+   "made_from": [],
+   "used_in": [
+    29,
+    97
+   ],
+   "sources": {},
+   "icon": "BTNHealingSalve.png"
+  },
+  "I0JU": {
+   "name": "Scourge Wand",
+   "slot": "Weapon",
+   "made_from": [
+    13
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWandSkull.png"
+  },
+  "I0JV": {
+   "name": "Curse: Poison Wand",
+   "made_from": [],
+   "used_in": [
+    13
+   ],
+   "sources": {
+    "script": [
+     "Cuchulainn Soul Death"
+    ]
+   }
+  },
+  "I0JW": {
+   "name": "Dark Staff",
+   "slot": "Weapon",
+   "made_from": [
+    97
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNPriestAdept.png"
+  },
+  "I0JY": {
+   "name": "Heroic Lance",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    144
+   ],
+   "sources": {},
+   "icon": "BTNImprovedStrengthOfTheMoon.png"
+  },
+  "I0K0": {
+   "name": "Quality Mithril",
+   "made_from": [],
+   "used_in": [
+    71,
+    72,
+    73,
+    74
+   ],
+   "sources": {
+    "script": [
+     "Quest OreSupplies Deliver"
+    ]
+   },
+   "icon": "BTNStoneArchitecture.png"
+  },
+  "I0K8": {
+   "name": "Buddha Fist",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    133
+   ],
+   "sources": {},
+   "icon": "BTNDeathPact.png"
+  },
+  "I0K9": {
+   "name": "Vishnu Vest",
+   "slot": "Chest",
+   "made_from": [
+    114
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Hunt BlackPearl Setup"
+    ]
+   },
+   "icon": "BTNINV_Chest_Leather_08.png"
+  },
+  "I0KF": {
+   "name": "Wild Bowl",
+   "made_from": [
+    22
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdWildBowl.png"
+  },
+  "I0KG": {
+   "name": "Triton Pot",
+   "made_from": [
+    23
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdMushroomPot.png"
+  },
+  "I0KH": {
+   "name": "Tropical Dish",
+   "made_from": [
+    24
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdTropicalDish.png"
+  },
+  "I0KI": {
+   "name": "Fish Soup",
+   "made_from": [
+    25
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdFishSoup.png"
+  },
+  "I0KJ": {
+   "name": "Energy Brew",
+   "made_from": [
+    26
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdEnergyBrew.png"
+  },
+  "I0KK": {
+   "name": "Swift Drink",
+   "made_from": [
+    27
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdSwiftDrink.png"
+  },
+  "I0KL": {
+   "name": "Spiced Salad",
+   "made_from": [
+    28
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdSpicyHerbMix.png"
+  },
+  "I0KM": {
+   "name": "Nebra Bread",
+   "made_from": [
+    29
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdNebraBread.png"
+  },
+  "I0KN": {
+   "name": "First Class Meat Plate",
+   "made_from": [
+    30
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdFCMP.png"
+  },
+  "I0KO": {
+   "name": "Adamant Stew",
+   "made_from": [
+    31
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fireplace"
+    ]
+   },
+   "icon": "BTNFdAdamantStew.png"
+  },
+  "I0KQ": {
+   "name": "Glimmering Robe",
+   "slot": "Chest",
+   "made_from": [
+    153
+   ],
+   "used_in": [
+    120,
+    121,
+    122,
+    131
+   ],
+   "sources": {},
+   "icon": "BTNWhite_01.png"
+  },
+  "I0KR": {
+   "name": "Red Robe",
+   "slot": "Chest",
+   "made_from": [
+    120
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNCloth_18_2.png"
+  },
+  "I0KS": {
+   "name": "Light Robe",
+   "slot": "Chest",
+   "made_from": [
+    121
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNCloth_04_1.png"
+  },
+  "I0KT": {
+   "name": "Azure Robe",
+   "slot": "Chest",
+   "made_from": [
+    122
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNCloth_11_1.png"
+  },
+  "I0L1": {
+   "name": "Ice Hat",
+   "slot": "Helm",
+   "made_from": [
+    117
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNHatPurple.png"
+  },
+  "I0L2": {
+   "name": "Green Hat",
+   "slot": "Helm",
+   "made_from": [
+    119
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNHatGreen.png"
+  },
+  "I0L3": {
+   "name": "Earth Hat",
+   "slot": "Helm",
+   "made_from": [
+    118
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNHatRed.png"
+  },
+  "I0L4": {
+   "name": "Glimmering Hat",
+   "slot": "Helm",
+   "made_from": [
+    150
+   ],
+   "used_in": [
+    117,
+    118,
+    119
+   ],
+   "sources": {},
+   "icon": "BTNHatBlue.png"
+  },
+  "I0L6": {
+   "name": "Shimmering Spear",
+   "slot": "Weapon",
+   "made_from": [
+    144
+   ],
+   "used_in": [
+    101,
+    102,
+    103
+   ],
+   "sources": {},
+   "icon": "BTNThoriumRanged.png"
+  },
+  "I0L7": {
+   "name": "Shimmering Sword",
+   "slot": "Weapon",
+   "made_from": [
+    143
+   ],
+   "used_in": [
+    100,
+    130
+   ],
+   "sources": {},
+   "icon": "BTNShamanSword.png"
+  },
+  "I0L8": {
+   "name": "Shimmering Axe",
+   "slot": "Weapon",
+   "made_from": [
+    145
+   ],
+   "used_in": [
+    104,
+    105,
+    108
+   ],
+   "sources": {},
+   "icon": "BTNSpiritWalkerAdeptTraining.png"
+  },
+  "I0L9": {
+   "name": "Shimmering Katana",
+   "slot": "Weapon",
+   "made_from": [
+    146
+   ],
+   "used_in": [
+    106,
+    107
+   ],
+   "sources": {},
+   "icon": "BTNGlowKatana.png"
+  },
+  "I0LA": {
+   "name": "Sagittarius",
+   "slot": "Weapon",
+   "made_from": [
+    136
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpSagittarius.png"
+  },
+  "I0LB": {
+   "name": "Longinus",
+   "slot": "Weapon",
+   "made_from": [
+    138
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNMOBHolySpear.png"
+  },
+  "I0LC": {
+   "name": "Ehrgeiz",
+   "slot": "Weapon",
+   "made_from": [
+    133
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNSpell_Holy_FistOfJustice.png"
+  },
+  "I0LD": {
+   "name": "Scorpio",
+   "slot": "Weapon",
+   "made_from": [
+    139
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNINV_Axe_04.png"
+  },
+  "I0LE": {
+   "name": "Durandal",
+   "slot": "Weapon",
+   "made_from": [
+    135
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpDurandal.png"
+  },
+  "I0LF": {
+   "name": "Ragnarok",
+   "slot": "Weapon",
+   "made_from": [
+    141
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpRagnarok.png"
+  },
+  "I0LG": {
+   "name": "Zwill Crossblade",
+   "slot": "Weapon",
+   "made_from": [
+    137
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpMina.png"
+  },
+  "I0LH": {
+   "name": "Exeter",
+   "slot": "Weapon",
+   "made_from": [
+    142
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpSniper.png"
+  },
+  "I0LI": {
+   "name": "Zanmatou",
+   "slot": "Weapon",
+   "made_from": [
+    140
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNkatana.png"
+  },
+  "I0LJ": {
+   "name": "Chainsaw",
+   "slot": "Weapon",
+   "made_from": [
+    134
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNChainsaw.png"
+  },
+  "I0LK": {
+   "name": "Artemis Arrows",
+   "slot": "Offhand",
+   "made_from": [
+    58
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNWpArtemisArrows.png"
+  },
+  "I0LL": {
+   "name": "Celestium",
+   "made_from": [],
+   "used_in": [
+    170
+   ],
+   "sources": {
+    "script": [
+     "Quest WorldLiberation Reward GiveCelestium",
+     "Spring Of Life Ritual"
+    ]
+   },
+   "icon": "BTNAdvancedStrengthOfTheMoon.png"
+  },
+  "I0LM": {
+   "name": "Shimmering Cloth",
+   "slot": "Chest",
+   "made_from": [
+    151
+   ],
+   "used_in": [
+    113,
+    114
+   ],
+   "sources": {},
+   "icon": "BTNINV_Chest_Leather_09.png"
+  },
+  "I0LN": {
+   "name": "Shimmering Shield",
+   "slot": "Offhand",
+   "made_from": [
+    147,
+    148
+   ],
+   "used_in": [
+    109,
+    110,
+    132
+   ],
+   "sources": {},
+   "icon": "BTNHolyShield.png"
+  },
+  "I0LO": {
+   "name": "Shimmering Helmet",
+   "slot": "Helm",
+   "made_from": [
+    149
+   ],
+   "used_in": [
+    111,
+    112
+   ],
+   "sources": {},
+   "icon": "BTNHeroHelmet.png"
+  },
+  "I0LP": {
+   "name": "True Ice Axe",
+   "slot": "Weapon",
+   "made_from": [],
+   "used_in": [
+    139
+   ],
+   "sources": {
+    "script": [
+     "Boss Echele SpawnForm",
+     "IceAge Victory"
+    ]
+   },
+   "icon": "BTNFrostAxe.png"
+  },
+  "I0LQ": {
+   "name": "Chunchunmaru",
+   "slot": "Weapon",
+   "made_from": [
+    107
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNSamuraiSword.png"
+  },
+  "I14B": {
+   "name": "Curse: Dark Claw",
+   "made_from": [],
+   "used_in": [
+    2
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I14C": {
+   "name": "Curse: Unholy Shield",
+   "made_from": [],
+   "used_in": [
+    5
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I14D": {
+   "name": "Curse: Fel Axe",
+   "made_from": [],
+   "used_in": [
+    3
+   ],
+   "sources": {}
+  },
+  "I14E": {
+   "name": "Curse: Unholy Claw",
+   "made_from": [],
+   "used_in": [
+    4
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "I14K": {
+   "name": "Curse: Crusher's Mace",
+   "made_from": [],
+   "used_in": [
+    0
+   ],
+   "sources": {
+    "shops": [
+     "Lady Curse"
+    ]
+   }
+  },
+  "IP17": {
+   "name": "Twinstar Pipe",
+   "slot": "Trinket",
+   "made_from": [
+    18
+   ],
+   "used_in": [],
+   "sources": {},
+   "icon": "BTNPipeOfInsight.png"
+  },
+  "ankh": {
+   "name": "Dispel Tonic",
+   "made_from": [
+    41
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ]
+   },
+   "icon": "BTNPotionOfOmniscience.png"
+  },
+  "crystal_shard": {
+   "name": "Crystal Shard (currency)",
+   "made_from": [],
+   "used_in": [
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+   ],
+   "sources": {}
+  },
+  "pdiv": {
+   "name": "Hero Drink",
+   "made_from": [
+    47
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Fire Pawn HeroDrink"
+    ]
+   }
+  },
+  "pghe": {
+   "name": "Hi-Potion",
+   "made_from": [
+    40
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ],
+    "script": [
+     "Mid Freed",
+     "Spawn KalmDefenders",
+     "Story13 PrepareMid"
+    ]
+   }
+  },
+  "pgma": {
+   "name": "Hi-Ether",
+   "made_from": [
+    44
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ],
+    "script": [
+     "Spawn KalmDefenders"
+    ]
+   }
+  },
+  "phea": {
+   "name": "Potion",
+   "made_from": [
+    39
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ]
+   }
+  },
+  "pman": {
+   "name": "Ether",
+   "made_from": [
+    43
+   ],
+   "used_in": [],
+   "sources": {
+    "shops": [
+     "Fire the Pandaren Merchant"
+    ]
+   }
+  },
+  "sror": {
+   "name": "Spirit of Lowtown",
+   "made_from": [
+    49
+   ],
+   "used_in": [],
+   "sources": {
+    "script": [
+     "Boss Gilgamesh NextSword",
+     "Boss Gilgamesh Summon"
+    ]
+   },
+   "icon": "BTNEnchantedBears.png"
+  }
+ }
+}

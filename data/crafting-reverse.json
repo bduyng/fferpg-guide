@@ -1,0 +1,3523 @@
+{
+ "I00I": {
+  "name": "Germinas Boots",
+  "used_in": [
+   {
+    "result": "I0FD",
+    "result_name": "Jackboots",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I00M": {
+  "name": "Poison Spear",
+  "used_in": [
+   {
+    "result": "I0L6",
+    "result_name": "Shimmering Spear",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I00N": {
+  "name": "Kotetsu",
+  "used_in": [
+   {
+    "result": "I0L9",
+    "result_name": "Shimmering Katana",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I00O": {
+  "name": "Fel Axe",
+  "used_in": [
+   {
+    "result": "I04H",
+    "result_name": "Ancient Axe",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I00S": {
+  "name": "Ultimate Weapon",
+  "used_in": [
+   {
+    "result": "I0ER",
+    "result_name": "Caladbolg",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I00U": {
+  "name": "Long Sword",
+  "used_in": [
+   {
+    "result": "I0L7",
+    "result_name": "Shimmering Sword",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I00V": {
+  "name": "Mithril Sword",
+  "used_in": [
+   {
+    "result": "I0L7",
+    "result_name": "Shimmering Sword",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I00W": {
+  "name": "Ancient Sword",
+  "used_in": [
+   {
+    "result": "I0L7",
+    "result_name": "Shimmering Sword",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I012": {
+  "name": "Round Shield",
+  "used_in": [
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I013": {
+  "name": "Iron Shield",
+  "used_in": [
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I014": {
+  "name": "Mithril Shield",
+  "used_in": [
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I015": {
+  "name": "Aegis Shield",
+  "used_in": [
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I016": {
+  "name": "Platinum Shield",
+  "used_in": [
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I019": {
+  "name": "Masamune",
+  "used_in": [
+   {
+    "result": "I0DM",
+    "result_name": "Masamune C",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I01A": {
+  "name": "Battle Axe",
+  "used_in": [
+   {
+    "result": "I0L8",
+    "result_name": "Shimmering Axe",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01B": {
+  "name": "Mithril Axe",
+  "used_in": [
+   {
+    "result": "I0L8",
+    "result_name": "Shimmering Axe",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01C": {
+  "name": "Giant Axe",
+  "used_in": [
+   {
+    "result": "I0L8",
+    "result_name": "Shimmering Axe",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01D": {
+  "name": "Poison Wand",
+  "used_in": [
+   {
+    "result": "I0JU",
+    "result_name": "Scourge Wand",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I01E": {
+  "name": "Fire Wand",
+  "used_in": [
+   {
+    "result": "I02F",
+    "result_name": "Fire Wand K",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I01F": {
+  "name": "Thunder Wand",
+  "used_in": [
+   {
+    "result": "I0DZ",
+    "result_name": "Thunder Wand J",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I01G": {
+  "name": "Ice Wand",
+  "used_in": [
+   {
+    "result": "I0DY",
+    "result_name": "Ice Wand U",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I01H": {
+  "name": "Iron Helmet",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01I": {
+  "name": "Mithril Helmet",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01K": {
+  "name": "Platinum Helmet",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01M": {
+  "name": "Studded Leather Armor",
+  "used_in": [
+   {
+    "result": "I0LM",
+    "result_name": "Shimmering Cloth",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01N": {
+  "name": "Reinforced Leather Armor",
+  "used_in": [
+   {
+    "result": "I0LM",
+    "result_name": "Shimmering Cloth",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01O": {
+  "name": "Storm Wyrm Hide Armor",
+  "used_in": [
+   {
+    "result": "I0LM",
+    "result_name": "Shimmering Cloth",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I01S": {
+  "name": "Shimmering Mail",
+  "used_in": [
+   {
+    "result": "I0F9",
+    "result_name": "Windbreaker",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0A6",
+    "result_name": "Adamant Armor",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I01X": {
+  "name": "Heady Pipe",
+  "used_in": [
+   {
+    "result": "IP17",
+    "result_name": "Twinstar Pipe",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I023": {
+  "name": "Water Materia",
+  "used_in": [
+   {
+    "result": "I024",
+    "result_name": "Watera Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I024": {
+  "name": "Watera Materia",
+  "used_in": [
+   {
+    "result": "I025",
+    "result_name": "Wateraga Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I025": {
+  "name": "Wateraga Materia",
+  "used_in": [
+   {
+    "result": "I062",
+    "result_name": "Aire Tam Enib Moc",
+    "station": "Materia altars",
+    "qty": 1
+   }
+  ]
+ },
+ "I026": {
+  "name": "Helm of the Magi",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I02G": {
+  "name": "Scroll of Rejuvenation",
+  "used_in": [
+   {
+    "result": "I05H",
+    "result_name": "Blood Ether",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I02P": {
+  "name": "Dark Claw",
+  "used_in": [
+   {
+    "result": "I04G",
+    "result_name": "Death Claw",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I02Q": {
+  "name": "Unholy Claw",
+  "used_in": [
+   {
+    "result": "I04I",
+    "result_name": "Demon Claw",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I02R": {
+  "name": "Headgear of the Damned",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I02T": {
+  "name": "Unholy Shield",
+  "used_in": [
+   {
+    "result": "I04J",
+    "result_name": "Reflect Shield",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   },
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I02W": {
+  "name": "Necklace of the Sorcerer",
+  "used_in": [
+   {
+    "result": "I04L",
+    "result_name": "Necklace of the Necromancer",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I02Y": {
+  "name": "Crusher's Mace",
+  "used_in": [
+   {
+    "result": "I04E",
+    "result_name": "Doom Mace",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   },
+   {
+    "result": "I0L8",
+    "result_name": "Shimmering Axe",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I02Z": {
+  "name": "Barbarian's Helmet",
+  "used_in": [
+   {
+    "result": "I04C",
+    "result_name": "Berserker's Helmet",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I030": {
+  "name": "Fur Armor",
+  "used_in": [
+   {
+    "result": "I0LM",
+    "result_name": "Shimmering Cloth",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I031": {
+  "name": "Crusher's Collar",
+  "used_in": [
+   {
+    "result": "I04M",
+    "result_name": "Stalwart Collar",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I032": {
+  "name": "Flask of Darkness",
+  "used_in": [
+   {
+    "result": "I03L",
+    "result_name": "Demi Materia",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I036": {
+  "name": "Dark Bow",
+  "used_in": [
+   {
+    "result": "I04F",
+    "result_name": "Shadow Bow",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I039": {
+  "name": "Death Skull",
+  "used_in": [
+   {
+    "result": "I0GD",
+    "result_name": "Death Skull X",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I03D": {
+  "name": "Gladius",
+  "used_in": [
+   {
+    "result": "I0LG",
+    "result_name": "Zwill Crossblade",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I03F": {
+  "name": "Quakeraga Materia",
+  "used_in": [
+   {
+    "result": "I062",
+    "result_name": "Aire Tam Enib Moc",
+    "station": "Materia altars",
+    "qty": 1
+   }
+  ]
+ },
+ "I03G": {
+  "name": "Quake Materia",
+  "used_in": [
+   {
+    "result": "I03H",
+    "result_name": "Quakera Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I03H": {
+  "name": "Quakera Materia",
+  "used_in": [
+   {
+    "result": "I03F",
+    "result_name": "Quakeraga Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I03L": {
+  "name": "Demi Materia",
+  "used_in": [
+   {
+    "result": "I03M",
+    "result_name": "Demira Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I03M": {
+  "name": "Demira Materia",
+  "used_in": [
+   {
+    "result": "I03N",
+    "result_name": "Demiga Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I03N": {
+  "name": "Demiga Materia",
+  "used_in": [
+   {
+    "result": "I062",
+    "result_name": "Aire Tam Enib Moc",
+    "station": "Materia altars",
+    "qty": 1
+   }
+  ]
+ },
+ "I03O": {
+  "name": "Wyrmhero Blade",
+  "used_in": [
+   {
+    "result": "I0LI",
+    "result_name": "Zanmatou",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I045": {
+  "name": "Pram Nut",
+  "used_in": [
+   {
+    "result": "I07H",
+    "result_name": "Zeio Nut",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I04H": {
+  "name": "Ancient Axe",
+  "used_in": [
+   {
+    "result": "I0LD",
+    "result_name": "Scorpio",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I04K": {
+  "name": "Curse: Necklace of the Sorcerer",
+  "used_in": [
+   {
+    "result": "I04L",
+    "result_name": "Necklace of the Necromancer",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I04N": {
+  "name": "Curse: Crusher's Collar",
+  "used_in": [
+   {
+    "result": "I04M",
+    "result_name": "Stalwart Collar",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I04P": {
+  "name": "Curse: Dark Bow",
+  "used_in": [
+   {
+    "result": "I04F",
+    "result_name": "Shadow Bow",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I04S": {
+  "name": "Curse: Barbarian's Helmet",
+  "used_in": [
+   {
+    "result": "I04C",
+    "result_name": "Berserker's Helmet",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I04Z": {
+  "name": "Mark of Darkness: Bahamut Zero",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I050": {
+  "name": "Mark of Darkness: Neo-Bahamut",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I051": {
+  "name": "Mark of Darkness: Bahamut",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I052": {
+  "name": "Mark of Darkness: Ifrit",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I053": {
+  "name": "Mark of Darkness: Shiva",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I054": {
+  "name": "Mark of Darkness: Pandemona",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I055": {
+  "name": "Mark of Darkness: Typhon",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I056": {
+  "name": "Mark of Darkness: Golem",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I057": {
+  "name": "Mark of Darkness: Cyclops",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I058": {
+  "name": "Mark of Darkness: Titan",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I059": {
+  "name": "Mark of Darkness: Leviathan",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05J": {
+  "name": "Mark of Darkness: Quezacotl",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05K": {
+  "name": "Mark of Darkness: Phoenix",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05L": {
+  "name": "Mark of Darkness: Sacred",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05M": {
+  "name": "Mark of Darkness: Minotaur",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05N": {
+  "name": "Mark of Darkness: Eden",
+  "used_in": [
+   {
+    "result": "I05O",
+    "result_name": "Perfect Mark of Darkness",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05Q": {
+  "name": "Shadow Stone",
+  "used_in": [
+   {
+    "result": "I0A9",
+    "result_name": "Blank Orb",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I05T": {
+  "name": "Kiku-Ichimonji",
+  "used_in": [
+   {
+    "result": "I0L9",
+    "result_name": "Shimmering Katana",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I062": {
+  "name": "Aire Tam Enib Moc",
+  "used_in": [
+   {
+    "result": "I08F",
+    "result_name": "Iron Duke",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0CX",
+    "result_name": "Magic God Token",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I064": {
+  "name": "Zodiac Escutcheon",
+  "used_in": [
+   {
+    "result": "I065",
+    "result_name": "Ensanguined Shield",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I067": {
+  "name": "Death Seeker",
+  "used_in": [
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I087",
+    "result_name": "Book of Suffering",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I068": {
+  "name": "Ancient Spirit",
+  "used_in": [
+   {
+    "result": "I08A",
+    "result_name": "Empyreal Soul",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06C": {
+  "name": "Goblin Warrior's Head",
+  "used_in": [
+   {
+    "result": "phea",
+    "result_name": "Potion",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "pghe",
+    "result_name": "Hi-Potion",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I0DI",
+    "result_name": "Remedy",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I06D": {
+  "name": "Goblin Wizard's Head",
+  "used_in": [
+   {
+    "result": "pghe",
+    "result_name": "Hi-Potion",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06E": {
+  "name": "Goblin Staff",
+  "used_in": [
+   {
+    "result": "pman",
+    "result_name": "Ether",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06F": {
+  "name": "Spider Leg",
+  "used_in": [
+   {
+    "result": "phea",
+    "result_name": "Potion",
+    "station": "Bazaar",
+    "qty": 6
+   }
+  ]
+ },
+ "I06G": {
+  "name": "Forest Essence",
+  "used_in": [
+   {
+    "result": "I02V",
+    "result_name": "Nectar",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06H": {
+  "name": "Harpy Feather",
+  "used_in": [
+   {
+    "result": "I08L",
+    "result_name": "Healing Herb",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I07N",
+    "result_name": "Aero Materia",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I06I": {
+  "name": "Lizard Skin",
+  "used_in": [
+   {
+    "result": "I0KK",
+    "result_name": "Swift Drink",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   },
+   {
+    "result": "I0DI",
+    "result_name": "Remedy",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I08B",
+    "result_name": "Serpent Gem",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I08L",
+    "result_name": "Healing Herb",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06J": {
+  "name": "Centaur Head",
+  "used_in": [
+   {
+    "result": "sror",
+    "result_name": "Spirit of Lowtown",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I0DI",
+    "result_name": "Remedy",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I02Z",
+    "result_name": "Barbarian's Helmet",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I031",
+    "result_name": "Crusher's Collar",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06K": {
+  "name": "Barrens' Sand",
+  "used_in": [
+   {
+    "result": "I07C",
+    "result_name": "Nethril",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I0DI",
+    "result_name": "Remedy",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I03G",
+    "result_name": "Quake Materia",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06L": {
+  "name": "Hydra Toxin",
+  "used_in": [
+   {
+    "result": "I0KG",
+    "result_name": "Triton Pot",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "I0LK",
+    "result_name": "Artemis Arrows",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I08B",
+    "result_name": "Serpent Gem",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06M": {
+  "name": "Crab Claw",
+  "used_in": [
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06N": {
+  "name": "Tropical Essence",
+  "used_in": [
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I07N",
+    "result_name": "Aero Materia",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06O": {
+  "name": "Enchanted Rock",
+  "used_in": [
+   {
+    "result": "I05Q",
+    "result_name": "Shadow Stone",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I07C",
+    "result_name": "Nethril",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06P": {
+  "name": "Scarletite",
+  "used_in": [
+   {
+    "result": "I019",
+    "result_name": "Masamune",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0LK",
+    "result_name": "Artemis Arrows",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I06Q": {
+  "name": "Gnoll Head",
+  "used_in": [
+   {
+    "result": "I0KF",
+    "result_name": "Wild Bowl",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   },
+   {
+    "result": "I02X",
+    "result_name": "Greater Nectar",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06R": {
+  "name": "Wild Soul",
+  "used_in": [
+   {
+    "result": "I06P",
+    "result_name": "Scarletite",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I07N",
+    "result_name": "Aero Materia",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06S": {
+  "name": "Damaged Adamantite",
+  "used_in": [
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06T": {
+  "name": "Theurgic Water",
+  "used_in": [
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I023",
+    "result_name": "Water Materia",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06U": {
+  "name": "Gas of Corruption",
+  "used_in": [
+   {
+    "result": "I089",
+    "result_name": "Soul Powder",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06V": {
+  "name": "Treant Leaves",
+  "used_in": [
+   {
+    "result": "I0KL",
+    "result_name": "Spiced Salad",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "I02X",
+    "result_name": "Greater Nectar",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I08L",
+    "result_name": "Healing Herb",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I06W": {
+  "name": "Icy Claw",
+  "used_in": [
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I03G",
+    "result_name": "Quake Materia",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I06X": {
+  "name": "Unique Ice Shard",
+  "used_in": [
+   {
+    "result": "I08A",
+    "result_name": "Empyreal Soul",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I06Y": {
+  "name": "Ogre Head",
+  "used_in": [
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I02Z",
+    "result_name": "Barbarian's Helmet",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I031",
+    "result_name": "Crusher's Collar",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I06Z": {
+  "name": "Tome of Cursing",
+  "used_in": [
+   {
+    "result": "I087",
+    "result_name": "Book of Suffering",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I070": {
+  "name": "Gran Grimoire-Fake",
+  "used_in": [
+   {
+    "result": "I088",
+    "result_name": "Magic Scroll",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I071": {
+  "name": "Power Sphere",
+  "used_in": [
+   {
+    "result": "pgma",
+    "result_name": "Hi-Ether",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I072": {
+  "name": "Book of Death",
+  "used_in": [
+   {
+    "result": "I0BN",
+    "result_name": "Book of Elements",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I073": {
+  "name": "Scroll of Shadows",
+  "used_in": [
+   {
+    "result": "I05Q",
+    "result_name": "Shadow Stone",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I074": {
+  "name": "Mine Mineral",
+  "used_in": [
+   {
+    "result": "I06P",
+    "result_name": "Scarletite",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I075": {
+  "name": "Abomination Eye",
+  "used_in": [
+   {
+    "result": "I00M",
+    "result_name": "Poison Spear",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I076": {
+  "name": "Arcanium Imitate",
+  "used_in": [
+   {
+    "result": "I07C",
+    "result_name": "Nethril",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I06P",
+    "result_name": "Scarletite",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I077": {
+  "name": "Demon's Blood",
+  "used_in": [
+   {
+    "result": "I07C",
+    "result_name": "Nethril",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I07C": {
+  "name": "Nethril",
+  "used_in": [
+   {
+    "result": "I019",
+    "result_name": "Masamune",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I081",
+    "result_name": "Tournesol",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I06P",
+    "result_name": "Scarletite",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I07D": {
+  "name": "Turtle Tail",
+  "used_in": [
+   {
+    "result": "I0KO",
+    "result_name": "Adamant Stew",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I0GB",
+    "result_name": "Matamune",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I07E": {
+  "name": "Triton Head",
+  "used_in": [
+   {
+    "result": "I0KG",
+    "result_name": "Triton Pot",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "pman",
+    "result_name": "Ether",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "pdiv",
+    "result_name": "Hero Drink",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I07F": {
+  "name": "Luchil Nut",
+  "used_in": [
+   {
+    "result": "I07H",
+    "result_name": "Zeio Nut",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I07G": {
+  "name": "Carob Nut",
+  "used_in": [
+   {
+    "result": "I07H",
+    "result_name": "Zeio Nut",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I07M": {
+  "name": "Excalibur II",
+  "used_in": [
+   {
+    "result": "I0LF",
+    "result_name": "Ragnarok",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I07N": {
+  "name": "Aero Materia",
+  "used_in": [
+   {
+    "result": "I07O",
+    "result_name": "Aerora Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I07O": {
+  "name": "Aerora Materia",
+  "used_in": [
+   {
+    "result": "I07P",
+    "result_name": "Aeroga Materia",
+    "station": "Materia growth",
+    "qty": 1
+   }
+  ]
+ },
+ "I07P": {
+  "name": "Aeroga Materia",
+  "used_in": [
+   {
+    "result": "I062",
+    "result_name": "Aire Tam Enib Moc",
+    "station": "Materia altars",
+    "qty": 1
+   }
+  ]
+ },
+ "I07W": {
+  "name": "Curse: Zodiac Escutcheon",
+  "used_in": [
+   {
+    "result": "I065",
+    "result_name": "Ensanguined Shield",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I07Z": {
+  "name": "Zodiac Spear",
+  "used_in": [
+   {
+    "result": "I0LB",
+    "result_name": "Longinus",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I080": {
+  "name": "Artemis Bow",
+  "used_in": [
+   {
+    "result": "I0LA",
+    "result_name": "Sagittarius",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I081": {
+  "name": "Tournesol",
+  "used_in": [
+   {
+    "result": "I0LF",
+    "result_name": "Ragnarok",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I082": {
+  "name": "Serpent Skin",
+  "used_in": [
+   {
+    "result": "I0KK",
+    "result_name": "Swift Drink",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   },
+   {
+    "result": "I08B",
+    "result_name": "Serpent Gem",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I02Z",
+    "result_name": "Barbarian's Helmet",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I031",
+    "result_name": "Crusher's Collar",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I083": {
+  "name": "Eye of Xhauron",
+  "used_in": [
+   {
+    "result": "I085",
+    "result_name": "Wild Cry",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I084": {
+  "name": "Adamantite",
+  "used_in": [
+   {
+    "result": "I066",
+    "result_name": "Lion Heart",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I0BC",
+    "result_name": "Canister Shot",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I03P",
+    "result_name": "Megalixir",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I08F",
+    "result_name": "Iron Duke",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I0A6",
+    "result_name": "Adamant Armor",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I085": {
+  "name": "Wild Cry",
+  "used_in": [
+   {
+    "result": "I08A",
+    "result_name": "Empyreal Soul",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I087": {
+  "name": "Book of Suffering",
+  "used_in": [
+   {
+    "result": "I089",
+    "result_name": "Soul Powder",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I03L",
+    "result_name": "Demi Materia",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I088": {
+  "name": "Magic Scroll",
+  "used_in": [
+   {
+    "result": "I089",
+    "result_name": "Soul Powder",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I089": {
+  "name": "Soul Powder",
+  "used_in": [
+   {
+    "result": "I08A",
+    "result_name": "Empyreal Soul",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I08F",
+    "result_name": "Iron Duke",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I08A": {
+  "name": "Empyreal Soul",
+  "used_in": [
+   {
+    "result": "I081",
+    "result_name": "Tournesol",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I08B": {
+  "name": "Serpent Gem",
+  "used_in": [
+   {
+    "result": "I081",
+    "result_name": "Tournesol",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I08G": {
+  "name": "Troll Head",
+  "used_in": [
+   {
+    "result": "I023",
+    "result_name": "Water Materia",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I08H": {
+  "name": "Wolf Fang",
+  "used_in": [
+   {
+    "result": "sror",
+    "result_name": "Spirit of Lowtown",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I03G",
+    "result_name": "Quake Materia",
+    "station": "Bazaar",
+    "qty": 5
+   }
+  ]
+ },
+ "I08I": {
+  "name": "Dragon Snout",
+  "used_in": [
+   {
+    "result": "I0KN",
+    "result_name": "First Class Meat Plate",
+    "station": "Cooking (lit fireplace)",
+    "qty": 4
+   },
+   {
+    "result": "pdiv",
+    "result_name": "Hero Drink",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I035",
+    "result_name": "Platinum Dagger",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I016",
+    "result_name": "Platinum Shield",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I01K",
+    "result_name": "Platinum Helmet",
+    "station": "Bazaar",
+    "qty": 4
+   },
+   {
+    "result": "I01T",
+    "result_name": "Platinum Mail",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I08J": {
+  "name": "Damaged Turtle Tail",
+  "used_in": [
+   {
+    "result": "I08B",
+    "result_name": "Serpent Gem",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I08K": {
+  "name": "Sharp Rock",
+  "used_in": [
+   {
+    "result": "I084",
+    "result_name": "Adamantite",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I035",
+    "result_name": "Platinum Dagger",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I016",
+    "result_name": "Platinum Shield",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I01K",
+    "result_name": "Platinum Helmet",
+    "station": "Bazaar",
+    "qty": 3
+   },
+   {
+    "result": "I01T",
+    "result_name": "Platinum Mail",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I08L": {
+  "name": "Healing Herb",
+  "used_in": [
+   {
+    "result": "I03P",
+    "result_name": "Megalixir",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0A8": {
+  "name": "Celestial Psypher",
+  "used_in": [
+   {
+    "result": "I0LC",
+    "result_name": "Ehrgeiz",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LJ",
+    "result_name": "Chainsaw",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LA",
+    "result_name": "Sagittarius",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LG",
+    "result_name": "Zwill Crossblade",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LB",
+    "result_name": "Longinus",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LD",
+    "result_name": "Scorpio",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LI",
+    "result_name": "Zanmatou",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LF",
+    "result_name": "Ragnarok",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   },
+   {
+    "result": "I0LH",
+    "result_name": "Exeter",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0A9": {
+  "name": "Blank Orb",
+  "used_in": [
+   {
+    "result": "I0FW",
+    "result_name": "Orb of Fire",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FX",
+    "result_name": "Orb of Frost",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FY",
+    "result_name": "Orb of Lightning",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FZ",
+    "result_name": "Orb of Water",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0G0",
+    "result_name": "Orb of Earth",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0G1",
+    "result_name": "Orb of Wind",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0C8",
+    "result_name": "Orb of Cetra",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0B7": {
+  "name": "Grand Crystal",
+  "used_in": [
+   {
+    "result": "I066",
+    "result_name": "Lion Heart",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0BC",
+    "result_name": "Canister Shot",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0B8",
+    "result_name": "Pulsar Shot",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I0BA": {
+  "name": "Curse: Death Skull X",
+  "used_in": [
+   {
+    "result": "I0B0",
+    "result_name": "Genji Gloves",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0BN": {
+  "name": "Book of Elements",
+  "used_in": [
+   {
+    "result": "I05U",
+    "result_name": "Book of Flames",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I05V",
+    "result_name": "Book of Glaciers",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I05W",
+    "result_name": "Book of Storms",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I05X",
+    "result_name": "Book of Depths",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I05Y",
+    "result_name": "Book of Tremors",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I05Z",
+    "result_name": "Book of Winds",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   },
+   {
+    "result": "I086",
+    "result_name": "Akashic Records",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0BP": {
+  "name": "Executioner Sword",
+  "used_in": [
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0BT": {
+  "name": "Brotherhood",
+  "used_in": [
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0C3": {
+  "name": "Formalhaut",
+  "used_in": [
+   {
+    "result": "I0LH",
+    "result_name": "Exeter",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0C5": {
+  "name": "Rock Punch",
+  "used_in": [
+   {
+    "result": "I0LC",
+    "result_name": "Ehrgeiz",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0C6": {
+  "name": "Edgar's Drill",
+  "used_in": [
+   {
+    "result": "I0LJ",
+    "result_name": "Chainsaw",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0C7": {
+  "name": "Ryuujin no Ken",
+  "used_in": [
+   {
+    "result": "I03O",
+    "result_name": "Wyrmhero Blade",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   },
+   {
+    "result": "I0LI",
+    "result_name": "Zanmatou",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0CJ": {
+  "name": "Light Meat",
+  "used_in": [
+   {
+    "result": "I0KF",
+    "result_name": "Wild Bowl",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   }
+  ]
+ },
+ "I0CK": {
+  "name": "Strong Meat",
+  "used_in": [
+   {
+    "result": "I0KH",
+    "result_name": "Tropical Dish",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   }
+  ]
+ },
+ "I0CL": {
+  "name": "Great Meat",
+  "used_in": [
+   {
+    "result": "I0KN",
+    "result_name": "First Class Meat Plate",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   }
+  ]
+ },
+ "I0CM": {
+  "name": "Salamander Fragment",
+  "used_in": [
+   {
+    "result": "I0KO",
+    "result_name": "Adamant Stew",
+    "station": "Cooking (lit fireplace)",
+    "qty": 3
+   }
+  ]
+ },
+ "I0D1": {
+  "name": "Storm Lance",
+  "used_in": [
+   {
+    "result": "I0LB",
+    "result_name": "Longinus",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0DF": {
+  "name": "Final Sentence",
+  "used_in": [
+   {
+    "result": "I0LD",
+    "result_name": "Scorpio",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0DM": {
+  "name": "Masamune C",
+  "used_in": [
+   {
+    "result": "I0LI",
+    "result_name": "Zanmatou",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0DT": {
+  "name": "Curse: Masamune",
+  "used_in": [
+   {
+    "result": "I0DM",
+    "result_name": "Masamune C",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0DX": {
+  "name": "Satyr's Hoof",
+  "used_in": [
+   {
+    "result": "I0LK",
+    "result_name": "Artemis Arrows",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0E0": {
+  "name": "Curse: Fire Wand",
+  "used_in": [
+   {
+    "result": "I02F",
+    "result_name": "Fire Wand K",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0E1": {
+  "name": "Curse: Ice Wand",
+  "used_in": [
+   {
+    "result": "I0DY",
+    "result_name": "Ice Wand U",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0E2": {
+  "name": "Curse: Thunder Wand",
+  "used_in": [
+   {
+    "result": "I0DZ",
+    "result_name": "Thunder Wand J",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0E7": {
+  "name": "Curse: Magus Rod",
+  "used_in": [
+   {
+    "result": "I0E6",
+    "result_name": "Magus Rod A",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0E8": {
+  "name": "Magus Rod",
+  "used_in": [
+   {
+    "result": "I0E6",
+    "result_name": "Magus Rod A",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0ED": {
+  "name": "Curse: Heady Pipe",
+  "used_in": [
+   {
+    "result": "IP17",
+    "result_name": "Twinstar Pipe",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0EQ": {
+  "name": "Deathbringer",
+  "used_in": [
+   {
+    "result": "I0L7",
+    "result_name": "Shimmering Sword",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0ER": {
+  "name": "Caladbolg",
+  "used_in": [
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0ES": {
+  "name": "Curse: Ultimate Weapon",
+  "used_in": [
+   {
+    "result": "I0ER",
+    "result_name": "Caladbolg",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FC": {
+  "name": "Enchanted Helmet",
+  "used_in": [
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0FE": {
+  "name": "Curse: Germinas Boots",
+  "used_in": [
+   {
+    "result": "I0FD",
+    "result_name": "Jackboots",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FF": {
+  "name": "Omega Weapon",
+  "used_in": [
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0FM": {
+  "name": "Shimmerweed",
+  "used_in": [
+   {
+    "result": "I0KJ",
+    "result_name": "Energy Brew",
+    "station": "Cooking (lit fireplace)",
+    "qty": 1
+   },
+   {
+    "result": "ankh",
+    "result_name": "Dispel Tonic",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FN": {
+  "name": "Thunderbloom Bulb",
+  "used_in": [
+   {
+    "result": "I0KL",
+    "result_name": "Spiced Salad",
+    "station": "Cooking (lit fireplace)",
+    "qty": 1
+   },
+   {
+    "result": "I05I",
+    "result_name": "Spirit Potion",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FO": {
+  "name": "Short Lance",
+  "used_in": [
+   {
+    "result": "I0L6",
+    "result_name": "Shimmering Spear",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0FQ": {
+  "name": "Fire Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0F6",
+    "result_name": "Wildfire Spear",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FA",
+    "result_name": "Flame Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0KR",
+    "result_name": "Red Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FW",
+    "result_name": "Orb of Fire",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05U",
+    "result_name": "Book of Flames",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FR": {
+  "name": "Ice Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0F2",
+    "result_name": "Icebrand",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I03A",
+    "result_name": "Frost Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0L1",
+    "result_name": "Ice Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FX",
+    "result_name": "Orb of Frost",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05V",
+    "result_name": "Book of Glaciers",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FS": {
+  "name": "Lightning Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0F3",
+    "result_name": "Mjolnir",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I01J",
+    "result_name": "Diamond Helmet",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0KS",
+    "result_name": "Light Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FY",
+    "result_name": "Orb of Lightning",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05W",
+    "result_name": "Book of Storms",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FT": {
+  "name": "Water Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I033",
+    "result_name": "Trident",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FB",
+    "result_name": "Serpent Helmet",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0KT",
+    "result_name": "Azure Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FZ",
+    "result_name": "Orb of Water",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05X",
+    "result_name": "Book of Depths",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FU": {
+  "name": "Earth Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I00O",
+    "result_name": "Fel Axe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05G",
+    "result_name": "Gaia Gear",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0L3",
+    "result_name": "Earth Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0G0",
+    "result_name": "Orb of Earth",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05Y",
+    "result_name": "Book of Tremors",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0FV": {
+  "name": "Wind Gem",
+  "used_in": [
+   {
+    "result": "I0G7",
+    "result_name": "Omni Gem",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I0F8",
+    "result_name": "Ame-no-Murakumo",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0F9",
+    "result_name": "Windbreaker",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0L2",
+    "result_name": "Green Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0G1",
+    "result_name": "Orb of Wind",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05Z",
+    "result_name": "Book of Winds",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0G2": {
+  "name": "Holy Gem",
+  "used_in": [
+   {
+    "result": "I0A9",
+    "result_name": "Blank Orb",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I05S",
+    "result_name": "Holy Lance",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I011",
+    "result_name": "Excalibur",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0D2",
+    "result_name": "White Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0G5": {
+  "name": "Masakados",
+  "used_in": [
+   {
+    "result": "I0LJ",
+    "result_name": "Chainsaw",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0G7": {
+  "name": "Omni Gem",
+  "used_in": [
+   {
+    "result": "I03H",
+    "result_name": "Quakera Materia",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I024",
+    "result_name": "Watera Materia",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I07O",
+    "result_name": "Aerora Materia",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I03M",
+    "result_name": "Demira Materia",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I04H",
+    "result_name": "Ancient Axe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0K9",
+    "result_name": "Vishnu Vest",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0C8",
+    "result_name": "Orb of Cetra",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0G8": {
+  "name": "Dark Gem",
+  "used_in": [
+   {
+    "result": "I019",
+    "result_name": "Masamune",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I03P",
+    "result_name": "Megalixir",
+    "station": "Bazaar",
+    "qty": 2
+   },
+   {
+    "result": "I0LQ",
+    "result_name": "Chunchunmaru",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FK",
+    "result_name": "Invert Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I086",
+    "result_name": "Akashic Records",
+    "station": "Book of Elements (use on a gem)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GC": {
+  "name": "Lu Shang",
+  "used_in": [
+   {
+    "result": "I0LJ",
+    "result_name": "Chainsaw",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0GD": {
+  "name": "Death Skull X",
+  "used_in": [
+   {
+    "result": "I0B0",
+    "result_name": "Genji Gloves",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GE": {
+  "name": "Curse: Death Skull",
+  "used_in": [
+   {
+    "result": "I0GD",
+    "result_name": "Death Skull X",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GS": {
+  "name": "Small Fish",
+  "used_in": [
+   {
+    "result": "I0KI",
+    "result_name": "Fish Soup",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   }
+  ]
+ },
+ "I0GT": {
+  "name": "Nebra Fish",
+  "used_in": [
+   {
+    "result": "I0KM",
+    "result_name": "Nebra Bread",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   }
+  ]
+ },
+ "I0GU": {
+  "name": "Strong Fish",
+  "used_in": [
+   {
+    "result": "I0KI",
+    "result_name": "Fish Soup",
+    "station": "Cooking (lit fireplace)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GV": {
+  "name": "Great Fish",
+  "used_in": [
+   {
+    "result": "I0GT",
+    "result_name": "Nebra Fish",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I0GW": {
+  "name": "Gold Fish",
+  "used_in": [
+   {
+    "result": "I0GT",
+    "result_name": "Nebra Fish",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GX": {
+  "name": "Nebra Ore",
+  "used_in": [
+   {
+    "result": "I0GB",
+    "result_name": "Matamune",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0GY": {
+  "name": "Naga Hide",
+  "used_in": [
+   {
+    "result": "I0GB",
+    "result_name": "Matamune",
+    "station": "Bazaar",
+    "qty": 3
+   }
+  ]
+ },
+ "I0H1": {
+  "name": "Mina",
+  "used_in": [
+   {
+    "result": "I0LG",
+    "result_name": "Zwill Crossblade",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0H2": {
+  "name": "Curse: Ryuujin no Ken",
+  "used_in": [
+   {
+    "result": "I03O",
+    "result_name": "Wyrmhero Blade",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0H8": {
+  "name": "Chef's Knife",
+  "used_in": [
+   {
+    "result": "I0DR",
+    "result_name": "Cameo Belt",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0H9": {
+  "name": "Bundle of Needles",
+  "used_in": [
+   {
+    "result": "I0DH",
+    "result_name": "Strange Vision",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0HA": {
+  "name": "Malboro Tentacle",
+  "used_in": [
+   {
+    "result": "I0CO",
+    "result_name": "Silver Glasses",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0HU": {
+  "name": "Angbar",
+  "used_in": [
+   {
+    "result": "I0LE",
+    "result_name": "Durandal",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0IO": {
+  "name": "Seitengrat",
+  "used_in": [
+   {
+    "result": "I0LB",
+    "result_name": "Longinus",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0IP": {
+  "name": "Storm Wyrm Hide",
+  "used_in": [
+   {
+    "result": "I01O",
+    "result_name": "Storm Wyrm Hide Armor",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0JN": {
+  "name": "Dark Goblin's Head",
+  "used_in": [
+   {
+    "result": "I0KH",
+    "result_name": "Tropical Dish",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "I07C",
+    "result_name": "Nethril",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0JO": {
+  "name": "Flan Fluid",
+  "used_in": [
+   {
+    "result": "I0KJ",
+    "result_name": "Energy Brew",
+    "station": "Cooking (lit fireplace)",
+    "qty": 2
+   },
+   {
+    "result": "I0JW",
+    "result_name": "Dark Staff",
+    "station": "Bazaar",
+    "qty": 4
+   }
+  ]
+ },
+ "I0JP": {
+  "name": "Slime Oil",
+  "used_in": [
+   {
+    "result": "I0KM",
+    "result_name": "Nebra Bread",
+    "station": "Cooking (lit fireplace)",
+    "qty": 1
+   },
+   {
+    "result": "I0JW",
+    "result_name": "Dark Staff",
+    "station": "Bazaar",
+    "qty": 2
+   }
+  ]
+ },
+ "I0JV": {
+  "name": "Curse: Poison Wand",
+  "used_in": [
+   {
+    "result": "I0JU",
+    "result_name": "Scourge Wand",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I0JY": {
+  "name": "Heroic Lance",
+  "used_in": [
+   {
+    "result": "I0L6",
+    "result_name": "Shimmering Spear",
+    "station": "Loki reforge",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0K0": {
+  "name": "Quality Mithril",
+  "used_in": [
+   {
+    "result": "I00V",
+    "result_name": "Mithril Sword",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I014",
+    "result_name": "Mithril Shield",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I01I",
+    "result_name": "Mithril Helmet",
+    "station": "Bazaar",
+    "qty": 1
+   },
+   {
+    "result": "I01R",
+    "result_name": "Mithril Mail",
+    "station": "Bazaar",
+    "qty": 1
+   }
+  ]
+ },
+ "I0K8": {
+  "name": "Buddha Fist",
+  "used_in": [
+   {
+    "result": "I0LC",
+    "result_name": "Ehrgeiz",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I0KQ": {
+  "name": "Glimmering Robe",
+  "used_in": [
+   {
+    "result": "I0KR",
+    "result_name": "Red Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0KS",
+    "result_name": "Light Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0KT",
+    "result_name": "Azure Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0D2",
+    "result_name": "White Robe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0L4": {
+  "name": "Glimmering Hat",
+  "used_in": [
+   {
+    "result": "I0L1",
+    "result_name": "Ice Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0L3",
+    "result_name": "Earth Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0L2",
+    "result_name": "Green Hat",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0L6": {
+  "name": "Shimmering Spear",
+  "used_in": [
+   {
+    "result": "I033",
+    "result_name": "Trident",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0F6",
+    "result_name": "Wildfire Spear",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I05S",
+    "result_name": "Holy Lance",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0L7": {
+  "name": "Shimmering Sword",
+  "used_in": [
+   {
+    "result": "I0F2",
+    "result_name": "Icebrand",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I011",
+    "result_name": "Excalibur",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0L8": {
+  "name": "Shimmering Axe",
+  "used_in": [
+   {
+    "result": "I0F3",
+    "result_name": "Mjolnir",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I00O",
+    "result_name": "Fel Axe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I04H",
+    "result_name": "Ancient Axe",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0L9": {
+  "name": "Shimmering Katana",
+  "used_in": [
+   {
+    "result": "I0F8",
+    "result_name": "Ame-no-Murakumo",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0LQ",
+    "result_name": "Chunchunmaru",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0LL": {
+  "name": "Celestium",
+  "used_in": [
+   {
+    "result": "I0A8",
+    "result_name": "Celestial Psypher",
+    "station": "Celestium trade",
+    "qty": 3
+   }
+  ]
+ },
+ "I0LM": {
+  "name": "Shimmering Cloth",
+  "used_in": [
+   {
+    "result": "I05G",
+    "result_name": "Gaia Gear",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0K9",
+    "result_name": "Vishnu Vest",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0LN": {
+  "name": "Shimmering Shield",
+  "used_in": [
+   {
+    "result": "I0FA",
+    "result_name": "Flame Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I03A",
+    "result_name": "Frost Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FK",
+    "result_name": "Invert Shield",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0LO": {
+  "name": "Shimmering Helmet",
+  "used_in": [
+   {
+    "result": "I01J",
+    "result_name": "Diamond Helmet",
+    "station": "Bali Forgefire",
+    "qty": 1
+   },
+   {
+    "result": "I0FB",
+    "result_name": "Serpent Helmet",
+    "station": "Bali Forgefire",
+    "qty": 1
+   }
+  ]
+ },
+ "I0LP": {
+  "name": "True Ice Axe",
+  "used_in": [
+   {
+    "result": "I0LD",
+    "result_name": "Scorpio",
+    "station": "Bali Forgefire (Celestial)",
+    "qty": 1,
+    "alternative": true
+   }
+  ]
+ },
+ "I14B": {
+  "name": "Curse: Dark Claw",
+  "used_in": [
+   {
+    "result": "I04G",
+    "result_name": "Death Claw",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I14C": {
+  "name": "Curse: Unholy Shield",
+  "used_in": [
+   {
+    "result": "I04J",
+    "result_name": "Reflect Shield",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I14D": {
+  "name": "Curse: Fel Axe",
+  "used_in": [
+   {
+    "result": "I04H",
+    "result_name": "Ancient Axe",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I14E": {
+  "name": "Curse: Unholy Claw",
+  "used_in": [
+   {
+    "result": "I04I",
+    "result_name": "Demon Claw",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "I14K": {
+  "name": "Curse: Crusher's Mace",
+  "used_in": [
+   {
+    "result": "I04E",
+    "result_name": "Doom Mace",
+    "station": "Curse scroll (use on the gear)",
+    "qty": 1
+   }
+  ]
+ },
+ "crystal_shard": {
+  "name": "Crystal Shard (currency)",
+  "used_in": [
+   {
+    "result": "I0L7",
+    "result_name": "Shimmering Sword",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0L6",
+    "result_name": "Shimmering Spear",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0L8",
+    "result_name": "Shimmering Axe",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0L9",
+    "result_name": "Shimmering Katana",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0LN",
+    "result_name": "Shimmering Shield",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0LO",
+    "result_name": "Shimmering Helmet",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0L4",
+    "result_name": "Glimmering Hat",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0LM",
+    "result_name": "Shimmering Cloth",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I01S",
+    "result_name": "Shimmering Mail",
+    "station": "Loki reforge",
+    "qty": 1
+   },
+   {
+    "result": "I0KQ",
+    "result_name": "Glimmering Robe",
+    "station": "Loki reforge",
+    "qty": 1
+   }
+  ]
+ }
+}
