@@ -39,10 +39,9 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Web: https://dota-wiki-chi.vercel.app/vi/fferpg/quests (dota-wiki commit dffd10a; data via `bun scripts/build-fferpg-quests.ts` after re-running build_quests.py). Checked live: 94 cards, `?quest=<id>` selects a quest and shows the chain tree.
 - Nits open: chain tree "Cần trước" repeats ancestors reached by several paths (no dedupe); clicks in a hidden browse tab do nothing, test with DOM click or a keepVisible tab.
 
-## Open: hero skills explained in Vietnamese
-Goal: for every job (hero) in FFERPG, list all its skills (innate, regular, ultimate, and any extra/learned ones) and explain each in Vietnamese: what it does, numbers per level (damage, MP, cooldown, duration, range), key, and short practical notes (when to use, combos).
-- Current state: `GUIDE.md` section 1 "Hệ thống job" only has each job's innate + ult in one table row. Don't bloat that table; add a new section (e.g. "## 8. Skill từng job") with one `###` per job so the web build gives each job its own chunk, and link to it from section 1.
-- Source: `data/fferpg-wiki.md`, one page per job (job list in `data/fferpg-map-links.json`, tiers I–VI). Read only via ctx_execute printing the skill blocks. Cite each job as `(*Page*)`, exact wiki title, so `build-fferpg-guide.ts` links it.
-- Newer map (0.9.8.0) may have changed skills: check Discord `#patch-notes` (channel 1558547038319157331, browse tab `discord-fferpg`, read-only) for skill changes since 0.9.7.3 and note them with message links. Talents (Priest test, 0.9.7.4) are in the backpack: mention if documented.
-- Keep skill names in English (game text), explanation in Vietnamese.
-Done when: every job in the wiki has its skills section, Discord skill changes noted, web data regenerated in `~/Developer/web/dota-wiki` (`bun scripts/build-fferpg-guide.ts`, commit, push), this file updated.
+## Done: hero skills explained in Vietnamese (2026-12-20)
+- `GUIDE.md` section 10 "Skill từng job": one `###` per job (23: 22 map heroes + Freelancer), skills in English, explanation in Vietnamese, numbers from map 0.9.8.0 tooltips (`war3map.w3a`/`war3mapSkin.w3a` + `.wts`, levels 1-10+MASTER / ult 1-5+MASTER), "Wiki ghi" where the wiki (0.9.7.x) differs. Linked from section 1 and TOC.
+- Discord #patch-notes skill changes noted with message links in the section intro: talents (Priest only, 12 talents in 4 rows, text from `war3map.j` `TalentName/TalentText`), Dragoon replaces Lancer in map hero list, Thief ult 1000 Cuts replaces Thievery.
+- Gotchas: some map tooltips have stale levels copied from other skills (e.g. Assault/Tornado/Trance L7-11, Dual Wield L2-11); those levels were skipped. Dark Knight is map-only (no wiki page). Legendary Mastery tasks only written for Squire (extract stopped at that heading).
+- Web data rebuilt in `~/Developer/web/dota-wiki` (172 chunks).
+- Open: Legendary Mastery special task per job could be added from the wiki pages; re-check talents when other jobs get them.

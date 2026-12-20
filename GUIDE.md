@@ -20,6 +20,7 @@ Quy ước:
 7. Dùng item nhanh trên Reforged (hotkey)
 8. Cây chế tạo (từ file map 0.9.8.0)
 9. Danh sách quest, quan hệ quest, job khắc chế boss (từ file map 0.9.8.0)
+10. Skill từng job (giải thích từng skill, số liệu map 0.9.8.0)
 
 ---
 
@@ -70,6 +71,8 @@ Quy ước:
 ## 1. Hệ thống job
 
 Nguồn: wiki FFERPG. Quy ước: tên job/skill/item giữ tiếng Anh. Mỗi fact kết thúc bằng (*Tên page wiki*). Mục "Suy luận từ luật mở khoá" là suy luận của người ghi chú, KHÔNG phải câu chữ của wiki.
+
+Giải thích đầy đủ từng skill (Innate, Q/W/E/R, Ult, talent) của mọi job: xem mục 10 "Skill từng job".
 
 ---
 
@@ -1736,3 +1739,613 @@ Nguồn: `war3map.j` (JASS đã decompile) của map 0.9.8.0, mỗi quest là m�
 - Lệch (map mới hơn wiki): Lady Nashj và Brothers thưởng 3000g/2500xp trong map, wiki ghi 2000/2000.
 - Main quest có nhiều bước "custom" (cinematic), boss của Find Mid/Stop Cid/Necrophobe... nằm trong module cốt truyện chưa gắn được tự động; xem mục 4 (Boss).
 
+---
+
+## 10. Skill từng job
+
+Mỗi job một mục: Innate, Q/W/E/R, Ult (T) và skill phụ. Tên skill giữ tiếng Anh, giải thích tiếng Việt. Số liệu ưu tiên tooltip trong file map 0.9.8.0 (QWER có lv1-10 + MASTER, Ult có lv1-5 + MASTER); chỗ wiki (map 0.9.7.x) ghi khác thì nói "Wiki ghi". Từ 0.9.7.5 tooltip trong game tự hiện công thức dmg, tắt bằng `-spellcalculations off`. ([0.9.7.5](https://discord.com/channels/937987376008024104/1558547038319157331/1562241203347656755))
+
+Thay đổi skill theo #patch-notes trên Discord (sau 0.9.7.3):
+- 0.9.7.4: thêm hệ thống **Talent**, thử trước với Priest, mở trong backpack, reset ở Shrine of Individuality. ([0.9.7.4](https://discord.com/channels/937987376008024104/1558547038319157331/1560345099823747095))
+- 0.9.7.5 / 5c / 5d: hoàn thiện cây talent Priest (thêm khiên), skill không còn khoá đứng yên khi cast, sửa lỗi Priest tự hồi sinh bằng talent. ([0.9.7.5](https://discord.com/channels/937987376008024104/1558547038319157331/1562241203347656755), [5c](https://discord.com/channels/937987376008024104/1558547038319157331/1562504313165848579), [5d](https://discord.com/channels/937987376008024104/1558547038319157331/1563284193335844885))
+- 0.9.7.5h: sửa Maiden's Eye chặn skill Q. ([0.9.7.5h](https://discord.com/channels/937987376008024104/1558547038319157331/1568356473132552245))
+- 0.9.8.0: thêm job **Dragoon** (thay Lancer trong danh sách hero của map), **Thief có ult mới** (1000 Cuts thay Thievery), quái thường có spell mới. ([0.9.8.0](https://discord.com/channels/937987376008024104/1558547038319157331/1574904010299940956))
+- Talent hiện chỉ Priest có (map 0.9.8.0: các job khác báo "This job has no talents yet").
+
+Thứ tự: Squire, Chemist, Knight, Archer, Wizard, Priest, Monk, Thief, Summoner, Time Mage, Geomancer, Samurai, Mediator, Oracle, Lancer / Dragoon, Ninja, Calculator, Prophet, Dark Knight, Holy Swordsman, Sorcerer, Necromancer, Freelancer.
+
+### Squire
+
+Tier 1, Warrior STR. Tank/giữ aggro cơ bản, tự sustain bằng Accumulate. (*Squire*)
+
+- **Defend** (Innate, passive): 20% block đòn vật lý, 30% khi đang **Hold Position** (H). Giữ được miễn lệnh cuối là Hold Position, kể cả khi tự đánh quái gần; dùng consumable thì phải bấm H lại. (*Squire*)
+- **Knot of Rust** (Q, Tools Technique): ném vào 1 mục tiêu, gây dmg theo HP của mình + stun 3s. Range 500, CD 15s.
+  - MP: 30/50/70/90/110 (lv1-5) → 130/150/170/190/210 (lv6-10) → 250 (MASTER).
+  - Dmg (map 0.9.8.0): (120/200/280/360/440/520/600/680/760/840/1000 + 20% HP hiện tại) × (1 + 10% × Tools proficiency). Wiki ghi công thức cũ: MP×4 + HP/5. (*Squire*)
+  - Dùng: stun ngắt cast boss, dmg tăng theo HP nên đi cùng gear HP.
+- **Cover** (W): nhận thay toàn bộ dmg nhắm vào 1 đồng đội; dmg bị Cover không né được.
+  - Thời gian 20/24/28/32/36/40/44/48/52/56/60s; target phải ở trong 500→1000 range (+50/lv). MP 50→150 (+10/lv), CD 25→5s (−2/lv).
+  - Ra khỏi range thì Cover vẫn treo đến khi target ăn đòn, lúc đó mới mất (trừ khi đã quay lại range). (*Squire*)
+  - Dùng: che cho mage/healer khi boss focus; kết hợp Defend + Sentinel để gánh.
+- **Accumulate** (E): hồi ngay 30% max HP, +dmg và +armor trong 20s.
+  - +Dmg 30/60/90/…/300 (+30/lv), MASTER 375; +Armor 6/12/…/60 (+6/lv), MASTER 75.
+  - MP 60→240 (+20/lv), MASTER 300. CD 45→27s (−2/lv).
+  - Dùng: vừa là bình máu vừa là buff đánh; bật trước khi vào boss.
+- **Move Plus** (R, burst): passive +5%/lv tốc chạy (lv10 50%, MASTER 60%). Bật: x2 bonus trong 15s, 50 MP, CD 60s. (*Squire*)
+- **Sentinel** (Ult T): giảm 66% mọi dmg nhận, taunt quái gần. Nếu ăn đòn chí mạng trong lúc bật thì block đòn đó nhưng mất buff.
+  - Thời gian 15/17/19/21/23s, MASTER 25s. MP 250/300/350/400/450, MASTER 600. CD 180s.
+  - Dùng: gánh pha burst của boss; một lần "cứu mạng" miễn phí.
+
+Legendary Mastery (Maximilian, Elysium): Cover đồng đội có Focus/Serenity rồi để họ đánh 30 hit với bonus >99% HP, không Cover lại giữa chừng. (*Squire*)
+
+### Chemist
+
+Support / Tools Spell (INT). Chế tạo consumable, khuếch đại item hồi phục 150% kèm cleanse và ném hóa chất gây dmg. (*Chemist*)
+
+- **Pharmacology** (Innate D + passive):
+  - Passive: mọi consumable Chemist dùng có hiệu lực **150%** và giải toàn bộ status ailments. Áp dụng cho đa số bình hồi HP/MP (trừ Spirit of Lowtown và đồ Chocobo); Hero Drink tăng +20→+30 stats (giữ nguyên thời gian); Food hồi thêm và tăng buff 60→90s. (*Chemist*)
+  - Active (D): ném Chemist's item đầu tiên trong inventory hero vào 1 đồng đội (không xét spirit). 10 MP, CD 1s, range 800 (map 0.9.8.0); item vẫn chịu CD riêng của nó. (*Chemist*)
+  - Dùng: đặt item muốn ném ở slot đầu hero, còn item tự dùng để ở spirit để xoay 2 loại consumable cùng lúc.
+- **Alchemy** (Q): chế tạo Chemist's consumable theo cấp (*Chemist*; tooltip map là placeholder ẩn).
+  - LV1 Potion (75 MP, CD 25s) · LV2 Ether (75 MP, CD 30s) · LV3 Hi-Potion (150 MP, CD 30s) · LV4 Hi-Ether (150 MP, CD 35s) · LV5 Hero Drink (400 MP, CD 45s; MASTER 30s) · LV6 Mega Potion (300 MP, CD 35s) · LV7 Mega Ether (300 MP, CD 40s) · LV8 Nectar / Greater Nectar (600 MP, CD 60s; MASTER 45s) · LV9 X-Potion (600 MP, CD 40s) · LV10 Turbo Ether (600 MP, CD 45s) · MASTER Elixir (800 MP, CD 180s).
+  - Tỉ lệ tạo Greater Nectar thay vì Nectar: 0.083%/INT (tối đa 50% ở ≥600 INT); MASTER tăng gấp đôi lên 0.166%/INT (100% ở ≥600 INT).
+  - Dùng: tự cung item cho Pharmacology (D) và Noxious Mixture (W).
+- **Noxious Mixture** (W, Tools Spell): lấy Chemist's item đầu tiên (slot hero rồi đến backpack) ném ra vùng mục tiêu tạo đám mây tồn tại 5.7s, gây 10 tick dmg theo potency item. Range 700.
+  - MP: 40→220 (+20/lv), MASTER 250. CD: 30→10s (−2/lv).
+  - Dmg/tick (map 0.9.8.0): `([4/6/…/22/25] × potency + INT bonus) × Tools spell power / 10`.
+    - Potion/Hi/Mega/X: potency 80/125/200/300, INT bonus = 6×INT (magic dmg).
+    - Ether/Hi/Mega/Turbo/Elixir: potency 100/156/250/375/625, INT bonus = 6×INT (magic dmg). Wiki ghi: Elixir 500, công thức cũ `(MP/100)×Quality + 0.6×INT`. (*Chemist*)
+    - Nectar/Greater Nectar/Hero Drink: potency 80/125/200, INT bonus = 3×INT (**pure dmg**, nhân difficulty scale; wiki ghi: true dmg bỏ qua armor/buff/debuff).
+  - Tools spell power = `1 + 50% × mana fraction × (1 + 10% × effective Tools proficiency)` (Mind Charge ×2; Concentration ×1.5 khi full MP).
+  - Dùng: giữ MP cao trước khi ném để tối đa Tools spell power; ưu tiên Nectar/Hero Drink khi gặp quái kháng phép cao.
+- **Molotov Cocktail** (E, Tools Spell): ném vào 1 quái, gây bỏng **Fire** mỗi lần nó ra đòn đánh (không thể block hay né, *Chemist*). Range 700, CD 5s.
+  - Thời gian (map 0.9.8.0): 15→25s (+1/lv). Wiki ghi: 25s cố định. (*Chemist*)
+  - MP: 60→240 (+20/lv), MASTER 300.
+  - Dmg mỗi đòn đánh của nạn nhân (map 0.9.8.0): `([14/18/…/50/62] + INT) × Tools spell power`. Wiki ghi công thức cũ: `(MP/5) + INT + 2`.
+  - Mục tiêu dính Molotov Burn nhận Technical bonus dmg từ hệ **Wind**. (*Chemist*)
+  - Dùng: counter quái né cao/đánh nhanh (như Chocobo); kết hợp Oil Barrel (R), Faith, Fire Wand hoặc Red Robe để tối đa Fire dmg.
+- **Oil Barrel** (R): tưới dầu mục tiêu và quái xung quanh, giảm tốc đánh, tốc chạy và 40 accuracy. Range 800.
+  - Giảm tốc đánh: 6→24% (+2/lv), MASTER 30%; giảm tốc chạy: 12→30% (+2/lv), MASTER 35% (map 0.9.8.0).
+  - Thời gian: 7→16s (+1/lv), MASTER 18s. MP: 60→240 (+20/lv), MASTER 300. CD: 30→20s (−1/lv).
+  - Mục tiêu dính Oil nhận Technical bonus dmg từ hệ **Fire**. (*Chemist*)
+  - Dùng: ném trước Molotov Cocktail (E) hoặc skill Fire của đồng đội để ăn Technical bonus.
+- **Goliath Tonic** (Ult T): ném thuốc nhân đôi cả max HP lẫn current HP của 1 đồng đội. Range 1000, CD 40s.
+  - Thời gian (map 0.9.8.0): 20→40s (+4/lv, LV1–5 + MASTER). MP: 300→600 (+60/lv).
+  - Cast chồng lên mục tiêu đang có buff sẽ tiếp tục nhân đôi current HP và refresh thời gian. (*Chemist*)
+  - Dùng: cứu đồng đội khỏi pha burst boss; cast lần 2 khi cần bơm máu khẩn (suy luận).
+
+### Knight
+
+Warrior STR (Tank/Bruiser). Phá giáp, tạo khiên phản dmg, buff tốc đánh cả đội và khuếch đại dmg Technique qua Rengeki. (*Knight*)
+
+- **Rengeki** (Innate, passive): đánh thường 10 hit liên tiếp vào 1 quái làm mất thăng bằng trong 15s, nhận **+50% dmg từ Technique**; mỗi đòn đánh thêm +5% bonus. Đánh thêm 10/20 hit trước khi hết debuff sẽ lên Level 2 / Level 3 (tối đa **+150%**). Nhiều Knight cùng chơi cộng chung stack trên 1 mục tiêu. (*Knight*)
+- **Armor Breaker** (Q, Sword Technique): chém mạnh phá giáp mục tiêu (giáp bị trừ **trước** khi tính dmg đòn này, map 0.9.8.0); giáp về 0 sẽ **stun 4s**. Range 200.
+  - Mức trừ giáp (*Knight*): hero −(20% + 2), resistant non-hero −(25% + 3), thường −(30% + 4); MASTER +1 cho cả 3 loại.
+  - Thời gian: 15→60s (+5/lv), MASTER 75s. MP: 60→240 (+20/lv), MASTER 300. CD: 25→15s (−1/lv).
+  - Dmg (map 0.9.8.0): `([300/400/…/1200/1500] + 3×STR) × (1 + 10% × Sword proficiency)`.
+  - Dùng: mở giao tranh lên boss giáp dày; căn khi có Rengeki để tăng dmg Technique (suy luận).
+- **Runic Shield** (W): ban khiên cho 1 đồng đội, có tỉ lệ block đòn vật lý và phép. Trong 8s đầu ("Runic Revenge"), **20% mọi dmg đã block** (từ mọi nguồn block) cộng thành attack damage đến hết khiên. (*Knight*) Range 600.
+  - Block physical: 20→40% (+2/lv). Block magic: 10→20% (+1/lv).
+  - Thời gian: 12→32s (+2/lv). MP: 100→300 (+20/lv). CD: 30→20s (−1/lv).
+  - Nếu lan bằng Spell Shot (Mediator), luôn cho bản LV10 (38% phys / 19% mag) kèm đủ 8s Revenge. (*Knight*)
+  - Dùng: che cho frontline hoặc chính mình khi sắp ăn nhiều hit để tích bonus công trong 8s đầu.
+- **Shock** (E, Sword/Axe Technique): chém sét vòng tròn gây dmg hệ **Thunder** và làm chậm nặng (wiki ghi: giảm 100% tốc đánh và tốc chạy trong suốt thời gian). Mục tiêu dính Shock nhận Technical bonus dmg từ hệ **Ice**. (*Knight*)
+  - Thời gian: 1.5→6s (+0.5/lv), MASTER 7.5s. MP: 60→240 (+20/lv), MASTER 300. CD: 25→15s (−1/lv).
+  - Dmg (map 0.9.8.0): `([180/240/…/720/900] + 4×STR) × (1 + 10% × (Sword + Axe proficiency))`.
+  - Dùng: khống chế đám quái gần hoặc setup Technical bonus cho skill Ice của đồng đội.
+- **Damage Plus** (R, burst): passive +30→300 dmg đánh (+30/lv), MASTER +350. Bật: nhân đôi bonus trong 15s. MP 200, CD 60s. (map 0.9.8.0)
+- **Assault** (Ult T): hô lệnh xung phong cho đồng đội xung quanh (range 700), **+180% tốc đánh** và **+60% tốc chạy**.
+  - Thời gian (map 0.9.8.0): 10→20s (+2/lv, LV1–5 + MASTER). MP: 300/350/400/450/500, MASTER 600. CD: 120s.
+  - Dùng: bật cho cả đội dồn boss; giúp Knight đẩy nhanh stack Rengeki khi kết hợp Damage Plus (R) (suy luận).
+
+### Archer
+
+Ranged Bow DPS (AGI). Sát thương vật lý/nguyên tố tầm xa qua tên, triệu hồi đệ cận chiến để tự kích Blind Spot. (*Archer*)
+
+- **Blind Spot** (Innate, passive): đòn vật lý (đánh thường và Technique) gây **+25% dmg** nếu mục tiêu bị 1 đơn vị cận chiến đồng minh (pet, người chơi, NPC) **đánh thường** xen giữa 2 hit (Archer phải đánh quái ít nhất 1 lần trước). Nhiều Archer cùng chơi sẽ tranh/dùng mất Blind Spot của nhau. (*Archer*)
+- **Rapid Fire** (Q, Bow Technique): bắn liên thanh 16 mũi tên nổ lan xung quanh. Có thể bị ngắt giữa chừng nếu nhận lệnh khác hoặc dính stun. (*Archer*) Range 900.
+  - Mặc định hệ **Fire**; đổi hệ theo mũi tên trang bị: Icecloud Arrows (**Ice**), Shock Arrows (**Thunder**), Tempest Arrows (**Wind**). Enchantment của Geomancer hay vũ khí nguyên tố không đổi hệ skill này. (*Archer*)
+  - MP: 80→260 (+20/lv), MASTER 350. CD: 25→15s (−1/lv).
+  - Dmg/mũi (map 0.9.8.0): 93.75%–100% của `([80/100/…/260/350] + 2×AGI) × (1 + 10% × Bow proficiency)` × 16 mũi.
+  - Dùng: burst đơn mục tiêu hoặc nhóm quái đứng sát; đổi Arrow để kích Technical bonus.
+- **Arrowwave** (W, Bow Technique): bắn tên tỏa ra mọi hướng, gây dmg lên quái gần.
+  - MP: 60→240 (+20/lv), MASTER 300. CD: 15→10.5s (−0.5/lv), MASTER 8s.
+  - Dmg (map 0.9.8.0): `([240/320/…/960/1200] + 2×AGI) × (1 + 10% × Bow proficiency)`.
+  - Dùng: dọn quái bu quanh khi bị áp sát (suy luận).
+- **Animal Companion** (E): gọi thú đồng hành vĩnh viễn lấy sức mạnh từ chủ; triệu hồi con mới thì con cũ chết sau 40s. CD 20s.
+  - Cấp thú (map 0.9.8.0): LV1–2 Wolf (150 MP) · LV3–4 Dire Wolf (200 MP) · LV5–6 Bear (250 MP) · LV7–8 Dire Bear (300 MP) · LV9–10 Ancient Bear (350 MP) · MASTER Hellhound (400 MP).
+  - Dùng: nguồn đánh cận chiến tự kích Blind Spot (Innate) khi solo (suy luận).
+- **Aim** (R): tăng **+40 accuracy** (áp dụng cả vật lý lẫn phép, *Archer*) và tăng dmg đánh thường/Technique thêm `20% + flat`, đổi lại đánh chậm hơn và nhận thêm dmg. Thời gian 20s, CD 25s.
+  - Bonus dmg (map 0.9.8.0): +150→600 (+50/lv), MASTER +750 (tính trước bonus Arrows và xét tại thời điểm dmg chạm mục tiêu, *Archer*).
+  - Giảm tốc đánh: −30%→−90% (−6%/lv). Dmg nhận vào: +30% (LV1–10), MASTER **+20%**. MP: 60→240 (+20/lv), MASTER 300.
+  - Dùng: bật khi xả Rapid Fire/Arrowwave/Myriad Arrows để hưởng bonus mà không chịu phạt tốc đánh (suy luận); tránh bật khi đang bị focus.
+- **Myriad Arrows** (Ult T, Bow Technique): bắn mưa tên xuống vùng mục tiêu (range 800), gây physical dmg liên tiếp nhiều đợt. CD 120s.
+  - Số đợt & thời gian (map 0.9.8.0): 20/22/24/26/28 đợt (LV1–5), MASTER **32 đợt** (5→8s, +0.5s/lv; LV2=5.5s, LV6=8s). Wiki ghi: MASTER 36 hit (0.25s/hit). (*Archer*)
+  - MP: 200→600 (+100/lv), MASTER 750.
+  - Dmg/đợt (map 0.9.8.0): `([100/150/200/250/300/375] + AGI) × (1 + 10% × Bow proficiency)`.
+  - Dùng: dồn AoE lớn vào boss/đám quái đứng yên; đảm bảo còn buff Aim (R) trong lúc mưa tên rơi xuống (*Archer*).
+
+### Wizard
+
+Mage INT (Spell AoE/Burst). Đa nguyên tố (Thunder/Ice/Fire/Wind), tối ưu dmg khi cast ở 100% MP nhờ Concentration. (*Wizard*)
+
+- **Mana Spring** (Innate D + passive **Concentration**):
+  - Active (D): hồi **10% MP/s** trong 10s. CD 180s (map 0.9.8.0).
+  - Passive (Concentration): spell cast khi **100% MP** tăng **+50% power** (×1.5 Rod spell power). (*Wizard*)
+  - Công thức chung **Rod spell power** (map 0.9.8.0): `1 + 50% × mana fraction × (1 + 10% × effective Rod proficiency)`; Mind Charge ×2; Concentration ×1.5 khi full MP.
+  - Dùng: giữ 100% MP trước cú nuke mở màn; bật Mana Spring để hồi nhanh lại mana giữa pha đánh.
+- **Bolt** (Q, Thunder-elemental Spell): giáng sét lên 1 mục tiêu, **stun 2s** và bắn tỏa **10 cầu sét** xung quanh (mỗi cầu = **30%** dmg trực tiếp; wiki ghi chụm đông có thể gây ~4× dmg gốc).
+  - MP: 80→440 (+40/lv), MASTER 500. CD: 18→10s (−1/lv đến LV9, LV10 giữ 10s), MASTER 8s.
+  - Dmg trực tiếp (map 0.9.8.0): `([160/240/…/880/1000] + 3×INT) × Rod spell power`.
+  - Dùng: stun ngắt cast boss và nổ AoE cực mạnh lên đám quái đứng tụm.
+- **Ice** (W, Ice-elemental Spell): băng bùng nổ vùng mục tiêu (range 800), làm chậm 6s và gây **Frost** (nhận Technical bonus dmg từ hệ **Water**, *Wizard*).
+  - MP: 100→325 (+25/lv), MASTER 400. CD: 15→5s (−1/lv).
+  - Dmg (map 0.9.8.0): `([300/375/…/975/1200] + 4×INT) × Rod spell power`.
+  - Dùng: làm chậm giữ khoảng cách và setup combo cho skill Water của đồng đội.
+- **Fire** (E, Fire-elemental Spell): gọi cột lửa vùng mục tiêu (range 800), đốt liên tục (wiki ghi: tổng 15 hit — mỗi 0.25s trong 2.67s đầu, rồi mỗi 1s trong 5s sau; tối đa 2 cast chồng nhau).
+  - MP: 120→480 (+40/lv), MASTER 600. CD: 20→10s (−1/lv).
+  - Dmg/tick (map 0.9.8.0): `([30/40/…/120/150] + floor(INT/2)) × Rod spell power` (áp cùng công thức cho cả 2 giai đoạn đốt).
+  - Dùng: DPS vùng ổn định lên boss ít di chuyển; kết hợp Oil (Chemist) để ăn thêm Fire dmg (suy luận).
+- **Intelligence Plus** (R, burst): passive +8→80 INT (+8/lv), MASTER +100. Bật: nhân đôi bonus trong 15s. MP 200, CD 60s. (map 0.9.8.0)
+- **Tornado** (Ult T, Wind-elemental Spell): tạo lốc xoáy quanh Wizard (range 700), đánh quái gần **3 lần** (cách nhau 2s) và giảm **60% tốc độ** trong 6s mỗi hit (*Wizard*).
+  - MP: 300/500/700/900/1100 (+200/lv), MASTER 1500. CD: 120s.
+  - Dmg/hit (map 0.9.8.0): `([900/1500/2100/2700/3300/4500] + 4×INT) × Rod spell power`.
+  - Dùng: burst AoE quanh thân khi có nhiều quái; bật Intelligence Plus (R) và giữ full MP trước khi cast (suy luận).
+
+### Priest
+
+Healer / Support (INT). Hồi máu, giải status ailments, giảm dmg vật lý/phép cho đội; có hệ thống 12 Talents ở map 0.9.8.0. (*Priest*)
+
+- **Esuna** (Innate D): xóa toàn bộ status ailments bất lợi khỏi 1 mục tiêu. MP 200, CD 10s, range 600 (map 0.9.8.0).
+  - Dùng: giải stun/blind/debuff nguy hiểm cho tank hoặc carry.
+- **Cure** (Q, Life Spell): bắn quả cầu hồi máu tới 1 mục tiêu (range 800); đồng đội trên đường bay được hồi **25%** lượng heal.
+  - MP: 80→350 (+30/lv), MASTER 400. CD: 15→6s (−1/lv, MASTER giữ 6s).
+  - Heal (map 0.9.8.0): `(5 × MP + 5 × caster INT) × Staff power` (chịu target healing modifiers).
+  - Dùng: hồi burst đơn mục tiêu, căn góc để quả cầu xuyên thêm đồng đội.
+- **Regen** (W, Life Spell): hồi HP mỗi giây (tick theo Global Second Timer, *Priest*). Range 800.
+  - Thời gian: 12→48s (+4/lv), MASTER 60s. MP: 80→350 (+30/lv), MASTER 400. CD: 20→10s (−1/lv).
+  - Heal/s (map 0.9.8.0): `(25 + floor(caster INT / 3)) × Staff power + target STR / 4` (mỗi tick roll 93.75%–100% trước target healing modifiers).
+  - Non-hero cast lấy `INT = Level × 3`; non-hero nhận lấy `STR = Level × 8`; quái dùng được ×1.8. (*Priest*)
+  - Dùng: duy trì HP ổn định cho tank STR cao.
+- **Protect** (E): giảm **33% dmg vật lý** nhận vào cho 1 đồng đội. Ghi đè/bị ghi đè bởi Deprotect; mang **White Materia** thành Protectra (−50% dmg vật lý) nhưng giảm 60% thời gian. (*Priest*)
+  - Thời gian: 15→60s (+5/lv), MASTER 75s. MP: 100→300 (+20/lv). CD: 20→10s (−1/lv).
+  - Dùng: giữ liên tục trên tank/frontline.
+- **Shell** (R): giảm **33% dmg phép** nhận vào cho 1 đồng đội. Range 800. Ghi đè/bị ghi đè bởi Deshell; mang **White Materia** thành Shellra (−50% dmg phép) nhưng giảm 60% thời gian. (*Priest*)
+  - Thời gian: 15→60s (+5/lv), MASTER 75s. MP: 100→300 (+20/lv). CD: 20→10s (−1/lv; map ghi LV9 là 13s).
+  - Dùng: bảo vệ mục tiêu hoặc cả đội trước đòn phép lớn.
+- **Tranquility** (Ult T): channel mưa hồi máu cho tất cả đồng đội xung quanh trong **15s** (heal trực tiếp mỗi 0.1s nên tác dụng cả lên Undead, *Priest*).
+  - Heal/s (map 0.9.8.0): 500→2500 (+500/lv), MASTER **4000 HP/s** (50→400 HP mỗi 0.1s; chịu target healing modifiers).
+  - MP: 400→800 (+100/lv), MASTER 1000. CD (map 0.9.8.0): 180→140s (−10/lv, MASTER giữ 140s). Wiki ghi: 120s.
+  - Dùng: gánh pha AoE boss; kết hợp rất mạnh với các talent Tranquility bên dưới.
+- **Talents** (map 0.9.8.0, mở trong backpack, reset ở Shrine of Individuality) — chọn 1 trong 3 mỗi hàng:
+  - *Beginner*: **Deprotect** (cast Protect lên quái) · **Deshell** (cast Shell lên quái) · **Blinding Light** (làm mù quái bị Cure tác động).
+  - *Master* (lv50): **Acid Rain** (Tranquility vừa hồi đồng đội vừa gây magic dmg lên quái mỗi giây, mỗi pulse bằng 1/2 heal gốc — 2000 heal & 2000 dmg/s ở MASTER trước modifiers) · **Holy Bolts** (mọi tăng Life Spell power cũng tăng dmg đánh thường) · **Swiftmend** (Regen dồn cùng tổng heal trong nửa thời gian — 30s thay vì 60s ở MASTER).
+  - *Ultimate* (lv99): **Shielding** (Cure, Regen, Tranquility chuyển 25% overheal thành shield cộng dồn, mỗi lớp hết hạn riêng sau 30s, trừ lớp cũ nhất trước) · **Blessed Rain** (đồng đội trong Tranquility nhận −10% dmg, không cộng dồn nhiều Blessed Rain) · **Prolonged Cleansing** (Esuna chặn status ailment mới trong 10s).
+  - *Legendary* (lv100): **Healing Bolts** (đánh thường heal mọi đồng đội sống trên đường đạn bằng 25% HP dmg thực gây ra) · **Tranquility of Life** (đồng đội khác — trừ bản thân — chết trong Tranquility đang chạy được hồi sinh tại chỗ với đầy HP & MP) · **Refresh** (Esuna làm mới food và stat buff đang có trên mục tiêu; special hero effect chỉ cộng 3s; CD gốc thành 45s).
+
+### Monk
+
+Barehanded Striker / Support (STR). Đánh tay không gây dmg cao, đặc biệt mạnh lên mục tiêu stun/dazed; có hồi máu + giải debuff bằng Chakra. (*Monk*)
+
+- **Brawler** (Innate, passive): tăng dmg đánh thường khi cả hai tay trống (Barehanded weapon không làm mất bonus). Đòn tay không và Technique gây **+50% dmg** (×1.5) lên mục tiêu đang **stun hoặc dazed**. (*Monk*)
+  - Mặc định ≥140% dmg đánh thường (160% với Hero's Badge); khi Barehanded (không offhand, không vũ khí hoặc Barehanded weapon) lên **340%** (460% với Hero's Badge) và mới có bonus stun/dazed. (*Monk*)
+  - Passive đi kèm **Striker** (map 0.9.8.0): +50% dmg đánh thường.
+- **Wave Fist** (Q, Barehanded Technique): bắn chưởng ki tầm xa, đẩy lùi và **stun 1s**; húc vào tường/vật cản/vách đá gây thêm 1 lần dmg bằng đòn gốc và **stun 4s**. CD 10s.
+  - MP: 60→240 (+20/lv), MASTER 300.
+  - Dmg (map 0.9.8.0): `([180/240/…/720/900] + 8×STR)`. Barehanded: **×2**, hoặc **×3** lên mục tiêu stun/dazed. High Proficiency (wiki: Hero's Badge) nhân thêm **×5/3** (≈+66%).
+  - Dùng: húc quái vào tường để stun 4s rồi dồn Rave Kick (E) hưởng hệ số ×3 (suy luận).
+- **Chakra** (W): tụ nội lực sau **1s**, hồi HP, MP và giải status ailments cho 1 mục tiêu (range 700).
+  - MP: 80→260 (+20/lv), MASTER 300. CD: 25→15s (−1/lv).
+  - Heal (map 0.9.8.0): `Base HP = floor[(max(3×target Level, target STR) + 300) × [3/4/…/12/15] / 2]` (tức hệ số 1.5→6.0, +0.5/lv, MASTER 7.5; quái dùng cố định 4, *Monk*). `Base MP = 25% Base HP`. Chịu target recovery modifiers.
+  - Dùng: bơm cực mạnh cho mục tiêu STR cao (tank/chính mình), vừa cleanse vừa hồi lại mana.
+- **Rave Kick** (E, Barehanded Technique): phóng sóng ki thẳng gây dmg hệ **Earth** cho quái trên đường (range 700). CD 10s.
+  - MP: 90→270 (+20/lv), MASTER 300.
+  - Dmg (map 0.9.8.0): `([360/440/…/1080/1200] + 10×STR)`. Barehanded: **×2**, hoặc **×3** lên mục tiêu stun/dazed. High Proficiency nhân thêm **×5/3**.
+  - Dùng: nối sau Wave Fist (Q) khi mục tiêu đang bị stun để tối đa sát thương ×3 (suy luận).
+- **Strength Plus** (R, burst): passive +8→80 STR (+8/lv), MASTER +100. Bật: nhân đôi bonus trong 15s. MP 200, CD 60s. (map 0.9.8.0)
+- **Inner Fire** (Ult T): chọn 1 đồng đội (range 800) để cả 2 **miễn nhiễm magic dmg** và **×2 dmg + ×2 healing done**. CD 180s.
+  - Thời gian (map 0.9.8.0): 6→10s (+1/lv), MASTER 12s; nếu **tự chọn mình**: 9→15s (+1.5/lv), MASTER 18s (150% thời gian).
+  - MP: 350→550 (+50/lv), MASTER 750.
+  - Dùng: bật qua pha phép lớn của boss hoặc dồn burst cùng healer/carry; tự buff khi solo để ăn 150% thời gian.
+
+### Thief
+
+Agility Dagger Assassin (AGI/Evasion). Né phản đòn liên tục, tàng hình đánh chí mạng, trộm đồ và dồn dao 1000 Cuts. (*Thief*)
+
+- **Evade & Counter** (Innate D, Dagger Technique): né đòn tiếp theo nếu tới trong **0.4s** và có thể né (không né được fixed dmg hoặc khi Accuracy địch ≥ Evasion mình + 150). Né thành công sẽ tự quay mặt về phía địch; nếu trong tầm cận chiến thì phản công. CD 0s. (*Thief*)
+  - MP: khởi đầu **5 MP**, mỗi lần dùng liên tiếp +5 MP; không dùng 3s sẽ tụt 20 MP/s về lại 5. (*Thief*)
+  - Dmg phản công (*Thief*): `150 + 3×AGI`, mỗi điểm Dagger Proficiency tăng **+12.5%** (thay vì 10% thường).
+  - Dùng: bấm đúng nhịp trước đòn mạnh của boss để vừa né vừa phản dmg.
+- **Steal** (Q): trộm vật phẩm từ quái. MP 100, range 100.
+  - CD: 30→10s (−2/lv).
+  - Tỉ lệ thành công (map 0.9.8.0): `min(100%, 40% + 2% × max(0, floor((hero lv + 1)/2) + 5×rank + mastery bonus − (enemy lv + 1)))` (mastery bonus = 10 ở MASTER; wiki ghi tương đương rank 13).
+  - Pool đồ: common 70%, uncommon 25%, rare 5% (slot trống không ra gì).
+  - Dùng: farm nguyên liệu và đồ hiếm từ quái.
+- **Fan of Knives** (W, Dagger Technique): phóng dao quanh người gây dmg cho quái gần.
+  - MP: 60→240 (+20/lv), MASTER 300. CD: 10→5.5s (−0.5/lv), MASTER 4s.
+  - Dmg (map 0.9.8.0): `([120/160/…/480/600] + 4×AGI) × (1 + 10% × Dagger proficiency) × (1 + 0.2% × Evasion)`. Wiki ghi chưa có hệ số Evasion. (*Thief*)
+  - Dùng: dọn quái quanh thân; build AGI/Evasion tăng mạnh dmg.
+- **Stealth** (E): tàng hình và tăng tốc chạy; đòn đánh phá tàng hình được nhân dmg lớn.
+  - Tốc chạy: +16→88% (+8%/lv), MASTER +100%. Thời gian: 10→30s (+2/lv).
+  - MP: 60→150 (+10/lv), MASTER 200. CD: 60→40s (−2/lv).
+  - Hệ số dmg phá tàng hình (map 0.9.8.0): **`4 + 2% × Evasion`**. Wiki ghi: 4× cố định. (*Thief*)
+  - Dùng: thoát hiểm, áp sát boss hoặc mở đòn burst; kết hợp Agility Plus (R) để đẩy cả AGI lẫn Evasion (suy luận).
+- **Agility Plus** (R, burst): passive +8→80 AGI (+8/lv), MASTER +100. Bật: nhân đôi bonus trong 15s. MP 200, CD 60s. (map 0.9.8.0)
+- **1000 Cuts** (Ult T, map 0.9.8.0 — **thay ult cũ Thievery** trên wiki): bật để bắt đầu găm dao vào đối thủ (stack trong **30s**, hao **20 MP/s**); cast lại để **rút toàn bộ dao**, gây physical dmg theo số dao đã găm. Rút dao tốn **300 MP**, CD sau khi rút **120s**, chỉ rút được trong **range 250**. *(Wiki cũ ghi ult **Thievery**: đánh thường trộm 2/4/6 vàng, backstab ×1.3/1.4/1.5, +10% drop rate, hao 15/20/25 MP/s.)*
+  - Dmg/dao (map 0.9.8.0): `(100 + 0.3×AGI) × (1 + 5% × Dagger proficiency)`. Đứng **sau lưng** mục tiêu khi rút được **+25% rip damage**. Dao tồn tại 30s và thuộc riêng Thief đó.
+  - Dùng: giữ dính boss để tích dao, vòng ra sau lưng trong tầm 250 rồi rút để ăn +25% dmg; chú ý chừa đủ 300 MP để rút (suy luận).
+
+### Summoner
+
+Summoner INT (wiki 0.9.7.x). Triệu hồi Eidolon đánh và tank thay; không có chiêu sát thương trực tiếp ngoài summon. (*Summoner*)
+
+- **Transfusion** (Innate, D): chuyển HP/MP từ Summoner sang summon trong range 600, hồi full HP cho summon (Summoner mất một nửa % HP đã hồi, tệ nhất còn 1 HP, không tự chết). MP 300, CD 30s (map 0.9.8.0). (*Summoner*)
+  - Buff mục tiêu Eidolon: +50% base dmg & armor, +80% AS, +30% MS; với 4 Eidolon cơ bản đặt max & current MP = 1000 để mở khóa chiêu Ult riêng (dùng Ult sẽ mất buff Transfusion). (*Summoner*)
+  - Dùng: chờ summon mất máu vừa phải rồi Transfusion trước pha boss burst hoặc để kích hoạt Ult của Eidolon (Diamond Dust, Hellfire, Living Wall, Final Smash).
+- **Shiva** (Q): triệu hồi Shiva, Mistress of Ice, trong 90s. MP 400, CD 150→60s (−10/lv), MASTER 45s (map 0.9.8.0; Wiki ghi 150→110s cho 5 lv). (*Summoner*)
+  - Base stats (wiki 0.9.7.x): lv1 2750 HP / 20 armor / 61–65 dmg / 28% MRes; lv5 3100 / 30 / 92–100 / 41%; lv10 4200 / 40 / 152–160 / 41%; MASTER 4600 / 50 / 202–210 / 56%. Scaling (+10%/điểm Inner Mana): +0.5 dmg/INT, +5 HP/INT.
+  - Skill: Frost Attack (sẵn), Diamond Dust (lv5, cần Transfusion). (*Summoner*)
+  - Dùng: Eidolon đánh băng cân bằng; luân phiên khi Ifrit/Cyclops đang CD (suy luận).
+- **Ifrit** (W): triệu hồi Ifrit, Demon of Flames, trong 90s. MP 400, CD 150→60s (−10/lv), MASTER 45s (map 0.9.8.0; Wiki ghi 150→110s cho 5 lv). (*Summoner*)
+  - Base stats (wiki 0.9.7.x): lv1 3400 HP / 25 armor / 51–62 dmg / 28% MRes; lv3 3500 / 35 / 76–87 / 28%; lv5 3550 / 45 / 121–132 / 41%; lv10 4000 / 60 / 201–212 / 41%; MASTER 5550 / 75 / 301–312 / 56%. Scaling (+10%/điểm Inner Mana): +0.45 dmg/INT, +6 HP/INT.
+  - Skill: Permanent Fire (lv3), Hellfire (lv5, cần Transfusion). (*Summoner*)
+  - Dùng: trâu hơn Shiva, có aura lửa đốt liên tục nên hợp dọn wave và đánh boss kéo dài (suy luận).
+- **Golem** (E): triệu hồi Golem, Stalwart Protector, trong 120s. MP 400, CD 180→90s (−10/lv), MASTER 60s (map 0.9.8.0; Wiki ghi 180→140s cho 5 lv). (*Summoner*)
+  - Base stats (wiki 0.9.7.x): lv1 5000 HP / 80 armor / 24–76 dmg / 41% MRes; lv5 10000 / 120 / 45–110 / 56%; lv10 15000 / 140 / 55–120 / 56%; MASTER 18000 / 150 / 65–130 / 75%. Scaling (+10%/điểm Inner Mana): +0.1 dmg/INT, +0.04 armor/INT, +12 HP/INT.
+  - Skill: Taunt (sẵn), Hardened Skin (sẵn), Living Wall (lv5, cần Transfusion), Improved Hardened Skin (lv10). (*Summoner*)
+  - Dùng: tank chính giữ aggro bằng Taunt; ghép Transfusion để hồi full HP và bật Living Wall.
+- **Cyclops** (R): triệu hồi Cyclops, Incarnation of Brutality, trong 90s. MP 400, CD 150→60s (−10/lv), MASTER 45s (map 0.9.8.0; Wiki ghi 150→110s cho 5 lv). (*Summoner*)
+  - Base stats (wiki 0.9.7.x): lv1 2500 HP / 10 armor / 152–170 dmg / 0% MRes; lv3 3000 / 15 / 202–220 / 0%; lv5 3500 / 20 / 252–270 / 0%; lv7 4000 / 25 / 302–320 / 0%; lv10 4200 / 30 / 402–420 / 0%; MASTER 4500 / 40 / 502–520 / 28%. Scaling (+10%/điểm Inner Mana): +0.7 dmg/INT, +8 HP/INT.
+  - Skill: Smash Attack (sẵn), Critical Strike (lv3: 25% ×3 dmg), Final Smash (lv5, cần Transfusion). (*Summoner*)
+  - Dùng: DPS vật lý cao nhất trong 4 Eidolon nhưng rất mỏng phép đến lv10; cho Golem giữ aggro trước rồi thả Cyclops (suy luận).
+- **Bahamut** (Ult T): triệu hồi Bahamut, Dragon God of Time, trong 60s. MP 1000, CD 300→150s (−30/lv) (map 0.9.8.0; Wiki ghi 300/270/240s cho 3 lv), range 700. (Các mức L7–L11 trong data map bị chép nhầm tooltip chiêu khác, bỏ qua.) (*Summoner*)
+  - Base stats (wiki 0.9.7.x): 8000 HP, 123 armor, 503–536 dmg, 56% MRes. Scaling (+10%/điểm Inner Mana): +0.55 dmg/INT, +8 HP/INT.
+  - Skill: Null Evasion, Splash Attack, Mega Flare. (*Summoner*)
+  - Dùng: burst boss bằng Mega Flare và đánh lan xuyên né; có thể bơm Transfusion để tăng stat/hồi máu (không cần Transfusion để mở Ult).
+
+### Time Mage
+
+Support/khống chế & nuker phép INT (wiki 0.9.7.x). Giữ Haste/Slow, khóa né bằng Immobilize, reset CD bằng Quick và dồn dmg với Meteor. (*Time Mage*)
+
+- **Virus** (Innate, D): gây Disease lên 1 địch trong 15s — mỗi lần nhận dmg, max HP tụt xuống bằng HP hiện tại. MP 150, CD 90s (map 0.9.8.0), range 700. (*Time Mage*)
+  - Dùng: mở lên boss/quái có hồi máu mạnh để khóa trần HP (suy luận).
+- **Haste** (Q): buff đồng minh +80% AS, +50% MS, giảm 25% CD; giải Slow. Range 800.
+  - Thời gian (map 0.9.8.0): 15→60s (+5/lv), MASTER 75s. MP 100→280 (+20/lv), MASTER 300. CD 20→10s (−1/lv).
+  - Wiki ghi: cầm White Materia giảm 60% thời gian nhưng đổi thành Hastera (+120% AS, −33% CD). (*Time Mage*)
+  - Dùng: giữ liên tục trên carry/tank hoặc bản thân để xoay Meteor và Immobilize nhanh hơn.
+- **Slow** (W): debuff 1 địch −30% AS, −50% MS, tăng 30% CD; giải Haste. Range 700.
+  - Thời gian (map 0.9.8.0): 15→60s (+5/lv), MASTER 75s (Wiki ghi 10/14/18/22/26s cho 5 lv). MP 100→200 (+10/lv). CD 15→5s (−1/lv).
+  - Wiki ghi: cầm White Materia giảm 60% thời gian nhưng đổi thành −50% AS, +50% CD (wiki ghi nhầm tên "Hastera"). (*Time Mage*)
+  - Dùng: giải buff Haste địch và giảm DPS boss.
+- **Meteor** (E, Non-elemental Spell): gọi thiên thạch rơi AoE, gây dmg phép nặng. Range 700, CD 40s.
+  - Số đợt (map 0.9.8.0): 12→30 đợt (+2/lv), MASTER 36 đợt. MP 300→750 (+50/lv), MASTER 900.
+  - Dmg/đợt (map 0.9.8.0): `(250 + floor(INT / 2)) × Inner Mana spell power` (với `Inner Mana spell power = 1 + 100% × mana% × (1 + 10% × effective Inner Mana prof)`; Mind Charge ×2, Concentration ×1.5 khi full mana). Wiki ghi công thức gốc: `250 + INT/2`. (*Time Mage*)
+  - Dùng: giữ MP đầy trước khi thả để tối đa spell power; kết hợp Immobilize giữ địch trong vùng rơi (suy luận).
+- **Immobilize** (R): trói 1 địch, cấm di chuyển và né đòn. Range 800, MP 60→240 (+20/lv), MASTER 300 (map 0.9.8.0; Wiki ghi 100→180 cho 5 lv). CD 25→15s (−1/lv).
+  - Thời gian (map 0.9.8.0): quái thường 4→8.5s (+0.5/lv), MASTER 10s; hero/boss 4s cố định (lv1 tooltip ghi chung 4s; Wiki ghi "bosses"). Sau khi hết trói, địch dính Heavy (−25% MS) đến 18s tính từ lúc cast; cast lại trong thời gian đó chỉ trói 2s.
+  - Wiki ghi: địch dính Heavy nhận thêm Technical bonus dmg từ đòn hệ Earth. (*Time Mage*)
+  - Dùng: khóa địch né cao để team dồn dmg hoặc giữ yên trong Meteor; phối hợp đồng đội đánh Earth (suy luận).
+- **Quick** (Ult T): reset toàn bộ CD chiêu của 1 hero mục tiêu (không reset chính Quick). MP 600, CD 240→90s (−30/lv) (map 0.9.8.0; Wiki ghi 240/210/180s cho 3 lv), range 1000. (*Time Mage*)
+  - Dùng: reset combo/Ult cho carry hoặc tự reset để thả kép Meteor (suy luận).
+
+### Geomancer
+
+Fighter/bruiser nguyên tố STR (wiki 0.9.7.x). Buff dmg nguyên tố cho team, ép nguyên tố lên đòn đánh/chiêu và đánh lan + stun diện rộng. (*Geomancer*)
+
+- **Gaya Strength** (Innate, passive): aura giúp bản thân và đồng đội gần gây +33% dmg nguyên tố (cả đòn đánh lẫn phép). (Data map 0.9.8.0 có lv2–11 bị ghi nhầm "Allows the chocobo to attack monsters", bỏ qua.) (*Geomancer*)
+  - Dùng: đứng gần carry/mage đánh nguyên tố để cả team ăn aura.
+- **Enfire / Enchantment** (Q): đổi qua 6 hệ bằng `Element Empower` (Enfire, Enfrost, Enthunder, Enwater, Enstone, Enaero). Truyền nguyên tố đó lên 1 đồng minh: đòn vật lý chuyển thành hệ đó và tăng +20% dmg hệ đó. Range 700, MP 150, CD 15s tĩnh (map 0.9.8.0).
+  - Thời gian (map 0.9.8.0): 10→37s (+3/lv), MASTER 45s (Wiki ghi 10/13/16/19/22s cho 5 lv).
+  - Wiki ghi: +20% nhân (multiplicative) với booster nguyên tố khác, cộng với Gaya Strength cho 160% dmg cơ bản. Map lưu ý bug WC3 mới có thể làm icon/tooltip không khớp hệ thực tế trong multiplayer. (*Geomancer*)
+  - Dùng: chọn hệ khắc chế boss, tự buff trước Gaya Rage/Blitz hoặc buff cho carry vật lý.
+- **Gaya Rage** (W, Axe Technique): gây dmg AoE lớn quanh bản thân và stun 5s. MP 200→600 (+40/lv), CD 40s (map 0.9.8.0).
+  - Dmg (map 0.9.8.0): `([1200→3600 (+240/lv)] + 6×STR) × (1 + 10%×Axe prof)`. Wiki ghi công thức cũ: `MP×5 + STR×6`.
+  - Wiki ghi: không có hệ cố định nên ăn theo nguyên tố từ Enchantment hoặc vũ khí nguyên tố (hiệu ứng đổi theo). (*Geomancer*)
+  - Dùng: luôn bật Enchantment trước khi đập Gaya Rage để ăn cả Gaya Strength lẫn +20% enchant.
+- **Blitz** (E): đòn đánh thường đánh lan rộng hơn, gây thêm dmg cho địch xung quanh. MP 80→260 (+20/lv), MASTER 300; CD 40s (map 0.9.8.0).
+  - Thời gian (map 0.9.8.0): 12→30s (+2/lv), MASTER 35s (Wiki ghi lv1 = 21s, khả năng lỗi gõ từ 12s). (*Geomancer*)
+  - Dùng: bật khi dọn wave cùng Enchantment và MP Attack.
+- **Defense Plus** (R, burst): passive +5→50 (+5/lv), MASTER +60 armor và kháng phép. Bật: ×2 bonus trong 15s, MP 300, CD 60s (map 0.9.8.0). (*Geomancer*)
+  - Dùng: bật khi lao vào giữa đám quái dùng Gaya Rage hoặc gánh burst boss.
+- **MP Attack** (Ult T, toggle): khi bật, mỗi đòn đánh tốn MP nhưng tự động chí mạng. (Các mức L7–L11 trong data map bị ghi nhầm tooltip Dragon Flame, chỉ lấy L1–L6 = lv1–5 + MASTER.)
+  - Map 0.9.8.0: tốn 40/60/80/100/120/150 MP/đòn, crit ×1.4/1.6/1.8/2.0/2.2/2.5 (Wiki ghi 3 lv đầu 40/60/80 MP, ×1.4/1.6/1.8). (*Geomancer*)
+  - Dùng: bật ngắn lúc burst boss khi có Enchantment + Blitz; tắt khi cạn MP để giữ MP cho Gaya Rage/Defense Plus (suy luận).
+
+### Samurai
+
+DPS cận chiến STR+AGI (wiki 0.9.7.x). Chuyên combo đánh liên tiếp, né vật lý, hút gom quái và kết liễu bằng Iainuki. (*Samurai*)
+
+- **Rendan** (Innate, passive): cho bản thân và đồng đội cận chiến gần 5% tỉ lệ biến đòn đánh thường thành combo đánh liên tiếp nhiều hit. (*Samurai*)
+  - Dùng: đứng gần đồng đội melee để chia sẻ aura; chủ động kích hoạt combo bằng Renzokuken.
+- **Mineuchi** (Q, Katana Technique): đập bằng sống kiếm, gây dmg vừa, giải Haste/Protect/Shell và stun. Range 100, MP 100→200 (+10/lv), CD 25s (map 0.9.8.0).
+  - Stun: 2→4.5s (+0.25/lv). Dmg (map 0.9.8.0): `([300→600 (+30/lv)] + 2×STR + 2×AGI) × (1 + 10%×Katana prof)`. Wiki ghi công thức cũ: `MP×3 + STR×2 + AGI×2`. (*Samurai*)
+  - Dùng: gỡ buff phòng thủ (Protect/Shell) và stun ngắt cast boss trước khi dồn combo.
+- **Tatsumaki** (W, Katana Technique): xoay hút địch gần vào tâm rồi tung hit cuối hệ Wind. MP 160→340 (+20/lv), MASTER 400; CD 30→20s (−1/lv) (map 0.9.8.0).
+  - Dmg hit cuối (map 0.9.8.0): `([480→1020 (+60/lv), MASTER 1200] + 3×STR + 3×AGI) × (1 + 10%×Katana prof)`; mỗi tick xoay gây 10% dmg hit cuối. Wiki ghi gốc `MP×3 + STR×3 + AGI×3`, kéo 25 unit mỗi 0.03s (25 lần, hit cuối sau 0.75s) và 12 tick chip dmg cho địch cách <80 unit (mỗi 0.06s). (*Samurai*)
+  - Dùng: gom wave rồi kết hợp Mineuchi hoặc Renzokuken dọn sạch.
+- **Mirage** (E): buff né vật lý cực mạnh cho 1 mục tiêu. Range 800, MP 150→250 (+10/lv), CD 25→15s (−1/lv). Thời gian 6→24s (+2/lv), MASTER 30s (map 0.9.8.0).
+  - Công thức né (map 0.9.8.0): +40 physical evasion, sau khi tính giảm tỉ lệ trúng thông thường sẽ nhân thêm 0.8 (−20% hit chance) nếu còn ≥2%; không có tác dụng với phép (không phải né phẳng 40%). (*Samurai*)
+  - Dùng: bảo vệ tank hoặc bản thân lúc máu thấp khi đang canh Renzokuken.
+- **Renzokuken** (R): đòn cận chiến tiếp theo chắc chắn kích hoạt combo kéo dài; máu càng thấp càng thêm hit. Range 0, MP 60→240 (+20/lv), MASTER 300; CD 25→15s (−1/lv) (map 0.9.8.0).
+  - Bonus hit tối đa: 3→12 (+1/lv), MASTER +14 hit (map 0.9.8.0; Wiki ghi 3→7 cho 5 lv và đạt +14 ở MASTER khi dưới 1/11 max HP; map có object phụ `Renzokuken Bonus Strikes` tới +15 hit).
+  - Wiki ghi: buff tối đa 20s; từ 0.9.7.3 số hit tính lúc kích hoạt nên uống máu sau khi bật không bị mất hit. Nếu kết thúc combo bằng **Iainuki** khi cầm **Ryuujin no Ken**, buff Renzokuken không mất và kích hoạt thêm 1 combo cùng số hit. (*Samurai*)
+  - Dùng: bật khi máu thấp (hồi máu lại sau khi bật nếu giữ cơ chế 0.9.7.3), chém combo rồi chốt bằng Iainuki.
+- **Iainuki** (Ult T, Katana Technique): chém gọn 1 mục tiêu; nếu giết được địch sẽ không mất CD. Range 120, MP 300→500 (+50/lv), MASTER 600; CD 45→20s (−5/lv) (map 0.9.8.0; Wiki ghi 45/40/35s cho 3 lv).
+  - Dmg (map 0.9.8.0): `([3000→5000 (+500/lv), MASTER 6000] + 8×STR + 8×AGI) × (1 + 10%×Katana prof)`. Dùng trong Combo Strike: nhân thêm `(1 + 10% × số hit combo)`. Wiki ghi gốc `MP×10 + STR×8 + AGI×8`. (*Samurai*)
+  - Dùng: luôn bấm giữa lúc combo Renzokuken đang chạy để nhân dmg; hoặc last-hit quái để reset CD liên tục.
+
+### Mediator
+
+Support/summoner chiến thuật INT (wiki 0.9.7.x). Thu phục và nhân bản non-hero, truyền buff qua Spell Shot, khóa né và đánh dấu khuếch đại dmg từ quân triệu hồi. (*Mediator*)
+
+- **Clone** (Innate, D): nhân bản 1 đồng minh non-hero trong 30s. MP 200, CD 60s (map 0.9.8.0), range 800.
+  - Wiki ghi: không clone được bản clone; bản sao là unit mới cùng loại nên không giữ buff/nerf riêng của bản gốc (vd quái bị nerf ở Guardia Forest hay buff ở Kalm Sieges). (*Mediator*)
+  - Dùng: nhân đôi quái tinh anh thu phục từ Invitation hoặc summon mạnh của đồng đội để dồn Mark for Death.
+- **Spell Shot** (Q, Gun Spell): bắn 1 phát đạn phép. Range 800, MP 100→500 (+40/lv), CD 20→10s (−1/lv) (map 0.9.8.0).
+  - Lên địch: gây dmg HP/MP và giải toàn bộ buff. Lên đồng minh: hồi HP/MP và truyền các buff trên Mediator trong 30s.
+  - Dmg/Heal (map 0.9.8.0): `MP = floor(([200→1000 (+80/lv)] + floor(INT / 4)) × Gun spell power)`; `HP = 4 × MP`. `Gun spell power = 1 + 50% × mana% × (1 + 10% × effective Gun prof)`; Mind Charge ×2, Concentration ×1.5 khi full mana. Wiki ghi công thức gốc: `HP = MP×2 + INT`, `MP = 25%`.
+  - Wiki ghi: truyền được Haste, Bravery, Faith, Protect, Shell, Sharp Eye, Mirage, Runic Shield, Regen. (*Mediator*)
+  - Dùng: tự buff Sharp Eye (hoặc gom buff từ team) rồi bắn sang carry để nhân bản buff; hoặc bắn địch giải buff.
+- **Invitation** (W): thu phục vĩnh viễn 1 quái địch non-hero; stat ăn theo bonus summon. Nếu thu phục thêm con mới, con cũ chết sau 120s. Range 600, MP 300.
+  - CD (map 0.9.8.0): 60/55/50/45/40/35/35/25/20/15/10s (lv6 và lv7 đều 35s trong data map; Wiki ghi 60→40s cho 5 lv). (*Mediator*)
+  - Dùng: bắt quái mạnh làm tank/DPS rồi Clone ra thêm bản sao.
+- **Sharp Eye** (E): buff 1 đồng minh làm mọi đòn đánh và phép không thể né hoặc block. Range 800, MP 150→250 (+10/lv), CD 25→15s (−1/lv). Thời gian 6→24s (+2/lv), MASTER 30s (map 0.9.8.0). (*Mediator*)
+  - Dùng: buff cho carry đánh boss né/block cao; có thể tự buff rồi truyền qua Spell Shot (suy luận).
+- **Balance** (R, Life Spell): chọn 1 đồng minh, gây dmg phép cho toàn bộ địch quanh nó theo lượng HP đã mất của đồng minh đó. Range 800, MP 200→400 (+20/lv), CD 30→20s (−1/lv) (map 0.9.8.0).
+  - Wiki ghi công thức (map không ghi công thức): `(MP×3) + INT + (Max HP − Current HP)`. (*Mediator*)
+  - Dùng: cast lên tank hoặc summon đang thấp máu giữa bầy quái/boss để nổ dmg lớn.
+- **Mark for Death** (Ult T): đánh dấu 1 địch: chịu ×2 dmg từ non-hero, cộng thêm dmg xuyên giáp cho mọi hit và giảm MS. Range 1000, CD 90s.
+  - Map 0.9.8.0: +100→200 (+20/lv) dmg xuyên giáp, −15→40% (+5%/lv) MS, kéo dài 15→25s (+2/lv), MP 300→500 (+50/lv), MASTER 600 (Wiki ghi 3 lv đầu).
+  - Wiki ghi: dmg xuyên giáp cộng trước khi nhân đôi cho non-hero (thực tế ×2 lượng bonus này) và trước buff/debuff (Bravery, Protect, Deprotect, Death Screech...). (*Mediator*)
+  - Dùng: gắn lên boss khi quân Invitation + Clone (hoặc summon team) đang vây đánh để tối đa sát thương.
+
+### Oracle
+
+Debuffer/support & summoner INT (wiki 0.9.7.x). Đảo buff địch thành debuff, xoay Bravery/Faith/Pain/Fog, rỉa diện rộng bằng Scourge và gọi Neo Bahamut. (*Oracle*)
+
+- **Jinx** (Innate, D): giải mọi buff tích cực trên 1 địch và chuyển thành debuff tương ứng trong 20s nếu có. MP 80, CD 15s (map 0.9.8.0), range 800.
+  - Wiki ghi bảng chuyển đổi: Protect→Deprotect, Shell→Deshell, Bravery→Pain, Faith→Fog, Haste→Slow. (*Oracle*)
+  - Dùng: phản đòn mỗi khi boss tự buff; rẻ MP và CD ngắn.
+- **Blind** (Q): làm mù 1 địch, giảm một nửa tỉ lệ đánh trúng. Range 700, MP 100→200 (+10/lv), CD 15→5s (−1/lv). Thời gian 12→48s (+4/lv), MASTER 60s (map 0.9.8.0). (*Oracle*)
+  - Dùng: giảm DPS đòn đánh thường của boss vật lý.
+- **Predict Strength** (W): đồng minh nhận **Bravery** (+50% dmg vật lý, giải Pain); địch nhận **Pain** (−33% dmg vật lý, giải Bravery). Range 800, MP 100→280 (+20/lv), MASTER 300; CD 20→10s (−1/lv). Thời gian 15→60s (+5/lv), MASTER 75s (map 0.9.8.0).
+  - Wiki ghi: cầm White Materia giảm 60% thời gian nhưng đổi thành Bravera (+100%) / Painra (−50%). (*Oracle*)
+  - Dùng: buff carry vật lý hoặc debuff boss đánh tay.
+- **Predict Magic** (E): đồng minh nhận **Faith** (+50% hiệu lực phép, giải Fog); địch nhận **Fog** (−33% hiệu lực phép theo map 0.9.8.0; Wiki ghi −25%, giải Faith). Range 800, MP 100→280 (+20/lv), MASTER 300; CD 20→10s (−1/lv). Thời gian 15→60s (+5/lv), MASTER 75s (map 0.9.8.0).
+  - Wiki ghi: cầm White Materia giảm 60% thời gian nhưng đổi thành Faithra (+100%) / Fogra (−50%). (*Oracle*)
+  - Dùng: tự buff Faith trước Scourge, buff mage team hoặc dập dmg phép boss.
+- **Scourge** (R, Non-elemental Spell): gây dmg phép theo nhịp độc mỗi 0.5s trong 10s (20 tick) và làm chậm MS địch quanh mục tiêu. Range 800, MP 150→600 (+50/lv), MASTER 750; CD 20s (map 0.9.8.0).
+  - Dmg/tick (map 0.9.8.0): `([50/66/83/100/116/133/150/166/183/200/250] + floor(INT / 2)) × Inner Mana spell power` (với `Inner Mana spell power = 1 + 100% × mana% × (1 + 10% × effective Inner Mana prof)`; Mind Charge ×2, Concentration ×1.5 khi full mana). Wiki ghi công thức gốc: `MP/3 + INT/2`, trúng 20 lần. (*Oracle*)
+  - Dùng: giữ MP cao và buff Faith trước khi thả Scourge để dọn quái hoặc rỉa boss (suy luận).
+- **Neo Bahamut** (Ult T): triệu hồi Neo Bahamut, Dragon God of Space, trong 60s. MP 1500, CD 300→150s (−30/lv) (map 0.9.8.0; Wiki ghi 300/270/240s cho 3 lv), range 700. (Các mức L7–L11 trong data map bị ghi nhầm tooltip chiêu khác, bỏ qua.)
+  - Base stats (wiki 0.9.7.x): 10000 HP, 145 armor, 554–662 dmg, 56% MRes. Scaling (+10%/điểm Inner Mana): +0.6 dmg/INT, +9 HP/INT.
+  - Skill: Null Evasion, Splash Attack, Giga Flare. (*Oracle*)
+  - Dùng: tanker/DPS chủ lực trong pha boss; chi phí MP rất cao (1500) nên canh MP trước khi gọi (suy luận).
+
+### Lancer / Dragoon
+
+Bản 0.9.8.0 đổi Lancer thành **Dragoon** (chiến binh giáo STR cận chiến, bộ chiêu khác hẳn wiki 0.9.7.x). Giảm né tránh địch, tích Life of the Dragon để nổ Ult lửa diện rộng.
+
+- **Eye of the Dragon** (Innate, passive): miễn nhiễm trạng thái mù (blind). (map 0.9.8.0)
+- **Sonic Thrust** (Q): lao tới mục tiêu, gây dmg mọi địch trên đường lao và đâm mục tiêu; giảm né tránh cộng dồn đến khi về 0. Range 900, MP 150 (lv1–10), MASTER 200; CD 20s.
+  - Dmg: `(5×MP + 4×STR) × (1 + 0.1×Spear prof)`. Giảm né: −5/stack (tối thiểu 0).
+  - Dùng: mở giao tranh/áp sát, bào né để khuếch đại sát thương Drakesbane và Rise of the Dragon.
+- **Drakesbane** (W): quét giáo góc 180°, tầm 400 (cast range toàn bản đồ/tức thì), mang nguyên tố đòn đánh hiện tại. MP 150, CD 5s.
+  - Dmg: `(3×MP + 4×STR) × (1 + 0.1×Spear prof) × (1 + 0.006×(Accuracy − target Evasion))`.
+  - **Life of the Dragon**: 50% tỉ lệ mỗi lần trúng (bảo đảm kích hoạt sau 3 lần trượt liên tiếp), kéo dài 15s, tăng +10% dmg vật lý và mở khóa Ult.
+  - Dùng: spam mỗi 5s để giữ Life of the Dragon; mạnh hơn rõ rệt sau khi Sonic Thrust giảm né địch.
+- **Dragon Ally** (E): gọi rồng đồng minh vĩnh viễn (gọi con mới thì con cũ chết sau 30s). MP 300, CD 30s.
+  - Cấp rồng: lv1–2 Young Dragon, lv3–4 Dragon, lv5–6 Elder Dragon, lv7–8 Ancient Dragon, lv9–10 Ancient Wyrm, MASTER Greater Dragon.
+  - Dmg: `base attack dmg × (1 + 0.04×Spear prof)` (+ shared summon bonuses; Spear prof lấy tại lúc triệu hồi).
+  - Dùng: gọi lại mỗi khi lên mốc rồng mới hoặc tăng Spear prof (suy luận).
+- **Jump** (R): nhảy vọt đập xuống mục tiêu, gây dmg AoE bán kính 300 (đường kính 600). Range 900, MP 60→240 (+20/lv), MASTER 300; CD 30s.
+  - Dmg: `(MP + STR) × 0.01 × (min(1000, khoảng cách xuất phát) + 200) × (1 + 0.1×Spear prof)`.
+  - Dùng: nhảy từ xa (gần max range 900) để tối đa hệ số khoảng cách trước khi nối Sonic Thrust/Drakesbane.
+- **Rise of the Dragon** (Ult T): yêu cầu và tiêu hao **Life of the Dragon**. Bùng lửa diện rộng bán kính 300, gây Physical Fire dmg lớn và stun 1.5s. Range 800, MP 460/580/700/820/940/1200 (+120/lv, MASTER 1200), CD 90s.
+  - Dmg: `(4×MP + 4×STR) × (1 + 0.1×Spear prof) × (1 + 0.01×(Accuracy − target Evasion))`; +50% dmg nếu mục tiêu dưới 30% HP.
+  - Dùng: đợi Life of the Dragon từ Drakesbane, giảm né bằng Sonic Thrust rồi dồn khi boss dưới 30% HP.
+
+- **Lancer cũ (wiki, 0.9.7.x)**:
+  - **Dragon Eye** (Innate): đòn đánh thường scale theo khoảng cách `0.2 + Distance/500` (100→40%, 400→100%, 700→160%, cap 800 = 180%). (*Lancer*)
+  - **Dragon Breath** (Q, Dragon Technique): thổi lửa hình nón 7 hit; MP 220→300, CD 25→21s; base `MP + (STR+AGI+INT)/4`, +20%/Spear prof. (*Lancer*)
+  - **Dragon Slam** (W, Dragon Technique): đập đất hệ Earth đẩy lùi + stun 2s; MP 120→200, CD 20→16s; base `MP×3 + STR+AGI+INT`, +20%/Spear prof. (*Lancer*)
+  - **Dragon Ally** (E): gọi rồng vĩnh viễn (gọi con mới con cũ chết sau 30s); MP 300, CD 30s. (*Lancer*)
+  - **Attack Speed Plus** (R, burst): passive +8→40% AS (+8/lv); bật 200 MP để ×2 trong 15s, CD 60s. (*Lancer*)
+  - **Jump** (Ult, Spear Technique): nhảy từ xa (range 800) gây dmg AoE (splash 50%); MP 400→600, CD 45→35s; base `(MP+STR+AGI+INT) × (Distance/50 + 4)`. (*Lancer*)
+
+### Ninja
+
+Sát thương vật lý AGI, cơ động cao với Dual Wield, burst cự ly gần và sinh tồn tạm bằng Trance. (*Ninja*)
+
+- **Dual Wield** (Innate, passive): cầm thêm 1 vũ khí ở tay phụ (offhand) thay vì gear offhand. (*Ninja*)
+- **Ambush** (Q, Dagger Technique): lướt tức thì tới mục tiêu. Range 700, MP 100→300 (+20/lv), CD 20→10s (−1/lv).
+  - Hiệu ứng (map 0.9.8.0): đứng **trong 420 range** thì lao ra sau lưng và gây **×3 dmg** (không stun); ở **ngoài 420 range** thì gây dmg thường + **stun 2.5s**. Wiki ghi ngược ở dòng công thức (`>420` mới ×3 dmg và không stun), mâu thuẫn với mô tả của chính wiki. (*Ninja*)
+  - Dmg (map 0.9.8.0): `([100→300 (+20/lv)] + 3 × AGI) × (1 + 10% × Dagger proficiency)`. Wiki ghi công thức cũ chưa có hệ số Dagger proficiency.
+  - Dùng: mở giao tranh/ngắt cast từ xa (>420); áp sát (≤420) để burst ×3 dmg. (suy luận)
+- **Battle Ward** (W): triệu hồi 1 bóng Ninja đứng yên tại vị trí chỉ định, phóng shuriken đánh quái gần cho tới khi bị phá hủy hoặc hết 30s. Range 600, MP 150, CD 5s. (*Ninja*)
+  - Dùng: cắm thêm nguồn dmg phụ khi trụ vị trí hoặc đánh boss; CD ngắn (5s) nên gọi lại thường xuyên. (suy luận)
+- **Yuffie's Shuriken** (E, Dagger Technique): ném shuriken lớn quay quanh hero, gây dmg mọi mục tiêu chạm phải.
+  - MP 150→330 (+20/lv), MASTER 400. CD 20→10s (−1/lv).
+  - Dmg mỗi lần chạm (map 0.9.8.0): `([750→1650 (+100/lv), MASTER 2000] + 3 × AGI) × (1 + 10% × Dagger proficiency) × (1 + 0.2% × Evasion)`. Wiki ghi công thức cũ `(MP×5) + 3×AGI` (khớp phần số lv1–5, thiếu hệ số Dagger và Evasion).
+  - Canh vị trí tốt có thể trúng 1 mục tiêu 3 lần/cast, thực tế thường là 2 lần. (*Ninja*)
+  - Dùng: dọn quái và DPS boss cự ly gần; hưởng lợi khi tăng Dagger proficiency và Evasion. (suy luận)
+- **Rage** (R): tăng tốc đánh và **+10% dmg gây ra**, nhưng nhận thêm **+60% dmg** trong 20s. CD 30s.
+  - Tốc đánh (map 0.9.8.0): 60%→105% (+5%/lv), MASTER 120%. Wiki ghi: 120%→160% (lv1–5). (*Ninja*)
+  - MP 50→150 (+10/lv).
+  - Dùng: bật khi an toàn hoặc ghép với Trance để gánh phần +60% dmg nhận vào. (suy luận)
+- **Trance** (Ult T): sống sót qua mọi đòn chí mạng trong 8s, sau đó bị **exhausted** 15s (không vào lại Trance được; wiki ghi: −80% tốc đánh, −30% tốc chạy).
+  - MP 400. CD (map 0.9.8.0): 120/110/100/90/80s, MASTER 60s (wiki ghi lv1–3: 120/110/100s). (*Ninja*)
+  - Dùng: câu giờ sống sót trước pha burst boss hoặc kết hợp Rage xả dmg liều 8s rồi rút ra khi hết buff. (suy luận)
+
+### Calculator
+
+Pháp sư INT dùng Rod, chuyên combo burst AoE ba nguyên tố lửa/sét/băng và hạ kháng bằng Imperil. (*Calculator*)
+
+- **Mind Charge** (Innate / phím D): tập trung năng lượng trong 10s, **nhân đôi (×2)** uy lực mọi spell cast trong thời gian này, nhưng giảm **30 armor**. MP 400, CD 60s (map 0.9.8.0; wiki không ghi CD). (*Calculator*)
+  - Dùng: bật trước chuỗi Imperil → Blizzaga / Thundaga / Firaga để dồn burst; cẩn thận đòn vật lý khi bị −30 armor. (suy luận)
+- **Firaga** (Q, Fire-elemental Spell): ném cầu lửa lớn vào 1 mục tiêu, gây dmg lửa nặng. Range 800, CD 5s.
+  - MP 170→350 (+20/lv), MASTER 400.
+  - Dmg (map 0.9.8.0): `([680→1400 (+80/lv), MASTER 1600] + 3 × INT) × Rod spell power`. `Rod spell power = 1 + 50% × tỉ lệ MP hiện tại × (1 + 10% × effective Rod proficiency)`; Mind Charge ×2, Concentration ×1.5 ở đầy mana. Wiki ghi công thức cũ chưa có Rod spell power. (*Calculator*)
+  - Dùng: spam DPS đơn mục tiêu nhờ CD 5s; giữ MP cao để tối ưu Rod spell power. (suy luận)
+- **Thundaga** (W, Thunder-elemental Spell): phóng sét đánh nhiều mục tiêu và **shock** mục tiêu chính trong 3s. Range 600, CD 15s.
+  - Số mục tiêu (map 0.9.8.0): 3→12 (+1/lv), MASTER 15 (wiki lv1–5: 3–7).
+  - MP 250→520 (+30/lv), MASTER 600.
+  - Dmg mỗi mục tiêu (map 0.9.8.0): `([500→1040 (+60/lv), MASTER 1200] + 3 × INT) × Rod spell power`. Wiki ghi công thức cũ chưa có Rod spell power.
+  - Shock giảm 100% tốc đánh và tốc chạy, khiến mục tiêu nhận Technical bonus dmg từ đòn Ice. (*Calculator*)
+  - Dùng: mở combo lên boss để shock rồi nối ngay Blizzaga ăn bonus dmg Ice. (suy luận)
+- **Blizzaga** (E, Ice-elemental Spell): bắn 3 sóng băng hình nón (mỗi 0.1s đi 200 range, AoE 200, biến mất sau 0.6s hoặc chạm vật cản); sóng giữa khi tan tách thành **4 mảnh nhỏ** bay ngẫu nhiên. Range 900. (*Calculator*)
+  - MP 340→700 (+40/lv), MASTER 800. CD 30→20s (−1/lv).
+  - Dmg mỗi đợt sóng (map 0.9.8.0): `([221→455 (+26/lv), MASTER 520] + 1.5 × INT) × Rod spell power`. Dmg mỗi mảnh: `([85→175 (+10/lv), MASTER 200] + INT) × Rod spell power`. Wiki ghi công thức cũ chưa có Rod spell power.
+  - Dùng: dọn quái AoE và xả sau Thundaga (shock) để kích Technical bonus Ice. (suy luận)
+- **Frog** (R): biến 1 quái thường thành cóc (không tác dụng lên Hero), cấm đánh/cast và đưa armor lẫn magic defense về 0. (*Calculator*)
+  - Thời gian (map 0.9.8.0): 6→24s (+2/lv), MASTER 30s. MP 100→200 (+10/lv). CD 20s.
+  - Dùng: vô hiệu hóa quái nguy hiểm/giáp dày rồi dồn phép kết liễu. (suy luận)
+- **Imperil** (Ult T): hạ toàn bộ kháng nguyên tố của mục tiêu và kẻ địch xung quanh xuống 1 bậc. Range 800, CD 120s. Thời gian wiki ghi: 10/12/14s (lv1–3; map tooltip không ghi).
+  - MP 350→600 (+50/lv).
+  - Thang bậc (map 0.9.8.0): `Absorb → Immune → 50% → 20% → 0% → −60% → −100% → Lethal`. Kháng âm làm tăng dmg nhận; **Lethal** giết ngay quái thường trúng nguyên tố tương ứng (Hero và quái có kháng chịu ×2 dmg). Wiki ghi thang cũ ngắn hơn (Absorb → nullify → 50% → ×1.6 → Instant Death). (*Calculator*)
+  - Dùng: bật Mind Charge + Imperil rồi xả chuỗi Thundaga → Blizzaga → Firaga vào boss. (suy luận)
+
+### Prophet
+
+Healer / Support INT dùng Staff, chuyên hồi phục đội hình, tẩy debuff, buff toàn diện và cứu team bằng Infinity. (*Prophet*)
+
+- **Pray** (Innate / phím D): channel hồi HP và MP mỗi giây cho đồng đội xung quanh cho đến khi hủy.
+  - Hồi (map 0.9.8.0): mỗi giây cộng `P = floor[(50 + floor(INT / 4)) × Staff power]` vào lượng hồi chờ (queued recovery); tick HP roll 93.75%–100%, tick MP roll 23.4375%–25% (≈ 1/4 base). Wiki ghi base `50 + INT/4`, MP = 25% base, tick theo Global Second Timer. (*Prophet*)
+  - Dùng: duy trì HP/MP đội hình lúc không cần cast skill khác. (suy luận)
+- **Holy Blast** (Q, Life Spell): bắn tia thánh gây dmg **xuyên magic defense** và **stun 3s** mục tiêu; quái trúng trên đường bay chịu **66% dmg**. Range 700.
+  - MP 160→340 (+20/lv), MASTER 400. CD 25→20s (−0.5/lv).
+  - Dmg trực tiếp (map 0.9.8.0): `([960→2040 (+120/lv), MASTER 2400] + 4 × INT) × Staff spell power`. `Staff spell power = 1 + 50% × tỉ lệ MP hiện tại × (1 + 10% × effective Staff proficiency)`; Mind Charge ×2, Concentration ×1.5 ở đầy mana. Wiki ghi công thức cũ chưa có Staff spell power. (*Prophet*)
+  - Dùng: ngắt cast boss bằng stun 3s và xuyên quái kháng phép cao. (suy luận)
+- **Blessing of Light** (W, Life Spell): hồi HP, hồi MP và **giải ailment** cho đồng đội xung quanh (bản thân Prophet chỉ được hồi HP, không hồi MP).
+  - MP 140→500 (+40/lv), MASTER 600. CD 25→15s (−1/lv).
+  - Hồi (map 0.9.8.0): `floor[(3 × MP + 3 × INT) × Staff power]` HP và **25%** làm MP cho đồng đội (caster chỉ nhận HP). Wiki lưu ý caster luôn được hồi sau cùng, nên để tận dụng Serenity cần đang đầy 100% HP. (*Prophet*)
+  - Dùng: hồi team và tẩy debuff ngay sau đòn AoE/ailment của boss. (suy luận)
+- **Blessing of Might** (E): buff đồng đội xung quanh tăng dmg, armor, **+100% HP regen**, **+25 accuracy** và **+25 evasion**. CD 30s.
+  - +Dmg: 60→240 (+20/lv), MASTER 300. +Armor: 12→48 (+4/lv), MASTER 60.
+  - Thời gian: 20→40s (+2/lv). MP 120→300 (+20/lv), MASTER 350.
+  - Là một trong số ít buff tác dụng lên cả Battle Ward của Ninja. (*Prophet*)
+  - Dùng: bật trước pha DPS boss hoặc khi team cần tăng cứng và né/chính xác. (suy luận)
+- **Divine Shield** (R): bọc 1 đồng đội (chỉ 1 mục tiêu mỗi lúc theo wiki), hấp thụ **50% dmg** mục tiêu nhận bằng chính MP của Prophet trong 45s. Range 950, MP 100 (map 0.9.8.0; wiki không ghi MP), CD 5s. (*Prophet*)
+  - Mỗi 1 MP chặn: 2→4.25 (+0.25/lv), MASTER 5 dmg.
+  - Dùng: bảo vệ tank hoặc DPS bị focus, đặc biệt hiệu quả khi có Pray bù MP. (suy luận)
+- **Infinity** (Ult T): làm tất cả đồng đội xung quanh **miễn nhiễm dmg**; mục tiêu không thể nhận lại Infinity trong **25s**.
+  - Thời gian: 5→10s (+1/lv). MP 500→1000 (+100/lv). CD 180→140s (−10/lv), MASTER 120s. (*Prophet*)
+  - Dùng: chặn pha wipe/nuke lớn của boss cho cả đội hình. (suy luận)
+
+### Dark Knight
+
+Bruiser hybrid STR/INT (Greatsword + Sword + Staff). Không có trang wiki (chỉ dữ liệu map 0.9.8.0); lối chơi hy sinh HP đổi sát thương, hút máu tự trụ và kháng khống chế.
+
+- **Ailment Defense** (Innate, passive, map 0.9.8.0): kháng knockback, **Stun** và **Freeze**; khi dính vẫn giữ quyền điều khiển nhưng bị làm chậm ngắn.
+- **Darkness** (Q, Life Spell): hy sinh **12.5% (1/8) max HP** để gây dmg **xuyên mọi phòng thủ** lên tất cả kẻ địch xung quanh. CD 15s.
+  - MP 200→650 (+50/lv), MASTER 800.
+  - Dmg mỗi mục tiêu (map 0.9.8.0): `([800→2600 (+200/lv), MASTER 3200] + 6 × INT) × Staff spell power`. `Staff spell power = 1 + 50% × tỉ lệ MP hiện tại × (1 + 10% × effective Staff proficiency)`; Mind Charge ×2, Concentration ×1.5 ở đầy mana.
+  - Dùng: dọn quái/nuke xuyên thủ, đồng thời chủ động hạ HP để tăng dmg Minus Strike và giáp khi bật Dark Power. (suy luận)
+- **Minus Strike** (W, Greatsword Technique): chém 1 mục tiêu bằng sức mạnh undead; **HP càng thấp dmg càng lớn**. Range 140.
+  - MP 150→420 (+30/lv), MASTER 500. CD 20→10s (−1/lv).
+  - Dmg (map 0.9.8.0): `500 + [([4500→12600 (+900/lv), MASTER 15000] + 25 × STR) × (1 + 10% × Hybrid proficiency) / max(1, sqrt(HP% hiện tại / 4))]`. `Hybrid proficiency = floor((effective Greatsword + Sword + Staff proficiency) / 2)`.
+  - Dùng: tung ngay khi HP thấp (từ Darkness hoặc đòn boss); ở ≤4% HP mẫu số chạm mức 1 cho dmg tối đa. (suy luận)
+- **Drain Attack** (E): trong 15s, đòn đánh thường và tech gây ít dmg hơn nhưng **hút 50% dmg gây ra về HP**. CD 60s.
+  - Giảm dmg gây ra (map 0.9.8.0): 48%→30% (−2%/lv), MASTER 25%. MP 200→560 (+40/lv), MASTER 600.
+  - Dùng: bật khi máu thấp để tự hồi qua đánh thường và Minus Strike. (suy luận)
+- **HP Regeneration Plus** (R, burst): passive cộng hồi HP/giây; kích hoạt để **×2** bonus trong 15s. MP 200, CD 60s.
+  - +HP/s (map 0.9.8.0): 8→80 (+8/lv), MASTER 100.
+  - Dùng: bù lượng HP mất liên tục do Darkness; bấm burst khi cần ổn định máu. (suy luận)
+- **Dark Power** (Ult T): tăng mạnh tốc đánh, **+50% tốc chạy**, tăng mạnh phòng thủ khi máu càng gần cạn, và hồi MP mỗi nhát chém. MP 10, CD 180s.
+  - Tốc đánh (map 0.9.8.0): 150%→250% (+20%/lv). Hồi MP/hit: 40/50/60/70/80, MASTER 100. Thời gian: 10→20s (+2/lv).
+  - Dùng: bật lúc máu thấp để vừa trâu vừa chém nhanh lấy MP spam Darkness/Minus Strike; có thể ghép Drain Attack nếu sợ tử vong. (suy luận)
+
+### Holy Swordsman
+
+Đấu sĩ lai STR/INT (Greatsword + Sword + Staff), tự hồi máu tốt, combo băng/nước và burst ngẫu nhiên với Finisher. (*Holy Swordsman*)
+
+- **Two-Handed** (Innate, passive): đánh nhanh và mạnh hơn khi không cầm offhand gear. Wiki ghi chi tiết: khi bắt đầu windup đòn đánh nhận +240% tốc đánh (không duy trì sau khi trúng nên thực tế thấp hơn) và +dmg phẳng `5 × Level Requirement` vũ khí (Celestial Weapons +725 dmg). (*Holy Swordsman*)
+- **Curaga** (Q, Life Spell): hồi lượng lớn HP cho 1 mục tiêu. Wiki lưu ý có thể cast lên quái Undead hoặc đồng đội dính Zombie để gây dmg (không target trực tiếp đồng đội undead bẩm sinh). (*Holy Swordsman*)
+  - MP 200→600 (+40/lv). CD 30→20s (−1/lv).
+  - Hồi (map 0.9.8.0): `(10 × MP + 5 × INT) × Staff power` HP (trước modifier mục tiêu). Wiki ghi công thức cũ chưa có Staff power.
+  - Dùng: hồi khẩn cấp cho bản thân/đồng đội hoặc đánh dmg vào quái undead. (suy luận)
+- **Liquid Steel** (W, Greatsword Technique): bắn thủy tinh linh nảy ngẫu nhiên giữa các kẻ địch gần, gây dmg nước. Range 450.
+  - Số hit (map 0.9.8.0): 3→12 (+1/lv), MASTER 15 (wiki lv1–5: 3–7; mỗi mục tiêu có thể trúng tối đa một nửa tổng số hit, ở Master tối đa 8 hit). (*Holy Swordsman*)
+  - MP 200→600 (+40/lv). CD 25→15s (−1/lv).
+  - Dmg mỗi hit (map 0.9.8.0): `([400→1200 (+80/lv)] + 3 × STR + INT) × (1 + 10% × Hybrid proficiency)`. `Hybrid proficiency = floor((effective Greatsword + Sword + Staff proficiency) / 2)`. Wiki ghi công thức cũ chưa có Hybrid proficiency.
+  - Dùng: xả sau Eclipse (Frozen/Frosted) để kích Technical bonus dmg Water. (suy luận)
+- **Eclipse** (E, Greatsword Technique): bắn sóng băng theo đường thẳng, gây dmg băng nặng và **Freeze** mục tiêu. Range 800, CD 40s.
+  - Thời gian Freeze: 2→4.25s (+0.25/lv), MASTER 5s. MP 300→500 (+20/lv).
+  - Dmg mỗi mục tiêu (map 0.9.8.0): `([600→1000 (+40/lv)] + 5 × STR + 2 × INT) × (1 + 10% × Hybrid proficiency)`. Wiki ghi công thức cũ chưa có Hybrid proficiency.
+  - Quái có Ailment Defense giải Freeze ngay nhưng dính Frost thay thế; cả hai đều nhận Technical bonus dmg từ Water. (*Holy Swordsman*)
+  - Dùng: mở combo bằng Eclipse rồi nối Liquid Steel để ăn bonus Water. (suy luận)
+- **Finisher** (R): tập trung rồi tung ngẫu nhiên 1 trong 4 kết quả (map chia 26 phần). Range 256, MP 300→500 (+20/lv), CD 30→20s (−1/lv).
+  - **Failure**: 0 dmg; `[10→0]/26` (38.5%→0.0%, −1/26 mỗi lv). Wiki ghi: 40%→0% (−4%/lv).
+  - **Mighty Swipe**: `8/26` (30.8%; wiki ghi 32%). Dmg (map 0.9.8.0): `(200 + 3 × STR) × (10 + Hybrid proficiency)` vật lý bán kính 300 (wiki ghi Holy attack, không né/block được; công thức cũ `30×STR + 2000`).
+  - **Holy Strike**: `6/26` (23.1%; wiki ghi 24%). Dmg (map 0.9.8.0): `(50 + 2 × STR) × (10 + Hybrid proficiency)` vật lý đơn mục tiêu, **bỏ qua giảm sát thương** (wiki ghi Holy attack, coi armor = 0; công thức cũ `20×STR + 500`).
+  - **Elemental Quartet**: `[2→12]/26` (7.7%→46.2%, +1/26 mỗi lv; wiki ghi 4%→40%, MASTER 44%). Gây **9,999 pure base damage** theo nguyên tố gần nhất đã dùng gây dmg (map có skill ẩn `Latest Used Element` theo dõi); chưa dùng nguyên tố nào thì thất bại (wiki ghi có thể Omni-elemental).
+  - Trong lúc **Holy Power** bật, Finisher **luôn ra Holy Strike**. (*Holy Swordsman*)
+  - Dùng: dùng ngay sau Eclipse/Liquid Steel để khóa nguyên tố muốn ra cho Elemental Quartet, hoặc bật Holy Power để ép 100% Holy Strike ổn định. (suy luận)
+- **Holy Power** (Ult T): tăng **% dmg** (theo quy tắc WC3: base + STR bonus, không tính +dmg phẳng), tăng **armor**, **+100% HP regen**, hồi **MP mỗi nhát đánh** và ép Finisher luôn ra **Holy Strike**. MP 0, CD 180s. (*Holy Swordsman*)
+  - +Dmg: 50%→100% (+10%/lv). +Armor: 25→75 (+10/lv). Hồi MP/hit: 40/50/60/70/80, MASTER 100. Thời gian: 10→20s (+2/lv).
+  - Dùng: bật để đánh tay kết hợp spam Finisher đảm bảo Holy Strike xuyên giáp/giảm dmg và hồi MP liên tục. (suy luận)
+
+### Sorcerer
+
+Pháp sư INT (Inner Mana / Staff), nuke AoE cực nặng, khống chế mạnh bằng Sleep/Mass Cripple và triệu hồi Bahamut Zero. (*Sorcerer*)
+
+- **Sleep** (Innate / phím D): ru ngủ 1 mục tiêu **20s**; bị gây bất kỳ dmg nào sẽ tỉnh nhưng **đòn đánh thức gây ×2 dmg**. MP 400, CD 45s, range 700 (map 0.9.8.0). Không bị Ailment Defense chặn nên tác dụng bình thường lên hầu hết boss. (*Sorcerer*)
+  - Dùng: ru ngủ boss/mục tiêu khó trước khi xả đòn burst lớn nhất (như Flare) để ăn ×2 dmg. (suy luận)
+- **Flare** (Q, Non-elemental Spell): gây dmg phép cực lớn lên mục tiêu và quái xung quanh, **stun 4s**. Range 800, CD 30s.
+  - MP 460→1000 (+60/lv), MASTER 1200.
+  - Dmg mỗi mục tiêu (map 0.9.8.0): `([1840→4000 (+240/lv), MASTER 4800] + 4 × INT) × Inner Mana spell power`. `Inner Mana spell power = 1 + 100% × tỉ lệ MP hiện tại × (1 + 10% × effective Inner Mana proficiency)`; Mind Charge ×2, Concentration ×1.5 ở đầy mana. Wiki ghi công thức cũ chưa có Inner Mana spell power. (*Sorcerer*)
+  - Dùng: skill nuke + stun AoE chủ lực; giữ MP cao khi cast để hưởng tối đa Inner Mana spell power. (suy luận)
+- **Holy** (W, Life Spell): hồi HP cho đồng đội sống xung quanh và gây dmg kẻ địch xung quanh **xuyên magic defense** (lượng heal = dmg). CD 40s.
+  - MP 350→800 (+50/lv), MASTER 1000.
+  - Dmg/Heal (map 0.9.8.0): `([700→1600 (+100/lv), MASTER 2000] + 2 × INT) × Staff spell power`. Wiki lưu ý caster luôn nhận heal sau cùng, nên để tận dụng Serenity cần đầy 100% HP trước khi bấm. (*Sorcerer*)
+  - Dùng: vừa dọn quái kháng phép cao vừa hồi máu đồng đội cận chiến. (suy luận)
+- **Mass Cripple** (E): làm suy yếu kẻ địch xung quanh — giảm **20% tốc chạy**, giảm tốc đánh và giảm dmg đánh cơ bản. CD 45s.
+  - Giảm tốc đánh (map 0.9.8.0): 20%→40% (+2%/lv). Giảm base dmg: 20%→60% (+4%/lv).
+  - Thời gian: 15→25s (+1/lv). MP 150→650 (+50/lv).
+  - Quái dính Cripple nhận Technical bonus dmg từ đòn Thunder. (*Sorcerer*)
+  - Dùng: giảm áp lực dmg của boss/bầy quái và tạo điều kiện cho đồng đội gây dmg Thunder. (suy luận)
+- **MP Regeneration Plus** (R, burst): passive cộng hồi MP/giây; kích hoạt **50 MP** để **×2** bonus trong 15s. CD 60s.
+  - +MP/s (map 0.9.8.0): 5→50 (+5/lv), MASTER 60 (wiki lv1–5: 5–25). (*Sorcerer*)
+  - Dùng: duy trì MP cao nuôi spell power và tích 2000 MP triệu hồi Bahamut Zero. (suy luận)
+- **Bahamut Zero** (Ult T): triệu hồi rồng thần Bahamut Zero trong **60s**. MP 2000, range 700.
+  - CD (map 0.9.8.0): 300/270/240/210/180s, MASTER 150s (wiki lv1–3: 300/270/240s).
+  - Thông số từ wiki (map tooltip không ghi): 12,000 HP, 178 Armor, 605–760 dmg, 56% Magic Reduction; scale theo INT (tăng thêm 10%/điểm Inner Mana proficiency): **+0.65 dmg/INT**, **+10 HP/INT**; kỹ năng gồm Splash Attack, Null Evasion, Tera Flare. (*Sorcerer*)
+  - Dùng: gọi khi đánh boss lớn sau khi gom đủ 2000 MP để bổ sung nguồn sát thương dài hạn. (suy luận)
+
+### Necromancer
+
+Summoner / Pháp sư INT hệ Undead dùng Staff, gọi đàn lính từ xác, debuff tăng dmg nhận và nuke AoE hồi undead. (*Necromancer*)
+
+- **Undying** (Innate, passive): Necromancer là Undead — **nhận dmg từ heal trực tiếp**, nhưng miễn nhiễm phần lớn heal lan từ đồng đội và hiệu ứng Regen; khi chịu đòn chí mạng tự hồi sinh với **25% HP** (Endure).
+  - CD hồi sinh (map 0.9.8.0): **90s**. Wiki ghi: **30s**. (*Necromancer*)
+- **Raise Dead** (Q): gọi 1 skeleton + 1 zombie từ xác gần đó (range 600); điều khiển nhanh hơn khi đứng gần Necromancer. MP 100→300 (+20/lv), CD 3s.
+  - Thời gian sống (map 0.9.8.0): 30→60s (+3/lv) (wiki lv1–5: 30–42s).
+  - Bậc quái (map 0.9.8.0): L1–2 Skeleton & Zombie; L3–4 Skull Defender & Zombie Warrior; L5–6 Dead Bones & Ghast; L7–8 Skull Warrior & Forbidden; L9–10 Skull Knight & Zombie Warlock; MASTER Skeleton Champion & Shambling Corpse.
+  - Chi tiết wiki (mọi unit có Undead Touch): skeleton lv9+ có 15% đánh ×2; zombie mọi lv có **Release** (hồi HP hiện tại cho đồng đội gần và gây dmg phép non-elemental tương đương cho địch gần); lv5+ có **Plague** (DoT phép AoE); lv9+ có **Deadly Poison** (độc mỗi đòn). (*Necromancer*)
+  - Dùng: gom xác từ Death Screech để duy trì đàn lính; đứng gần đàn để tăng tốc điều khiển. (suy luận)
+- **Death Screech** (W): khiến kẻ địch xung quanh **nhận +30% dmg** và **giảm 30% hồi máu**, đồng thời tạo **3 xác** quanh Necromancer. CD 45s.
+  - Thời gian: 15→25s (+1/lv). MP 400→600 (+20/lv).
+  - Xác sinh ra không biến mất cho đến lần dùng Death Screech kế tiếp. (*Necromancer*)
+  - Dùng: mở combo trước Raise Dead để có xác ngay cả khi đánh boss và khuếch đại dmg cho toàn đội lẫn Oblivion. (suy luận)
+- **Drain** (E, Life Spell): channel hút HP từ 1 kẻ địch trong 10s (10 tick mỗi 1s; ngắt nếu ra ngoài range — cast range 700, wiki ghi giữ kênh tối đa 1000). CD 20s.
+  - MP 150→330 (+20/lv), MASTER 400.
+  - Dmg/giây (map 0.9.8.0): `floor[(2 × MP + INT) × Staff power]` (hồi HP bằng dmg thực tế gây ra, tối đa theo max HP). Wiki ghi công thức cũ chưa có Staff power. (*Necromancer*)
+  - Dùng: nguồn hồi máu chính và an toàn nhất vì Necromancer bị dmg bởi heal trực tiếp từ đồng đội. (suy luận)
+- **Osmose** (R, Life Spell): hút MP từ 1 kẻ địch (0 MP). Range 700, CD 30→10s (−2/lv).
+  - MP hút (map 0.9.8.0): `floor[([200→600 (+40/lv)] + 2 × INT) × Staff power]` (hồi đúng lượng MP thực hút, giới hạn bởi MP còn lại của địch và max MP của mình). Wiki ghi công thức cũ `(lvl+4)×40 + 2×INT` chưa có Staff power. (*Necromancer*)
+  - Dùng: bù mana miễn phí để giữ Staff power cao và gom MP cho Oblivion. (suy luận)
+- **Oblivion** (Ult T, Life Spell): phủ vùng rộng năng lượng tối trong **8s** (range 1000, pulse mỗi **0.8s** = 10 đợt), gây dmg nặng lên địch và hồi HP cho đồng đội Undead/zombie. CD 180s.
+  - MP 1000→2000 (+200/lv).
+  - Dmg mỗi đợt (map 0.9.8.0): `3 × ([333/400/466/533/600/666] + floor(INT / 2)) × Staff spell power` (xấp xỉ `MP + 1.5 × INT`).
+  - Hồi undead mỗi đợt (map 0.9.8.0): hero undead hồi `93.75%–100%` của `floor(([333/400/466/533/600/666] + floor(INT / 2)) × Staff spell power)` (≈ 1/3 dmg); đơn vị undead khác hồi **một nửa** (≈ 1/6 dmg). Hồi trực tiếp, không chịu ảnh hưởng bởi Ring of Rejuvenation. (*Necromancer*)
+  - Dùng: tung ngay sau Death Screech để vừa nuke AoE vừa hồi máu cho bản thân và đàn lính. (suy luận)
+
+### Freelancer
+
+Job tùy biến (chỉ có trên wiki, không có trong danh sách hero map 0.9.8.0): tự chọn Q/W/E/R từ các job đã master và cộng dồn sức mạnh qua Stack Momentum. (*Freelancer*)
+
+- **Versatility** (Innate, passive): tăng chỉ số cơ bản (base stats) cho mỗi **Ultimate Mastery** đã đạt được ở các job khác. (*Freelancer*)
+- **Q / W / E / R** (tự chọn): không có bộ kỹ năng riêng; chọn 4 kỹ năng (1 kỹ năng mỗi ô) từ bất kỳ job nào đã **master**. (*Freelancer*)
+  - Dùng: phối ghép combo tối ưu theo hướng build từ kho skill đã master. (suy luận)
+- **Stack Momentum** (Ult T): cộng dồn buff tăng **(25% × số stack)** mọi dmg và heal gây ra trong **30s**. Dùng lại khi đang còn buff sẽ thêm 1 stack (tốn thêm MP) **nếu đã thực hiện ít nhất 20 đòn đánh thường**; nếu chưa đủ 20 đòn thì chỉ làm mới thời gian, không thêm stack. (Wiki không ghi chi tiết MP/CD.) (*Freelancer*)
+  - Dùng: xen kẽ đánh thường để đủ 20 hit mỗi chu kỳ 30s nhằm đẩy stack dmg/heal càng cao càng tốt. (suy luận)
