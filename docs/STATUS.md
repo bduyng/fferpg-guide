@@ -28,7 +28,7 @@ Server: FFERPG, https://discord.com/channels/937987376008024104 (user is logged 
 - Gotchas: gear level/class are often inherited from base items (absent in w3t) — inferred from tooltip type; Loki/Celestial candidate lists are marked `approx`. Item `ihtp` ("life") is the gear tier used by Loki/Bali.
 - Open: item drop sources only as JASS trigger names (`sources.script`); enemy drop tables not mapped to monsters/areas.
 
-## In progress: quest list + quest graph + counter jobs (map 0.9.8.0)
+## Done: quest list + quest graph + counter jobs (map 0.9.8.0, 2026-12-20)
 Goal (user, 2026-12-20): list every quest, how quests relate, and which job counters each quest boss (inferred where needed).
 - Done: `scripts/build_quests.py` → `data/quests.json` (94 quests: 21 main incl. duplicate log #7 Dark Knight/Necrophobe, 73 side; Save Timmy alt define merged as variant). `scripts/quests_md.py` writes GUIDE section 9 (re-run after the JSON changes).
 - Method: quest engine `Quest_Define` + `Quest_AddStep/Hunt/Deliver` (step comments `// n. ...` name the trigger of custom steps; NPC of custom steps = `Unit_PlayersNearby(udg_TalkRange, gg_unit_X)` in that trigger). Relations = backward walk of call/trigger graph (callers incl. `ExecuteFunc("..")`, trigger Enable/Execute) from `Quest_MakeAvailable/Start` until a step hook / `Quest_StepDone` of another quest (`step`), another quest's start site (`with`), single-quest module (`module`), `Trig_QuestCount_Milestones` (`story-count` N), TEpilogue, TStorySkip*. Per start site only the nearest edges are kept.
@@ -36,4 +36,5 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Job elements (inferred): tooltip "X damage" / "X Spell" headers + `udg_DamageElement=n` inside library T<SkillName>. Holy/Dark are not damage-engine elements. Weak spots: summons (Ifrit/Shiva) have no element in tooltip; Archer "fiery arrows" not tagged.
 - Spot-check vs wiki: Kill Elmdor, Phoenix, Wendigo Hunt, Harpy Hunt, Dragon Hunt, Brothers prereq match; Lady Nashj/Brothers rewards 3000/2500 in map vs 2000/2000 wiki.
 - Gaps: bosses of early story quests (Find Mid/Stop Cid/Necrophobe, Cid Berserk) live in story modules not linked; stock WC3 hunt units show raw ids (nspg, nogr...); area = nearest of 13 travel waypoints.
-- Open: web page `/fferpg/quests` in `~/Developer/web/dota-wiki` (being built: `scripts/build-fferpg-quests.ts` → `src/data/fferpg-quests.json`, `src/routes/fferpg_.quests.tsx`), verify in browser (keepVisible tab), push, then mark this Done.
+- Web: https://dota-wiki-chi.vercel.app/vi/fferpg/quests (dota-wiki commit dffd10a; data via `bun scripts/build-fferpg-quests.ts` after re-running build_quests.py). Checked live: 94 cards, `?quest=<id>` selects a quest and shows the chain tree.
+- Nits open: chain tree "Cần trước" repeats ancestors reached by several paths (no dedupe); clicks in a hidden browse tab do nothing, test with DOM click or a keepVisible tab.
