@@ -1,2 +1,1 @@
-BTNEnvenomedSpear.png
 BTNGolemThunderclap.png

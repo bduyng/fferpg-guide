@@ -1,0 +1,1195 @@
+{
+ "source": "FFERPG 0.9.8.0 war3mapSkin.w3u/w3a",
+ "jobs": [
+  {
+   "name": "Squire",
+   "unit": "H000",
+   "icon": "BTNFFT_Squire_Male.png",
+   "skills": [
+    {
+     "id": "A0PP",
+     "name": "Defend",
+     "title": "Defend",
+     "key": null,
+     "icon": "PASBTNThickFur.png"
+    },
+    {
+     "id": "A17D",
+     "name": "Knot of Rust",
+     "title": "Knot of Rust",
+     "key": "Q",
+     "icon": "BTNGolemStormBolt.png"
+    },
+    {
+     "id": "A023",
+     "name": "Cover",
+     "title": "Cover",
+     "key": "W",
+     "icon": "BTNDevotion.png"
+    },
+    {
+     "id": "A003",
+     "name": "Accumulate",
+     "title": "Accumulate",
+     "key": "E",
+     "icon": "BTNSpell_Nature_Strength.png"
+    },
+    {
+     "id": "A1E7",
+     "name": "Move Burst",
+     "title": "Move Plus",
+     "key": "R",
+     "icon": "BTNBoots.png"
+    },
+    {
+     "id": "A0ON",
+     "name": "Sentinel",
+     "title": "Sentinel",
+     "key": "T",
+     "icon": "BTNDefend.png"
+    }
+   ]
+  },
+  {
+   "name": "Knight",
+   "unit": "H003",
+   "icon": "BTNFFT_Knight_Male.png",
+   "skills": [
+    {
+     "id": "A13S",
+     "name": "Rengeki",
+     "title": "Rengeki",
+     "key": null,
+     "icon": "PASBTNRengeki.png"
+    },
+    {
+     "id": "A0P7",
+     "name": "Armor Breaker",
+     "title": "Armor Breaker",
+     "key": "Q",
+     "icon": "BTNArmorBreaker.png"
+    },
+    {
+     "id": "A17P",
+     "name": "Runic Shield",
+     "title": "Runic Shield",
+     "key": "W",
+     "icon": "BTNWarlockShield.png"
+    },
+    {
+     "id": "A13K",
+     "name": "Shock",
+     "title": "Shock",
+     "key": "E",
+     "icon": "BTNFrostMourne.png"
+    },
+    {
+     "id": "A1E4",
+     "name": "Damage Burst",
+     "title": "Damage Plus",
+     "key": "R",
+     "icon": "BTNAttack.png"
+    },
+    {
+     "id": "A14L",
+     "name": "Assault",
+     "title": "Assault",
+     "key": "T",
+     "icon": "BTNSpiritLink.png"
+    }
+   ]
+  },
+  {
+   "name": "Archer",
+   "unit": "H001",
+   "icon": "BTNFFT_Archer_Female.png",
+   "skills": [
+    {
+     "id": "A16E",
+     "name": "Blind Spot",
+     "title": "Blind Spot",
+     "key": null,
+     "icon": "PASBTNMarksmanship.png"
+    },
+    {
+     "id": "A0RH",
+     "name": "Aim",
+     "title": "Aim Level 1",
+     "key": null,
+     "icon": "BTNAbility_Hunter_AimedShot.png"
+    },
+    {
+     "id": "A0AE",
+     "name": "Rapid Fire",
+     "title": "Rapid Fire",
+     "key": "Q",
+     "icon": "BTNFlamingArrows.png"
+    },
+    {
+     "id": "A0QQ",
+     "name": "Arrowwave",
+     "title": "Arrowwave",
+     "key": "W",
+     "icon": "BTNAbility_Hunter_RunningShot.png"
+    },
+    {
+     "id": "A14H",
+     "name": "Animal Companion",
+     "title": "Animal Companion",
+     "key": "E",
+     "icon": "BTNBearForm.png"
+    },
+    {
+     "id": "A14B",
+     "name": "Aim",
+     "title": "Aim",
+     "key": "R",
+     "icon": "BTNAbility_Hunter_AimedShot.png"
+    },
+    {
+     "id": "A0R0",
+     "name": "Myriad Arrows",
+     "title": "Myriad Arrows",
+     "key": "T",
+     "icon": "BTNSteadyShot.png"
+    }
+   ]
+  },
+  {
+   "name": "Monk",
+   "unit": "H00A",
+   "icon": "BTNFFT_Monk_Male.png",
+   "skills": [
+    {
+     "id": "A082",
+     "name": "Brawler",
+     "title": "Brawler",
+     "key": null,
+     "icon": "PASBTNGlove.png"
+    },
+    {
+     "id": "A0AP",
+     "name": "Barehanded",
+     "title": "Barehanded",
+     "key": null,
+     "icon": "PASBTNGlove.png"
+    },
+    {
+     "id": "A15J",
+     "name": "Striker",
+     "title": "Striker",
+     "key": null,
+     "icon": "PASBTNGlove.png"
+    },
+    {
+     "id": "A01L",
+     "name": "Wave Fist",
+     "title": "Wave Fist",
+     "key": "Q",
+     "icon": "BTNAbility_Rogue_KidneyShot.png"
+    },
+    {
+     "id": "A01M",
+     "name": "Chakra",
+     "title": "Chakra",
+     "key": "W",
+     "icon": "BTNWellSpring.png"
+    },
+    {
+     "id": "A0QO",
+     "name": "Rave Kick",
+     "title": "Rave Kick",
+     "key": "E",
+     "icon": "BTNRaveKick.png"
+    },
+    {
+     "id": "A1C8",
+     "name": "Strength Burst",
+     "title": "Strength Plus",
+     "key": "R",
+     "icon": "BTNGauntletsOfOgrePower.png"
+    },
+    {
+     "id": "A1BK",
+     "name": "Inner Fire",
+     "title": "Inner Fire",
+     "key": "T",
+     "icon": "BTNImmolationOn.png"
+    }
+   ]
+  },
+  {
+   "name": "Thief",
+   "unit": "H00B",
+   "icon": "BTNFFT_Thief_Female.png",
+   "skills": [
+    {
+     "id": "A0R3",
+     "name": "Evade & Counter",
+     "title": "Evade & Counter",
+     "key": "D",
+     "icon": "BTNInvisibility.png"
+    },
+    {
+     "id": "A0MR",
+     "name": "Steal",
+     "title": "Steal",
+     "key": "Q",
+     "icon": "BTNGlove.png"
+    },
+    {
+     "id": "A0QS",
+     "name": "Fan of Knives",
+     "title": "Fan of Knives",
+     "key": "W",
+     "icon": "BTNFanOfKnives.png"
+    },
+    {
+     "id": "A01I",
+     "name": "Stealth",
+     "title": "Stealth",
+     "key": "E",
+     "icon": "BTNWindWalkOn.png"
+    },
+    {
+     "id": "A1C9",
+     "name": "Agility Burst",
+     "title": "Agility Plus",
+     "key": "R",
+     "icon": "BTNCommand.png"
+    },
+    {
+     "id": "A0KY",
+     "name": "1000 Cuts",
+     "title": "1000 Cuts",
+     "key": "T",
+     "icon": "BTNSpecialDagger5.png"
+    }
+   ]
+  },
+  {
+   "name": "Geomancer",
+   "unit": "H00D",
+   "icon": "BTNFFT_Geomancer_Male.png",
+   "skills": [
+    {
+     "id": "A0PN",
+     "name": "Gaya Strength",
+     "title": "Gaya Strength",
+     "key": null,
+     "icon": "PASBTNBash.png"
+    },
+    {
+     "id": "A1FD",
+     "name": "Gaya Strength Aura",
+     "title": "Gaya Strength Aura",
+     "key": null,
+     "icon": "PASBTNBash.png"
+    },
+    {
+     "id": "A0SI",
+     "name": "Enchantment Variant",
+     "title": "Element Empower: Fire",
+     "key": null,
+     "icon": "BTNSoulGem.png"
+    },
+    {
+     "id": "A0S8",
+     "name": "Enfire",
+     "title": "Enfire",
+     "key": "Q",
+     "icon": "BTNOrbOfFire.png"
+    },
+    {
+     "id": "A05P",
+     "name": "Gaya Rage",
+     "title": "Gaya Rage",
+     "key": "W",
+     "icon": "BTNEarthquake.png"
+    },
+    {
+     "id": "A01Z",
+     "name": "Blitz",
+     "title": "Blitz",
+     "key": "E",
+     "icon": "BTNCleavingAttack.png"
+    },
+    {
+     "id": "A1E5",
+     "name": "Defense Burst",
+     "title": "Defense Plus",
+     "key": "R",
+     "icon": "BTNHardenedSkin.png"
+    },
+    {
+     "id": "A0TK",
+     "name": "MP Attack",
+     "title": "MP Attack",
+     "key": "T",
+     "icon": "BTNAvatar.png"
+    }
+   ]
+  },
+  {
+   "name": "Samurai",
+   "unit": "H00E",
+   "icon": "BTNFFT_Samurai_Male.png",
+   "skills": [
+    {
+     "id": "A021",
+     "name": "Rendan",
+     "title": "Rendan",
+     "key": null,
+     "icon": "PASBTNAbility_Warrior_WarCry.png"
+    },
+    {
+     "id": "A1EP",
+     "name": "Rendan Aura",
+     "title": "Rendan Aura",
+     "key": null,
+     "icon": "PASBTNAbility_Warrior_WarCry.png"
+    },
+    {
+     "id": "A0IY",
+     "name": "Renzokuken",
+     "title": "Renzokuken Bonus Strikes",
+     "key": null,
+     "icon": "PASBTNCriticalStrike.png"
+    },
+    {
+     "id": "A02E",
+     "name": "Mineuchi",
+     "title": "Mineuchi",
+     "key": "Q",
+     "icon": "BTNINV_Sword_10.png"
+    },
+    {
+     "id": "A18H",
+     "name": "Tatsumaki",
+     "title": "Tatsumaki",
+     "key": "W",
+     "icon": "BTNWhirlwind.png"
+    },
+    {
+     "id": "A0IG",
+     "name": "Mirage",
+     "title": "Mirage",
+     "key": "E",
+     "icon": "BTNMirrorImage.png"
+    },
+    {
+     "id": "A16J",
+     "name": "Renzokuken",
+     "title": "Renzokuken",
+     "key": "R",
+     "icon": "BTNCriticalStrike.png"
+    },
+    {
+     "id": "A18P",
+     "name": "Iainuki",
+     "title": "Iainuki",
+     "key": "T",
+     "icon": "BTNSamuraiSword.png"
+    }
+   ]
+  },
+  {
+   "name": "Dragoon",
+   "unit": "H00C",
+   "icon": "BTNFFT_Lancer_Male.png",
+   "skills": [
+    {
+     "id": "A11T",
+     "name": "Eye of the Dragon",
+     "title": "Eye of the Dragon",
+     "key": null,
+     "icon": "BTNedricseye.png"
+    },
+    {
+     "id": "A11S",
+     "name": "Eye of the Dragon",
+     "title": "Eye of the Dragon",
+     "key": null,
+     "icon": "BTNedricseye.png"
+    },
+    {
+     "id": "A0RA",
+     "name": "Blindproof",
+     "title": "Blindproof",
+     "key": null,
+     "icon": "BTNTelescope.png"
+    },
+    {
+     "id": "A11R",
+     "name": "Sonic Thrust",
+     "title": "Sonic Thrust",
+     "key": "Q",
+     "icon": "BTNValiantCharge.png"
+    },
+    {
+     "id": "A03M",
+     "name": "Drakesbane",
+     "title": "Drakesbane",
+     "key": "W",
+     "icon": null
+    },
+    {
+     "id": "A14G",
+     "name": "Dragon Ally",
+     "title": "Dragon Ally",
+     "key": "E",
+     "icon": "BTNRedDragon.png"
+    },
+    {
+     "id": "A1E6",
+     "name": "Jump",
+     "title": "Jump",
+     "key": "R",
+     "icon": "BTNAttackGround.png"
+    },
+    {
+     "id": "A14D",
+     "name": "Rise of the Dragon",
+     "title": "Rise of the Dragon",
+     "key": "T",
+     "icon": "BTNDragonRoost.png"
+    }
+   ]
+  },
+  {
+   "name": "Ninja",
+   "unit": "H00F",
+   "icon": "BTNFFT_Ninja_Male.png",
+   "skills": [
+    {
+     "id": "A0TV",
+     "name": "Dual Wield",
+     "title": "Dual Wield",
+     "key": null,
+     "icon": "PASBTNSpell_Holy_BlessingOfStrength.png"
+    },
+    {
+     "id": "A0HP",
+     "name": "Dual Wield",
+     "title": "Dual Wield",
+     "key": null,
+     "icon": "PASBTNSpell_Holy_BlessingOfStrength.png"
+    },
+    {
+     "id": "A156",
+     "name": "Ambush",
+     "title": "Ambush",
+     "key": "Q",
+     "icon": "BTNSpecialDagger5.png"
+    },
+    {
+     "id": "A07V",
+     "name": "Battle Ward",
+     "title": "Battle Ward",
+     "key": "W",
+     "icon": "BTNAmbush.png"
+    },
+    {
+     "id": "A0AD",
+     "name": "Yuffie's Shuriken",
+     "title": "Yuffie's Shuriken",
+     "key": "E",
+     "icon": "BTNRazor.png"
+    },
+    {
+     "id": "A070",
+     "name": "Rage",
+     "title": "Rage",
+     "key": "R",
+     "icon": "BTNUpgradeRegenerationAura.png"
+    },
+    {
+     "id": "A14N",
+     "name": "Trance",
+     "title": "Trance",
+     "key": "T",
+     "icon": "BTNMetamorphosis.png"
+    }
+   ]
+  },
+  {
+   "name": "Holy Swordsman",
+   "unit": "H00M",
+   "icon": "BTNFFT__Orlandu.png",
+   "skills": [
+    {
+     "id": "A0G2",
+     "name": "Two-Handed",
+     "title": "Two-Handed",
+     "key": null,
+     "icon": "PASBTNAttack.png"
+    },
+    {
+     "id": "A0GP",
+     "name": "Two-Handed",
+     "title": "Two-Handed",
+     "key": null,
+     "icon": "PASBTNAttack.png"
+    },
+    {
+     "id": "A0PO",
+     "name": "Latest Used Element",
+     "title": "Latest Used Element - None",
+     "key": null,
+     "icon": "BTNSpiritLink.png"
+    },
+    {
+     "id": "A04O",
+     "name": "Curaga",
+     "title": "Curaga",
+     "key": "Q",
+     "icon": "BTNSpell_Holy_LayOnHands.png"
+    },
+    {
+     "id": "A0QH",
+     "name": "Liquid Steel",
+     "title": "Liquid Steel",
+     "key": "W",
+     "icon": "BTNSpell_Holy_RighteousnessAura.png"
+    },
+    {
+     "id": "A0QJ",
+     "name": "Eclipse",
+     "title": "Eclipse",
+     "key": "E",
+     "icon": "BTNFrostSword.png"
+    },
+    {
+     "id": "A0HN",
+     "name": "Finisher",
+     "title": "Finisher",
+     "key": "R",
+     "icon": "BTNINV_Sword_15.png"
+    },
+    {
+     "id": "A05W",
+     "name": "Holy Power",
+     "title": "Holy Power",
+     "key": "T",
+     "icon": "BTNSpell_Holy_SealOfFury.png"
+    }
+   ]
+  },
+  {
+   "name": "Chemist",
+   "unit": "H002",
+   "icon": "BTNFFT_Chemist_Male.png",
+   "skills": [
+    {
+     "id": "A19C",
+     "name": "Pharmacology",
+     "title": "Pharmacology",
+     "key": "D",
+     "icon": "BTNPackBeast.png"
+    },
+    {
+     "id": "A0HL",
+     "name": "Pharmacology",
+     "title": "Pharmacology",
+     "key": null,
+     "icon": "PASBTNPharmacology.png"
+    },
+    {
+     "id": "A1AK",
+     "name": "Alchemy",
+     "title": "Alchemy",
+     "key": null,
+     "icon": "BTNPotionGreenSmall.png"
+    },
+    {
+     "id": "A0GZ",
+     "name": "Noxious Mixture",
+     "title": "Noxious Mixture",
+     "key": "W",
+     "icon": "BTNINV_Potion_19.png"
+    },
+    {
+     "id": "A0ZZ",
+     "name": "Molotov Cocktail",
+     "title": "Molotov Cocktail",
+     "key": "E",
+     "icon": "BTNLiquidFire.png"
+    },
+    {
+     "id": "A00E",
+     "name": "Oil Barrel",
+     "title": "Oil Barrel",
+     "key": "R",
+     "icon": "BTNOtherBarrel.png"
+    },
+    {
+     "id": "A18G",
+     "name": "Goliath Tonic",
+     "title": "Goliath Tonic",
+     "key": "T",
+     "icon": "BTNGreaterInvisibility.png"
+    }
+   ]
+  },
+  {
+   "name": "Wizard",
+   "unit": "H004",
+   "icon": "BTNFFT_Wizard_Male.png",
+   "skills": [
+    {
+     "id": "A06D",
+     "name": "Mana Spring",
+     "title": "Mana Spring",
+     "key": "D",
+     "icon": "BTNAbsorbMagic.png"
+    },
+    {
+     "id": "A16K",
+     "name": "Concentration",
+     "title": "Concentration",
+     "key": null,
+     "icon": "BTNManaShield.png"
+    },
+    {
+     "id": "A00O",
+     "name": "Bolt",
+     "title": "Bolt",
+     "key": "Q",
+     "icon": "BTNSpell_Lightning_LightningBolt01.png"
+    },
+    {
+     "id": "A0Q7",
+     "name": "Ice",
+     "title": "Ice",
+     "key": "W",
+     "icon": "BTNFrost.png"
+    },
+    {
+     "id": "A0PU",
+     "name": "Fire",
+     "title": "Fire",
+     "key": "E",
+     "icon": "BTNSelfDestruct.png"
+    },
+    {
+     "id": "A1CA",
+     "name": "Intelligence Burst",
+     "title": "Intelligence Plus",
+     "key": "R",
+     "icon": "BTNBrilliance.png"
+    },
+    {
+     "id": "A149",
+     "name": "Tornado",
+     "title": "Tornado",
+     "key": "T",
+     "icon": "BTNTornado.png"
+    }
+   ]
+  },
+  {
+   "name": "Priest",
+   "unit": "H005",
+   "icon": "BTNFFT_Priest_Male.png",
+   "skills": [
+    {
+     "id": "A0W9",
+     "name": "Esuna",
+     "title": "Esuna",
+     "key": "D",
+     "icon": "BTNStaffOfSilence.png"
+    },
+    {
+     "id": "A00M",
+     "name": "Cure",
+     "title": "Cure",
+     "key": "Q",
+     "icon": "BTNSpell_Holy_Purify.png"
+    },
+    {
+     "id": "A00L",
+     "name": "Regen",
+     "title": "Regen",
+     "key": "W",
+     "icon": "BTNRegenerate.png"
+    },
+    {
+     "id": "A00G",
+     "name": "Protect",
+     "title": "Protect",
+     "key": "E",
+     "icon": "BTNInvulnerable.png"
+    },
+    {
+     "id": "A0TZ",
+     "name": "Shell",
+     "title": "Shell",
+     "key": "R",
+     "icon": "BTNAntiMagicShell.png"
+    },
+    {
+     "id": "A0OM",
+     "name": "Tranquility",
+     "title": "Tranquility",
+     "key": "T",
+     "icon": "BTNTranquility.png"
+    }
+   ]
+  },
+  {
+   "name": "Summoner",
+   "unit": "H009",
+   "icon": "BTNFFT_Summoner_Female.png",
+   "skills": [
+    {
+     "id": "A0HY",
+     "name": "Transfusion",
+     "title": "Transfusion",
+     "key": "D",
+     "icon": "BTNRejuvenation.png"
+    },
+    {
+     "id": "A0V5",
+     "name": "Shiva",
+     "title": "Shiva",
+     "key": "Q",
+     "icon": "BTNAvengingWatcher.png"
+    },
+    {
+     "id": "A1FP",
+     "name": "Ifrit",
+     "title": "Ifrit",
+     "key": "W",
+     "icon": "BTNHeroAvatarOfFlame.png"
+    },
+    {
+     "id": "A0V6",
+     "name": "Golem",
+     "title": "Golem",
+     "key": "E",
+     "icon": "BTNMountainGiant.png"
+    },
+    {
+     "id": "A067",
+     "name": "Cyclops",
+     "title": "Cyclops",
+     "key": "R",
+     "icon": "BTNArmoredOge.png"
+    },
+    {
+     "id": "A146",
+     "name": "Bahamut",
+     "title": "Bahamut",
+     "key": "T",
+     "icon": "BTNBlackDragon.png"
+    }
+   ]
+  },
+  {
+   "name": "Time Mage",
+   "unit": "H008",
+   "icon": "BTNFFT_TimeMage_Male.png",
+   "skills": [
+    {
+     "id": "A007",
+     "name": "Virus",
+     "title": "Virus",
+     "key": "D",
+     "icon": "BTNBanish.png"
+    },
+    {
+     "id": "A01D",
+     "name": "Haste",
+     "title": "Haste",
+     "key": "Q",
+     "icon": "BTNSpell_Nature_TimeStop.png"
+    },
+    {
+     "id": "A01E",
+     "name": "Slow",
+     "title": "Slow",
+     "key": "W",
+     "icon": "BTNSlow.png"
+    },
+    {
+     "id": "A0QM",
+     "name": "Meteor",
+     "title": "Meteor",
+     "key": "E",
+     "icon": "BTNSpell_Fire_MeteorStorm.png"
+    },
+    {
+     "id": "A1EG",
+     "name": "Immobilize",
+     "title": "Immobilize",
+     "key": "R",
+     "icon": "BTNMagicLariet.png"
+    },
+    {
+     "id": "A0HO",
+     "name": "Quick",
+     "title": "Quick",
+     "key": "T",
+     "icon": "BTNWispSplode.png"
+    }
+   ]
+  },
+  {
+   "name": "Mediator",
+   "unit": "H00G",
+   "icon": "BTNFFT_Mediator_Male.png",
+   "skills": [
+    {
+     "id": "A175",
+     "name": "Clone",
+     "title": "Clone",
+     "key": "D",
+     "icon": "BTNSpiritWolf.png"
+    },
+    {
+     "id": "A171",
+     "name": "Spell Shot",
+     "title": "Spell Shot",
+     "key": "Q",
+     "icon": "BTNHumanMissileUpTwo.png"
+    },
+    {
+     "id": "A02T",
+     "name": "Invitation",
+     "title": "Invitation",
+     "key": "W",
+     "icon": "BTNCharm.png"
+    },
+    {
+     "id": "A11I",
+     "name": "Sharp Eye",
+     "title": "Sharp Eye",
+     "key": "E",
+     "icon": "BTNBlink.png"
+    },
+    {
+     "id": "A16X",
+     "name": "Balance",
+     "title": "Balance",
+     "key": "R",
+     "icon": "BTNResurrection.png"
+    },
+    {
+     "id": "A16W",
+     "name": "Mark for Death",
+     "title": "Mark for Death",
+     "key": "T",
+     "icon": "BTNEtherealFormOn.png"
+    }
+   ]
+  },
+  {
+   "name": "Oracle",
+   "unit": "H00I",
+   "icon": "BTNFFT_Oracle_Male.png",
+   "skills": [
+    {
+     "id": "A14A",
+     "name": "Jinx",
+     "title": "Jinx",
+     "key": "D",
+     "icon": "BTNDispelMagic.png"
+    },
+    {
+     "id": "A02O",
+     "name": "Blind",
+     "title": "Blind",
+     "key": "Q",
+     "icon": "BTNAuraOfDarkness.png"
+    },
+    {
+     "id": "A0L5",
+     "name": "Predict Strength",
+     "title": "Predict Strength",
+     "key": "W",
+     "icon": "BTNInnerFire.png"
+    },
+    {
+     "id": "A0L6",
+     "name": "Predict Magic",
+     "title": "Predict Magic",
+     "key": "E",
+     "icon": "BTNWand.png"
+    },
+    {
+     "id": "A0VM",
+     "name": "Scourge",
+     "title": "Scourge",
+     "key": "R",
+     "icon": "BTNCorrosiveBreath.png"
+    },
+    {
+     "id": "A147",
+     "name": "Neo Bahamut",
+     "title": "Neo Bahamut",
+     "key": "T",
+     "icon": "BTNAzureDragon.png"
+    }
+   ]
+  },
+  {
+   "name": "Calculator",
+   "unit": "H00H",
+   "icon": "BTNFFT_Calculator_Male.png",
+   "skills": [
+    {
+     "id": "A10T",
+     "name": "Mind Charge",
+     "title": "Mind Charge",
+     "key": "D",
+     "icon": "BTNManaShield.png"
+    },
+    {
+     "id": "A0QD",
+     "name": "Firaga",
+     "title": "Firaga",
+     "key": "Q",
+     "icon": "BTNFireBolt.png"
+    },
+    {
+     "id": "A0QF",
+     "name": "Thundaga",
+     "title": "Thundaga",
+     "key": "W",
+     "icon": "BTNMonsoon.png"
+    },
+    {
+     "id": "A17S",
+     "name": "Blizzaga",
+     "title": "Blizzaga",
+     "key": "E",
+     "icon": "BTNFreezingBreath.png"
+    },
+    {
+     "id": "A00Q",
+     "name": "Frog",
+     "title": "Frog",
+     "key": "R",
+     "icon": "BTNHex.png"
+    },
+    {
+     "id": "A0I4",
+     "name": "Imperil",
+     "title": "Imperil",
+     "key": "T",
+     "icon": "BTNAncestralSpirit.png"
+    }
+   ]
+  },
+  {
+   "name": "Prophet",
+   "unit": "H00J",
+   "icon": "BTNFFT_Bard_Male.png",
+   "skills": [
+    {
+     "id": "A0PC",
+     "name": "Pray",
+     "title": "Pray",
+     "key": "D",
+     "icon": "BTNHeal.png"
+    },
+    {
+     "id": "A039",
+     "name": "Holy Blast",
+     "title": "Holy Blast",
+     "key": "Q",
+     "icon": "BTNSpell_Holy_SearingLight.png"
+    },
+    {
+     "id": "A089",
+     "name": "Blessing of Light",
+     "title": "Blessing of Light",
+     "key": "W",
+     "icon": "BTNSpell_Holy_PrayerOfHealing02.png"
+    },
+    {
+     "id": "A03B",
+     "name": "Blessing of Might",
+     "title": "Blessing of Might",
+     "key": "E",
+     "icon": "BTNSpell_Holy_FistOfJustice.png"
+    },
+    {
+     "id": "A0RY",
+     "name": "Divine Shield",
+     "title": "Divine Shield",
+     "key": "R",
+     "icon": "BTNNeutralManaShieldOff.png"
+    },
+    {
+     "id": "A0RD",
+     "name": "Infinity",
+     "title": "Infinity",
+     "key": "T",
+     "icon": "BTNSpell_Holy_SealOfProtection.png"
+    }
+   ]
+  },
+  {
+   "name": "Sorcerer",
+   "unit": "H00L",
+   "icon": "BTNFFT__Beowulf.png",
+   "skills": [
+    {
+     "id": "A1ED",
+     "name": "Sleep",
+     "title": "Sleep",
+     "key": "D",
+     "icon": "BTNSleep.png"
+    },
+    {
+     "id": "A0TB",
+     "name": "Flare",
+     "title": "Flare",
+     "key": "Q",
+     "icon": "BTNCorpseExplode.png"
+    },
+    {
+     "id": "A01V",
+     "name": "Holy",
+     "title": "Holy",
+     "key": "W",
+     "icon": "BTNHolyBolt.png"
+    },
+    {
+     "id": "A08Y",
+     "name": "Mass Cripple",
+     "title": "Mass Cripple",
+     "key": "E",
+     "icon": "BTNCripple.png"
+    },
+    {
+     "id": "A1E9",
+     "name": "MP Regeneration Burst",
+     "title": "MP Regeneration Plus",
+     "key": "R",
+     "icon": "BTNScatterRockets.png"
+    },
+    {
+     "id": "A148",
+     "name": "Bahamut Zero",
+     "title": "Bahamut Zero",
+     "key": "T",
+     "icon": "BTNBronzeDragon.png"
+    }
+   ]
+  },
+  {
+   "name": "Dark Knight",
+   "unit": "H02X",
+   "icon": "BTNDarkKnight.png",
+   "skills": [
+    {
+     "id": "A0KV",
+     "name": "Ailment Defense",
+     "title": "Ailment Defense",
+     "key": null,
+     "icon": "PASBTNGenericSpellImmunity.png"
+    },
+    {
+     "id": "A0KS",
+     "name": "Darkness",
+     "title": "Darkness",
+     "key": "Q",
+     "icon": "BTNDeathCoil.png"
+    },
+    {
+     "id": "A0Z5",
+     "name": "Minus Strike",
+     "title": "Minus Strike",
+     "key": "W",
+     "icon": "BTNPossession.png"
+    },
+    {
+     "id": "A0R1",
+     "name": "Drain Attack",
+     "title": "Drain Attack",
+     "key": "E",
+     "icon": "BTNAbility_Gouge.png"
+    },
+    {
+     "id": "A1E8",
+     "name": "HP Regeneration Burst",
+     "title": "HP Regeneration Plus",
+     "key": "R",
+     "icon": "BTNRegenerationAura.png"
+    },
+    {
+     "id": "A1AA",
+     "name": "Dark Power",
+     "title": "Dark Power",
+     "key": "T",
+     "icon": "BTNVengeanceIncarnate.png"
+    }
+   ]
+  },
+  {
+   "name": "Necromancer",
+   "unit": "H02Y",
+   "icon": "BTNFFT_Necromancer.png",
+   "skills": [
+    {
+     "id": "A14T",
+     "name": "Undying",
+     "title": "Undying",
+     "key": null,
+     "icon": "PASBTNShadeTrueSight.png"
+    },
+    {
+     "id": "A0Z8",
+     "name": "Negate Collateral Heals",
+     "title": "Negate Collateral Heals",
+     "key": null,
+     "icon": "PASBTNShadeTrueSight.png"
+    },
+    {
+     "id": "A14S",
+     "name": "Endure",
+     "title": "Endure",
+     "key": null,
+     "icon": "PASBTNShadeTrueSight.png"
+    },
+    {
+     "id": "A0Z2",
+     "name": "Raise Dead",
+     "title": "Raise Dead",
+     "key": "Q",
+     "icon": "BTNRaiseDeadOn.png"
+    },
+    {
+     "id": "A12Y",
+     "name": "Death Screech",
+     "title": "Death Screech",
+     "key": "W",
+     "icon": "BTNBanshee.png"
+    },
+    {
+     "id": "A0Z4",
+     "name": "Drain",
+     "title": "Drain",
+     "key": "E",
+     "icon": "BTNLifeDrain.png"
+    },
+    {
+     "id": "A0Z3",
+     "name": "Osmose",
+     "title": "Osmose",
+     "key": "R",
+     "icon": "BTNManaDrain.png"
+    },
+    {
+     "id": "A0ZV",
+     "name": "Oblivion",
+     "title": "Oblivion",
+     "key": "T",
+     "icon": "BTNDeathAndDecay.png"
+    }
+   ]
+  }
+ ]
+}
