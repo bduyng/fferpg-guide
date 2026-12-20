@@ -27,3 +27,11 @@ Server: FFERPG, https://discord.com/channels/937987376008024104 (user is logged 
 - Browser testing gotcha: browse clicks do nothing in a background (hidden) tab; open the test tab with `keepVisible`.
 - Gotchas: gear level/class are often inherited from base items (absent in w3t) — inferred from tooltip type; Loki/Celestial candidate lists are marked `approx`. Item `ihtp` ("life") is the gear tier used by Loki/Bali.
 - Open: item drop sources only as JASS trigger names (`sources.script`); enemy drop tables not mapped to monsters/areas.
+
+## Open: quest list + quest graph + counter jobs (map 0.9.8.0)
+Goal (user, 2026-12-20): list every quest, how quests relate (prerequisites / unlocks / chains, NPC, area, rewards), and for each quest's boss or hard fight which job/hero counters it, where the data supports it.
+- Source of truth: the decompiled map script `data/map/extract/war3map.j` (gitignored; if missing, download the map as in the crafting section and run `python3 -I scripts/build_crafting.py` once, which extracts it). 59 `Quest*_Define` functions, ~755 `Quest*` / `Trig_Quest*` functions. Item names via `scripts/w3obj.py` + `war3mapSkin.w3t` + `war3map.wts` (see `build_crafting.py`); unit names in `war3mapSkin.w3u`.
+- Read large files only via ctx_execute printing matches. Cross-check with GUIDE section 3 (quests) and 4 (bosses) and the wiki dump `data/fferpg-wiki.md` (ctx_index, never Read whole).
+- Counters: from boss abilities/elements/resistances in the map (`war3map.w3u`, `war3map.w3a`, boss triggers) vs job skills/elements (GUIDE section 1); label anything inferred as such.
+- Output: `scripts/build_quests.py` → `data/quests.json` (quest → giver, area, requirements, steps, rewards, unlocks, boss, counters, evidence function); GUIDE section 9 in Vietnamese; web page like `/fferpg/crafting` (e.g. `/fferpg/quests` with search + dependency graph/tree) in `~/Developer/web/dota-wiki`, pattern: `scripts/build-fferpg-crafting.ts` + `src/routes/fferpg_.crafting.tsx`. Browse test tabs need `keepVisible` (clicks do nothing in hidden tabs).
+Done when: quests.json from the map, spot-checked against ≥5 wiki quest pages, GUIDE section 9, web page live and pushed, this file updated.
