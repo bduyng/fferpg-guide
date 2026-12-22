@@ -67,3 +67,11 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Stock icons: ofeerist/PeonRogue-2 through media.githubusercontent.com (raw. returns Git LFS pointers).
 - HP/MP use stock constants (25 HP per STR, 15 MP per INT; not in the map's Misc file), not checked in game. "gần X" = nearest travel point, not a real area.
 - Open: `later` shop items (added by script) have no unlock condition shown; 38 items have no icon; monsters/bosses are not on the map (most are spawned by script).
+- The three pages above are pushed and live (dota-wiki fa4a098).
+
+## Next: monsters and bosses on /fferpg/map
+- Goal: layers "Quái" and "Boss" on the map; a point/area shows name, icon, level, drops (`data/wiki/monsters.json`), and for bosses the quest and counter jobs (`data/quests.json`). Items page: "Quái rơi" rows link to the map.
+- Leads in `data/map/extract/war3map.j` (not read yet): `udg_SpawnRectHash` / `udg_SpawnDataHash` (likely spawn rects and unit types per area), `udg_ZoneBoss`, `udg_BossUnits` (group adds: `gg_unit_*` are placed units, `udg_*` vars are created later), `udg_AreaSpawnUnitA/B` (elementals per area). Rects: `data/wiki/regions.json`; placed units: `data/wiki/placed-units.json`.
+- Code: `scripts/build_web.py` (points in `main()`), dota-wiki `src/routes/fferpg_.map.tsx` (`KINDS`), `src/lib/fferpg-visual.ts` (`MapPoint`).
+- Done when: every monster in monsters.json is on the map or listed with the reason; positions traced to JASS lines; tsc + build pass; checked in a browser at 1000 px and 390 px.
+- Gotchas: open the test tab with `keepVisible`; new routes need the dev server once to regenerate `routeTree.gen.ts`; no `timeout` command on this Mac.
