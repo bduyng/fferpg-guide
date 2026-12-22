@@ -93,3 +93,8 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - The bone frame is drawn with CSS gradients: the original UndeadUITile textures were not found in a public source. With the user's own WC3 files they could replace `--bone`, `::before` and the pillars.
 - Gaps: Freelancer has no stats or icon in the data; Dark Knight and Necromancer are not sold at any shrine.
 - Font (97e4353): the console uses only Friz Quadrata, regular weight, English labels, because the font lacks most Vietnamese letters. Vietnamese texts outside the console keep their current font (user's choice).
+
+## Done: job leveling order + items worth crafting (2026-12-22)
+- `GUIDE.md` section 11 (live on /vi/fferpg, dota-wiki commit 7026e21). Sources: guide sections 1/5/8, Discord search (Q&A/general), wiki page "Guide for Inferno Mage-only Walkthrough" (not in `data/fferpg-wiki.md`; fetched via API in browse, Power Leveling = Ruby Dragons ~170k EXP/fight, v0.9.7.3).
+- Discord search works through the UI search box in tab `discord-fferpg` (`click({force:true})`, results `[aria-label="Search Results"] [class*="searchResult_"]`).
+- Open: verify Easy vs Normal EXP speed and 170k/fight on 0.9.8.0.
