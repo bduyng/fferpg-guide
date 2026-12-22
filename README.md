@@ -12,7 +12,9 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 
 ## Web version
 
-Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` then `bun scripts/build-fferpg-refs.ts` in that repo (refs adds the name icons/popovers; skipping it strips them from the whole guide), commit and push (Vercel deploys on push to main).
+- `STAGES.md`: the 7 stages of the slider on `/fferpg/skills` (short lines, `job: <slug>` = job selected for that stage). Job facts (Mở khoá, Mở tiếp, EXP job, Solo, Legendary Master) are `**Label:**` lines under each job in GUIDE section 10; the old job table (section 1.1) now points there.
+
+Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts`, `bun scripts/build-fferpg-skills.ts` (section 10 + `STAGES.md`) then `bun scripts/build-fferpg-refs.ts` in that repo (refs adds the name icons/popovers; skipping it strips them from the whole guide), commit and push (Vercel deploys on push to main).
 
 ## Status
 

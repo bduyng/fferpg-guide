@@ -90,40 +90,7 @@ Giải thích đầy đủ từng skill (Innate, Q/W/E/R, Ult, talent) của m�
 
 ### 1. Bảng toàn bộ job
 
-Tier/Type lấy từ chính page từng job (không theo thanh nav). "Lv 8 X" = job X phải đạt level 8. Cột "Mở khoá cho" gom từ câu mô tả trên page của job đó.
-
-| Job | Tier / Type | Stat chính | Unlock (đúng như page) | Job này giúp mở khoá | Innate / Ultimate nổi bật | Ghi chú solo (nếu page có) |
-|---|---|---|---|---|---|---|
-| Squire | Tier 1, Strength Warrior | STR | Initial | Lv 8 → Knight, Archer; Lv 15 là điều kiện của Holy Swordsman | Innate **Defend**: 20% block đòn vật lý (30% khi Hold Position). Ult **Sentinel**: giảm 66% dmg nhận, taunt, 15/17/19s, 250/300/350 MP, CD 180s | Dmg thấp, không phải lựa chọn tốt để solo. (*Squire*) |
-| Chemist | Tier 1, Mage | INT | Initial | Lv 8 → Wizard, Priest; Lv 15 là điều kiện của Sorcerer | Innate **Pharmacology**: item của Chemist hiệu lực 150% và xoá status xấu. Ult **Goliath Tonic**: nhân đôi HP đồng minh 20/24/28s | Mạnh bất ngờ nhưng cần setup để hạ boss, yếu vs mob; Sleipnir/Haste cải thiện nhiều; nên nấu potion trước trận lớn. (*Chemist*) |
-| Knight | Tier 2, Strength Warrior | STR | Lvl 8 Squire | Lv 8 → Monk; là điều kiện của Samurai; Lv 15 → Holy Swordsman | Innate **Rengeki**: đánh 10 phát liên tiếp thì địch nhận +50% dmg Technique 15s. Ult **Assault**: +180% attack speed, +60% move speed cho đồng minh gần | Top 3 Warrior về dmg + tank; Armor Breaker là chủ lực; Runic Shield rất hữu ích. Kỵ địch kháng đòn thường. (*Knight*) |
-| Archer | Tier 2, Agility Warrior | AGI | Lv 8 Squire | Lv 8 → Thief; là điều kiện của Geomancer; Lv 15 → Holy Swordsman | Innate **Blind Spot**: +25% dmg nếu địch vừa bị melee đồng minh đánh. Ult **Myriad Arrows** (Bow Technique) | Dmg rất tốt, có vài loại elemental qua Arrow; yếu khi tank đòn nặng mid/late; luôn mang Tome of the Breaker và Tome of Strength trong Spirit of Gaya khi solo. (*Archer*) |
-| Wizard | Tier 2, Offense Mage | INT | Lvl 8 Chemist | Lv 8 → Summoner; là điều kiện của Oracle; Lv 15 → Sorcerer | Innate **Mana Spring**: hồi 10% MP/s trong 10s; spell tung lúc full MP +50%. Ult **Tornado** (Wind) | Chưa có. (*Wizard*) |
-| Priest | Tier 2, Support Mage | INT | Lvl 8 Chemist | Lv 8 → Time Mage; là điều kiện của Mediator; Lv 15 → Sorcerer | Innate **Esuna**: xoá mọi status xấu của mục tiêu. Ult **Tranquility**: hồi 500/1000/1500 HP/s cho đồng minh gần, 15s | Chưa có. (*Priest*) |
-| Monk | Tier 3, Strength Warrior | STR | Lv 8 Knight | Lv 8 là điều kiện của Geomancer và Ninja; Lv 15 → Holy Swordsman | Innate **Brawler**: tăng dmg đánh thường khi 2 tay trống; +50% dmg Barehanded vs địch stun/daze. Ult **Inner Fire**: bản thân + 1 ally miễn magic dmg, x2 dmg/heal 6/7/8s | Solo nên cân nhắc mang khiên (bạn là tank duy nhất); Monk hợp khi có thể ép địch vào tường. LM cần để dùng Celestial Barehanded **Ehrgeiz**. (*Monk*) |
-| Thief | Tier 3, Agility Warrior | AGI | Lvl 8 Archer | Lv 8 là điều kiện của Samurai và Lancer; Lv 15 → Holy Swordsman | Innate **Evade & Counter** (Dagger Technique). Ult **Thievery**: đánh thường cướp gold, backstab x1.3/1.4/1.5, +10% drop; tốn 15/20/25 MP/s. | Page không có mục Solo. LM (Thief hoặc Ninja) cần để dùng Celestial Dagger **Zwill Crossblade**. (*Thief*) |
-| Summoner | Tier 3, Offense Mage | INT | Lvl 8 Wizard | Lv 8 → Mediator và Prophet; Lv 15 → Sorcerer | Innate **Transfusion**: chuyển HP/MP vào summon (300 MP). Q/W/E/R = Shiva/Ifrit/Golem/Cyclops. Ult **Bahamut** (1000 MP, 60s) | Page không có mục Solo. (*Summoner*) |
-| Time Mage | Tier 3, Support Mage | INT | Lvl 8 Priest | Lv 8 là điều kiện của Calculator và Oracle; Lv 15 → Sorcerer | Innate **Virus**: Disease, max HP rơi về current HP mỗi lần nhận dmg, 15s. Ult **Quick**: reset CD skill của hero mục tiêu (600 MP) | Khó chơi solo vì spell hợp party; mạnh ở chỗ speed (Haste bản thân, Slow địch; đổi Immobilize thành Scourge). (*Time Mage*) |
-| Geomancer | Tier 4, Strength Warrior | STR | Lvl 8 Monk, Lvl 8 Archer | Lv 8 → Lancer; Lv 15 → Holy Swordsman | Innate **Gaya Strength**: +33% dmg elemental cho bản thân và ally gần. Ult **MP Attack**: mỗi đòn tốn 40/60/80 MP nhưng auto crit x1.4/1.6/1.8 | Rất tốt vs địch có weakness elemental (đa số Zodiac Braves); xấu vs địch kháng elemental/không weakness hoặc armor type kháng siege. LM cần để dùng Celestial Axe **Scorpio**. (*Geomancer*) |
-| Samurai | Tier 4, Agility Warrior | AGI | Lvl 8 Thief, Lvl 8 Knight | Lv 8 → Ninja; Lv 15 → Holy Swordsman | Innate **Rendan**: 5% đánh thường thành combo cho bản thân + melee ally gần. Ult **Iainuki** (Katana Technique) | Giỏi vs địch accuracy thấp (<250) nhờ Mirage/evasion; cần chọn đúng matchup dmg/armor và khai thác combo/ult; sống bằng evasion; all-rounder tốt tới late game. LM cần để dùng Celestial Katana **Zanmatou**. (*Samurai*) |
-| Mediator | Tier 3, Support Mage | INT (nhóm Mage) | Lvl 8 Summoner, Lvl 8 Priest | Lv 8 là điều kiện của Calculator; Lv 15 → Sorcerer | Innate **Clone**: nhân bản unit non-hero 30s (200 MP). Ult **Mark for Death**: địch nhận x2 dmg từ non-hero + 100/120/140 dmg xuyên giáp mỗi hit, 15/17/19s | Hoàn thành quest Lost Memories với bad ending mở khoá Shadow rất mạnh, thuê miễn phí, ở 10 phút mỗi lần; là bạn đồng hành chuẩn của Mediator ở hầu hết boss endgame. LM cần để dùng **Exeter** Celestial Gun. (*Mediator*; nhóm stat: *Jobs*) |
-| Oracle | Tier 3, Support Mage | INT (nhóm Mage) | Lvl 8 Time Mage, Lvl 8 Wizard | Lv 8 là điều kiện của Prophet; Lv 15 → Sorcerer | Innate **Jinx**: dispel buff của địch và gây debuff tương ứng 20s (80 MP). Ult **Neo Bahamut** (1500 MP, 60s) | Chưa có. (*Oracle*; nhóm stat: *Jobs*) |
-| Lancer | Tier 5, Strength Warrior | STR | Lvl 8 Geomancer, Lvl 8 Thief | Lv 15 → Holy Swordsman | Innate **Dragon Eye**: đánh thường mạnh hơn khi đứng xa, yếu khi địch sát. Ult **Jump** (Spear Technique) | Chưa có. LM cần để dùng Celestial Spear **Longinus**. (*Lancer*) |
-| Ninja | Tier 5, Agility Warrior | AGI | Lvl 8 Samurai, Lvl 8 Monk | Lv 15 → Holy Swordsman | Innate **Dual Wield**: cầm vũ khí ở off-hand. Ult **Trance**: sống sót mọi dmg chí mạng 8s, sau đó exhausted 15s | Chưa có solo; page khuyên có đồng minh (người chơi khác, Shadow hoặc Golem) tank để giữ bonus backstab với dagger. (*Ninja*) |
-| Calculator | Tier 5, Offense Mage | INT | Lvl 8 Mediator, Lvl 8 Time Mage | Lv 15 → Sorcerer | Innate **Mind Charge**: spell 10s tiếp theo x2 potency, giáp -30 (400 MP). Ult **Imperil**: giảm kháng elemental mục tiêu + địch gần 1 bậc | Chưa có. (*Calculator*) |
-| Prophet | Tier 5, Support Mage | INT | Lvl 8 Oracle, Lvl 8 Summoner | Lv 15 → Sorcerer | Innate **Pray**: kênh hồi nhỏ HP/MP cho unit gần mỗi giây. Ult **Infinity**: đồng minh gần bất khả xâm phạm 5/6/7s | Chưa có (có mục "Legendary Mastery Guide"). (*Prophet*) |
-| Holy Swordsman | Tier 6, Light Warrior (STR) | STR | Lv 15 all Warrior jobs | Mở title **Warlord** | Innate **Two-Handed**: +240% attack speed lúc bắt đầu vung, + dmg phẳng = 5 x level requirement của vũ khí (Celestial Weapon: +725). Ult **Holy Power**: +50/60/70% dmg, +25/35/45 armor, hồi 40/50/60 MP mỗi đòn, Finisher luôn ra Holy Strike; 10/12/14s, CD 180s, không tốn MP | Chưa có. LM (HS hoặc Dark Knight) cần để dùng Celestial Greatsword **Ragnarok**. (*Holy Swordsman*) |
-| Sorcerer | Tier 6, Light Mage (INT) | INT | Lv 15 all Mage Jobs | Mở title **Magus**; là điều kiện (cùng Lightbringer) của Necromancer | Innate **Sleep**: ngủ 20s, đòn đánh thức gây x2 dmg, không bị Ailment Defense chặn. Ult **Bahamut Zero** (2000 MP, 60s, CD 300/270/240s) | Chưa có. (*Sorcerer*) |
-| Necromancer | Tier 6, Dark Mage (INT) | INT | Lightbringer title and Level 20 Sorcerer | Không nói | Innate **Undying**: bất tử 1 lần/30s nhưng nhận dmg từ heal trực tiếp. Ult **Oblivion** (1000/1200/1400 MP, 10 tick/8s) | Chưa có. (*Necromancer*) |
-| Dark Knight | Không có thông tin (page job không tồn tại) | Không rõ | Chronicles: title Lightbringer (đánh bại Echele) mở khoá Dark Knight và Necromancer | Không rõ | Không rõ | Không rõ. (*Dark Knight*, *Chronicles*) |
-| Freelancer | Special, Type "None" | STR/AGI/INT đều 11 (Primary: 51) | A mastered job | Không nói | Innate **Versatility**; Q/W/E/R tự chọn; Ult **Stack Momentum** (chi tiết ở mục 2) | Mục Solo để trống. (*Freelancer*) |
-
-Ghi chú thêm về bảng:
-- Dark Knight: trang "Dark Knight" chỉ là redirect tới "Dark Knight (job)" (không có trong dump). Trang "Dark Knight (quest)" là quest chính thứ 7 (diệt Gafgarion và Zalera), KHÔNG phải page job. (*Dark Knight*, *Dark Knight (quest)*)
-- Dark Knight có Legendary rep ở Elysium (Cecil) và task riêng. (*Elysium*)
-- Necromancer page nói thêm "Unlocking the Necromancer requires clearing the final story quest of the game, Advent of Ice Age". (*Necromancer*)
-- Tier 6 theo page: Holy Swordsman, Sorcerer, Necromancer đều ghi "Tier 6". (*Holy Swordsman*, *Sorcerer*, *Necromancer*)
-- Celestial weapon theo Legendary Master (LM): Squire hoặc Chemist -> **Chainsaw** (Celestial Tools). (*Squire*, *Chemist*)
+Đã chuyển vào trang **Skill từng job** (`/fferpg/skills`): mỗi job có Mở khoá, Mở tiếp, EXP job, Solo và Legendary Master ngay dưới phần giới thiệu, và ở mục 10 của guide này.
 
 ---
 
@@ -1759,6 +1726,13 @@ Thứ tự: Squire, Chemist, Knight, Archer, Wizard, Priest, Monk, Thief, Summon
 
 Tier 1, Warrior STR. Tank/giữ aggro cơ bản, tự sustain bằng Accumulate. (*Squire*)
 
+
+**Mở khoá:** Initial  
+**Mở tiếp:** Lv 8 → Knight, Archer; Lv 15 là điều kiện của Holy Swordsman  
+**EXP job:** 120% (*Experience*)  
+**Solo:** Dmg thấp, không phải lựa chọn tốt để solo. (*Squire*)  
+**Legendary Master:** Maximilian: Cover ally có passive Focus/Serenity, ally đánh 30 hit với boost 50% (HP >99%) mà không dùng lại Cover (*Elysium*)  
+
 - **Defend** (Innate, passive): 20% block đòn vật lý, 30% khi đang **Hold Position** (H). Giữ được miễn lệnh cuối là Hold Position, kể cả khi tự đánh quái gần; dùng consumable thì phải bấm H lại. (*Squire*)
 - **Knot of Rust** (Q, Tools Technique): ném vào 1 mục tiêu, gây dmg theo HP của mình + stun 3s. Range 500, CD 15s.
   - MP: 30/50/70/90/110 (lv1-5) → 130/150/170/190/210 (lv6-10) → 250 (MASTER).
@@ -1782,6 +1756,13 @@ Legendary Mastery (Maximilian, Elysium): Cover đồng đội có Focus/Serenity
 ### Chemist
 
 Support / Tools Spell (INT). Chế tạo consumable, khuếch đại item hồi phục 150% kèm cleanse và ném hóa chất gây dmg. (*Chemist*)
+
+
+**Mở khoá:** Initial  
+**Mở tiếp:** Lv 8 → Wizard, Priest; Lv 15 là điều kiện của Sorcerer  
+**EXP job:** 120% (*Experience*)  
+**Solo:** Mạnh bất ngờ nhưng cần setup để hạ boss, yếu vs mob; Sleipnir/Haste cải thiện nhiều; nên nấu potion trước trận lớn. (*Chemist*)  
+**Legendary Master:** Quina: Làm Food cho 2 buff cùng lúc (*Elysium*)  
 
 - **Pharmacology** (Innate D + passive):
   - Passive: mọi consumable Chemist dùng có hiệu lực **150%** và giải toàn bộ status ailments. Áp dụng cho đa số bình hồi HP/MP (trừ Spirit of Lowtown và đồ Chocobo); Hero Drink tăng +20→+30 stats (giữ nguyên thời gian); Food hồi thêm và tăng buff 60→90s. (*Chemist*)
@@ -1819,6 +1800,13 @@ Support / Tools Spell (INT). Chế tạo consumable, khuếch đại item hồi 
 
 Warrior STR (Tank/Bruiser). Phá giáp, tạo khiên phản dmg, buff tốc đánh cả đội và khuếch đại dmg Technique qua Rengeki. (*Knight*)
 
+
+**Mở khoá:** Lvl 8 Squire  
+**Mở tiếp:** Lv 8 → Monk; là điều kiện của Samurai; Lv 15 → Holy Swordsman  
+**EXP job:** 100% (*Experience*)  
+**Solo:** Top 3 Warrior về dmg + tank; Armor Breaker là chủ lực; Runic Shield rất hữu ích. Kỵ địch kháng đòn thường. (*Knight*)  
+**Legendary Master:** Siegfried: Armor Breaker giảm giáp địch về 0, rồi gây >200,000 dmg trong 4s khi địch stun/daze (*Elysium*)  
+
 - **Rengeki** (Innate, passive): đánh thường 10 hit liên tiếp vào 1 quái làm mất thăng bằng trong 15s, nhận **+50% dmg từ Technique**; mỗi đòn đánh thêm +5% bonus. Đánh thêm 10/20 hit trước khi hết debuff sẽ lên Level 2 / Level 3 (tối đa **+150%**). Nhiều Knight cùng chơi cộng chung stack trên 1 mục tiêu. (*Knight*)
 - **Armor Breaker** (Q, Sword Technique): chém mạnh phá giáp mục tiêu (giáp bị trừ **trước** khi tính dmg đòn này, map 0.9.8.0); giáp về 0 sẽ **stun 4s**. Range 200.
   - Mức trừ giáp (*Knight*): hero −(20% + 2), resistant non-hero −(25% + 3), thường −(30% + 4); MASTER +1 cho cả 3 loại.
@@ -1842,6 +1830,13 @@ Warrior STR (Tank/Bruiser). Phá giáp, tạo khiên phản dmg, buff tốc đá
 ### Archer
 
 Ranged Bow DPS (AGI). Sát thương vật lý/nguyên tố tầm xa qua tên, triệu hồi đệ cận chiến để tự kích Blind Spot. (*Archer*)
+
+
+**Mở khoá:** Lv 8 Squire  
+**Mở tiếp:** Lv 8 → Thief; là điều kiện của Geomancer; Lv 15 → Holy Swordsman  
+**EXP job:** 100% (*Experience*)  
+**Solo:** Dmg rất tốt, có vài loại elemental qua Arrow; yếu khi tank đòn nặng mid/late; luôn mang Tome of the Breaker và Tome of Strength trong Spirit of Gaya khi solo. (*Archer*)  
+**Legendary Master:** Nevius: Đánh trúng Blind Spot 60 lần trong 1 lần Aim (*Elysium*)  
 
 - **Blind Spot** (Innate, passive): đòn vật lý (đánh thường và Technique) gây **+25% dmg** nếu mục tiêu bị 1 đơn vị cận chiến đồng minh (pet, người chơi, NPC) **đánh thường** xen giữa 2 hit (Archer phải đánh quái ít nhất 1 lần trước). Nhiều Archer cùng chơi sẽ tranh/dùng mất Blind Spot của nhau. (*Archer*)
 - **Rapid Fire** (Q, Bow Technique): bắn liên thanh 16 mũi tên nổ lan xung quanh. Có thể bị ngắt giữa chừng nếu nhận lệnh khác hoặc dính stun. (*Archer*) Range 900.
@@ -1870,6 +1865,12 @@ Ranged Bow DPS (AGI). Sát thương vật lý/nguyên tố tầm xa qua tên, tr
 
 Mage INT (Spell AoE/Burst). Đa nguyên tố (Thunder/Ice/Fire/Wind), tối ưu dmg khi cast ở 100% MP nhờ Concentration. (*Wizard*)
 
+
+**Mở khoá:** Lvl 8 Chemist  
+**Mở tiếp:** Lv 8 → Summoner; là điều kiện của Oracle; Lv 15 → Sorcerer  
+**EXP job:** 100% (*Experience*)  
+**Legendary Master:** Rubicante: Gây technical damage cả 6 element bằng cách đánh địch đang mang status yêu cầu (*Elysium*)  
+
 - **Mana Spring** (Innate D + passive **Concentration**):
   - Active (D): hồi **10% MP/s** trong 10s. CD 180s (map 0.9.8.0).
   - Passive (Concentration): spell cast khi **100% MP** tăng **+50% power** (×1.5 Rod spell power). (*Wizard*)
@@ -1896,6 +1897,12 @@ Mage INT (Spell AoE/Burst). Đa nguyên tố (Thunder/Ice/Fire/Wind), tối ưu 
 ### Priest
 
 Healer / Support (INT). Hồi máu, giải status ailments, giảm dmg vật lý/phép cho đội; có hệ thống 12 Talents ở map 0.9.8.0. (*Priest*)
+
+
+**Mở khoá:** Lvl 8 Chemist  
+**Mở tiếp:** Lv 8 → Time Mage; là điều kiện của Mediator; Lv 15 → Sorcerer  
+**EXP job:** 100% (*Experience*)  
+**Legendary Master:** Minwu: Hồi >50,000 HP tổng bằng 1 Cure (hồi vượt max HP vẫn tính) (*Elysium*)  
 
 - **Esuna** (Innate D): xóa toàn bộ status ailments bất lợi khỏi 1 mục tiêu. MP 200, CD 10s, range 600 (map 0.9.8.0).
   - Dùng: giải stun/blind/debuff nguy hiểm cho tank hoặc carry.
@@ -1928,6 +1935,13 @@ Healer / Support (INT). Hồi máu, giải status ailments, giảm dmg vật lý
 
 Barehanded Striker / Support (STR). Đánh tay không gây dmg cao, đặc biệt mạnh lên mục tiêu stun/dazed; có hồi máu + giải debuff bằng Chakra. (*Monk*)
 
+
+**Mở khoá:** Lv 8 Knight  
+**Mở tiếp:** Lv 8 là điều kiện của Geomancer và Ninja; Lv 15 → Holy Swordsman  
+**EXP job:** 80% (*Experience*)  
+**Solo:** Solo nên cân nhắc mang khiên (bạn là tank duy nhất); Monk hợp khi có thể ép địch vào tường. LM cần để dùng Celestial Barehanded **Ehrgeiz**. (*Monk*)  
+**Legendary Master:** Trema: Đạt >=1000 tổng Strength trong Strength Burst (*Elysium*)  
+
 - **Brawler** (Innate, passive): tăng dmg đánh thường khi cả hai tay trống (Barehanded weapon không làm mất bonus). Đòn tay không và Technique gây **+50% dmg** (×1.5) lên mục tiêu đang **stun hoặc dazed**. (*Monk*)
   - Mặc định ≥140% dmg đánh thường (160% với Hero's Badge); khi Barehanded (không offhand, không vũ khí hoặc Barehanded weapon) lên **340%** (460% với Hero's Badge) và mới có bonus stun/dazed. (*Monk*)
   - Passive đi kèm **Striker** (map 0.9.8.0): +50% dmg đánh thường.
@@ -1952,6 +1966,13 @@ Barehanded Striker / Support (STR). Đánh tay không gây dmg cao, đặc biệ
 ### Thief
 
 Agility Dagger Assassin (AGI/Evasion). Né phản đòn liên tục, tàng hình đánh chí mạng, trộm đồ và dồn dao 1000 Cuts. (*Thief*)
+
+
+**Mở khoá:** Lvl 8 Archer  
+**Mở tiếp:** Lv 8 là điều kiện của Samurai và Lancer; Lv 15 → Holy Swordsman  
+**EXP job:** 80% (*Experience*)  
+**Solo:** Page không có mục Solo. LM (Thief hoặc Ninja) cần để dùng Celestial Dagger **Zwill Crossblade**. (*Thief*)  
+**Legendary Master:** Rikku: Evade & Counter thành công 20 hit liên tiếp, không hụt và MP cost không tụt lại (*Elysium*)  
 
 - **Evade & Counter** (Innate D, Dagger Technique): né đòn tiếp theo nếu tới trong **0.4s** và có thể né (không né được fixed dmg hoặc khi Accuracy địch ≥ Evasion mình + 150). Né thành công sẽ tự quay mặt về phía địch; nếu trong tầm cận chiến thì phản công. CD 0s. (*Thief*)
   - MP: khởi đầu **5 MP**, mỗi lần dùng liên tiếp +5 MP; không dùng 3s sẽ tụt 20 MP/s về lại 5. (*Thief*)
@@ -1979,6 +2000,13 @@ Agility Dagger Assassin (AGI/Evasion). Né phản đòn liên tục, tàng hình
 ### Summoner
 
 Summoner INT (wiki 0.9.7.x). Triệu hồi Eidolon đánh và tank thay; không có chiêu sát thương trực tiếp ngoài summon. (*Summoner*)
+
+
+**Mở khoá:** Lvl 8 Wizard  
+**Mở tiếp:** Lv 8 → Mediator và Prophet; Lv 15 → Sorcerer  
+**EXP job:** 80% (*Experience*)  
+**Solo:** Page không có mục Solo. (*Summoner*)  
+**Legendary Master:** Priscilla: Normal attack của Shiva, Ifrit và Cyclops mỗi con >10,000 dmg (*Elysium*)  
 
 - **Transfusion** (Innate, D): chuyển HP/MP từ Summoner sang summon trong range 600, hồi full HP cho summon (Summoner mất một nửa % HP đã hồi, tệ nhất còn 1 HP, không tự chết). MP 300, CD 30s (map 0.9.8.0). (*Summoner*)
   - Buff mục tiêu Eidolon: +50% base dmg & armor, +80% AS, +30% MS; với 4 Eidolon cơ bản đặt max & current MP = 1000 để mở khóa chiêu Ult riêng (dùng Ult sẽ mất buff Transfusion). (*Summoner*)
@@ -2008,6 +2036,13 @@ Summoner INT (wiki 0.9.7.x). Triệu hồi Eidolon đánh và tank thay; không 
 
 Support/khống chế & nuker phép INT (wiki 0.9.7.x). Giữ Haste/Slow, khóa né bằng Immobilize, reset CD bằng Quick và dồn dmg với Meteor. (*Time Mage*)
 
+
+**Mở khoá:** Lvl 8 Priest  
+**Mở tiếp:** Lv 8 là điều kiện của Calculator và Oracle; Lv 15 → Sorcerer  
+**EXP job:** 80% (*Experience*)  
+**Solo:** Khó chơi solo vì spell hợp party; mạnh ở chỗ speed (Haste bản thân, Slow địch; đổi Immobilize thành Scourge). (*Time Mage*)  
+**Legendary Master:** Dùng Forbidden Spell (xem ngoại lệ ở trên) (*Elysium*)  
+
 - **Virus** (Innate, D): gây Disease lên 1 địch trong 15s — mỗi lần nhận dmg, max HP tụt xuống bằng HP hiện tại. MP 150, CD 90s (map 0.9.8.0), range 700. (*Time Mage*)
   - Dùng: mở lên boss/quái có hồi máu mạnh để khóa trần HP (suy luận).
 - **Haste** (Q): buff đồng minh +80% AS, +50% MS, giảm 25% CD; giải Slow. Range 800.
@@ -2033,6 +2068,13 @@ Support/khống chế & nuker phép INT (wiki 0.9.7.x). Giữ Haste/Slow, khóa 
 
 Fighter/bruiser nguyên tố STR (wiki 0.9.7.x). Buff dmg nguyên tố cho team, ép nguyên tố lên đòn đánh/chiêu và đánh lan + stun diện rộng. (*Geomancer*)
 
+
+**Mở khoá:** Lvl 8 Monk, Lvl 8 Archer  
+**Mở tiếp:** Lv 8 → Lancer; Lv 15 → Holy Swordsman  
+**EXP job:** 60% (*Experience*)  
+**Solo:** Rất tốt vs địch có weakness elemental (đa số Zodiac Braves); xấu vs địch kháng elemental/không weakness hoặc armor type kháng siege. LM cần để dùng Celestial Axe **Scorpio**. (*Geomancer*)  
+**Legendary Master:** Ken Madoushi: >200,000 tổng dmg bằng 1 đòn, tính cả cleave của Blitz (*Elysium*)  
+
 - **Gaya Strength** (Innate, passive): aura giúp bản thân và đồng đội gần gây +33% dmg nguyên tố (cả đòn đánh lẫn phép). (Data map 0.9.8.0 có lv2–11 bị ghi nhầm "Allows the chocobo to attack monsters", bỏ qua.) (*Geomancer*)
   - Dùng: đứng gần carry/mage đánh nguyên tố để cả team ăn aura.
 - **Enfire / Enchantment** (Q): đổi qua 6 hệ bằng `Element Empower` (Enfire, Enfrost, Enthunder, Enwater, Enstone, Enaero). Truyền nguyên tố đó lên 1 đồng minh: đòn vật lý chuyển thành hệ đó và tăng +20% dmg hệ đó. Range 700, MP 150, CD 15s tĩnh (map 0.9.8.0).
@@ -2056,6 +2098,13 @@ Fighter/bruiser nguyên tố STR (wiki 0.9.7.x). Buff dmg nguyên tố cho team,
 
 DPS cận chiến STR+AGI (wiki 0.9.7.x). Chuyên combo đánh liên tiếp, né vật lý, hút gom quái và kết liễu bằng Iainuki. (*Samurai*)
 
+
+**Mở khoá:** Lvl 8 Thief, Lvl 8 Knight  
+**Mở tiếp:** Lv 8 → Ninja; Lv 15 → Holy Swordsman  
+**EXP job:** 40% (*Experience*)  
+**Solo:** Giỏi vs địch accuracy thấp (<250) nhờ Mirage/evasion; cần chọn đúng matchup dmg/armor và khai thác combo/ult; sống bằng evasion; all-rounder tốt tới late game. LM cần để dùng Celestial Katana **Zanmatou**. (*Samurai*)  
+**Legendary Master:** Kildor: Giết địch bằng Iainuki kết thúc combo >=20 hit (*Elysium*)  
+
 - **Rendan** (Innate, passive): cho bản thân và đồng đội cận chiến gần 5% tỉ lệ biến đòn đánh thường thành combo đánh liên tiếp nhiều hit. (*Samurai*)
   - Dùng: đứng gần đồng đội melee để chia sẻ aura; chủ động kích hoạt combo bằng Renzokuken.
 - **Mineuchi** (Q, Katana Technique): đập bằng sống kiếm, gây dmg vừa, giải Haste/Protect/Shell và stun. Range 100, MP 100→200 (+10/lv), CD 25s (map 0.9.8.0).
@@ -2078,6 +2127,13 @@ DPS cận chiến STR+AGI (wiki 0.9.7.x). Chuyên combo đánh liên tiếp, né
 ### Mediator
 
 Support/summoner chiến thuật INT (wiki 0.9.7.x). Thu phục và nhân bản non-hero, truyền buff qua Spell Shot, khóa né và đánh dấu khuếch đại dmg từ quân triệu hồi. (*Mediator*)
+
+
+**Mở khoá:** Lvl 8 Summoner, Lvl 8 Priest  
+**Mở tiếp:** Lv 8 là điều kiện của Calculator; Lv 15 → Sorcerer  
+**EXP job:** 60% (*Experience*)  
+**Solo:** Hoàn thành quest Lost Memories với bad ending mở khoá Shadow rất mạnh, thuê miễn phí, ở 10 phút mỗi lần; là bạn đồng hành chuẩn của Mediator ở hầu hết boss endgame. LM cần để dùng **Exeter** Celestial Gun. (*Mediator*; nhóm stat: *Jobs*)  
+**Legendary Master:** Alberich: Cho 1 ally >=6 buff cùng lúc bằng Spell Shot (*Elysium*)  
 
 - **Clone** (Innate, D): nhân bản 1 đồng minh non-hero trong 30s. MP 200, CD 60s (map 0.9.8.0), range 800.
   - Wiki ghi: không clone được bản clone; bản sao là unit mới cùng loại nên không giữ buff/nerf riêng của bản gốc (vd quái bị nerf ở Guardia Forest hay buff ở Kalm Sieges). (*Mediator*)
@@ -2104,6 +2160,12 @@ Support/summoner chiến thuật INT (wiki 0.9.7.x). Thu phục và nhân bản 
 
 Debuffer/support & summoner INT (wiki 0.9.7.x). Đảo buff địch thành debuff, xoay Bravery/Faith/Pain/Fog, rỉa diện rộng bằng Scourge và gọi Neo Bahamut. (*Oracle*)
 
+
+**Mở khoá:** Lvl 8 Time Mage, Lvl 8 Wizard  
+**Mở tiếp:** Lv 8 là điều kiện của Prophet; Lv 15 → Sorcerer  
+**EXP job:** 60% (*Experience*)  
+**Legendary Master:** Zeratul: Gây Blind, Bravery, Pain, Faith, Fog lên unit >=20 lần trong 1 phút (mục tiêu chưa có buff/debuff đó) (*Elysium*)  
+
 - **Jinx** (Innate, D): giải mọi buff tích cực trên 1 địch và chuyển thành debuff tương ứng trong 20s nếu có. MP 80, CD 15s (map 0.9.8.0), range 800.
   - Wiki ghi bảng chuyển đổi: Protect→Deprotect, Shell→Deshell, Bravery→Pain, Faith→Fog, Haste→Slow. (*Oracle*)
   - Dùng: phản đòn mỗi khi boss tự buff; rẻ MP và CD ngắn.
@@ -2126,6 +2188,13 @@ Debuffer/support & summoner INT (wiki 0.9.7.x). Đảo buff địch thành debuf
 ### Lancer / Dragoon
 
 Bản 0.9.8.0 đổi Lancer thành **Dragoon** (chiến binh giáo STR cận chiến, bộ chiêu khác hẳn wiki 0.9.7.x). Giảm né tránh địch, tích Life of the Dragon để nổ Ult lửa diện rộng.
+
+
+**Mở khoá:** Lvl 8 Geomancer, Lvl 8 Thief  
+**Mở tiếp:** Lv 15 → Holy Swordsman  
+**EXP job:** 60% (*Experience*)  
+**Solo:** LM cần để dùng Celestial Spear **Longinus**. (*Lancer*)  
+**Legendary Master:** Highwind: Giết 10 dragon trong 1 phút (*Elysium*)  
 
 - **Eye of the Dragon** (Innate, passive): miễn nhiễm trạng thái mù (blind). (map 0.9.8.0)
 - **Sonic Thrust** (Q): lao tới mục tiêu, gây dmg mọi địch trên đường lao và đâm mục tiêu; giảm né tránh cộng dồn đến khi về 0. Range 900, MP 150 (lv1–10), MASTER 200; CD 20s.
@@ -2158,6 +2227,13 @@ Bản 0.9.8.0 đổi Lancer thành **Dragoon** (chiến binh giáo STR cận chi
 
 Sát thương vật lý AGI, cơ động cao với Dual Wield, burst cự ly gần và sinh tồn tạm bằng Trance. (*Ninja*)
 
+
+**Mở khoá:** Lvl 8 Samurai, Lvl 8 Monk  
+**Mở tiếp:** Lv 15 → Holy Swordsman  
+**EXP job:** 40% (*Experience*)  
+**Solo:** Chưa có solo; page khuyên có đồng minh (người chơi khác, Shadow hoặc Golem) tank để giữ bonus backstab với dagger. (*Ninja*)  
+**Legendary Master:** Dana: DPS >99,999 trong ít nhất 5s (*Elysium*)  
+
 - **Dual Wield** (Innate, passive): cầm thêm 1 vũ khí ở tay phụ (offhand) thay vì gear offhand. (*Ninja*)
 - **Ambush** (Q, Dagger Technique): lướt tức thì tới mục tiêu. Range 700, MP 100→300 (+20/lv), CD 20→10s (−1/lv).
   - Hiệu ứng (map 0.9.8.0): đứng **trong 420 range** thì lao ra sau lưng và gây **×3 dmg** (không stun); ở **ngoài 420 range** thì gây dmg thường + **stun 2.5s**. Wiki ghi ngược ở dòng công thức (`>420` mới ×3 dmg và không stun), mâu thuẫn với mô tả của chính wiki. (*Ninja*)
@@ -2181,6 +2257,12 @@ Sát thương vật lý AGI, cơ động cao với Dual Wield, burst cự ly g�
 ### Calculator
 
 Pháp sư INT dùng Rod, chuyên combo burst AoE ba nguyên tố lửa/sét/băng và hạ kháng bằng Imperil. (*Calculator*)
+
+
+**Mở khoá:** Lvl 8 Mediator, Lvl 8 Time Mage  
+**Mở tiếp:** Lv 15 → Sorcerer  
+**EXP job:** 40% (*Experience*)  
+**Legendary Master:** Mid: Instant Death trên địch thường ở cả 6 element: Imperil rồi đánh bằng element chúng vốn yếu (*Elysium*)  
 
 - **Mind Charge** (Innate / phím D): tập trung năng lượng trong 10s, **nhân đôi (×2)** uy lực mọi spell cast trong thời gian này, nhưng giảm **30 armor**. MP 400, CD 60s (map 0.9.8.0; wiki không ghi CD). (*Calculator*)
   - Dùng: bật trước chuỗi Imperil → Blizzaga / Thundaga / Firaga để dồn burst; cẩn thận đòn vật lý khi bị −30 armor. (suy luận)
@@ -2210,6 +2292,13 @@ Pháp sư INT dùng Rod, chuyên combo burst AoE ba nguyên tố lửa/sét/băn
 
 Healer / Support INT dùng Staff, chuyên hồi phục đội hình, tẩy debuff, buff toàn diện và cứu team bằng Infinity. (*Prophet*)
 
+
+**Mở khoá:** Lvl 8 Oracle, Lvl 8 Summoner  
+**Mở tiếp:** Lv 15 → Sorcerer  
+**EXP job:** 40% (*Experience*)  
+**Solo:** Chưa có (có mục "Legendary Mastery Guide"). (*Prophet*)  
+**Legendary Master:** Chặn >500,000 tổng dmg bằng 1 lần cast Infinity (bỏ qua giáp và magic defense hero) (*Elysium*)  
+
 - **Pray** (Innate / phím D): channel hồi HP và MP mỗi giây cho đồng đội xung quanh cho đến khi hủy.
   - Hồi (map 0.9.8.0): mỗi giây cộng `P = floor[(50 + floor(INT / 4)) × Staff power]` vào lượng hồi chờ (queued recovery); tick HP roll 93.75%–100%, tick MP roll 23.4375%–25% (≈ 1/4 base). Wiki ghi base `50 + INT/4`, MP = 25% base, tick theo Global Second Timer. (*Prophet*)
   - Dùng: duy trì HP/MP đội hình lúc không cần cast skill khác. (suy luận)
@@ -2237,6 +2326,11 @@ Healer / Support INT dùng Staff, chuyên hồi phục đội hình, tẩy debuf
 
 Bruiser hybrid STR/INT (Greatsword + Sword + Staff). Không có trang wiki (chỉ dữ liệu map 0.9.8.0); lối chơi hy sinh HP đổi sát thương, hút máu tự trụ và kháng khống chế.
 
+
+**Mở khoá:** title Lightbringer (hạ Echele) (*Chronicles*)  
+**EXP job:** 20% (*Experience*)  
+**Legendary Master:** Cecil: Drain >40,000 HP bằng 1 đòn Drain Attack (chỉ tính raw heal) (*Elysium*)  
+
 - **Ailment Defense** (Innate, passive, map 0.9.8.0): kháng knockback, **Stun** và **Freeze**; khi dính vẫn giữ quyền điều khiển nhưng bị làm chậm ngắn.
 - **Darkness** (Q, Life Spell): hy sinh **12.5% (1/8) max HP** để gây dmg **xuyên mọi phòng thủ** lên tất cả kẻ địch xung quanh. CD 15s.
   - MP 200→650 (+50/lv), MASTER 800.
@@ -2259,6 +2353,13 @@ Bruiser hybrid STR/INT (Greatsword + Sword + Staff). Không có trang wiki (ch�
 ### Holy Swordsman
 
 Đấu sĩ lai STR/INT (Greatsword + Sword + Staff), tự hồi máu tốt, combo băng/nước và burst ngẫu nhiên với Finisher. (*Holy Swordsman*)
+
+
+**Mở khoá:** Lv 15 all Warrior jobs  
+**Mở tiếp:** Mở title **Warlord**  
+**EXP job:** 20% (*Experience*)  
+**Solo:** LM (HS hoặc Dark Knight) cần để dùng Celestial Greatsword **Ragnarok**. (*Holy Swordsman*)  
+**Legendary Master:** Cecil: Trong 1 lần Holy Power: hồi >4000 MP bằng >=40 đòn đánh thường lúc dưới max MP, và dùng >4000 MP cho ability (*Elysium*)  
 
 - **Two-Handed** (Innate, passive): đánh nhanh và mạnh hơn khi không cầm offhand gear. Wiki ghi chi tiết: khi bắt đầu windup đòn đánh nhận +240% tốc đánh (không duy trì sau khi trúng nên thực tế thấp hơn) và +dmg phẳng `5 × Level Requirement` vũ khí (Celestial Weapons +725 dmg). (*Holy Swordsman*)
 - **Curaga** (Q, Life Spell): hồi lượng lớn HP cho 1 mục tiêu. Wiki lưu ý có thể cast lên quái Undead hoặc đồng đội dính Zombie để gây dmg (không target trực tiếp đồng đội undead bẩm sinh). (*Holy Swordsman*)
@@ -2290,6 +2391,12 @@ Bruiser hybrid STR/INT (Greatsword + Sword + Staff). Không có trang wiki (ch�
 
 Pháp sư INT (Inner Mana / Staff), nuke AoE cực nặng, khống chế mạnh bằng Sleep/Mass Cripple và triệu hồi Bahamut Zero. (*Sorcerer*)
 
+
+**Mở khoá:** Lv 15 all Mage Jobs  
+**Mở tiếp:** Mở title **Magus**; là điều kiện (cùng Lightbringer) của Necromancer  
+**EXP job:** 20% (*Experience*)  
+**Legendary Master:** Hugo Fact: Cho địch >=30,000 HP ngủ rồi giết trong <0.5s sau khi thoát Sleep (*Elysium*)  
+
 - **Sleep** (Innate / phím D): ru ngủ 1 mục tiêu **20s**; bị gây bất kỳ dmg nào sẽ tỉnh nhưng **đòn đánh thức gây ×2 dmg**. MP 400, CD 45s, range 700 (map 0.9.8.0). Không bị Ailment Defense chặn nên tác dụng bình thường lên hầu hết boss. (*Sorcerer*)
   - Dùng: ru ngủ boss/mục tiêu khó trước khi xả đòn burst lớn nhất (như Flare) để ăn ×2 dmg. (suy luận)
 - **Flare** (Q, Non-elemental Spell): gây dmg phép cực lớn lên mục tiêu và quái xung quanh, **stun 4s**. Range 800, CD 30s.
@@ -2316,6 +2423,12 @@ Pháp sư INT (Inner Mana / Staff), nuke AoE cực nặng, khống chế mạnh 
 ### Necromancer
 
 Summoner / Pháp sư INT hệ Undead dùng Staff, gọi đàn lính từ xác, debuff tăng dmg nhận và nuke AoE hồi undead. (*Necromancer*)
+
+
+**Mở khoá:** Lightbringer title and Level 20 Sorcerer  
+**Ghi chú:** page Necromancer còn ghi cần clear quest cuối Advent of Ice Age (*Necromancer*)  
+**EXP job:** 20% (*Experience*)  
+**Legendary Master:** Enuo: Hồi >50,000 HP tổng bằng Zombie Release, không raise thêm zombie giữa chừng (hồi vượt max HP KHÔNG tính) (*Elysium*)  
 
 - **Undying** (Innate, passive): Necromancer là Undead — **nhận dmg từ heal trực tiếp**, nhưng miễn nhiễm phần lớn heal lan từ đồng đội và hiệu ứng Regen; khi chịu đòn chí mạng tự hồi sinh với **25% HP** (Endure).
   - CD hồi sinh (map 0.9.8.0): **90s**. Wiki ghi: **30s**. (*Necromancer*)
@@ -2344,6 +2457,12 @@ Summoner / Pháp sư INT hệ Undead dùng Staff, gọi đàn lính từ xác, d
 ### Freelancer
 
 Job tùy biến (chỉ có trên wiki, không có trong danh sách hero map 0.9.8.0): tự chọn Q/W/E/R từ các job đã master và cộng dồn sức mạnh qua Stack Momentum. (*Freelancer*)
+
+
+**Mở khoá:** A mastered job  
+**EXP job:** 100% (*Experience*)  
+**Solo:** Mục Solo để trống. (*Freelancer*)  
+**Legendary Master:** Andre: Legendary Master ở mọi job khác (*Elysium*)  
 
 - **Versatility** (Innate, passive): tăng chỉ số cơ bản (base stats) cho mỗi **Ultimate Mastery** đã đạt được ở các job khác. (*Freelancer*)
 - **Q / W / E / R** (tự chọn): không có bộ kỹ năng riêng; chọn 4 kỹ năng (1 kỹ năng mỗi ô) từ bất kỳ job nào đã **master**. (*Freelancer*)

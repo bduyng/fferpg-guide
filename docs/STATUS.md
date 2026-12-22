@@ -98,3 +98,9 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - `GUIDE.md` section 11 (live on /vi/fferpg, dota-wiki commit 7026e21). Sources: guide sections 1/5/8, Discord search (Q&A/general), wiki page "Guide for Inferno Mage-only Walkthrough" (not in `data/fferpg-wiki.md`; fetched via API in browse, Power Leveling = Ruby Dragons ~170k EXP/fight, v0.9.7.3).
 - Discord search works through the UI search box in tab `discord-fferpg` (`click({force:true})`, results `[aria-label="Search Results"] [class*="searchResult_"]`).
 - Open: verify Easy vs Normal EXP speed and 170k/fight on 0.9.8.0.
+
+## Done: stage slider + job facts on /fferpg/skills (2026-12-22)
+- `STAGES.md` (7 stages) -> slider above the panel on `/vi/fferpg/skills?stage=n` (drag bar, ‹ ›, swipe the text); picking a stage selects its `job:`. dota-wiki commit 48c75f2.
+- GUIDE section 1.1 job table removed; its unlock / next / EXP / solo / Legendary facts are `**Label:**` lines per job in section 10, shown as a fact list on the skills page.
+- Gotcha: "Summoner's Horn" links "Summoner" (job) since the horn is not in the refs list.
+- Open: user wants all guide info in one interactive page; next candidates: fold sections 0 and 11 into stages, then decide what of the long guide page stays.
