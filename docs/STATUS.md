@@ -69,9 +69,13 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Open: `later` shop items (added by script) have no unlock condition shown; 38 items have no icon; monsters/bosses are not on the map (most are spawned by script).
 - The three pages above are pushed and live (dota-wiki fa4a098).
 
-## Next: monsters and bosses on /fferpg/map
-- Goal: layers "Quái" and "Boss" on the map; a point/area shows name, icon, level, drops (`data/wiki/monsters.json`), and for bosses the quest and counter jobs (`data/quests.json`). Items page: "Quái rơi" rows link to the map.
-- Leads in `data/map/extract/war3map.j` (not read yet): `udg_SpawnRectHash` / `udg_SpawnDataHash` (likely spawn rects and unit types per area), `udg_ZoneBoss`, `udg_BossUnits` (group adds: `gg_unit_*` are placed units, `udg_*` vars are created later), `udg_AreaSpawnUnitA/B` (elementals per area). Rects: `data/wiki/regions.json`; placed units: `data/wiki/placed-units.json`.
-- Code: `scripts/build_web.py` (points in `main()`), dota-wiki `src/routes/fferpg_.map.tsx` (`KINDS`), `src/lib/fferpg-visual.ts` (`MapPoint`).
-- Done when: every monster in monsters.json is on the map or listed with the reason; positions traced to JASS lines; tsc + build pass; checked in a browser at 1000 px and 390 px.
-- Gotchas: open the test tab with `keepVisible`; new routes need the dev server once to regenerate `routeTree.gen.ts`; no `timeout` command on this Mac.
+## Done: monsters and bosses on /fferpg/map (2026-12-22)
+- Web (`~/Developer/web/dota-wiki` 08a6da6, committed, NOT pushed: ask the user first): layers "Quái" (9 spawn zones + fixed camps) and "Boss" (93); `?p=zone-<n>`, `?p=m-<unit id>`; search by monster/boss name (also proper names such as Chaos); "Quái rơi" rows on `/fferpg/items` open the map. Checked at 1000 px and 390 px.
+- Data: `python3 -I scripts/spawns.py` -> `data/wiki/spawns.json` (each entry has its `war3map.j` line), then `scripts/build_web.py` -> `data/web/monsters.json`, then `bun scripts/build-fferpg-visual.ts`. Rebuild from scratch: run `scripts/stock.py` first (it now also fetches the 1.30.4 icon paths).
+- How the map spawns: `udg_SpawnRectHash` = zone rects, `udg_SpawnDataHash` rows 3/4 = day/night unit pools with weights. Zone 8 switches to pool 10 while `udg_HellSpawnsActive`; killing Zeromus adds units to the pools. Hunts: `udg_HuntData`. Arena teams: `udg_GameStateHash`, fought at rects 044/045.
+- Coverage of the 275 monsters in monsters.json: 269 have a place (12 of them only in the Arena; Dark Flan can also be fished up, next to the fisher).
+- No position, 6: Makrura Prawn, Makrura Pooldweller, Sea Turtle Hatchling, Giant Sea Turtle, Dark Goblin Trapper, Dark Goblin Berserker. They have a drop table but no pool, placement, create call or summon ability in the script uses them. Listed on the page under "Quái" with the reason.
+- Not from a script name: zone names 3, 5, 6, 8, 9 are matched by rect position to the wiki page "Locations" (1, 2, 4, 7 are named by their loot essence).
+- Approximate: Baba Yaga (appears next to the hero who kills Adria). Tainted Cúchulainn also appears in the True Ice Age ending at the spot of the dying unit; only the Arena is shown.
+- Gaps: 65 of 93 bosses have no element counter data in `quests.json`; 9 bosses have no quest and no hunt; most hunt bosses are not in the drop table (their drops are given by triggers, see item-sources.json).
+- `vitest run` in dota-wiki fails at startup (`defineCacheKeyGenerator is not a function`, dependency mismatch); the repo has no test files.

@@ -1,9 +1,10 @@
-"""Data for the visual wiki pages -> data/web/{heroes,items,map}.json + icons (data/icons) + data/web/map.webp.
+"""Data for the visual wiki pages -> data/web/{heroes,items,map,monsters}.json + icons (data/icons) + data/web/map.webp.
 
 heroes: job stats and the real command-card cell of each skill (abpx/abpy, or the stock Buttonpos of the base ability).
 items : one entry per item name (the map keeps several ids per item), with icon, tooltip, price and sources.
 map   : shops with their stock, NPCs, travel points and crates, in percent of the map image.
-Needs scripts/extract_all.py and scripts/stock.py first. Usage: python3 -I scripts/build_web.py
+monsters: monsters and bosses with their spawn zones and points (data/wiki/spawns.json), drops, quests and counter jobs.
+Needs scripts/extract_all.py, scripts/stock.py and scripts/spawns.py first. Usage: python3 -I scripts/build_web.py
 """
 import collections, io, json, os, re, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -117,6 +118,60 @@ def heroes():
     return out
 
 
+NOT_BOSS = {'nmrm', 'n0CG', 'n0B4', 'n0B5', 'n02A', 'n0AU'}  # one point on the map, but ordinary or escort units
+
+def monsters(pos, near, slug_of):
+    S, M = rj('wiki/spawns.json'), rj('wiki/monsters.json')
+    box = lambda r: [*pos(r[0], r[3]), round((r[2] - r[0]) / 327.68, 2), round((r[3] - r[1]) / 327.68, 2)]
+    zones = [{'id': int(z), 'name': o['name'], 'rects': [box(r) for r in o['rects']]} for z, o in S['zones'].items()]
+    zones.append({'id': 0, 'name': S['arena']['name'], 'rects': [box(r) for r in S['arena']['rects']]})
+    quests, counters, target = collections.defaultdict(list), {}, set()
+    for q in rj('quests.json')['quests']:
+        for b in q['bosses']:
+            if q['id'] not in [x['id'] for x in quests[b['type']]]:
+                quests[b['type']].append({'id': q['id'], 'name': q['name']})
+            if b['counters']:
+                counters[b['type']] = [{k: v for k, v in c.items() if k in ('kind', 'element', 'elements', 'jobs', 'inferred') and v} for c in b['counters']]
+            if b['why'] != 'hunt target':
+                target.add(b['type'])
+    loot = collections.defaultdict(list)
+    for t in rj('wiki/loot-tables.json').values():
+        for u in {k['unit'][:4] for k in t['killed'] if 'unit' in k}:
+            loot[u] += [(e['item'], e.get('name'), e['pct']) for roll in t['rolls'] for e in roll]
+    title = {q['id']: q['name'] for q in rj('quests.json')['quests']}
+    out = []
+    for u in list(M) + [x for x in S['units'] if x not in M]:
+        e, o, db = S['units'].get(u, {}), U.get(u), DB.get(u, {})
+        get = lambda f, k: val(o, f) if o else db.get(k)
+        pts = e.get('points', [])
+        hunt = any(p['how'] == 'hunt' for p in pts)
+        boss = u not in NOT_BOSS and (u in target or u[0].isupper() or hunt or (not e.get('zones') and len(pts) == 1))
+        r = {'id': u, 'name': plain((o or {}).get('name') or M.get(u, {}).get('name') or db.get('name') or (DB.get(o['base'], {}).get('name') if o else None) or u)}
+        ic = icon(get('uico', 'art'))
+        proper = plain(str((val(o, 'upro') if o and u[0].isupper() else None) or '').split(',')[0])
+        lv = max([p.get('level', 0) for p in pts] or [0]) or (None if u[0].isupper() else num(get('ulev', 'level')))
+        near_pts = []
+        for p in pts:
+            c = next((q for q in near_pts if q['how'] == p['how'] and abs(q['x'] - p['x']) < 1200 and abs(q['y'] - p['y']) < 1200), None)
+            if c and not boss:
+                c['n'] = c.get('n', 1) + 1
+            else:
+                near_pts.append(dict(p))
+        points = [{'pos': pos(p['x'], p['y']), 'near': near(p['x'], p['y']), **{k: p[k] for k in ('how', 'n', 'neutral', 'approx', 'src') if p.get(k)},
+                   **({'by': plain((U.get(p['by']) or {}).get('name') or p['by'])} if p.get('by') else {})} for p in near_pts]
+        got = {}
+        for i, n, pct in [(d['item'], d['name'], d['base_kill_pct']) for d in M.get(u, {}).get('drops', [])] + loot[u]:
+            k = slug_of.get(i) or n or i
+            got[k] = max(got.get(k, {'pct': 0}), {'name': plain(n or i), 'pct': pct, **({'item': slug_of[i]} if i in slug_of else {})}, key=lambda d: d['pct'])
+        for k, v in (('proper', proper if proper and proper != r['name'] else None), ('icon', ic), ('level', lv), ('boss', bool(boss)), ('hidden', bool(e.get('hidden'))),
+                     ('zones', [{k: v for k, v in z.items() if k != 'fn'} for z in e.get('zones', [])]), ('points', points), ('arena', sorted({a['team'] for a in e.get('arena', [])})),
+                     ('drops', sorted(got.values(), key=lambda d: -d['pct'])), ('quests', quests.get(u) or (boss and [{'id': q, 'name': title[q]} for q in e.get('quests', [])])), ('counters', counters.get(u)), ('fish', bool(e.get('fish'))),
+                     ('why', S['unplaced'].get(u, {}).get('why'))):
+            if v:
+                r[k] = v
+        out.append(r)
+    return {'zones': zones, 'monsters': out}
+
 def main():
     os.makedirs(WEB, exist_ok=True)
     hs = heroes()
@@ -152,12 +207,13 @@ def main():
                 rec[f] = v
     src = rj('wiki/item-sources.json')
     drops, other = collections.defaultdict(dict), collections.defaultdict(set)
+    placed = rj('wiki/spawns.json')['units']
     for uid, m in rj('wiki/monsters.json').items():
         for d in m['drops']:
             if d['item'] in slug_of:
                 n = m['name'] or DB.get(uid, {}).get('name') or uid
                 dd = drops[slug_of[d['item']]]
-                dd[n] = max(dd.get(n, 0), d['base_kill_pct'])
+                dd[n] = max(dd.get(n, (0, False, '')), (d['base_kill_pct'], uid in placed, uid))
     for i, e in src.items():
         if i in slug_of:
             for s in e['sources']:
@@ -213,18 +269,22 @@ def main():
                 items[s].setdefault('shops', []).append(p['id'])
     for k, r in items.items():
         if k in drops:
-            r['drops'] = sorted(([n, c] for n, c in drops[k].items()), key=lambda x: (-x[1], x[0]))
+            r['drops'] = sorted(([n, c, uid] for n, (c, _, uid) in drops[k].items()), key=lambda x: (-x[1], x[0]))
         if other.get(k):
             r['other'] = sorted(other[k])
 
+    mons = monsters(pos, near, slug_of)
     bad = set(fetch_icons())
+    for r in mons['monsters']:
+        if r.get('icon') in bad:
+            del r['icon']
     for r in items.values():
         if r.get('icon') in bad:
             del r['icon']
     for p in points:
         if p.get('icon') in bad:
             del p['icon']
-    out = {'heroes': {'card': {k: v for k, v in card.items() if v not in bad}, 'jobs': hs}, 'items': [{'slug': k, **r} for k, r in sorted(items.items(), key=lambda kv: ('icon' not in kv[1], kv[0]))], 'map': {'points': points}}
+    out = {'heroes': {'card': {k: v for k, v in card.items() if v not in bad}, 'jobs': hs}, 'items': [{'slug': k, **r} for k, r in sorted(items.items(), key=lambda kv: ('icon' not in kv[1], kv[0]))], 'map': {'points': points}, 'monsters': mons}
     for n, o in out.items():
         with open(os.path.join(WEB, n + '.json'), 'w') as f:
             json.dump(o, f, ensure_ascii=False, separators=(',', ':'))

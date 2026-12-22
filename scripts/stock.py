@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, 'data', 'stock')
 REPO = 'MatthewMarinets/war3-ap-maps'
 SLK = ('unitbalance', 'unitweapons', 'unitdata', 'unitui', 'unitabilities', 'itemdata', 'abilitydata')
+RACES = ('campaign', 'human', 'neutral', 'nightelf', 'orc', 'undead')
 # w3u/w3t/w3a field -> stock column
 COL = {
     'unam': 'name', 'upro': 'propernames', 'ulev': 'level', 'ustr': 'str', 'uagi': 'agi', 'uint': 'int', 'ustp': 'strplus', 'uagp': 'agiplus',
@@ -27,6 +28,7 @@ def download():
             (os.path.basename(p) in [s + '.slk' for s in SLK] or re.search(r'(func|strings)\.txt$', p))]
 
     old = [f'gamedata/1_30_4/units/{s}.slk' for s in ('unitbalance', 'unitweapons', 'unitdata')]  # rows 2.0 no longer has (e.g. Hapm)
+    old += [f'gamedata/1_30_4/units/{r}unitfunc.txt' for r in RACES]  # icon paths: 2.0 moved them out of the text tables
 
     def get(p):
         b = subprocess.run(['gh', 'api', '-H', 'Accept: application/vnd.github.raw', f'repos/{REPO}/contents/{p}'], capture_output=True, check=True).stdout
@@ -63,7 +65,7 @@ def load():
         for i, r in slk(os.path.join(DIR, f'old-{s}.slk')).items():
             for k, v in r.items():
                 db.setdefault(i, {}).setdefault(k, v)
-    for f in sorted(glob.glob(os.path.join(DIR, '*.txt'))):
+    for f in sorted(f for f in glob.glob(os.path.join(DIR, '*.txt')) if not os.path.basename(f).startswith('old-')):
         cur = None
         for line in open(f, encoding='utf-8-sig', errors='replace'):
             line = line.strip()
@@ -74,6 +76,13 @@ def load():
                 k, v = k.lower(), v.strip('"')
                 if k == 'name' or not cur.get(k):  # display names win over the internal ones in unitui.slk
                     cur[k] = v
+    for r in RACES:
+        cur = None
+        for line in open(os.path.join(DIR, f'old-{r}unitfunc.txt'), encoding='utf-8-sig', errors='replace'):
+            if m := re.match(r'\[(\w{4})\]', line):
+                cur = db.setdefault(m[1], {})
+            elif cur is not None and (m := re.match(r'Art=(\S+)', line, re.I)) and not cur.get('art'):
+                cur['art'] = m[1]
     return db
 
 
