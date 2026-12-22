@@ -79,3 +79,10 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Approximate: Baba Yaga (appears next to the hero who kills Adria). Tainted Cúchulainn also appears in the True Ice Age ending at the spot of the dying unit; only the Arena is shown.
 - Gaps: 65 of 93 bosses have no element counter data in `quests.json`; 9 bosses have no quest and no hunt; most hunt bosses are not in the drop table (their drops are given by triggers, see item-sources.json).
 - `vitest run` in dota-wiki fails at startup (`defineCacheKeyGenerator is not a function`, dependency mismatch); the repo has no test files.
+
+## Done: linked names in texts (2026-12-22)
+- dota-wiki d8eb923 (pushed): items, monsters/bosses, places, NPCs/shops, quests, jobs and skills named in the guide, quests, skills and item tooltips are links with their icon. Mouse/keyboard: popover with a small map; touch or < 640 px: bottom sheet. Code: `src/components/FferpgRefs.tsx` (events), `FferpgRefCard.tsx` (content, lazy).
+- Names are put in the data at build time: run `bun scripts/build-fferpg-refs.ts` LAST, after any other `build-fferpg-*.ts` (those overwrite the links). `TOP=1` prints the one-word names it linked; add wrong ones to `COMMON`.
+- Not linked on purpose: ordinary words that are also names (Weapon, Heal, Mana, Bomb, Link...), headings, citations. One-word skill names only inside their own job's text. No map for jobs, skills, items with unknown source, and quests without giver or boss.
+- Gotcha: React 19 rebuilds inline `dangerouslySetInnerHTML` on every render; use `Html` from `wc3.tsx`.
+- Open: the crafting page has no linked names; "Ultima" as a skill name links to the boss.
