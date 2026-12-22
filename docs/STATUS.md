@@ -58,3 +58,12 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Monster drops found: `udg_MonsterDataHash` (Trig_MonsterData_Init_1..4), index -> item through `Item_IdFromIndex`. Base 20% per kill, then slot 2/3/4 = 65/25/10% (wiki text states the same split). This closes the open "enemy drop tables" item of the crafting section, except the link to areas.
 - Binary formats: w3e v12 = 8 bytes per point (6-bit tile, 16-bit flags); both .doo files are v13 (skin id at +36).
 - Next: stage 2 (stock base data, merge id copies, join units with areas).
+
+## Done: visual wiki pages (2026-12-22)
+- Web (`~/Developer/web/dota-wiki`): `/fferpg/map` (shops + stock + prices, job shrines, travel points, NPCs, crates; `?p=<point>`), `/fferpg/items` (788 items, icon, tooltip, where to buy with a mini map, monster drops; `?item=<slug>`), `/fferpg/skills` (command card in the real cells, job stats with a level slider).
+- Rebuild: `python3 -I scripts/stock.py` (once), `python3 -I scripts/build_web.py`, then `bun scripts/build-fferpg-visual.ts` in dota-wiki.
+- Real command card (abpx/abpy or stock Buttonpos, same for all 22 jobs): Q W E R = bottom row, Ult T = middle row 2nd, Innate D = middle row 3rd.
+- Stock WC3 data: `scripts/stock.py` (public repo MatthewMarinets/war3-ap-maps: 2.0, plus 1.30.4 for rows 2.0 lacks). Names 274 of 275 monsters; job STR/AGI/INT + ATK equal the wiki for all 20 jobs it covers.
+- Stock icons: ofeerist/PeonRogue-2 through media.githubusercontent.com (raw. returns Git LFS pointers).
+- HP/MP use stock constants (25 HP per STR, 15 MP per INT; not in the map's Misc file), not checked in game. "gần X" = nearest travel point, not a real area.
+- Open: `later` shop items (added by script) have no unlock condition shown; 38 items have no icon; monsters/bosses are not on the map (most are spawned by script).

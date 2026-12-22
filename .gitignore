@@ -2,3 +2,4 @@ data/map/
 data/wiki/art/
 data/wiki/*.png
 __pycache__/
+data/stock/
