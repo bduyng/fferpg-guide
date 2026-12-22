@@ -21,6 +21,7 @@ Quy ước:
 8. Cây chế tạo (từ file map 0.9.8.0)
 9. Danh sách quest, quan hệ quest, job khắc chế boss (từ file map 0.9.8.0)
 10. Skill từng job (giải thích từng skill, số liệu map 0.9.8.0)
+11. Thứ tự lên job tối đa và item đáng craft
 
 ---
 
@@ -2349,3 +2350,58 @@ Job tùy biến (chỉ có trên wiki, không có trong danh sách hero map 0.9.
   - Dùng: phối ghép combo tối ưu theo hướng build từ kho skill đã master. (suy luận)
 - **Stack Momentum** (Ult T): cộng dồn buff tăng **(25% × số stack)** mọi dmg và heal gây ra trong **30s**. Dùng lại khi đang còn buff sẽ thêm 1 stack (tốn thêm MP) **nếu đã thực hiện ít nhất 20 đòn đánh thường**; nếu chưa đủ 20 đòn thì chỉ làm mới thời gian, không thêm stack. (Wiki không ghi chi tiết MP/CD.) (*Freelancer*)
   - Dùng: xen kẽ đánh thường để đủ 20 hit mỗi chu kỳ 30s nhằm đẩy stack dmg/heal càng cao càng tốt. (suy luận)
+
+---
+
+## 11. Thứ tự lên job tối đa và item đáng craft (tổng hợp)
+
+Nguồn: các phần 1, 5, 8 của guide này, Discord FFERPG, và trang wiki *Guide for Inferno Mage-only Walkthrough* (bản 0.9.7.3, mục Starting Out, Item Progression 1, Power Leveling). Thứ tự là suy luận từ các nguồn đó.
+
+### 11.1 Cơ chế quyết định thứ tự
+
+- **Firefly** là item quan trọng nhất: lưu EXP rồi đổ vào job khác. Job càng thấp level càng hút nhiều EXP, nên giữ 1 job Lv1 làm "bể chứa" (*Experience*). Firefly nằm trong một thùng ở thị trấn Kalm, cho Naisha đập thùng; +5 all stats ([Q&A, 13/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1581683561604448347)). Mang 2 cái không cộng dồn ([Q&A, 02/12/2026](https://discord.com/channels/937987376008024104/937987453904637993/1577730655381627012)).
+- **Tốc độ EXP theo job**: Squire/Chemist 120%, tier 2 100%, tier 3 80%, rồi 60%, 40%; HS, Sorcerer, Dark Knight, Necromancer 20%. Job chậm thì dùng Firefly, đừng tự cày (*Experience*).
+- **Title đáng săn sớm**: 1 job Lv99 +10 all stats; 3 job Lv99 (Grandmaster) quest +100%; mọi job Mage Lv50 (Sage) EXP từ INT x2; Lv15 đủ 9 Warrior (Warlord, mở HS); Lv15 đủ 9 Mage (Magus, mở Sorcerer). Lv15 chỉ ~12.6k EXP mỗi job (*Chronicles*).
+
+### 11.2 Thứ tự job (solo)
+
+1. **Chemist → Lv8**, đi cùng Naisha, lấy Firefly trước khi ra Guardia Forest.
+2. **Firefly đưa Wizard, Priest, Summoner lên Lv8 → mở Mediator.** Discord và walkthrough coi Mediator (cùng Archer) là job tốt nhất cho tiến trình Inferno (Q&A, 24/07/2025).
+3. **Mediator là job chính tới ~25–50**: lấy Summoner's Horn ở vault Northern Mountain, thuần phục Bandit Lord, rồi Nerubian Queen ở Icy Realm (gõ `demesne` mở cổng).
+4. **Squire Lv8 → Archer** (hoặc Knight). Sói của Archer + accessory summoner ở trại dưới Northern Mountain hạ được Nilrem.
+5. **Quest Dark Knight → Growth Egg** (+50% EXP, 22000g + 5 CS) (*Experience*).
+6. **Lv15 cả 9 Warrior và 9 Mage** bằng Firefly → HS + Sorcerer, Warlord + Magus. Bản 0.9.8.0 thay Lancer bằng Dragoon.
+7. **Lv99 trước: Mediator, Summoner, Priest** → Grandmaster.
+8. **Mọi job Mage Lv50 (Sage) → power leveling**: Ruby Dragon ở Battle Arena, Freelancer INT đánh xa luôn ở **Lv1** (Ice Wand, Ice Hat, Book of Glaciers, Robe of Lords, Firefly, Energy Brew; Demiga + Wateraga; Golem tank). ~170k EXP/trận, 3 trận (~30s) = 1 job lên 99. Đổi sang job Lv1, dùng Firefly, quay lại lặp.
+9. **8 job Lv99 → Grindmaster; mọi job 99 → High Guardian (NG+).** Freelancer để cuối, sau khi 22 job đã 99.
+
+Thích Warrior: thay bước 2–3 bằng Squire → Knight/Archer làm job chính.
+
+### 11.3 Item đáng craft, theo độ nhanh
+
+**Rẻ, đầu game (Bazaar)**
+- Potion (6 Spider Leg + 1 Goblin Warrior's Head, 60g), Hi-Potion, Ether, Greater Nectar.
+- **Barbarian's Helmet / Crusher's Collar**: 3 Ogre Head + 2 Centaur Head + 1 Serpent Skin, 5300g ([Q&A, 04/10/2024](https://discord.com/channels/937987376008024104/937987453904637993/1291748350751801366)).
+- Water Materia (2 Theurgic Water + 3 Troll Head, 4000g), Quake Materia.
+- Bộ Platinum (Dagger/Shield/Helmet/Mail): 3 Sharp Rock + 4 Dragon Snout, 15000g.
+
+**Nấu ăn đáng làm nhất khi cày**: **Energy Brew** (2 Flan Fluid + 1 Shimmerweed), trạng thái Growth tăng EXP; cần quest Cooking Choices (*Experience*).
+
+**Mid game: Loki đổi sang Shimmering, Bali ghép 1 gem (2 bước)**
+- Warrior: **Ame-no-Murakumo** (Wind), Icebrand, Mjolnir, Trident.
+- Mage (walkthrough coi là bắt buộc): **Ice Hat, Azure Robe, White Robe, Orb of Water, Orb of Cetra**.
+- Gem từ Elemental/Reaper. Blank Orb = Shadow Stone + Holy Gem (8000g). Omni Gem = 6 gem (40000g) → Ancient Axe, Vishnu Vest, Orb of Cetra, materia -ra.
+
+**Late game**
+- **Pulsar Shot**: 2 Grand Crystal (40000g), món late nhanh nhất.
+- **Lion Heart / Canister Shot**: 4 Adamantite + 1 Grand Crystal. Lion Heart lai Gun + Sword, full proficiency cả hai.
+- **Masamune** (1 Scarletite + 1 Nethril + 2 Dark Gem) → curse Masamune C → Celestial **Zanmatou**.
+- **Genji Gloves**: Death Skull → curse Death Skull X → curse Genji Gloves.
+- Celestial: 1 Celestial Psypher (3 Celestium) + vũ khí tier 99. **Zwill Crossblade** (từ Mina) với Legendary Ninja được khen mạnh nhất trên Discord.
+- Để endgame: Tournesol (600k), Iron Duke (250k), Perfect Mark of Darkness.
+
+### 11.4 Chưa chắc
+
+- Discord có người nói cày Easy nhanh nhất vì giết nhanh ([Q&A, 13/08/2025](https://discord.com/channels/937987376008024104/937987453904637993/1405100256542326896)), nhưng wiki ghi Easy chỉ 70% EXP (*Experience*).
+- 170k EXP/trận là số bản 0.9.7.3; 0.9.8.0 có thể khác.
+- Hiện có 5 ô accessory; dev nói sẽ cân bằng lại ([general, 10/12/2026](https://discord.com/channels/937987376008024104/938178960750161991/1580290901400617141)).
