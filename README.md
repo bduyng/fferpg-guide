@@ -12,7 +12,7 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 
 ## Web version
 
-Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` in that repo, commit and push (Vercel deploys on push to main).
+Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` then `bun scripts/build-fferpg-refs.ts` in that repo (refs adds the name icons/popovers; skipping it strips them from the whole guide), commit and push (Vercel deploys on push to main).
 
 ## Status
 
