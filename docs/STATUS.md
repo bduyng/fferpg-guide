@@ -70,7 +70,7 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - The three pages above are pushed and live (dota-wiki fa4a098).
 
 ## Done: monsters and bosses on /fferpg/map (2026-12-22)
-- Web (`~/Developer/web/dota-wiki` 08a6da6, committed, NOT pushed: ask the user first): layers "Quái" (9 spawn zones + fixed camps) and "Boss" (93); `?p=zone-<n>`, `?p=m-<unit id>`; search by monster/boss name (also proper names such as Chaos); "Quái rơi" rows on `/fferpg/items` open the map. Checked at 1000 px and 390 px.
+- Web (`~/Developer/web/dota-wiki` 08a6da6, pushed): layers "Quái" (9 spawn zones + fixed camps) and "Boss" (93); `?p=zone-<n>`, `?p=m-<unit id>`; search by monster/boss name (also proper names such as Chaos); "Quái rơi" rows on `/fferpg/items` open the map. Checked at 1000 px and 390 px.
 - Data: `python3 -I scripts/spawns.py` -> `data/wiki/spawns.json` (each entry has its `war3map.j` line), then `scripts/build_web.py` -> `data/web/monsters.json`, then `bun scripts/build-fferpg-visual.ts`. Rebuild from scratch: run `scripts/stock.py` first (it now also fetches the 1.30.4 icon paths).
 - How the map spawns: `udg_SpawnRectHash` = zone rects, `udg_SpawnDataHash` rows 3/4 = day/night unit pools with weights. Zone 8 switches to pool 10 while `udg_HellSpawnsActive`; killing Zeromus adds units to the pools. Hunts: `udg_HuntData`. Arena teams: `udg_GameStateHash`, fought at rects 044/045.
 - Coverage of the 275 monsters in monsters.json: 269 have a place (12 of them only in the Arena; Dark Flan can also be fished up, next to the fisher).
