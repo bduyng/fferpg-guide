@@ -1,0 +1,6654 @@
+{
+ "Bslo": {
+  "name": null,
+  "base": "Bslo",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Slow",
+   "fube": "This unit is slowed; its speed is decreased and cooldowns are extended."
+  }
+ },
+ "Broa": {
+  "name": null,
+  "base": "Broa",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Roar",
+   "fube": "This unit's base attack damage is temporarily increased.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEnchantedBears.blp",
+   "ftat": "Abilities\\Spells\\Orc\\SpiritLink\\SpiritLinkTarget.mdl",
+   "fta0": "chest"
+  }
+ },
+ "Brej": {
+  "name": null,
+  "base": "Brej",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Rejuvenation",
+   "fube": "This unit's hit point recovery rate is drastically increased."
+  }
+ },
+ "Brai": {
+  "name": null,
+  "base": "Brai",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Raised"
+  }
+ },
+ "Bpxf": {
+  "name": null,
+  "base": "Bpxf",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Burned",
+   "fube": "This unit is being burned."
+  }
+ },
+ "Bfro": {
+  "name": null,
+  "base": "Bfro",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Frost",
+   "fube": "This unit is hit with frost; it is moving slower."
+  }
+ },
+ "Beye": {
+  "name": null,
+  "base": "Beye",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Watcher Ward"
+  }
+ },
+ "Bcsi": {
+  "name": "Freezing Arrow",
+  "base": "Bcsi",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Freezing Arrow"
+  }
+ },
+ "Bcsd": {
+  "name": null,
+  "base": "Bcsd",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Freezing Arrow",
+   "fube": "This unit was hit by a Freezing Arrow; its attack rate and movement speed have been reduced."
+  }
+ },
+ "Bapl": {
+  "name": null,
+  "base": "Bapl",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Plague"
+  }
+ },
+ "Bams": {
+  "name": null,
+  "base": "Bams",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnsf": "[orig]"
+  }
+ },
+ "BUav": {
+  "name": null,
+  "base": "BUav",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Vampiric Strike",
+   "fube": "This unit is affected by Vampiric Strike; it drains a fraction of its physical damage dealt.",
+   "fsat": ""
+  }
+ },
+ "BPSE": {
+  "name": null,
+  "base": "BPSE",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Stunned",
+   "fube": "This unit can't move or do actions.",
+   "fnsf": "[Short]"
+  }
+ },
+ "BNst": {
+  "name": "Elemental Rush",
+  "base": "BNst",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Elemental Rush"
+  }
+ },
+ "BNrd": {
+  "name": null,
+  "base": "BNrd",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Fire_MeteorStorm.blp",
+   "ftip": "Meteor",
+   "fube": "This unit was hit by Meteor and is burning; it will take damage over time.",
+   "fnsf": "[V1]"
+  }
+ },
+ "BNdo": {
+  "name": null,
+  "base": "BNdo",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Injected",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl",
+   "fube": "This unit has been injected, it will take damage untill it dies, summoning units from its corpse."
+  }
+ },
+ "BNdi": {
+  "name": null,
+  "base": "BNdi",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Injected",
+   "ftat": "Abilities\\Spells\\Demon\\DarkConversion\\ZombifyTarget.mdl",
+   "fube": "This unit has been injected, it will take damage untill it dies, summoning units from its corpse."
+  }
+ },
+ "BNcs": {
+  "name": null,
+  "base": "BNcs",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Mantra Magic",
+   "fube": "Mantra Magic"
+  }
+ },
+ "BNba": {
+  "name": null,
+  "base": "BNba",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Dark Arrow",
+   "fube": "This unit was hit by a Dark Arrow; if it dies, it will turn into a skeleton for the enemy."
+  }
+ },
+ "BHds": {
+  "name": null,
+  "base": "BHds",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Hero Drink",
+   "fube": "This unit is invulnerable."
+  }
+ },
+ "BHca": {
+  "name": null,
+  "base": "BHca",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Freezing Arrow",
+   "fube": "This unit was hit by a Freezing Arrow; its attack rate and movement speed have been reduced."
+  }
+ },
+ "BEfn": {
+  "name": null,
+  "base": "BEfn",
+  "custom": false,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHeroDemonHunter.blp",
+   "ftip": "Time Limit",
+   "fube": "Time Limit"
+  }
+ },
+ "X00B": {
+  "name": "Death Circle (Effect)",
+  "base": "XHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Death Circle (Effect)",
+   "feat": "Environment\\UndeadBuildingFire\\UndeadLargeBuildingFire2.mdl"
+  }
+ },
+ "X00A": {
+  "name": "Cometeorite",
+  "base": "XErf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Cometeorite",
+   "fnsf": "(Effect)",
+   "feat": "Units\\Demon\\Infernal\\InfernalBirth.mdl",
+   "fefs": "",
+   "fefl": ""
+  }
+ },
+ "X009": {
+  "name": "Myriad Arrows",
+  "base": "XErf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Myriad Arrows",
+   "fnsf": "(Effect)",
+   "feat": "Abilities\\Spells\\NightElf\\Starfall\\StarfallTarget.mdl",
+   "fefs": "",
+   "fefl": ""
+  }
+ },
+ "X008": {
+  "name": "Maelstrom",
+  "base": "XUdd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Maelstrom",
+   "fnsf": "[Effect]",
+   "feat": "Abilities\\Spells\\Human\\Thunderclap\\ThunderclapTarget.mdl"
+  }
+ },
+ "X007": {
+  "name": "Ultima",
+  "base": "XHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Ultima",
+   "fnsf": "(Effect)",
+   "feat": "Units\\NightElf\\Wisp\\WispExplode.mdl",
+   "fefl": "TranquilityLoop"
+  }
+ },
+ "X006": {
+  "name": "Terra Break (Effect)",
+  "base": "XNmo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Terra Break (Effect)",
+   "feat": "Units\\Demon\\Infernal\\InfernalBirth.mdl",
+   "fefl": ""
+  }
+ },
+ "X005": {
+  "name": "Clione",
+  "base": "XHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Clione",
+   "fnsf": "(Effect)",
+   "feat": "Abilities\\Spells\\NightElf\\Starfall\\StarfallCaster.mdl",
+   "fefs": "Flare2",
+   "fefl": ""
+  }
+ },
+ "X004": {
+  "name": "Aqualung",
+  "base": "XHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Aqualung",
+   "fnsf": "(Effect)",
+   "feat": "Objects\\Spawnmodels\\Naga\\NagaDeath\\NagaDeath.mdl",
+   "fefs": "",
+   "fefl": ""
+  }
+ },
+ "X003": {
+  "name": "Earthquake",
+  "base": "XHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Earthquake",
+   "fnsf": "(Effect)",
+   "feat": "Abilities\\Spells\\Human\\FlakCannons\\FlakTarget.mdl"
+  }
+ },
+ "X002": {
+  "name": "Wrath of the Forsaken[effect]",
+  "base": "XEsf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Wrath of the Forsaken[effect]",
+   "feat": "Objects\\Spawnmodels\\Demon\\InfernalMeteor\\InfernalMeteor3.mdl"
+  }
+ },
+ "X001": {
+  "name": "Armageddon (Effect)",
+  "base": "XErf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Armageddon (Effect)",
+   "feat": "Abilities\\Spells\\Undead\\DarkRitual\\DarkRitualTarget.mdl",
+   "fefs": "",
+   "fefl": ""
+  }
+ },
+ "X000": {
+  "name": "Cold Shoulder",
+  "base": "XOeq",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBlizzard.blp",
+   "fnam": "Cold Shoulder",
+   "feat": "Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl",
+   "fefl": ""
+  }
+ },
+ "B08Z": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBash.blp",
+   "ftip": "Gaya Strength",
+   "fube": "This unit deals increased elemental damage.",
+   "fnsf": "[Aura]",
+   "ftat": ""
+  }
+ },
+ "B08Y": {
+  "name": "Slowra",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Slowra",
+   "fube": "This unit is slowed; its speed is greatly decreased and cooldowns are greatly extended.",
+   "fnam": "Slowra"
+  }
+ },
+ "B08X": {
+  "name": "Fogra",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpiritOfVengeance.blp",
+   "ftip": "|cffff0000Fogra|r",
+   "fube": "This unit has Fogra; its magic potency is greatly decreased.",
+   "fnam": "Fogra",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\DrainCaster.mdl"
+  }
+ },
+ "B08W": {
+  "name": "Painra",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBloodLust.blp",
+   "ftip": "|cffff0000Painra|r",
+   "fube": "This unit has Painra; its physical damage is greatly decreased.",
+   "fnam": "Painra",
+   "ftat": "Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"
+  }
+ },
+ "B08V": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfCorruption.blp",
+   "ftip": "Chaos",
+   "fube": "This unit is weakened by the presence of Chaos the Darksword.",
+   "fnsf": "[Darksword Aura]",
+   "ftat": ""
+  }
+ },
+ "B08U": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNChemicalRage.blp",
+   "ftip": "Girimehkala Skin",
+   "fube": "This unit's defenses are vastly improved."
+  }
+ },
+ "B08T": {
+  "name": "Hastera",
+  "base": "Bblo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Nature_TimeStop.blp",
+   "ftip": "|cff00ff00Hastera|r",
+   "fube": "This unit has Hastera; its speed is greatly increased and cooldowns are greatly reduced.",
+   "fnam": "Hastera",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\IllidanMissile\\IllidanMissile.mdl",
+   "fta2": "foot,left",
+   "fta3": "foot,right",
+   "ftac": 4
+  }
+ },
+ "B08S": {
+  "name": "Shellra",
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "|cff00ff00Shellra|r",
+   "fube": "This unit has Shellra; it takes half damage from magic attacks.",
+   "fnam": "Shellra",
+   "fnsf": ""
+  }
+ },
+ "B08R": {
+  "name": "Protectra",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInvulnerable.blp",
+   "ftip": "|cff00ff00Protectra|r",
+   "fube": "This unit has Protectra; it takes half damage from physical attacks.",
+   "fnam": "Protectra",
+   "ftat": "Abilities\\Spells\\Items\\StaffOfSanctuary\\Staff_Sanctuary_Target.mdl"
+  }
+ },
+ "B08Q": {
+  "name": "Faithra",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWand.blp",
+   "ftip": "|cff00ff00Faithra|r",
+   "fube": "This unit has Faithra; its magic potency is greatly increased.",
+   "fnam": "Faithra",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+  }
+ },
+ "B08P": {
+  "name": "Bravera",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "|cff00ff00Bravera|r",
+   "fube": "This unit has Bravera; its physical damage is greatly increased.",
+   "fnam": "Bravera"
+  }
+ },
+ "B08O": {
+  "name": null,
+  "base": "BHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSelfDestruct.blp",
+   "ftip": "Fire",
+   "fube": "This unit is in a Fire and is taking damage over time.",
+   "fnsf": "[V2]"
+  }
+ },
+ "B08N": {
+  "name": "Death Circle",
+  "base": "Bpig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Death Circle",
+   "fnsf": "",
+   "fsat": "",
+   "fspt": "",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B08M": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbility_Warrior_WarCry.blp",
+   "ftip": "Rendan",
+   "fube": "This unit has a chance to do combo attacks.",
+   "fnsf": "[Aura]",
+   "ftat": ""
+  }
+ },
+ "B08L": {
+  "name": null,
+  "base": "BNdh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCryptFiendBurrow.blp",
+   "ftip": "Heavy",
+   "fube": "This unit feels Heavy and moves more slowly.",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B08K": {
+  "name": "Sleipnir",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRiderlessHorse.blp",
+   "ftip": "|cff00ff00Sleipnir|r",
+   "fube": "This unit's speed is always maximized.",
+   "fnam": "Sleipnir",
+   "ftat": ""
+  }
+ },
+ "B08J": {
+  "name": "Auto-Growth",
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNControlMagic.blp",
+   "ftip": "|cff00ff00Growth|r",
+   "fube": "This hero's experience gain rate is increased.",
+   "fnam": "Auto-Growth",
+   "ftat": ""
+  }
+ },
+ "B08I": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Stunned",
+   "fube": "This unit can't move or do actions.",
+   "fnsf": "[Longer]"
+  }
+ },
+ "B08H": {
+  "name": null,
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpiritWolf.blp",
+   "ftip": "Clone",
+   "fube": "This unit is a clone."
+  }
+ },
+ "B08G": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNScrewDriver_02.blp",
+   "ftip": "Bleed",
+   "fube": "This unit has been pierced by a drill and is bleeding; taking damage over short period of time.",
+   "fnsf": "[Drill]",
+   "ftat": "Objects\\Spawnmodels\\Human\\HumanBlood\\BloodElfSpellThiefBlood.mdl"
+  }
+ },
+ "B08F": {
+  "name": null,
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNStatUp.blp",
+   "ftip": "Burst",
+   "fube": "This unit's bonus skill is temporarily doubled.",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B08E": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNStun.blp",
+   "ftip": "Daze",
+   "fube": "This unit is dazed and slowed down.",
+   "ftat": "Abilities\\Spells\\Orc\\StasisTrap\\StasisTotemTarget.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B08D": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNImprovedUnholyArmor.blp",
+   "ftip": "Reflect",
+   "fube": "This unit is being hit by reflected magic.",
+   "fnsf": "[Target]",
+   "ftat": ""
+  }
+ },
+ "B08C": {
+  "name": "Evil Strength",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRevenant.blp",
+   "ftip": "Evil Aura",
+   "fube": "This unit's attacks are affected by an evil spirit's presence.",
+   "fnam": "Evil Strength"
+  }
+ },
+ "B08B": {
+  "name": "Evil Speed",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRevenant.blp",
+   "ftip": "Evil Aura",
+   "fube": "This unit's agility is affected by an evil spirit's presence.",
+   "fnam": "Evil Speed"
+  }
+ },
+ "B08A": {
+  "name": "Evil Armor",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRevenant.blp",
+   "ftip": "Evil Aura",
+   "fube": "This unit's defenses are affected by an evil spirit's presence.",
+   "fnam": "Evil Armor"
+  }
+ },
+ "B089": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNImpale.blp",
+   "ftip": "Stealth",
+   "fube": "This unit is backstabbing their enemy.",
+   "ftat": "Objects\\Spawnmodels\\Critters\\Albatross\\CritterBloodAlbatross.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B088": {
+  "name": "Myriad Arrows (Area)",
+  "base": "BNrf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Myriad Arrows (Area)"
+  }
+ },
+ "B087": {
+  "name": "Meteor V3 (Caster)",
+  "base": "BHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Meteor V3 (Caster)"
+  }
+ },
+ "B086": {
+  "name": "Meteor V2 (Caster)",
+  "base": "BHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Meteor V2 (Caster)"
+  }
+ },
+ "B085": {
+  "name": "Meteor V1 (Caster)",
+  "base": "BHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Meteor V1 (Caster)"
+  }
+ },
+ "B084": {
+  "name": "Meteor V0 (Caster)",
+  "base": "BHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Meteor V0 (Caster)"
+  }
+ },
+ "B083": {
+  "name": null,
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSkeletalOrc.blp",
+   "ftip": "Lurking Death",
+   "fube": "Death is always lurking.",
+   "fefl": "GargoyleWhat"
+  }
+ },
+ "B082": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNVengeanceIncarnate.blp",
+   "ftip": "Dark Power",
+   "fube": "This unit draws power from deep within.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\AIso\\BIsvTarget.mdl,Abilities\\Spells\\Other\\BlackArrow\\BlackArrowMissile.mdl",
+   "fta0": "overhead",
+   "fta1": "weapon",
+   "ftac": 2
+  }
+ },
+ "B081": {
+  "name": "Noxious Mixture",
+  "base": "Bpig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Noxious Mixture",
+   "fnsf": "",
+   "fsat": "",
+   "fspt": "",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B080": {
+  "name": null,
+  "base": "BNrd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Fire_MeteorStorm.blp",
+   "ftip": "Meteor",
+   "fube": "This unit was hit by Meteor and is burning; it will take damage over time.",
+   "fnsf": "[V0]"
+  }
+ },
+ "B07Z": {
+  "name": null,
+  "base": "BNrd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Fire_MeteorStorm.blp",
+   "ftip": "Meteor",
+   "fube": "This unit was hit by Meteor and is burning; it will take damage over time.",
+   "fnsf": "[V3]"
+  }
+ },
+ "B07Y": {
+  "name": null,
+  "base": "BNrd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Fire_MeteorStorm.blp",
+   "ftip": "Meteor",
+   "fube": "This unit was hit by Meteor and is burning; it will take damage over time.",
+   "fnsf": "[V2]"
+  }
+ },
+ "B07X": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNChainsaw.BLP",
+   "ftip": "Bleed",
+   "fube": "This unit has been hit by a chainsaw and is bleeding; taking damage and moving more slowly.",
+   "fnsf": "[Saw]",
+   "ftat": "Objects\\Spawnmodels\\Human\\HumanBlood\\BloodElfSpellThiefBlood.mdl"
+  }
+ },
+ "B07W": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNReincarnation.blp",
+   "ftip": "Momentum",
+   "fube": "This unit is stacking momentum.",
+   "fnsf": "[Dummy]",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07V": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNReincarnation.blp",
+   "ftip": "Momentum",
+   "fube": "This unit is stacking momentum.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07U": {
+  "name": "Goliath Tonic",
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNGreaterInvisibility.blp",
+   "ftip": "|cff00ff00Goliath Tonic|r",
+   "fube": "This unit has its HP temporarily doubled.",
+   "fnam": "Goliath Tonic",
+   "ftat": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl,Abilities\\Spells\\Orc\\Bloodlust\\BloodlustSpecial.mdl",
+   "fta0": "head",
+   "fta1": "chest"
+  }
+ },
+ "B07T": {
+  "name": "Eternity Mode",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDevourMagic.blp",
+   "ftip": "|cff3fff3fEternity Mode|r",
+   "fube": "Weak enemies are heavily scaled up.",
+   "fnam": "Eternity Mode",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B07S": {
+  "name": "Runic Revenge",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAdvancedUnholyArmor.blp",
+   "ftip": "|cff00ff00Runic Revenge|r",
+   "fube": "This unit gets bonus damage from blocking attacks.",
+   "fnam": "Runic Revenge",
+   "ftat": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl,Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl",
+   "fta0": "hand,left",
+   "fta1": "hand,right",
+   "ftac": 2
+  }
+ },
+ "B07R": {
+  "name": "Runic Shield",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWarlockShield.BLP",
+   "ftip": "|cff00ff00Runic Shield|r",
+   "fube": "This unit is protected by a Runic Shield and has a high block chance.",
+   "fnam": "Runic Shield",
+   "ftat": "Abilities\\Spells\\Items\\SpellShieldAmulet\\SpellShieldCaster.mdl,Abilities\\Spells\\Human\\Defend\\DefendCaster.mdl",
+   "fta1": "chest",
+   "ftac": 2
+  }
+ },
+ "B07Q": {
+  "name": "Parry",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpellBreakerMagicDefend.blp",
+   "ftip": "|cffff0000Parry|r",
+   "fube": "This unit is disoriented after having its attack parried.",
+   "fnam": "Parry",
+   "fnsf": "[Disorientation]",
+   "ftat": "Abilities\\Spells\\NightElf\\FaerieDragonInvis\\FaerieDragon_Invis.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B07P": {
+  "name": "Enraged",
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNUpgradeRegenerationAura.blp",
+   "ftip": "|cffff0000Enraged|r",
+   "fube": "This unit is enraged; offense is increased but defense reduced.",
+   "fnam": "Enraged",
+   "ftat": "Abilities\\Spells\\Orc\\TrollBerserk\\HeadhunterWEAPONSLeft.mdl,Abilities\\Weapons\\AncestralGuardianMissile\\AncestralGuardianMissile.mdl",
+   "fta2": "hand,left",
+   "fta3": "hand,right",
+   "ftac": 4
+  }
+ },
+ "B07O": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHealingSalve.blp",
+   "ftip": "First Aid",
+   "fube": "This unit is using First Aid.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07N": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTornado.blp",
+   "ftip": "Tornado",
+   "fube": "This unit is hit by Tornado; it is slowed down.",
+   "ftat": "Abilities\\Spells\\Orc\\StasisTrap\\StasisTotemTarget.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B07M": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEtherealFormOn.blp",
+   "ftip": "Marked for Death",
+   "fube": "This unit is Marked for Death.",
+   "ftat": "Abilities\\Spells\\Other\\HowlOfTerror\\HowlTarget.mdl",
+   "fta0": "origin",
+   "fta1": "",
+   "ftac": 1
+  }
+ },
+ "B07L": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCriticalStrike.blp",
+   "ftip": "Renzokuken",
+   "fube": "This unit's next attack will initiate an extended combo.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07K": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "UI\\Widgets\\EscMenu\\Human\\editbox-background.blp",
+   "ftip": "Status Change",
+   "fube": "Status Change",
+   "fnsf": "[Dummy]",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07J": {
+  "name": "Faith",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWand.blp",
+   "ftip": "|cff00ff00Faith|r",
+   "fube": "This unit has Faith; its magic potency is increased.",
+   "fnam": "Faith",
+   "fnsf": "[Food]",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+  }
+ },
+ "B07I": {
+  "name": "Bravery",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "|cff00ff00Bravery|r",
+   "fube": "This unit has Bravery; its physical damage is increased.",
+   "fnam": "Bravery",
+   "fnsf": "[Food]"
+  }
+ },
+ "B07H": {
+  "name": "Shell",
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "|cff00ff00Shell|r",
+   "fube": "This unit has Shell; it takes reduced damage from magic attacks.",
+   "fnam": "Shell",
+   "fnsf": "[Food]"
+  }
+ },
+ "B07G": {
+  "name": "Protect",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInvulnerable.blp",
+   "ftip": "|cff00ff00Protect|r",
+   "fube": "This unit is Protected; it takes reduced damage from physical attacks.",
+   "fnam": "Protect",
+   "fnsf": "[Food]",
+   "ftat": "Abilities\\Spells\\Items\\StaffOfSanctuary\\Staff_Sanctuary_Target.mdl"
+  }
+ },
+ "B07F": {
+  "name": "Haste",
+  "base": "Bblo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Nature_TimeStop.blp",
+   "ftip": "|cff00ff00Haste|r",
+   "fube": "This unit has Haste; its speed is increased and cooldowns are reduced.",
+   "fnam": "Haste",
+   "fnsf": "[Food]",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\IllidanMissile\\IllidanMissile.mdl",
+   "fta2": "foot,left",
+   "fta3": "foot,right",
+   "ftac": 4
+  }
+ },
+ "B07E": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPotionBlueSmall.blp",
+   "ftip": "MP Plus",
+   "fube": "This unit restores more MP.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07D": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPotionGreenSmall.blp",
+   "ftip": "HP Plus",
+   "fube": "This unit restores more HP.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B07C": {
+  "name": "Auto-Deshell",
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPhaseShift.blp",
+   "ftip": "Deshell",
+   "fube": "This unit has Deshell; it takes increased damage from magic attacks.",
+   "fnam": "Auto-Deshell",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl",
+   "fta0": "chest"
+  }
+ },
+ "B07B": {
+  "name": "Auto-Shell",
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Shell",
+   "fube": "This unit has Shell; it takes half damage from magic attacks.",
+   "fnam": "Auto-Shell",
+   "fnsf": ""
+  }
+ },
+ "B07A": {
+  "name": "Auto-Deprotect",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Shadow_CurseOfSargeras.blp",
+   "ftip": "Deprotect",
+   "fube": "This unit is deprotected; it takes extra damage from physical attacks.",
+   "fnam": "Auto-Deprotect",
+   "ftat": "Environment\\UndeadBuildingFire\\UndeadLargeBuildingFire2.mdl"
+  }
+ },
+ "B079": {
+  "name": "Auto-Protect",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInvulnerable.blp",
+   "ftip": "Protect",
+   "fube": "This unit is Protected; it takes half damage from physical attacks.",
+   "fnam": "Auto-Protect",
+   "ftat": "Abilities\\Spells\\Items\\StaffOfSanctuary\\Staff_Sanctuary_Target.mdl"
+  }
+ },
+ "B078": {
+  "name": null,
+  "base": "BEim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWitchDoctorMaster.blp",
+   "ftip": "Turbo Black Magic",
+   "fube": "This unit performs heavily powerful Black Magic spells.",
+   "fsat": "Abilities\\Spells\\Other\\GeneralAuraTarget\\GeneralAuraTarget.mdl",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl",
+   "fta0": "weapon",
+   "ftac": 1
+  }
+ },
+ "B077": {
+  "name": "Difficulty: Nightmare",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "|cff330000Difficulty: Nightmare|r",
+   "fube": "Enemies have insane damage defense and speed.",
+   "fnam": "Difficulty: Nightmare",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B076": {
+  "name": "Inner Fire",
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNImmolationOn.blp",
+   "ftip": "|cff00ff00Inner Fire|r",
+   "fube": "This unit is much stronger and is immune to magic damage for a short time.",
+   "fnam": "Inner Fire",
+   "ftat": "Abilities\\Spells\\Orc\\LiquidFire\\Liquidfire.mdl,Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl",
+   "fta0": "origin",
+   "fta1": "origin"
+  }
+ },
+ "B075": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpiritLink.blp",
+   "ftip": "Assault",
+   "fube": "This unit is under effect of 'Assault'; it is moving and striking at hyper speed.",
+   "ftat": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl,Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl,Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl",
+   "fta0": "weapon",
+   "fta1": "foot,left",
+   "fta2": "foot,right"
+  }
+ },
+ "B074": {
+  "name": "Rengeki",
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRengeki.blp",
+   "ftip": "|cffff0000Rengeki|r",
+   "fube": "This unit takes significantly more damage from Techniques.",
+   "fnam": "Rengeki",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl",
+   "fta0": "chest"
+  }
+ },
+ "B073": {
+  "name": null,
+  "base": "BHtc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFrostMourne.blp",
+   "ftip": "Shock",
+   "fube": "This unit has been shocked; its speed is heavily reduced for a short time.",
+   "fnsf": "[Other]",
+   "ftat": "Abilities\\Spells\\Orc\\Purge\\PurgeBuffTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B072": {
+  "name": null,
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNReincarnation.blp",
+   "ftip": "Oversoul",
+   "fube": "This unit is much more powerful than normal."
+  }
+ },
+ "B071": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHumanCaptureFlag.blp",
+   "ftip": "Competition",
+   "fube": "This hero is hypermotivated to gain more EXP fast.",
+   "ftat": ""
+  }
+ },
+ "B070": {
+  "name": null,
+  "base": "BNht",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBanshee.blp",
+   "ftip": "Death Screech",
+   "fube": "This unit is affected by Death Screech; it is pulled closer to death.",
+   "ftat": "Abilities\\Spells\\Undead\\Curse\\CurseTarget.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B06Z": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSoulGem.blp",
+   "ftip": "Channel Summon",
+   "fube": "Summons move and attack faster when near their summoner.",
+   "fnsf": "[Aura]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B06Y": {
+  "name": null,
+  "base": "Bssd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Poison Acid",
+   "fube": "This unit was hit by Poison Acid; its movement speed and attack rate have been reduced, and it will take damage over time.",
+   "ftat": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl",
+   "fnsf": "[Greater Malboro]"
+  }
+ },
+ "B06X": {
+  "name": null,
+  "base": "BHtc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Vendetta",
+   "fube": "This unit has been hit by Vendetta and moves slowly."
+  }
+ },
+ "B06W": {
+  "name": null,
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMirrorImage.blp",
+   "ftip": "Mirage",
+   "fube": "This unit is very difficult to hit.",
+   "ftat": "Abilities\\Weapons\\ZigguratMissile\\ZigguratMissile.mdl,Abilities\\Weapons\\ZigguratMissile\\ZigguratMissile.mdl",
+   "fta0": "foot,left",
+   "fta1": "foot,right",
+   "ftac": 2
+  }
+ },
+ "B06V": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrcCaptureFlag.blp",
+   "ftip": "Festival Spirit",
+   "fube": "This unit is hyper pumped and moves more swiftly.",
+   "fnsf": "[Hunt Festival]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B06U": {
+  "name": null,
+  "base": "BHtc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFrostMourne.blp",
+   "ftip": "Bolverk",
+   "fube": "This unit has been hit by Bolverk; it can barely move."
+  }
+ },
+ "B06T": {
+  "name": null,
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBlink.blp",
+   "ftip": "Sharp Eye",
+   "fube": "This unit has perfect accuracy.",
+   "ftat": "Abilities\\Spells\\NightElf\\BattleRoar\\RoarTarget.mdl"
+  }
+ },
+ "B06S": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSoulGem.blp",
+   "ftip": "Soul Migration",
+   "fube": "This unit is controlled externally.",
+   "fnsf": "[Shemhazai]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B06R": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMoonchantWisdom.blp",
+   "ftip": "Spiritual Guard",
+   "fube": "This unit is being protected by minor elements nearby.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Orc\\Voodoo\\VoodooAura.mdl"
+  }
+ },
+ "B06Q": {
+  "name": "Spirit Blessing",
+  "base": "BHab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFaerieDragon.blp",
+   "ftip": "Spirit Link",
+   "fube": "This hero is blessed by Spirit of Gaya and has increased move speed.",
+   "fnam": "Spirit Blessing",
+   "ftat": ""
+  }
+ },
+ "B06P": {
+  "name": "Spirit MP Regen",
+  "base": "BHab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFaerieDragon.blp",
+   "ftip": "Spirit Link",
+   "fube": "Ordering Spirit of Gaya to use items makes your Hero use them instead.",
+   "fnam": "Spirit MP Regen",
+   "ftat": ""
+  }
+ },
+ "B06O": {
+  "name": null,
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Nerubian Aura",
+   "fube": "This unit has increased movespeed and HP regeneration."
+  }
+ },
+ "B06N": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNManaShield.blp",
+   "ftip": "Mind Charge",
+   "fube": "This unit's spells deals double damage but its armor is reduced.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B06M": {
+  "name": "Exhaustion",
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtonsDisabled\\DISBTNMetamorphosis.blp",
+   "ftip": "|cffff0000Exhaustion|r",
+   "fube": "This unit is weakened and cannot enter Trance status.",
+   "fnam": "Exhaustion",
+   "fnsf": "[Trance Downtime]",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B06L": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMetamorphosis.blp",
+   "ftip": "Trance",
+   "fube": "This unit will keep fighting no matter what.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B06K": {
+  "name": null,
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPhaseShift.blp",
+   "ftip": "Deshell",
+   "fube": "This unit has Deshell; it takes increased damage from magic attacks.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl",
+   "fta0": "chest"
+  }
+ },
+ "B06J": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Shadow_CurseOfSargeras.blp",
+   "ftip": "Deprotect",
+   "fube": "This unit is deprotected; it takes extra damage from physical attacks.",
+   "ftat": "Environment\\UndeadBuildingFire\\UndeadLargeBuildingFire2.mdl"
+  }
+ },
+ "B06I": {
+  "name": "Fog",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpiritOfVengeance.blp",
+   "ftip": "|cffff0000Fog|r",
+   "fube": "This unit has Fog; its magic potency is decreased.",
+   "fnam": "Fog",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\DrainCaster.mdl"
+  }
+ },
+ "B06H": {
+  "name": "Pain",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBloodLust.blp",
+   "ftip": "|cffff0000Pain|r",
+   "fube": "This unit has Pain; its physical damage is decreased.",
+   "fnam": "Pain",
+   "ftat": "Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"
+  }
+ },
+ "B06G": {
+  "name": "Finity",
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtonsDisabled\\DISBTNSpell_Holy_SealOfProtection.blp",
+   "ftip": "|cffff0000Finity|r",
+   "fube": "This unit cannot be put in Infinity status.",
+   "fnam": "Finity",
+   "fnsf": "[Prophet]",
+   "ftat": "",
+   "fta0": "origin"
+  }
+ },
+ "B06F": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Surge",
+   "fube": "This unit attacks very quickly."
+  }
+ },
+ "B06E": {
+  "name": null,
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWallOfFire.blp",
+   "ftip": "Living Flame",
+   "fube": "This unit is the Living Flame; it burns itself and allies nearby.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl,Abilities\\Spells\\Other\\BreathOfFire\\BreathOfFireDamage.mdl",
+   "fta0": "chest",
+   "fta1": "origin",
+   "ftac": 2
+  }
+ },
+ "B06D": {
+  "name": "Permanent Lightning Shield",
+  "base": "Bpig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Permanent Lightning Shield",
+   "fnsf": "",
+   "fsat": "Abilities\\Spells\\Orc\\LightningShield\\LightningShieldBuff.mdl",
+   "fspt": "",
+   "ftat": "Abilities\\Spells\\Orc\\LightningShield\\LightningShieldTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B06C": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNArmorGolem.blp",
+   "ftip": "Right Arm",
+   "fube": "This unit is being protected by the active Right Arm nearby.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl",
+   "fta0": "hand,right"
+  }
+ },
+ "B06B": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNArmorGolem.blp",
+   "ftip": "Left Arm",
+   "fube": "This unit is being protected by the active Left Arm nearby.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl",
+   "fta0": "hand,left"
+  }
+ },
+ "B06A": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfVenom.blp",
+   "ftip": "Wind Break",
+   "fube": "This unit's Wind resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B069": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFireRocks.blp",
+   "ftip": "Earth Break",
+   "fube": "This unit's Earth resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B068": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNeutralManaShield.blp",
+   "ftip": "Water Break",
+   "fube": "This unit's Water resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B067": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfLightning.blp",
+   "ftip": "Thunder Break",
+   "fube": "This unit's Thunder resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B066": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfFrost.blp",
+   "ftip": "Ice Break",
+   "fube": "This unit's Ice resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B065": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfFire.blp",
+   "ftip": "Fire Break",
+   "fube": "This unit's Fire resistance has been pierced.",
+   "ftat": ""
+  }
+ },
+ "B064": {
+  "name": "Perma Cover",
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDevotion.blp",
+   "ftip": "Cover",
+   "fube": "This unit is being covered; its damage is absorbed by another unit.",
+   "fnam": "Perma Cover",
+   "ftat": "Abilities\\Spells\\Items\\PotionOfOmniscience\\CrystalBallCaster.mdl"
+  }
+ },
+ "B063": {
+  "name": "Cover",
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDevotion.blp",
+   "ftip": "|cff00ff00Cover|r",
+   "fube": "This unit is being covered; its damage is absorbed by another unit.",
+   "fnam": "Cover",
+   "ftat": "Abilities\\Spells\\Items\\PotionOfOmniscience\\CrystalBallCaster.mdl"
+  }
+ },
+ "B062": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpellSteal.blp",
+   "ftip": "Chain Magick",
+   "fube": "Can cast spells many times in a row.",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareMissile.mdl,Abilities\\Spells\\Human\\ManaFlare\\ManaFlareMissile.mdl"
+  }
+ },
+ "B061": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbility_Warrior_WarCry.blp",
+   "ftip": "Imperial Rage",
+   "fube": "Attacks slower but deals insane damage with every attack."
+  }
+ },
+ "B060": {
+  "name": "Auto-Faith",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWand.blp",
+   "ftip": "Faith",
+   "fube": "This unit has Faith; its magic potency is increased.",
+   "fnam": "Auto-Faith",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+  }
+ },
+ "B05Z": {
+  "name": "Auto-Bravery",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Bravery",
+   "fube": "This unit has Bravery; its physical damage is increased.",
+   "fnam": "Auto-Bravery"
+  }
+ },
+ "B05Y": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNGnollKing.blp",
+   "ftip": "Gnoll Aura",
+   "fube": "This unit has increased armor."
+  }
+ },
+ "B05X": {
+  "name": null,
+  "base": "BUts",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Needles",
+   "fube": "This unit has needles.",
+   "fnam": ""
+  }
+ },
+ "B05W": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAttack.blp",
+   "ftip": "Two-Handed Swing",
+   "fube": "This unit is swinging its weapon more quickly.",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B05V": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBanish.blp",
+   "ftip": "Disease",
+   "fube": "This unit cannot heal.",
+   "ftat": "Abilities\\Spells\\Undead\\Unsummon\\UnsummonTarget.mdl,Abilities\\Spells\\NightElf\\shadowstrike\\shadowstrike.mdl",
+   "fta0": "origin",
+   "fta1": "overhead"
+  }
+ },
+ "B05U": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorrosiveBreath.blp",
+   "ftip": "Scourge",
+   "fube": "This unit is heavily poisoned.",
+   "ftat": "Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl,Abilities\\Spells\\NightElf\\EntanglingRoots\\EntanglingRootsTarget.mdl",
+   "fta0": "chest",
+   "fta1": "head",
+   "ftac": 2
+  }
+ },
+ "B05T": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSacrificialSkull.blp",
+   "ftip": "Zombie",
+   "fube": "This unit takes damage from healing.",
+   "ftat": "Abilities\\Spells\\Undead\\DeathCoil\\DeathCoilMissile.mdl",
+   "fta0": "head",
+   "fta1": "",
+   "ftac": 1
+  }
+ },
+ "B05S": {
+  "name": null,
+  "base": "BUav",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Vampiric Power",
+   "fube": "This unit is affected by Vampiric Power; it drains a fraction of all damage dealt.",
+   "fsat": ""
+  }
+ },
+ "B05R": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBigBadVoodooSpell.blp",
+   "ftip": "Vitality Zero",
+   "fube": "This unit's defenses are pierced.",
+   "ftat": "Abilities\\Spells\\Other\\Volcano\\VolcanoMissile.mdl",
+   "fta0": "chest",
+   "fta1": "",
+   "ftac": 1
+  }
+ },
+ "B05Q": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCurse.blp",
+   "ftip": "Pierce",
+   "fube": "This unit pierces enemy defenses.",
+   "ftat": "Abilities\\Spells\\Other\\Volcano\\VolcanoMissile.mdl",
+   "fta0": "weapon",
+   "fta1": "",
+   "ftac": 1
+  }
+ },
+ "B05P": {
+  "name": null,
+  "base": "BOwk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Ride Like The Wind",
+   "fube": "This unit is riding real fast!"
+  }
+ },
+ "B05O": {
+  "name": null,
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Shell",
+   "fube": "This unit has Shell; it takes reduced damage from magic attacks.",
+   "fnsf": "[fake]",
+   "ftat": ""
+  }
+ },
+ "B05N": {
+  "name": null,
+  "base": "Bena",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMagicLariet.blp",
+   "ftip": "Immobilize",
+   "fube": "This unit is immobilized; it cannot move or dodge.",
+   "fnsf": "[Air Unblockable]",
+   "ftat": "Abilities\\Spells\\Undead\\UnholyFrenzy\\UnholyFrenzyTarget.mdl",
+   "fta0": "overhead",
+   "fta1": "foot,left",
+   "fta2": "foot,right",
+   "ftac": 3
+  }
+ },
+ "B05M": {
+  "name": null,
+  "base": "Beng",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMagicLariet.blp",
+   "ftip": "Immobilize",
+   "fube": "This unit is immobilized; it cannot move or dodge.",
+   "fnsf": "[Ground]",
+   "ftat": "Abilities\\Spells\\Undead\\UnholyFrenzy\\UnholyFrenzyTarget.mdl",
+   "fta0": "overhead",
+   "fta1": "foot,left",
+   "fta2": "foot,right",
+   "ftac": 3
+  }
+ },
+ "B05L": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRegenerationAura.blp",
+   "ftip": "HP Regeneration Plus",
+   "fube": "This unit has increased HP regeneration.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Undead\\RegenerationAura\\ObsidianRegenAura.mdl"
+  }
+ },
+ "B05K": {
+  "name": null,
+  "base": "BEim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAvatar.blp",
+   "ftip": "MP Attack",
+   "fube": "This unit deals increased damage at the cost of MP.",
+   "fsat": "Abilities\\Spells\\Other\\GeneralAuraTarget\\GeneralAuraTarget.mdl",
+   "ftat": "Abilities\\Weapons\\ZigguratFrostMissile\\ZigguratFrostMissile.mdl",
+   "fta0": "weapon",
+   "ftac": 1
+  }
+ },
+ "B05J": {
+  "name": "Blitz",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCleavingAttack.blp",
+   "ftip": "|cff00ff00Blitz|r",
+   "fube": "This unit temporarily deals splash damage.",
+   "fnam": "Blitz",
+   "ftat": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl",
+   "fta0": "hand,left",
+   "fta1": "hand,right"
+  }
+ },
+ "B05I": {
+  "name": null,
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRegenerate.blp",
+   "ftip": "Regenerating",
+   "fube": "This unit is slowly regenerating.",
+   "fnsf": "[Reforming after Death]",
+   "ftat": ""
+  }
+ },
+ "B05H": {
+  "name": "Enaero",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfVenom.blp",
+   "ftip": "|cff00ff00Enaero|r",
+   "fube": "This unit's physical attacks are imbued with Wind.",
+   "fnam": "Enaero",
+   "ftat": "Abilities\\Spells\\Items\\OrbVenom\\OrbVenom.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05G": {
+  "name": "Enstone",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFireRocks.blp",
+   "ftip": "|cff00ff00Enstone|r",
+   "fube": "This unit's physical attacks are imbued with Earth.",
+   "fnam": "Enstone",
+   "ftat": "Abilities\\Spells\\Items\\OrbDarkness\\OrbDarkness.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05F": {
+  "name": "Enwater",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNeutralManaShield.blp",
+   "ftip": "|cff00ff00Enwater|r",
+   "fube": "This unit's physical attacks are imbued with Water.",
+   "fnam": "Enwater",
+   "ftat": "Abilities\\Spells\\Items\\OrbCorruption\\OrbCorruption.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05E": {
+  "name": "Enthunder",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfLightning.blp",
+   "ftip": "|cff00ff00Enthunder|r",
+   "fube": "This unit's physical attacks are imbued with Thunder.",
+   "fnam": "Enthunder",
+   "ftat": "Abilities\\Spells\\Items\\AIlb\\AIlbTarget.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05D": {
+  "name": "Enfrost",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfFrost.blp",
+   "ftip": "|cff00ff00Enfrost|r",
+   "fube": "This unit's physical attacks are imbued with Ice.",
+   "fnam": "Enfrost",
+   "ftat": "Abilities\\Spells\\Items\\AIob\\AIobTarget.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05C": {
+  "name": "Enfire",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfFire.blp",
+   "ftip": "|cff00ff00Enfire|r",
+   "fube": "This unit's physical attacks are imbued with Fire.",
+   "fnam": "Enfire",
+   "ftat": "Abilities\\Spells\\Items\\AIfb\\AIfbTarget.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B05B": {
+  "name": null,
+  "base": "BHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "UI\\Widgets\\EscMenu\\Human\\editbox-background.blp",
+   "ftip": "Target",
+   "fube": "This unit is being targeted.",
+   "fnsf": "[Dummy]",
+   "ftat": ""
+  }
+ },
+ "B05A": {
+  "name": "Faith",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWand.blp",
+   "ftip": "|cff00ff00Faith|r",
+   "fube": "This unit has Faith; its magic potency is increased.",
+   "fnam": "Faith",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+  }
+ },
+ "B059": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Shield",
+   "fube": "This unit is being protected by another unit nearby.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl",
+   "fta0": "hand,left",
+   "fta1": "hand,right",
+   "ftac": 2
+  }
+ },
+ "B058": {
+  "name": null,
+  "base": "BEar",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMarksmanship.blp",
+   "ftip": "Sharpshooter",
+   "fube": "This unit has a chance to do increased damage on hit."
+  }
+ },
+ "B057": {
+  "name": null,
+  "base": "BEsh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAncestralSpirit.blp",
+   "ftip": "Imperil",
+   "fube": "This unit is affected by Imperil; it is weakened to elemental attacks.",
+   "ftat": "Abilities\\Spells\\Other\\Incinerate\\IncinerateBuff.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B056": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHardenedSkin.blp",
+   "ftip": "Defense Plus",
+   "fube": "This unit has increased defenses.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Orc\\Voodoo\\VoodooAuraTarget.mdl",
+   "fta0": "chest"
+  }
+ },
+ "B055": {
+  "name": null,
+  "base": "BCbf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Diamond Dust",
+   "fube": "This unit has been hit by Diamond Dust."
+  }
+ },
+ "B054": {
+  "name": null,
+  "base": "BNbf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFire.blp",
+   "ftip": "Heat Wave",
+   "fube": "This unit has been hit by Heat Wave; it will take damage over time."
+  }
+ },
+ "B053": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_SealOfProtection.blp",
+   "ftip": "Infinity",
+   "fube": "This unit is protected from damage.",
+   "fnsf": "[Passive]",
+   "ftat": "Abilities\\Spells\\Human\\DivineShield\\DivineShieldTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B052": {
+  "name": "Infinity",
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_SealOfProtection.blp",
+   "ftip": "|cff00ff00Infinity|r",
+   "fube": "This unit is protected from damage.",
+   "fnam": "Infinity",
+   "fnsf": "[Prophet]",
+   "ftat": "Abilities\\Spells\\Human\\DivineShield\\DivineShieldTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B051": {
+  "name": "Divine Shield",
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNeutralManaShieldOff.blp",
+   "ftip": "|cff00ff00Divine Shield|r",
+   "fube": "This unit is shielded; half of the damage it takes is absorbed by the shielder's MP.",
+   "fnam": "Divine Shield",
+   "ftat": "Abilities\\Spells\\Human\\ManaShield\\ManaShieldCaster.mdl",
+   "fta0": ""
+  }
+ },
+ "B050": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInvisibility.blp",
+   "ftip": "Evade and Counter",
+   "fube": "This unit dodges and counters the next attack.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B04Z": {
+  "name": null,
+  "base": "BNrd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSteadyShot.blp",
+   "ftip": "Myriad Arrows",
+   "fube": "This unit is hit by many arrows.",
+   "ftat": ""
+  }
+ },
+ "B04Y": {
+  "name": null,
+  "base": "BEar",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAttack.blp",
+   "ftip": "Damage Plus",
+   "fube": "This unit is dealing bonus damage.",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\LavaSpawnMissile\\LavaSpawnMissile.mdl",
+   "fta0": "weapon,left"
+  }
+ },
+ "B04X": {
+  "name": "Growth",
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNControlMagic.blp",
+   "ftip": "|cff00ff00Growth|r",
+   "fube": "This hero's experience gain rate is increased.",
+   "fnam": "Growth",
+   "ftat": ""
+  }
+ },
+ "B04W": {
+  "name": null,
+  "base": "Bpoi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfDarkness.blp",
+   "ftip": "Darkness Attack",
+   "fube": "This unit takes damage over time.",
+   "fnsf": "[Dark Dragon Marsh]",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl"
+  }
+ },
+ "B04V": {
+  "name": null,
+  "base": "Bssd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Poison Acid",
+   "fube": "This unit was hit by Poison Acid; its movement speed and attack rate have been reduced, and it will take damage over time.",
+   "ftat": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl",
+   "fnsf": "[Malboro]"
+  }
+ },
+ "B04U": {
+  "name": null,
+  "base": "Bspo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Deadly Poison",
+   "fnsf": "[Vile Spider]",
+   "fube": "This unit was hit by Deadly Poison; its movement speed and attack rate have been reduced, and it will take damage over time."
+  }
+ },
+ "B04T": {
+  "name": null,
+  "base": "Bpoi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnsf": "[General]",
+   "ftip": "Poison",
+   "fube": "This unit takes is poisoned and takes damage over time.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSlowPoison.blp"
+  }
+ },
+ "B04S": {
+  "name": null,
+  "base": "Bpoi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Physical Damage",
+   "fube": "Physical damage is being dealt.",
+   "fnsf": "(NS)",
+   "ftat": ""
+  }
+ },
+ "B04R": {
+  "name": null,
+  "base": "Bpsd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Physical Damage",
+   "fube": "Physical damage is being dealt.",
+   "fnsf": "(S)",
+   "ftat": ""
+  }
+ },
+ "B04Q": {
+  "name": "Spirit Speed",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNScout.blp",
+   "ftip": "Spirit Aura",
+   "fube": "This unit's agility is affected by a forest spirit's presence.",
+   "fnam": "Spirit Speed"
+  }
+ },
+ "B04P": {
+  "name": "Spirit Armor",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNScout.blp",
+   "ftip": "Spirit Aura",
+   "fube": "This unit's defenses are affected by a forest spirit's presence.",
+   "fnam": "Spirit Armor"
+  }
+ },
+ "B04O": {
+  "name": null,
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHealingSalve.blp",
+   "ftip": "Recovering",
+   "fube": "This unit is regenerating HP.",
+   "ftat": ""
+  }
+ },
+ "B04N": {
+  "name": "Spirit Strength",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNScout.blp",
+   "ftip": "Spirit Aura",
+   "fube": "This unit's attacks are affected by a forest spirit's presence.",
+   "fnam": "Spirit Strength"
+  }
+ },
+ "B04M": {
+  "name": null,
+  "base": "Bdef",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDefend.blp",
+   "ftip": "Sentinel",
+   "fube": "This unit is under effect of Sentinel; it has greatly increased defenses."
+  }
+ },
+ "B04L": {
+  "name": "Speed Up",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBoots.blp",
+   "ftip": "|cff00ff00Speed Up|r",
+   "fube": "This unit's speed is increased.",
+   "fnam": "Speed Up",
+   "ftat": ""
+  }
+ },
+ "B04K": {
+  "name": null,
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBreathOfFrost.blp",
+   "ftip": "Frost",
+   "fube": "This unit is freezing and moves much slower than usual.",
+   "fnsf": "[Frost-Aura]",
+   "ftat": "Abilities\\Spells\\Other\\Drain\\ManaDrainTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B04J": {
+  "name": "Auto-Haste",
+  "base": "Bblo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Nature_TimeStop.blp",
+   "ftip": "Haste",
+   "fube": "This unit has Haste; its speed is increased and cooldowns are reduced.",
+   "fnam": "Auto-Haste",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\IllidanMissile\\IllidanMissile.mdl",
+   "fta2": "foot,left",
+   "fta3": "foot,right",
+   "ftac": 4
+  }
+ },
+ "B04I": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNStormEarth&Fire.blp",
+   "ftip": "Elemental Strike",
+   "fube": "This unit has an elemental strike.",
+   "fnsf": "(-)",
+   "ftat": ""
+  }
+ },
+ "B04H": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNStormEarth&Fire.blp",
+   "ftip": "Elemental Strike",
+   "fube": "This unit has an elemental strike.",
+   "fnsf": "(+)",
+   "ftat": ""
+  }
+ },
+ "B04G": {
+  "name": null,
+  "base": "Bpsd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfDarkness.blp",
+   "ftip": "Darkness Attack",
+   "fube": "This unit takes damage over time.",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl"
+  }
+ },
+ "B04F": {
+  "name": null,
+  "base": "Bpoi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfDarkness.blp",
+   "ftip": "Darkness Attack",
+   "fube": "This unit takes damage over time.",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl"
+  }
+ },
+ "B04E": {
+  "name": null,
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHoldPosition.blp",
+   "ftip": "Arena Defense Boost",
+   "fube": "This unit has increased defense.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl"
+  }
+ },
+ "B04D": {
+  "name": null,
+  "base": "BEim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPickUpItem.blp",
+   "ftip": "Thievery",
+   "fube": "This unit steals gold from enemies with every attack.",
+   "fsat": "Abilities\\Spells\\Other\\GeneralAuraTarget\\GeneralAuraTarget.mdl",
+   "ftat": "Abilities\\Spells\\NightElf\\Barkskin\\BarkSkinTarget.mdl",
+   "fta0": "hand,right",
+   "ftac": 1
+  }
+ },
+ "B04C": {
+  "name": null,
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNResistantSkin.blp",
+   "ftip": "Choco-Armor Aura",
+   "fube": "This unit has additional armor."
+  }
+ },
+ "B04B": {
+  "name": null,
+  "base": "BIpv",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbility_Gouge.blp",
+   "ftip": "Drain Attack",
+   "fube": "This hero recovers HP with every attack.",
+   "ftat": "Abilities\\Spells\\Items\\VampiricPotion\\VampPotionCaster.mdl"
+  }
+ },
+ "B04A": {
+  "name": "Dark Aura",
+  "base": "Bpig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Dark Aura",
+   "fnsf": "[Dark Knight]",
+   "fsat": "Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl",
+   "ftat": "Abilities\\Spells\\Undead\\RegenerationAura\\ObsidianRegenAura.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B049": {
+  "name": "Death [Caster]",
+  "base": "Bmlc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Death [Caster]",
+   "fefl": "UndeadDissipate"
+  }
+ },
+ "B048": {
+  "name": null,
+  "base": "Bmlt",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDoom.blp",
+   "ftip": "Death",
+   "fube": "This unit is under effect of Death; it's life is being sucked out.",
+   "ftat": "Abilities\\Spells\\Demon\\DarkConversion\\ZombifyTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B047": {
+  "name": null,
+  "base": "BHbn",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Banish",
+   "fube": "This unit is banished."
+  }
+ },
+ "B046": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_RighteousnessAura.blp",
+   "ftip": "Lion Heart",
+   "fube": "This unit is breaking its utmost limit; its attack speed is vastly increased.",
+   "ftat": "Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl,Abilities\\Spells\\Items\\VampiricPotion\\VampPotionCaster.mdl",
+   "fta0": "origin",
+   "fta1": "origin",
+   "ftac": 2
+  }
+ },
+ "B045": {
+  "name": null,
+  "base": "BUdd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNeutralManaShieldOff.blp",
+   "ftip": "Maelstrom",
+   "fube": "This unit is being hit by Maelstrom; it's constantly takes damage relative to its maximum HP."
+  }
+ },
+ "B044": {
+  "name": null,
+  "base": "Bdef",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingPurple.blp",
+   "ftip": "Defend",
+   "fube": "This unit's defense is temporarily increased.",
+   "ftat": "Abilities\\Spells\\Items\\SpellShieldAmulet\\SpellShieldCaster.mdl"
+  }
+ },
+ "B043": {
+  "name": "Interceptor Guard",
+  "base": "BUts",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWolf.blp",
+   "fnam": "Interceptor Guard",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "fta2": "",
+   "fta3": "",
+   "ftac": 0
+  }
+ },
+ "B042": {
+  "name": null,
+  "base": "BIrm",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingGreen.blp",
+   "ftip": "Mana Ring",
+   "fube": "This unit is regenerating MP over time as long as it does not enter battle.",
+   "fnsf": "(Regeneration)"
+  }
+ },
+ "B041": {
+  "name": null,
+  "base": "BIrl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingJadeFalcon.blp",
+   "ftip": "Cat's Ring",
+   "fube": "This unit is regenerating HP over time as long as it does not enter battle.",
+   "fnsf": "(Regeneration)",
+   "ftat": "Abilities\\Spells\\Other\\ANrl\\ANrlTarget.mdl,Abilities\\Spells\\Other\\ANrm\\ANrmTarget.mdl"
+  }
+ },
+ "B040": {
+  "name": null,
+  "base": "BIrg",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Mana Ring",
+   "fube": "This unit is regenerating MP over time as long as it does not enter battle.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Other\\ANrl\\ANrlTarget.mdl,Abilities\\Spells\\Other\\ANrm\\ANrmTarget.mdl",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingGreen.blp"
+  }
+ },
+ "B03Z": {
+  "name": null,
+  "base": "Bdef",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Last Stand",
+   "fube": "This unit's defense is massively increased.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingPurple.blp",
+   "ftat": "Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl"
+  }
+ },
+ "B03Y": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNecklace.blp",
+   "ftip": "Adrenaline",
+   "fube": "This unit is having a rush of adrenaline; its attack damage is increased.",
+   "ftat": "Environment\\NightElfBuildingFire\\ElfLargeBuildingFire1.mdl",
+   "fta0": "head"
+  }
+ },
+ "B03X": {
+  "name": null,
+  "base": "Bspe",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBootsOfSpeed.blp",
+   "ftip": "Sprint",
+   "fube": "This unit is sprinting."
+  }
+ },
+ "B03W": {
+  "name": null,
+  "base": "BIrg",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Cat's Ring",
+   "fube": "This unit is regenerating HP over time as long as it does not enter battle.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Other\\ANrl\\ANrlTarget.mdl,Abilities\\Spells\\Other\\ANrm\\ANrmTarget.mdl",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRingJadeFalcon.blp"
+  }
+ },
+ "B03V": {
+  "name": null,
+  "base": "Broa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNGauntletsOfOgrePower.blp",
+   "ftip": "Focus",
+   "fube": "This unit is focusing; its attack damage is increased.",
+   "ftat": "Abilities\\Spells\\Orc\\TrollBerserk\\HeadhunterWEAPONSLeft.mdl"
+  }
+ },
+ "B03U": {
+  "name": null,
+  "base": "Beng",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCryptFiendUnBurrow.blp",
+   "ftip": "Jump",
+   "fube": "This unit cannot move.",
+   "fnsf": "(Immobile Ground)",
+   "ftat": ""
+  }
+ },
+ "B03T": {
+  "name": null,
+  "base": "Bena",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCryptFiendUnBurrow.blp",
+   "ftip": "Jump",
+   "fube": "This unit cannot move.",
+   "fnsf": "(Immobile Air)",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B03S": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRejuvenation.blp",
+   "ftip": "Transfusion",
+   "fube": "This unit has been powered up by Transfusion.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\OrbCorruption\\OrbCorruptionMissile.mdl",
+   "fta0": "weapon,left",
+   "ftac": 2
+  }
+ },
+ "B03R": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Stunned",
+   "fube": "This unit can't move or do actions.",
+   "fnsf": "[Fuma Shuriken Unavoidable]"
+  }
+ },
+ "B03Q": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCleavingAttack.blp",
+   "ftip": "Dancing Daggers",
+   "fube": "This unit is under effect of 'Dancing Daggers'; it glides over the battlefield seemlessly.",
+   "ftat": "Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B03P": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCryptFiendUnBurrow.blp",
+   "ftip": "Jump",
+   "fube": "This unit cannot move.",
+   "fnsf": "",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B03O": {
+  "name": null,
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHoldPosition.blp",
+   "ftip": "Arena Damage Boost",
+   "fube": "This unit has increased damage.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl"
+  }
+ },
+ "B03N": {
+  "name": null,
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNImpale.blp",
+   "ftip": "Backstab",
+   "fube": "This unit is backstabbing their enemy.",
+   "ftat": "Objects\\Spawnmodels\\Critters\\Albatross\\CritterBloodAlbatross.mdl",
+   "fta0": "weapon"
+  }
+ },
+ "B03M": {
+  "name": "Flanked",
+  "base": "BNht",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNGnollWarden.blp",
+   "ftip": "|cffff0000Flanked|r",
+   "fube": "This unit has been Flanked; it only deals half damage.",
+   "fnam": "Flanked",
+   "ftat": "Abilities\\Spells\\Other\\Incinerate\\IncinerateBuff.mdl"
+  }
+ },
+ "B03L": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNagaBurrow.blp",
+   "ftip": "MP Drain",
+   "fube": "The unit is being drained of its MP.",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B03K": {
+  "name": null,
+  "base": "BHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInfernalStone.blp",
+   "ftip": "Ultima",
+   "fube": "This unit is being hit by Ultima.",
+   "ftat": "Abilities\\Spells\\NightElf\\CorrosiveBreath\\ChimaeraAcidTargetArt.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B03J": {
+  "name": "Terra Break",
+  "base": "ANmd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Terra Break",
+   "feat": "Abilities\\Spells\\Human\\ReviveHuman\\ReviveHuman.mdl",
+   "ftat": "Abilities\\Spells\\Other\\Andt\\Andt.mdl"
+  }
+ },
+ "B03I": {
+  "name": "Cactuar Needles",
+  "base": "BUts",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Cactuar Needles",
+   "fta0": "chest",
+   "fta1": "head",
+   "fta2": "hand,left",
+   "fta3": "hand,right"
+  }
+ },
+ "B03H": {
+  "name": null,
+  "base": "Bspo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Poison Acid",
+   "fube": "This unit was hit by Poison Acid; its movement speed and attack rate have been reduced, and it will take damage over time."
+  }
+ },
+ "B03G": {
+  "name": null,
+  "base": "Bssd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Poison Acid",
+   "fube": "This unit was hit by Poison Acid; its movement speed and attack rate have been reduced, and it will take damage over time.",
+   "ftat": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl"
+  }
+ },
+ "B03F": {
+  "name": null,
+  "base": "BHtc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorrosiveBreath.blp",
+   "ftip": "Slow Breath",
+   "fube": "This unit has been hit by Slow Breath; its speed is halved."
+  }
+ },
+ "B03E": {
+  "name": null,
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNagaArmorUp2.blp",
+   "ftip": "Adamant Slow",
+   "fube": "This unit wears Adamant Armor; its speed and agility are greatly reduced."
+  }
+ },
+ "B03D": {
+  "name": null,
+  "base": "BHds",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Spawn Protection",
+   "fube": "This unit is temporarily invulnerable."
+  }
+ },
+ "B03C": {
+  "name": "Sleep (Stunned)",
+  "base": "BUst",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Sleep (Stunned)",
+   "ftat": "Abilities\\Spells\\Undead\\Sleep\\SleepSpecialArt.mdl"
+  }
+ },
+ "B03B": {
+  "name": "Sleep (Pause)",
+  "base": "BUsp",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Sleep (Pause)"
+  }
+ },
+ "B03A": {
+  "name": null,
+  "base": "BUsl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Sleep",
+   "fube": "This unit has been put to sleep and cannot act. It awakens if attacked."
+  }
+ },
+ "B039": {
+  "name": null,
+  "base": "Bfae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Shadow_CurseOfSargeras.blp",
+   "ftip": "Armor Shatter",
+   "fube": "This unit's armor has been pierced by a tonberry and is greatly reduced.",
+   "fspd": 0
+  }
+ },
+ "B038": {
+  "name": null,
+  "base": "BNdh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "Disable",
+   "fube": "This unit cannot attack or cast spells.",
+   "ftat": "Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"
+  }
+ },
+ "B037": {
+  "name": "Toxic Cloud",
+  "base": "BNpi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Toxic Cloud",
+   "fsat": "Abilities\\Spells\\Human\\CloudOfFog\\CloudOfFog.mdl",
+   "fspt": "chest"
+  }
+ },
+ "B036": {
+  "name": null,
+  "base": "Bdvv",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "ftip": "Devour",
+   "fube": "This unit is being devoured; it will slowly lose HP and eventually die.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRedDragonDevour.blp"
+  }
+ },
+ "B035": {
+  "name": "Devour",
+  "base": "Bdig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "fnam": "Devour",
+   "fnsf": "[Caster]"
+  }
+ },
+ "B034": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBearForm.blp",
+   "ftip": "Feather Aura",
+   "fube": "This unit is affected by Feather Aura; its speed is slightly increased.",
+   "ftat": "Abilities\\Spells\\NightElf\\Rejuvenation\\RejuvenationTarget.mdl"
+  }
+ },
+ "B033": {
+  "name": "Trickster's Sprint",
+  "base": "Bspe",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWindWalkOn.blp",
+   "ftip": "Sprint",
+   "fube": "This chocobo is currently sprinting; its movement speed is doubled and it is also invisible.",
+   "fnam": "Trickster's Sprint",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"
+  }
+ },
+ "B032": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "other",
+   "ftip": "Chocommando Aura",
+   "fube": "This unit is affected by Chocommando Aura; its attack power is slightly increased.",
+   "ftat": "Abilities\\Spells\\Orc\\Voodoo\\VoodooAuraTarget.mdl"
+  }
+ },
+ "B031": {
+  "name": "Drain HP (Ensanguined Shield)",
+  "base": "BIcf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNLightningShield.blp",
+   "ftip": "Ensanguined Shield",
+   "fube": "This unit is damaged by 500 HP per second.",
+   "fnam": "Drain HP (Ensanguined Shield)",
+   "fsat": "",
+   "fspt": "",
+   "ftat": ""
+  }
+ },
+ "B030": {
+  "name": null,
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSoulBurn.blp",
+   "ftip": "Lantern",
+   "fube": "This unit carries a lantern; its sight range is increased."
+  }
+ },
+ "B02Z": {
+  "name": null,
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorpseExplode.blp",
+   "ftip": "Everyone's Grudge",
+   "fube": "This unit has been hit by Everyone's Grudge; it is much slower for some time.",
+   "ftat": "Abilities\\Spells\\Undead\\Darksummoning\\DarkSummonTarget.mdl"
+  }
+ },
+ "B02Y": {
+  "name": "Chocobo Potential",
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\PassiveButtons\\PASBTNStatUp.blp",
+   "ftip": "|cffffffffChocobo Potential|r",
+   "fube": "This Chocobo has the potential to gain abilities.",
+   "fnam": "Chocobo Potential",
+   "fnsf": "",
+   "ftat": ""
+  }
+ },
+ "B02X": {
+  "name": null,
+  "base": "BUan",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNStaffOfPreservation.blp",
+   "ftip": "Auto-Life",
+   "fube": "This unit has Auto-Life; it revives upon death with half HP.",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B02W": {
+  "name": "Fighting in Arena",
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHoldPosition.blp",
+   "ftip": "Arena Fighter",
+   "fube": "If all heroes with this buff die or leave the arena the battle is lost.",
+   "fnam": "Fighting in Arena",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Human\\ManaFlare\\ManaFlareBase.mdl"
+  }
+ },
+ "B02V": {
+  "name": null,
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAuraOfDarkness.blp",
+   "ftip": "Total Blind",
+   "fube": "This unit is Totally Blinded; it will miss with 100% Chance when it attacks.",
+   "ftat": "Abilities\\Weapons\\AvengerMissile\\AvengerMissile.mdl",
+   "fta0": "head"
+  }
+ },
+ "B02U": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFrostShield.blp",
+   "ftip": "Ice Shield",
+   "fube": "This unit is shielded by ice; enemies take Frost when they melee attack.",
+   "ftat": "Abilities\\Spells\\Undead\\FrostArmor\\FrostArmorTarget.mdl"
+  }
+ },
+ "B02T": {
+  "name": "Alternate Dimension",
+  "base": "Btdg",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDizzy.blp",
+   "ftip": "Alternate Dimension",
+   "fube": "This unit switches into an other dimension to evade attacks.",
+   "fnam": "Alternate Dimension",
+   "fnsf": "[Time Mage - Buff]"
+  }
+ },
+ "B02S": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "ftip": "Grief",
+   "fube": "This unit is in Grief; its damage is increased.",
+   "ftat": "Abilities\\Spells\\Other\\GeneralAuraTarget\\GeneralAuraTarget.mdl",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBloodLust.blp"
+  }
+ },
+ "B02R": {
+  "name": "Fire's Stock",
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCage.blp",
+   "ftip": "|cffffffffFire's Stock|r",
+   "fube": "This is Fire's Stock. Any new items Fire gets will be for sale in this box.",
+   "fnam": "Fire's Stock",
+   "fnsf": "",
+   "ftat": ""
+  }
+ },
+ "B02Q": {
+  "name": "Alternative Dimension",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDizzy.blp",
+   "ftip": "Alternative Dimension",
+   "fube": "This unit can switch to an alternative dimension; it dodges physical attacks.",
+   "fnam": "Alternative Dimension",
+   "ftat": ""
+  }
+ },
+ "B02P": {
+  "name": null,
+  "base": "BNrd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Fire_MeteorStorm.blp",
+   "ftip": "Chocobo Meteo",
+   "fube": "This unit was hit by Chocobo Meteo and is burning; it will take damage over time."
+  }
+ },
+ "B02O": {
+  "name": "Chocobo Sprint",
+  "base": "Bspe",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWindWalkOff.blp",
+   "ftip": "Sprint",
+   "fube": "This chocobo is currently sprinting; its movement speed is doubled.",
+   "fnam": "Chocobo Sprint",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"
+  }
+ },
+ "B02N": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNNagaBurrow.blp",
+   "ftip": "Decreased MP Regeneration",
+   "fube": "The unit has decreased MP regeneration.",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B02M": {
+  "name": "Reflect",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNImprovedUnholyArmor.blp",
+   "ftip": "|cff00ff00Reflect|r",
+   "fube": "This unit will Reflect blocked magic damage back to the caster.",
+   "fnam": "Reflect",
+   "fnsf": "[Reflect Shield]"
+  }
+ },
+ "B02L": {
+  "name": null,
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "",
+   "ftip": "no buff",
+   "fube": "This unit has no buff.",
+   "fnsf": "",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B02K": {
+  "name": null,
+  "base": "Bpos",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftat": ""
+  }
+ },
+ "B02J": {
+  "name": "Boss",
+  "base": "BHav",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\PassiveButtons\\PASBTNStatUp.blp",
+   "ftip": "Boss",
+   "fube": "This Unit has boss status.",
+   "fnam": "Boss"
+  }
+ },
+ "B02I": {
+  "name": null,
+  "base": "BEah",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDizzy.blp",
+   "ftip": "Ultimate Reflect",
+   "fube": "This unit is under effect of Ultimate Reflect; whatever damage is dealt to it - the attacker will suffer it as well.",
+   "fsat": "Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"
+  }
+ },
+ "B02H": {
+  "name": "Proof of Omega",
+  "base": "Basl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMannoroth.blp",
+   "ftip": "|cffffE61AProof of Omega|r",
+   "fube": "This unit has defeated Omega Weapon - one of the most powerful enemies in Gaya.",
+   "fnam": "Proof of Omega",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\Other\\HowlOfTerror\\HowlTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B02G": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCyclone.blp",
+   "ftip": "Aero",
+   "fube": "This unit is hit by Aero; it is slowed and is taking wind damage over time.",
+   "ftat": "Abilities\\Spells\\NightElf\\Cyclone\\CycloneTarget.mdl"
+  }
+ },
+ "B02F": {
+  "name": "Aqualung",
+  "base": "BHbz",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Aqualung",
+   "fnsf": "(Caster)"
+  }
+ },
+ "B02E": {
+  "name": null,
+  "base": "BHbd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSummonWaterElemental.blp",
+   "ftip": "Aqualung",
+   "fube": "This unit is being hit by turmoiling waters.",
+   "ftat": "Abilities\\Spells\\Other\\CrushingWave\\CrushingWaveDamage.mdl"
+  }
+ },
+ "B02D": {
+  "name": "Cenarius-Effect",
+  "base": "BUts",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNChimaera.blp",
+   "ftip": "|cffff3333Strongest Eidolon|r",
+   "fube": "This is the strongest Eidolon in Gaya. At least Priscilla said so...",
+   "fnam": "Cenarius-Effect",
+   "ftat": "units\\nightelf\\HeroKeeperoftheGroveGhost\\HeroKeeperoftheGroveGhost.mdl",
+   "fta0": "origin",
+   "fta1": "",
+   "fta2": "",
+   "fta3": "",
+   "ftac": 0
+  }
+ },
+ "B02C": {
+  "name": null,
+  "base": "BNdh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSilence.blp",
+   "ftip": "Silence",
+   "fube": "This unit is silenced and therefore prevented from casting spells.",
+   "ftat": "Abilities\\Spells\\Other\\Silence\\SilenceTarget.mdl"
+  }
+ },
+ "B02B": {
+  "name": null,
+  "base": "BHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEarthquake.blp",
+   "ftip": "Quake",
+   "fube": "This unit is taking damage.",
+   "ftat": "Abilities\\Spells\\Orc\\StasisTrap\\StasisTotemTarget.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B02A": {
+  "name": "Gods Eternal Wisdom",
+  "base": "BOwk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Gods Eternal Wisdom",
+   "fube": "This unit has been blessed by gods eternal wisdom.",
+   "fnam": "Gods Eternal Wisdom"
+  }
+ },
+ "B029": {
+  "name": "Smite of the Gods",
+  "base": "AEsd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fube": "This unit has been smited!",
+   "fnam": "Smite of the Gods",
+   "ftat": "Abilities\\Spells\\Other\\Monsoon\\MonsoonBoltTarget.mdl"
+  }
+ },
+ "B028": {
+  "name": "Corrupted",
+  "base": "BHbn",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDoom.blp",
+   "ftip": "Mass Corruption",
+   "fube": "This unit is corrupted; it will take damage over time.",
+   "fnam": "Corrupted",
+   "ftat": "Abilities\\Spells\\Demon\\DarkConversion\\ZombifyTarget.mdl"
+  }
+ },
+ "B027": {
+  "name": "Speech",
+  "base": "BUau",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSilence.blp",
+   "ftip": "Speech",
+   "fube": "This unit has something to say to you",
+   "fnam": "Speech",
+   "ftat": "Abilities\\Spells\\Other\\TalkToMe\\TalkToMe",
+   "fta0": "overhead"
+  }
+ },
+ "B026": {
+  "name": "Angels Wish",
+  "base": "BHds",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Angels Wish",
+   "fube": "This unit recovers HP and gain invuln on occasion.",
+   "fnam": "Angels Wish"
+  }
+ },
+ "B025": {
+  "name": "Burned",
+  "base": "BNpi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Burned",
+   "fnsf": "[Fire]"
+  }
+ },
+ "B024": {
+  "name": "Wrath of the Forsaken[target]",
+  "base": "AEsd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fnam": "Wrath of the Forsaken[target]",
+   "ftat": "Objects\\Spawnmodels\\Demon\\InfernalMeteor\\InfernalMeteor3.mdl"
+  }
+ },
+ "B023": {
+  "name": null,
+  "base": "BHwe",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAvengingWatcher.blp",
+   "ftip": "Shadow Maiden",
+   "fube": "Summoned units are weak against dispel."
+  }
+ },
+ "B022": {
+  "name": "Lighnting Shield",
+  "base": "Bpig",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNLightningShield.blp",
+   "fnam": "Lighnting Shield ",
+   "fnsf": "[Permanent]",
+   "fsat": "Abilities\\Spells\\Orc\\LightningShield\\LightningShieldBuff.mdl",
+   "ftat": "Abilities\\Spells\\Orc\\LightningShield\\LightningShieldTarget.mdl"
+  }
+ },
+ "B021": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorpseExplode.blp",
+   "ftip": "Blasted",
+   "fube": "This unit is was hit by Omega Blast; it moves and attacks more slowly than it normally does.",
+   "ftat": "Abilities\\Spells\\Human\\slow\\slowtarget.mdl"
+  }
+ },
+ "B020": {
+  "name": null,
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Absolute Shell",
+   "fube": "This unit has Absolute Shell; damage spells must destroy the shell to affect the unit.",
+   "fnsf": ""
+  }
+ },
+ "B01Z": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFrostBolt.blp",
+   "ftip": "Omega Bolt",
+   "fube": "This unit can't move.",
+   "fnsf": ""
+  }
+ },
+ "B01Y": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_SearingLight.blp",
+   "ftip": "Holy Blast",
+   "fube": "This unit can't move.",
+   "fnsf": "",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01X": {
+  "name": null,
+  "base": "BEsh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorrosiveBreath.blp",
+   "ftip": "Crippling Poison",
+   "fube": "This unit is poisoned; it will take damage over time; movement and attack speed reduced by 50%.",
+   "ftat": "Abilities\\Spells\\NightElf\\CorrosiveBreath\\ChimaeraAcidTargetArt.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B01W": {
+  "name": "Bravery",
+  "base": "Binf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "|cff00ff00Bravery|r",
+   "fube": "This unit has Bravery; its physical damage is increased.",
+   "fnam": "Bravery"
+  }
+ },
+ "B01V": {
+  "name": null,
+  "base": "BNbf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFlameBreath.blp",
+   "ftip": "Dragon Breath",
+   "fube": "This unit was hit by Dragon Breath and will take damage over time.",
+   "ftat": "Abilities\\Spells\\NightElf\\Immolation\\ImmolationDamage.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B01U": {
+  "name": null,
+  "base": "BEsh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWandSkull.blp",
+   "ftip": "Bio",
+   "fube": "This unit was hit by Bio; it will take damage over time.",
+   "ftat": "Abilities\\Spells\\NightElf\\CorrosiveBreath\\ChimaeraAcidTargetArt.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B01T": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRegenerationAura.blp",
+   "ftip": "Damage",
+   "fube": "Battle Ward increases this unit's damage.",
+   "fnsf": "[Battle Ward]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01S": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFireBolt.blp",
+   "ftip": "Firaga",
+   "fube": "This unit can't move.",
+   "fnsf": "",
+   "ftat": "Objects\\Spawnmodels\\Human\\FragmentationShards\\FragBoomSpawn.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B01R": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSmash.blp",
+   "ftip": "Rakugaya",
+   "fube": "Spirit of Gaya increases defense of all your units.",
+   "fnsf": "[SoG]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01Q": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBash.blp",
+   "ftip": "Sukugaya",
+   "fube": "Spirit of Gaya increases speed of all your units.",
+   "fnsf": "[SoG]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01P": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "nightelf",
+   "ftip": "Tarugaya",
+   "fube": "Spirit of Gaya increases damage of all your units.",
+   "fnsf": "[SoG]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01O": {
+  "name": null,
+  "base": "BEar",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMarksmanship.blp",
+   "ftip": "Concentration",
+   "fube": "This unit has increased damage.",
+   "fspd": 0,
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01N": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "Armor",
+   "fube": "Very Hard - enemies have 150% increased armor.",
+   "fnsf": "[Very Hard]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01M": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "Armor",
+   "fube": "Very Hard - enemies have 75% increased armor.",
+   "fnsf": "[Hard]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01L": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "Armor",
+   "fube": "Easy - enemies have 25% reduced armor.",
+   "fnsf": "[Easy]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01K": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "Armor",
+   "fube": "Very Easy - enemies have 50% reduced armor.",
+   "fnsf": "[Very Easy]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01J": {
+  "name": "Difficulty: Inferno",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "|cffdd0000Difficulty: Inferno|r",
+   "fube": "Enemies have heavily increased damage defense and attack speed.",
+   "fnam": "Difficulty: Inferno",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01I": {
+  "name": "Difficulty: Hard",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "|cffcc2222Difficulty: Hard|r",
+   "fube": "Enemies have increased damage defense and attack speed.",
+   "fnam": "Difficulty: Hard",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01H": {
+  "name": "Difficulty: Easy",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "|cff22cc22Difficulty: Easy|r",
+   "fube": "Enemies have reduced damage defense and attack speed.",
+   "fnam": "Difficulty: Easy",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01G": {
+  "name": "Difficulty: Simple",
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "|cff00ff00Difficulty: Simple|r",
+   "fube": "Enemies have heavily reduced damage defense and attack speed.",
+   "fnam": "Difficulty: Simple",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01F": {
+  "name": null,
+  "base": "Bcri",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbility_Hunter_AimedShot.blp",
+   "ftip": "Aim",
+   "fube": "The hero attacks slower but hits vital zones more accurately.",
+   "ftat": "Abilities\\Weapons\\ProcMissile\\ProcMissile.mdl",
+   "fta0": "hand,left",
+   "fta1": "hand,right",
+   "ftac": 2
+  }
+ },
+ "B01E": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "Damage",
+   "fube": "Very Hard - enemies deal 100% increased damage.",
+   "fnsf": "[Very Hard]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01D": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHire.blp",
+   "ftip": "Damage",
+   "fube": "Hard - enemies deal 50% increased damage.",
+   "fnsf": "[Hard]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01C": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "Damage",
+   "fube": "Easy - enemies deal 15% reduced damage.",
+   "fnsf": "[Easy]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01B": {
+  "name": null,
+  "base": "BOac",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "undead",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSell.blp",
+   "ftip": "Damage",
+   "fube": "Very Easy - enemies deal 30% reduced damage.",
+   "fnsf": "[Very Easy]",
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B01A": {
+  "name": null,
+  "base": "BIrm",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbsorbMagic.blp",
+   "ftip": "Mana Spring",
+   "fube": "This unit draws new MP from a Mana Spring."
+  }
+ },
+ "B019": {
+  "name": null,
+  "base": "Bcri",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCurse.blp",
+   "ftip": "Power Break",
+   "fube": "This unit has its Power broken; its damage has been reduced.",
+   "ftat": "Abilities\\Spells\\Other\\HowlOfTerror\\HowlTarget.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B018": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_SealOfFury.blp",
+   "ftip": "Holy Power",
+   "fube": "This unit draws power from deep within.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Other\\HealingSpray\\HealBottleMissile.mdl",
+   "fta0": "weapon",
+   "ftac": 1
+  }
+ },
+ "B017": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNControlMagic.blp",
+   "ftip": "Holy Enchantment",
+   "fube": "This unit has Holy Enchantment; its attack speed is increased and it restores MP with every attack.",
+   "ftat": "Abilities\\Spells\\Human\\SpellSteal\\SpellStealMissile.mdl,Abilities\\Weapons\\WitchDoctorMissile\\WitchDoctorMissile.mdl"
+  }
+ },
+ "B016": {
+  "name": null,
+  "base": "BOwk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Stealth",
+   "fube": "This unit is in Stealth; it is fast and incorporeal and will backstab an enemy."
+  }
+ },
+ "B015": {
+  "name": null,
+  "base": "BOhx",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Frog",
+   "fube": "This unit has been transformed into a frog."
+  }
+ },
+ "B014": {
+  "name": null,
+  "base": "BHfs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSelfDestruct.blp",
+   "ftip": "Fire",
+   "fube": "This unit is in a Fire and is taking damage over time.",
+   "fnsf": "[V1]"
+  }
+ },
+ "B013": {
+  "name": null,
+  "base": "BHtc",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFrostMourne.blp",
+   "ftip": "Shock",
+   "fube": "This unit has been shocked; its speed is heavily reduced for a short time.",
+   "fnsf": "[Clap]",
+   "ftat": "Abilities\\Spells\\Orc\\Purge\\PurgeBuffTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "B012": {
+  "name": null,
+  "base": "BEsh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNINV_ThrowingKnife_04.blp",
+   "ftip": "Poisoned Dagger",
+   "fube": "This unit was hit by Poisoned Dagger; it will take damage over time and move and attack more slowly.",
+   "ftat": "Abilities\\Spells\\NightElf\\CorrosiveBreath\\ChimaeraAcidTargetArt.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B011": {
+  "name": null,
+  "base": "BEim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Dragon Flame",
+   "fube": "This unit has Dragon Flame; nearby enemy ground units will take damage over time.",
+   "fsat": "Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedDamage.mdl",
+   "ftat": "Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl",
+   "fta0": "chest",
+   "ftac": 1
+  }
+ },
+ "B010": {
+  "name": null,
+  "base": "Bspl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Shared Life",
+   "fube": "This unit has Shared Life; it will distribute some of the damage it takes across other linked units."
+  }
+ },
+ "B00Z": {
+  "name": null,
+  "base": "BOmi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Bunshin",
+   "fube": "A duplicate illusion of the original unit. Serves as a decoy and deals no damage."
+  }
+ },
+ "B00Y": {
+  "name": null,
+  "base": "BNms",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Divine Shield",
+   "fube": "This unit is Shielded; it is temporarily protected from physical damage and negative spells.",
+   "fnsf": "[Old]"
+  }
+ },
+ "B00X": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Holy_FistOfJustice.blp",
+   "ftip": "Blessing of Might",
+   "fube": "Damage and armor and life regeneration are increased.",
+   "ftat": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl"
+  }
+ },
+ "B00W": {
+  "name": null,
+  "base": "BHab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNScatterRockets.blp",
+   "ftip": "MP Regeneration Plus",
+   "fube": "This unit has increased MP regeneration.",
+   "ftat": "Abilities\\Spells\\NightElf\\FaerieDragonInvis\\FaerieDragon_Invis.mdl"
+  }
+ },
+ "B00V": {
+  "name": null,
+  "base": "BUim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFreezingBreath.blp",
+   "ftip": "Blizzaga",
+   "fube": "This unit is solidified; it cannot move or attack.",
+   "feat": "Abilities\\Spells\\Human\\Blizzard\\BlizzardTarget.mdl",
+   "fefs": "FrostBoltHit",
+   "fefl": "FreezingBreath",
+   "ftat": "Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl",
+   "fta0": ""
+  }
+ },
+ "B00U": {
+  "name": null,
+  "base": "BNab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Flask of Acid",
+   "fube": "This unit has reduced armor and is being damaged over time and has reduced attack and movement speed."
+  }
+ },
+ "B00T": {
+  "name": null,
+  "base": "BNht",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Threaten",
+   "fube": "This unit has been Threatened; it deals less damage for a duration."
+  }
+ },
+ "B00S": {
+  "name": null,
+  "base": "Buhf",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEnchantedCrows.blp",
+   "ftip": "Praise",
+   "fube": "This unit has Praise; its attack rate is increased.",
+   "ftat": "Abilities\\Spells\\NightElf\\BattleRoar\\RoarTarget.mdl"
+  }
+ },
+ "B00R": {
+  "name": null,
+  "base": "BNdo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSacrifice.blp",
+   "ftip": "Death Sentence",
+   "fube": "This unit has been sentenced to Death; it cannot cast spells and will take damage until it dies.",
+   "ftat": "Abilities\\Spells\\Undead\\Curse\\CurseTarget.mdl,Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl",
+   "fta0": "overhead",
+   "fta1": "origin",
+   "ftac": 2
+  }
+ },
+ "B00Q": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Nature_Strength.blp",
+   "ftip": "Accumulate",
+   "fube": "Damage increased.",
+   "ftat": "Abilities\\Spells\\Undead\\UnholyFrenzy\\UnholyFrenzyTarget.mdl",
+   "fta0": "overhead"
+  }
+ },
+ "B00P": {
+  "name": null,
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAuraOfDarkness.blp",
+   "ftip": "Blind",
+   "fube": "This unit is Blinded; it can miss when it attacks.",
+   "ftat": "Abilities\\Weapons\\AvengerMissile\\AvengerMissile.mdl",
+   "fta0": "head"
+  }
+ },
+ "B00O": {
+  "name": null,
+  "base": "Bfzy",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "orc",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNAbility_Warrior_WarCry.blp",
+   "ftip": "Rendan",
+   "fube": "This unit's next attack will be a combo strike.",
+   "ftat": "",
+   "fta0": "",
+   "fta1": "",
+   "ftac": 0
+  }
+ },
+ "B00N": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRazor.blp",
+   "ftip": "Yuffie's Shuriken",
+   "fube": "This unit can't move.",
+   "fnsf": "",
+   "ftat": "Objects\\Spawnmodels\\Orc\\Orcblood\\BattrollBlood.mdl",
+   "fta0": "chest"
+  }
+ },
+ "B00M": {
+  "name": null,
+  "base": "BIcb",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "ftip": "Touch of Corruption",
+   "fube": "This unit was hit by extremely corrupted creature; its armor is temporarily reduced."
+  }
+ },
+ "B00L": {
+  "name": null,
+  "base": "BUim",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\PassiveButtons\\PASBTNFreezingBreath.blp",
+   "ftip": "Freeze",
+   "fube": "This unit is frozen; it cannot move or attack.",
+   "feat": "Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl",
+   "ftat": "Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl"
+  }
+ },
+ "B00K": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNUpgradeRegenerationAura.blp",
+   "ftip": "Rage",
+   "fube": "This unit is enraged; offense is increased but defense reduced.",
+   "ftat": "Abilities\\Spells\\Orc\\TrollBerserk\\HeadhunterWEAPONSLeft.mdl,Abilities\\Weapons\\AncestralGuardianMissile\\AncestralGuardianMissile.mdl",
+   "fta2": "hand,left",
+   "fta3": "hand,right",
+   "ftac": 4
+  }
+ },
+ "B00J": {
+  "name": null,
+  "base": "BHwe",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "",
+   "ftip": "Timed Life",
+   "fube": "Summoned units are weak against dispel."
+  }
+ },
+ "B00I": {
+  "name": null,
+  "base": "BEer",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Hell Ivy",
+   "fube": "This unit has been hit by Hell Ivy; it cannot move and takes damage over time."
+  }
+ },
+ "B00H": {
+  "name": null,
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWellSpring.blp",
+   "ftip": "Chakra",
+   "fube": "By channeling ki energy Hero restores hit points and mana.",
+   "ftat": "Abilities\\Spells\\Undead\\AbsorbMana\\AbsorbManaBirthMissile.mdl",
+   "fta0": "head"
+  }
+ },
+ "B00G": {
+  "name": null,
+  "base": "Bssd",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Deadly Poison",
+   "fube": "This unit was hit by Deadly Poison; its movement speed and attack rate have been reduced, and it will take damage over time."
+  }
+ },
+ "B00F": {
+  "name": "Haste",
+  "base": "Bblo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Nature_TimeStop.blp",
+   "ftip": "|cff00ff00Haste|r",
+   "fube": "This unit has Haste; its speed is increased and cooldowns are reduced.",
+   "fnam": "Haste",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\IllidanMissile\\IllidanMissile.mdl",
+   "fta2": "foot,left",
+   "fta3": "foot,right",
+   "ftac": 4
+  }
+ },
+ "B00E": {
+  "name": null,
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTimeStop.blp",
+   "ftip": "Stop",
+   "fube": "This unit is unable to move or act.",
+   "fnsf": "",
+   "ftat": "Abilities\\Spells\\NightElf\\ManaBurn\\ManaBurnTarget.mdl"
+  }
+ },
+ "B00D": {
+  "name": "Cripple",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCripple.blp",
+   "ftip": "|cffff0000Cripple|r",
+   "fube": "Speed and damage are decreased.",
+   "fnam": "Cripple",
+   "fnsf": "[Mass]",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"
+  }
+ },
+ "B00C": {
+  "name": null,
+  "base": "Bspo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "creeps",
+   "ftip": "Deadly Poison",
+   "fube": "This unit was hit by Deadly Poison; its movement speed and attack rate have been reduced, and it will take damage over time."
+  }
+ },
+ "B00B": {
+  "name": null,
+  "base": "Bfro",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCorpseExplode.blp",
+   "ftip": "Flare",
+   "fube": "This unit is was hit by Flare; it moves and attacks more slowly than it normally does.",
+   "ftat": "Abilities\\Spells\\Human\\slow\\slowtarget.mdl"
+  }
+ },
+ "B00A": {
+  "name": null,
+  "base": "BEar",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNMarksmanship.blp",
+   "ftip": "Ranged Damage Plus",
+   "fube": "This unit is dealing bonus damage.",
+   "fspd": 0,
+   "ftat": "",
+   "fta0": ""
+  }
+ },
+ "B009": {
+  "name": null,
+  "base": "BOmi",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "Phantom Fighter",
+   "fube": "A duplicate copy of the original unit."
+  }
+ },
+ "B008": {
+  "name": null,
+  "base": "Bfae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpell_Shadow_CurseOfSargeras.blp",
+   "ftip": "Exposed",
+   "fube": "This unit has is exposed; it has reduced armor and can be seen by the enemy.",
+   "fspd": 0
+  }
+ },
+ "B007": {
+  "name": "Protect",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNInvulnerable.blp",
+   "ftip": "|cff00ff00Protect|r",
+   "fube": "This unit is Protected; it takes reduced damage from physical attacks.",
+   "fnam": "Protect",
+   "ftat": "Abilities\\Spells\\Items\\StaffOfSanctuary\\Staff_Sanctuary_Target.mdl"
+  }
+ },
+ "B006": {
+  "name": "Regen",
+  "base": "Brej",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRegenerate.blp",
+   "ftip": "|cff00ff00Regen|r",
+   "fube": "This unit has Regen; it is restoring HP over time.",
+   "fnam": "Regen"
+  }
+ },
+ "B005": {
+  "name": "Shell",
+  "base": "Bam2",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "ftip": "|cff00ff00Shell|r",
+   "fube": "This unit has Shell; it takes reduced damage from magic attacks.",
+   "fnam": "Shell",
+   "fnsf": "[real]"
+  }
+ },
+ "B004": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNGlove.blp",
+   "ftip": "Attack Speed Plus",
+   "fube": "This unit has increased attack speed.",
+   "fspd": 0,
+   "ftat": "Abilities\\Spells\\Items\\OrbCorruption\\OrbCorruptionMissile.mdl",
+   "fta0": "weapon,left",
+   "ftac": 2
+  }
+ },
+ "B003": {
+  "name": null,
+  "base": "BNdh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOtherBarrel.blp",
+   "ftip": "Oil",
+   "fube": "This unit was drenched in Oil; it has reduced speed and accuracy."
+  }
+ },
+ "B002": {
+  "name": null,
+  "base": "BEsh",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNLiquidFire.blp",
+   "ftip": "Burn",
+   "fube": "This unit is burning; it will take damage when launching attacks.",
+   "fnsf": "[Molotov]",
+   "ftat": "Abilities\\Spells\\Other\\BreathOfFire\\BreathOfFireDamage.mdl",
+   "fta0": "origin",
+   "ftac": 1
+  }
+ },
+ "B001": {
+  "name": null,
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNINV_Pick_05.blp",
+   "ftip": "Squire Frenzy",
+   "fube": "This unit is in Frenzy state; his attack speed is greatly increased.",
+   "ftat": "Abilities\\Spells\\Orc\\TrollBerserk\\HeadhunterWEAPONSLeft.mdl,Abilities\\Weapons\\ProcMissile\\ProcMissile.mdl",
+   "fta0": "hand,left",
+   "fta1": "hand,right"
+  }
+ },
+ "B000": {
+  "name": null,
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "frac": "human",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBoots.blp",
+   "ftip": "Move Plus",
+   "fube": "This unit has increased movement speed.",
+   "fspd": 0,
+   "ftat": "Abilities\\Weapons\\SpiritOfVengeanceMissile\\SpiritOfVengeanceMissile.mdl",
+   "fta0": "foot,left",
+   "fta1": "foot,right",
+   "ftac": 2
+  }
+ },
+ "BdGL": {
+  "name": "Life of the Dragon",
+  "base": "Bblo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Life of the Dragon",
+   "ftip": "Life of the Dragon",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNedricseye.blp",
+   "ftat": "",
+   "fta0": "",
+   "fube": "Physical damage increased by 10% for 15 seconds. Rise of the Dragon is available."
+  }
+ },
+ "bA86": {
+  "name": "Devotion Aura",
+  "base": "BHad",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Devotion Aura",
+   "ftip": "Devotion Aura",
+   "fube": "Armor increased by 10%."
+  }
+ },
+ "bR86": {
+  "name": "Rage",
+  "base": "Bbsk",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Rage",
+   "ftip": "Rage",
+   "fube": "Attack speed increased by 30%. Takes 30% more damage."
+  }
+ },
+ "bE90": {
+  "name": "Evasive Endurance Aura",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Evasive Endurance Aura",
+   "ftip": "Evasive Endurance Aura",
+   "fube": "Evasion increased by 20%.",
+   "ftat": "war3mapImported\\NoAuraV2.mdx"
+  }
+ },
+ "bER3": {
+  "name": "Entangled",
+  "base": "BEer",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Entangled",
+   "ftip": "Entangled",
+   "fube": "Rooted in place for 3 seconds; takes 400 damage per second.",
+   "ftat": "Abilities\\Spells\\NightElf\\EntanglingRoots\\EntanglingRootsTarget.mdl"
+  }
+ },
+ "bT93": {
+  "name": "Taunted",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Taunted",
+   "ftip": "Taunted",
+   "fube": "Forced to attack the taunting creature for 3 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTaunt.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Taunt\\TauntCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bT95": {
+  "name": "Taunted",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Taunted",
+   "ftip": "Taunted",
+   "fube": "Forced to attack the taunting creature for 5 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTaunt.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Taunt\\TauntCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bW93": {
+  "name": "Weakened",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Weakened",
+   "ftip": "Weakened",
+   "fube": "Deals 20% less damage for 5 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHowlOfTerror.blp",
+   "ftat": "Abilities\\Spells\\Other\\HowlOfTerror\\HowlTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bV93": {
+  "name": "Exposed",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Exposed",
+   "ftip": "Exposed",
+   "fube": "Takes 10% increased damage for 10 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBattleRoar.blp",
+   "ftat": "Abilities\\Spells\\Other\\HowlOfTerror\\HowlTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bG93": {
+  "name": "Off Balance",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Off Balance",
+   "ftip": "Off Balance",
+   "fube": "Evasion reduced by 10% for 5 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCripple.blp",
+   "ftat": "Abilities\\Spells\\Human\\Slow\\SlowTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bB93": {
+  "name": "Bleeding",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Bleeding",
+   "ftip": "Bleeding",
+   "fube": "Loses 1% of maximum health per second for 3 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCleavingAttack.blp",
+   "ftat": "Objects\\Spawnmodels\\Human\\HumanBlood\\HumanBloodFootman.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bP93": {
+  "name": "Poisoned",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Poisoned",
+   "ftip": "Poisoned",
+   "fube": "Taking periodic poison damage for 5 seconds. The damage is based on the attacking creature and the poisoned hero level.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEnvenomedSpear.blp",
+   "ftat": "Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bP95": {
+  "name": "Poisoned",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Poisoned",
+   "ftip": "Poisoned",
+   "fube": "Taking periodic poison damage for 10 seconds. The damage is based on the attacking creature and the poisoned hero level.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNEnvenomedSpear.blp",
+   "ftat": "Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bBN5": {
+  "name": "Banished",
+  "base": "BHbn",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Banished",
+   "ftip": "Banished",
+   "fube": "Ethereal: immune to physical attacks; can cast spells.",
+   "ftat": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bNT5": {
+  "name": "Binding Net",
+  "base": "BPSE",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Binding Net",
+   "ftip": "Binding Net",
+   "fube": "Unable to act. Gaya’s Break Stun releases this net.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWeb.blp",
+   "ftat": "Abilities\\Spells\\Orc\\Ensnare\\ensnareTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bBL5": {
+  "name": "Bleeding",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Bleeding",
+   "ftip": "Bleeding",
+   "fube": "Losing health each second from Bleeding Charge.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNThorns.blp",
+   "ftat": "Abilities\\Spells\\Other\\Stampede\\StampedeMissileDeath.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bEV5": {
+  "name": "Burrow Recovery",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Burrow Recovery",
+   "ftip": "Burrow Recovery",
+   "fube": "Evasion increased by 80.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCarrionScarabs.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Blink\\BlinkTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bPB5": {
+  "name": "Pinched",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Pinched",
+   "ftip": "Pinched",
+   "fube": "Accuracy reduced by 30.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNCripple.blp",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bSB5": {
+  "name": "Shield Raised",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Shield Raised",
+   "ftip": "Shield Raised",
+   "fube": "Physical block chance increased by 40 percentage points.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHumanArmorUpThree.blp",
+   "ftat": "Abilities\\Spells\\Human\\Defend\\DefendCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bGB5": {
+  "name": "Shielding Shout",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Shielding Shout",
+   "ftip": "Shielding Shout",
+   "fube": "Physical and spell block chance increased by 10 percentage points.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHumanArmorUpTwo.blp",
+   "ftat": "Abilities\\Spells\\Human\\DevotionAura\\DevotionAura.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bWB5": {
+  "name": "Elemental War Cry",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Elemental War Cry",
+   "ftip": "Elemental War Cry",
+   "fube": "Attack damage +100; melee attacks are earth, ranged attacks are water.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSeaGiantWarStomp.blp",
+   "ftat": "Abilities\\Spells\\Other\\GeneralAuraTarget\\GeneralAuraTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bPO5": {
+  "name": "Hydra Poison",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Hydra Poison",
+   "ftip": "Hydra Poison",
+   "fube": "Losing health each second from hydra venom.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfVenom.blp",
+   "ftat": "Abilities\\Spells\\Other\\Poison\\PoisonTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bMP8": {
+  "name": "Abyssal Brilliance",
+  "base": "BHab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Abyssal Brilliance",
+   "ftip": "Abyssal Brilliance",
+   "fube": "Magic damage increased by 30%.",
+   "ftat": "war3mapImported\\NoAuraV2.mdx",
+   "ftac": 1
+  }
+ },
+ "bFA8": {
+  "name": "Frost Armor",
+  "base": "BUfa",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Frost Armor",
+   "ftip": "Frost Armor",
+   "fube": "Armor increased by 50; ice resistance is at least 50%.",
+   "ftat": "Abilities\\Spells\\Undead\\FrostArmor\\FrostArmorTarget.mdl",
+   "ftac": 1,
+   "fta0": "origin"
+  }
+ },
+ "bRG8": {
+  "name": "Regenerating",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Regenerating",
+   "ftip": "Regenerating",
+   "fube": "Restoring health each second from the Sea Witch.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRejuvenation.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Rejuvenation\\RejuvenationTarget.mdl",
+   "ftac": 1,
+   "fta0": "origin"
+  }
+ },
+ "bTB8": {
+  "name": "Shell Guard Raised",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Shell Guard Raised",
+   "ftip": "Shell Guard Raised",
+   "fube": "Physical and spell block chance increased by 50 percentage points.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNSpikedBarricades.blp",
+   "ftat": "Abilities\\Spells\\Human\\Defend\\DefendCaster.mdl",
+   "ftac": 1,
+   "fta0": "origin"
+  }
+ },
+ "bTH9": {
+  "name": "Forest Thorns",
+  "base": "BHab",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Forest Thorns",
+   "ftip": "Forest Thorns",
+   "fube": "Reflects10% of received physical and magic damage.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNThorns.blp",
+   "ftat": "war3mapImported\\NoAuraV2.mdx"
+  }
+ },
+ "bAC9": {
+  "name": "Withered Accuracy",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Withered Accuracy",
+   "ftip": "Withered Accuracy",
+   "fube": "Accuracy reduced by1per live Dryad stack. Each stack expires after30seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPoisonArrow.blp",
+   "ftat": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bSL9": {
+  "name": "Binding Poison",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Binding Poison",
+   "ftip": "Binding Poison",
+   "fube": "Movement and attack speed reduced by active binding stacks.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNWeb.blp",
+   "ftat": "Abilities\\Spells\\Undead\\Web\\WebTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bIA9": {
+  "name": "Demon's Contest",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fube": "Armor increased by 60 for 20 seconds.",
+   "fnam": "Demon's Contest",
+   "ftip": "Demon's Contest",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHowlOfTerror.blp",
+   "ftat": "Abilities\\Spells\\Human\\Defend\\DefendCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bCB2": {
+  "name": "Cover Archers",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Cover Archers",
+   "ftip": "Cover Archers",
+   "fube": "Protecting allied Corrupted Archers within 800; absorbs 50% of incoming damage.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNDefend.blp",
+   "ftat": "Abilities\\Spells\\Human\\Defend\\DefendCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bPV2": {
+  "name": "Broodling Poison",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Broodling Poison",
+   "ftip": "Broodling Poison",
+   "fube": "Poison stacks deal 100 + 5 x poisoned hero level damage per second per stack. Each stack lasts five ticks.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNPoisonSting.blp",
+   "ftat": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bRG2": {
+  "name": "Icy Regeneration",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Icy Regeneration",
+   "ftip": "Icy Regeneration",
+   "fube": "Recovering the Wendigo Shaman's maximum health over 30 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNRegenerate.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Rejuvenation\\RejuvenationTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bDT2": {
+  "name": "Blood Duel",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Blood Duel",
+   "ftip": "Blood Duel",
+   "fube": "Forced to attack the Wendigo Berserker until it dies, or until Gaya's Break Stun cancels the duel.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTaunt.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\Taunt\\TauntCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bIB2": {
+  "name": "Ice Beam Slow",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Ice Beam Slow",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNFreezingBreath.blp",
+   "ftat": "Abilities\\Spells\\Other\\FrostDamage\\FrostDamage.mdl",
+   "fta0": "origin",
+   "fube": "-10% attack speed per stack. Each stack expires separately after 30 seconds.",
+   "ftip": "Ice Beam Slow"
+  }
+ },
+ "bWR2": {
+  "name": "Winter Roar",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Winter Roar",
+   "ftip": "Winter Roar",
+   "fube": "Attack speed increased by 60%.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNHowlOfTerror.blp",
+   "ftat": "Abilities\\Spells\\NightElf\\BattleRoar\\RoarTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bFB2": {
+  "name": "Ferocious Wound",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Ferocious Wound",
+   "ftip": "Ferocious Wound",
+   "fube": "Health regeneration and healing received reduced by 50% for 15 seconds.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNVampiricAura.blp",
+   "ftat": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bVA2": {
+  "name": "Dark Dragon Vampirism",
+  "base": "BUav",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Dark Dragon Vampirism",
+   "ftip": "Dark Dragon Vampirism",
+   "ftat": "Abilities\\Spells\\Undead\\VampiricAura\\VampiricAuraTarget.mdl",
+   "fube": "Physical lifesteal: 3%. Spell lifesteal: 5%."
+  }
+ },
+ "bES2": {
+  "name": "Elemental Shell",
+  "base": "Bcrs",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Elemental Shell",
+   "ftip": "Elemental Shell",
+   "fube": "Takes 25% less elemental damage in addition to existing resistances.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNOrbOfDarkness.blp",
+   "ftat": "Abilities\\Spells\\Undead\\AntiMagicShell\\AntiMagicShell.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bPL2": {
+  "name": "Toxic Plague",
+  "base": "Bapl",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Toxic Plague",
+   "ftip": "Toxic Plague",
+   "fube": "Taking 500 damage per second; accuracy reduced by 40.",
+   "ftat": "Abilities\\Spells\\Undead\\PlagueCloud\\PlagueCloudCaster.mdl",
+   "fta0": "origin"
+  }
+ },
+ "bE01": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 1: +10% Experience",
+   "fube": "Experience gained is increased by 10%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE02": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 2: +20% Experience",
+   "fube": "Experience gained is increased by 20%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE03": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 3: +30% Experience",
+   "fube": "Experience gained is increased by 30%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE04": {
+  "name": "Endurance Aura",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Endurance Aura",
+   "ftip": "Endurance Aura",
+   "fube": "Attack speed is increased by 20%."
+  }
+ },
+ "bE05": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 5: +50% Experience",
+   "fube": "Experience gained is increased by 50%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE06": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 6: +60% Experience",
+   "fube": "Experience gained is increased by 60%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE07": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 7: +70% Experience",
+   "fube": "Experience gained is increased by 70%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE08": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 8: +80% Experience",
+   "fube": "Experience gained is increased by 80%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE09": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 9: +90% Experience",
+   "fube": "Experience gained is increased by 90%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bE10": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 10: +100% Experience",
+   "fube": "Experience gained is increased by 100%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ },
+ "bW04": {
+  "name": "Bite",
+  "base": "Bcri",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "Bite",
+   "ftip": "Bite",
+   "fube": "Attack and movement speed are reduced by 10%."
+  }
+ },
+ "bM19": {
+  "name": "Boots Movement Speed",
+  "base": "Bslo",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNBoots.blp",
+   "ftat": "",
+   "fnam": "Boots Movement Speed",
+   "ftip": "Boots Movement Speed",
+   "fube": "This unit moves faster."
+  }
+ },
+ "bN84": {
+  "name": "New Game Plus Experience",
+  "base": "BOae",
+  "custom": true,
+  "src": [
+   "war3map.w3h",
+   "war3mapSkin.w3h"
+  ],
+  "fields": {
+   "fnam": "New Game Plus Experience",
+   "ftip": "New Game Plus 4: +40% Experience",
+   "fube": "Experience gained is increased by 40%. Each completed New Game Plus adds 10%; the bonuses add together.",
+   "fart": "ReplaceableTextures\\CommandButtons\\BTNTomeOfRetraining.blp",
+   "ftat": ""
+  }
+ }
+}

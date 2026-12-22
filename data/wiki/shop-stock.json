@@ -1,0 +1,1554 @@
+[
+ {
+  "item": "I08P",
+  "name": "Information: Welcome to Kalm!",
+  "src": "Trig_Maechen_Lore_Init_Actions:18920",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I08Q",
+  "name": "Information: Al Bhed Child",
+  "src": "Trig_Shinra_TalkPrepare_Actions:22017",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0IU",
+  "name": "Crusher's Collar (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26057",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IV",
+  "name": "Germinas Boots (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26058",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IW",
+  "name": "Necklace of the Sorcerer (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26059",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IX",
+  "name": "Thunder Wand (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26061",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IY",
+  "name": "Fire Wand (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26062",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IZ",
+  "name": "Ice Wand (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26063",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J3",
+  "name": "Staff of Light (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26065",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J4",
+  "name": "Barbarian's Helmet (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26066",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J5",
+  "name": "Grandmasterwork Leather (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26067",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J0",
+  "name": "X-Potion (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26069",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J1",
+  "name": "Turbo Ether (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26070",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J2",
+  "name": "Luchil Nut (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26071",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J6",
+  "name": "Spirit Potion (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26073",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J7",
+  "name": "Blood Ether (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26074",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J8",
+  "name": "Champion's Belt (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26075",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JC",
+  "name": "Gladiator's Blade (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26078",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JD",
+  "name": "Muramasa (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26079",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JE",
+  "name": "Heady Pipe (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26080",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JF",
+  "name": "Assassin's Dagger (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26082",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JG",
+  "name": "Helm of the Necromancer (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26083",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JH",
+  "name": "Zodiac Helmet (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26084",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JI",
+  "name": "Zodiac Escutcheon (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26086",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JJ",
+  "name": "Robe of Lords (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26087",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JK",
+  "name": "Circlet (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26088",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K5",
+  "name": "Golden Skull (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26089",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K6",
+  "name": "Crystal Skull (BP)",
+  "src": "Trig_Arena_Conquest_Actions:26090",
+  "if": [
+   "(( udg_TempInteger >= 2 ) and ( udg_ArenaRank < 2 ))",
+   "(IsQuestCompleted(udg_SideQuest[38]))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IR",
+  "name": "Mega Potion (BP)",
+  "src": "Trig_Arena_Unlock_Actions:26167",
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IS",
+  "name": "Mega Ether (BP)",
+  "src": "Trig_Arena_Unlock_Actions:26168",
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IT",
+  "name": "Spirit of Lowtown (BP)",
+  "src": "Trig_Arena_Unlock_Actions:26169",
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IU",
+  "name": "Crusher's Collar (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26381",
+  "if": [
+   "(( udg_ArenaCupId == 1 ) and ( udg_CupWins[1] == 1 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IV",
+  "name": "Germinas Boots (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26382",
+  "if": [
+   "(( udg_ArenaCupId == 1 ) and ( udg_CupWins[1] == 1 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IW",
+  "name": "Necklace of the Sorcerer (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26383",
+  "if": [
+   "(( udg_ArenaCupId == 1 ) and ( udg_CupWins[1] == 1 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IX",
+  "name": "Thunder Wand (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26389",
+  "if": [
+   "(( (( udg_ArenaCupId == 1 ) or ( udg_ArenaCupId == 2 )) ) and ( ( udg_CupWins[1] + udg_CupWins[2] ) == 3 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IY",
+  "name": "Fire Wand (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26390",
+  "if": [
+   "(( (( udg_ArenaCupId == 1 ) or ( udg_ArenaCupId == 2 )) ) and ( ( udg_CupWins[1] + udg_CupWins[2] ) == 3 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0IZ",
+  "name": "Ice Wand (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26391",
+  "if": [
+   "(( (( udg_ArenaCupId == 1 ) or ( udg_ArenaCupId == 2 )) ) and ( ( udg_CupWins[1] + udg_CupWins[2] ) == 3 ))"
+  ],
+  "shop": "e01A_0252",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J3",
+  "name": "Staff of Light (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26397",
+  "if": [
+   "(( (( udg_ArenaCupId == 2 ) or ( udg_ArenaCupId == 3 )) ) and ( udg_CupWins[2] >= 1 ) and ( udg_CupWins[3] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J4",
+  "name": "Barbarian's Helmet (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26398",
+  "if": [
+   "(( (( udg_ArenaCupId == 2 ) or ( udg_ArenaCupId == 3 )) ) and ( udg_CupWins[2] >= 1 ) and ( udg_CupWins[3] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J5",
+  "name": "Grandmasterwork Leather (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26399",
+  "if": [
+   "(( (( udg_ArenaCupId == 2 ) or ( udg_ArenaCupId == 3 )) ) and ( udg_CupWins[2] >= 1 ) and ( udg_CupWins[3] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J0",
+  "name": "X-Potion (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26406",
+  "if": [
+   "(udg_ChocoboCupStage == 1)"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J1",
+  "name": "Turbo Ether (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26407",
+  "if": [
+   "(udg_ChocoboCupStage == 1)"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J2",
+  "name": "Luchil Nut (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26408",
+  "if": [
+   "(udg_ChocoboCupStage == 1)"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J6",
+  "name": "Spirit Potion (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26415",
+  "if": [
+   "(( udg_ArenaCupId == 4 ) and ( udg_CrystalShardCount == 3 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J7",
+  "name": "Blood Ether (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26416",
+  "if": [
+   "(( udg_ArenaCupId == 4 ) and ( udg_CrystalShardCount == 3 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0J8",
+  "name": "Champion's Belt (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26417",
+  "if": [
+   "(( udg_ArenaCupId == 4 ) and ( udg_CrystalShardCount == 3 ))"
+  ],
+  "shop": "e01B_0028",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JC",
+  "name": "Gladiator's Blade (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26423",
+  "if": [
+   "(( (( udg_ArenaCupId == 4 ) or ( udg_ArenaCupId == 7 )) ) and ( udg_CupWins[4] >= 1 ) and ( udg_CupWins[7] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JD",
+  "name": "Muramasa (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26424",
+  "if": [
+   "(( (( udg_ArenaCupId == 4 ) or ( udg_ArenaCupId == 7 )) ) and ( udg_CupWins[4] >= 1 ) and ( udg_CupWins[7] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JE",
+  "name": "Heady Pipe (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26425",
+  "if": [
+   "(( (( udg_ArenaCupId == 4 ) or ( udg_ArenaCupId == 7 )) ) and ( udg_CupWins[4] >= 1 ) and ( udg_CupWins[7] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JF",
+  "name": "Assassin's Dagger (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26431",
+  "if": [
+   "(( udg_ArenaCupId == 7 ) and ( udg_CupWins[7] == 3 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JG",
+  "name": "Helm of the Necromancer (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26432",
+  "if": [
+   "(( udg_ArenaCupId == 7 ) and ( udg_CupWins[7] == 3 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JH",
+  "name": "Zodiac Helmet (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26433",
+  "if": [
+   "(( udg_ArenaCupId == 7 ) and ( udg_CupWins[7] == 3 ))"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JI",
+  "name": "Zodiac Escutcheon (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26440",
+  "if": [
+   "(( (( udg_ArenaCupId == 5 ) or ( udg_ArenaCupId == 6 ) or ( udg_ArenaCupId == 8 ) or ( udg_ArenaCupId == 9 )) ) and ( udg_CupWins[5] >= 1 ) and ( udg_CupWins[6] >= 1 ) and ( udg_CupWins[8] >= 1 ) and ( udg_CupWins[9] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JJ",
+  "name": "Robe of Lords (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26441",
+  "if": [
+   "(( (( udg_ArenaCupId == 5 ) or ( udg_ArenaCupId == 6 ) or ( udg_ArenaCupId == 8 ) or ( udg_ArenaCupId == 9 )) ) and ( udg_CupWins[5] >= 1 ) and ( udg_CupWins[6] >= 1 ) and ( udg_CupWins[8] >= 1 ) and ( udg_CupWins[9] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JK",
+  "name": "Circlet (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26442",
+  "if": [
+   "(( (( udg_ArenaCupId == 5 ) or ( udg_ArenaCupId == 6 ) or ( udg_ArenaCupId == 8 ) or ( udg_ArenaCupId == 9 )) ) and ( udg_CupWins[5] >= 1 ) and ( udg_CupWins[6] >= 1 ) and ( udg_CupWins[8] >= 1 ) and ( udg_CupWins[9] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K5",
+  "name": "Golden Skull (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26443",
+  "if": [
+   "(( (( udg_ArenaCupId == 5 ) or ( udg_ArenaCupId == 6 ) or ( udg_ArenaCupId == 8 ) or ( udg_ArenaCupId == 9 )) ) and ( udg_CupWins[5] >= 1 ) and ( udg_CupWins[6] >= 1 ) and ( udg_CupWins[8] >= 1 ) and ( udg_CupWins[9] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K6",
+  "name": "Crystal Skull (BP)",
+  "src": "Trig_Arena_UnlockCups_Actions:26444",
+  "if": [
+   "(( (( udg_ArenaCupId == 5 ) or ( udg_ArenaCupId == 6 ) or ( udg_ArenaCupId == 8 ) or ( udg_ArenaCupId == 9 )) ) and ( udg_CupWins[5] >= 1 ) and ( udg_CupWins[6] >= 1 ) and ( udg_CupWins[8] >= 1 ) and ( udg_CupWins[9] >= 1 ) and ( udg_CupWins[udg_ArenaCupId] == 1 ))"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0CH",
+  "name": "Recipe: First Class Meat Plate",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddTopRecipes:28958",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CI",
+  "name": "Recipe: Adamant Stew",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddTopRecipes:28959",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAdvancedRecipes:28967",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAdvancedRecipes:28968",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CH",
+  "name": "Recipe: First Class Meat Plate",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAdvancedRecipes:28969",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CI",
+  "name": "Recipe: Adamant Stew",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAdvancedRecipes:28970",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CA",
+  "name": "Recipe: Triton Pot",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28978",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CB",
+  "name": "Recipe: Tropical Dish",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28979",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CC",
+  "name": "Recipe: Fish Soup",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28980",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CD",
+  "name": "Recipe: Energy Brew",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28981",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CE",
+  "name": "Recipe: Swift Drink",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28982",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28983",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28984",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CH",
+  "name": "Recipe: First Class Meat Plate",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28985",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CI",
+  "name": "Recipe: Adamant Stew",
+  "src": "Trig_Cooking_Recipes_UnlockAll_AddAllRecipes:28986",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I05B",
+  "name": "Information: Dark Eidolons",
+  "src": "Trig_DarkEidolons_Unlock_Actions:29497",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I07S",
+  "name": "Information: Dark Ifrit/Shiva",
+  "src": "Trig_DarkEidolons_Unlock_Actions:29498",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I07T",
+  "name": "Information: Dark Quezacotl/Phoenix",
+  "src": "Trig_DarkEidolons_Unlock_Actions:29499",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I07U",
+  "name": "Information: Dark Eden",
+  "src": "Trig_DarkEidolons_Unlock_Actions:29501",
+  "if": [
+   "(IsQuestCompleted(udg_SideQuest[33]))"
+  ],
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0B9",
+  "name": "Recipe: Wild Bowl",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30693",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CA",
+  "name": "Recipe: Triton Pot",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30694",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CB",
+  "name": "Recipe: Tropical Dish",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30695",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CC",
+  "name": "Recipe: Fish Soup",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30696",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CD",
+  "name": "Recipe: Energy Brew",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30697",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CE",
+  "name": "Recipe: Swift Drink",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30698",
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30700",
+  "if": [
+   "(udg_CookingStage >= 2)"
+  ],
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30701",
+  "if": [
+   "(udg_CookingStage >= 2)"
+  ],
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CH",
+  "name": "Recipe: First Class Meat Plate",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30703",
+  "if": [
+   "(udg_CookingStage >= 2)",
+   "(udg_CookingStage >= 3)"
+  ],
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0CI",
+  "name": "Recipe: Adamant Stew",
+  "src": "Trig_Firewood_Light_Fireplace_Actions:30704",
+  "if": [
+   "(udg_CookingStage >= 2)",
+   "(udg_CookingStage >= 3)"
+  ],
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_Kalm_News_Init_Actions:33812",
+  "shop": "n001_0012",
+  "shop_name": "Fire the Pandaren Merchant"
+ },
+ {
+  "item": "I0A2",
+  "name": "Information: Magic Urn",
+  "src": "Trig_MagicUrn_Drop_Actions:34701",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_News_Morning_Actions:36225",
+  "if": [
+   "(udg_GameDay == 7)"
+  ],
+  "shop": "n001_0012",
+  "shop_name": "Fire the Pandaren Merchant"
+ },
+ {
+  "item": "I03Z",
+  "name": "Nectar (50% off!)",
+  "src": "Trig_News_Evening_Actions:36374",
+  "if": [
+   "(udg_GameDay == 6)"
+  ],
+  "shop": "n001_0012",
+  "shop_name": "Fire the Pandaren Merchant"
+ },
+ {
+  "item": "I043",
+  "name": "Make Own Entry",
+  "src": "Trig_News_Evening_Actions:36387",
+  "if": [
+   "(udg_GameDay == 9)"
+  ],
+  "shop": "h00K_0137",
+  "shop_name": "Wedge"
+ },
+ {
+  "item": "I0HC",
+  "name": "Information: Spirit Scroll",
+  "src": "Trig_SpiritScroll_Pickup_Actions:41244",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "stwp",
+  "name": "Scroll of Portal",
+  "src": "Trig_Vote_Difficulty_Result_Actions:55347",
+  "if": [
+   "(udg_Difficulty < 5)"
+  ],
+  "shop": "hvlt_0162",
+  "shop_name": null
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Legend_Chemist_Talk_StockExtraRecipes:71904",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Legend_Chemist_Talk_StockExtraRecipes:71905",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CA",
+  "name": "Recipe: Triton Pot",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71913",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CB",
+  "name": "Recipe: Tropical Dish",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71914",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CC",
+  "name": "Recipe: Fish Soup",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71915",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CD",
+  "name": "Recipe: Energy Brew",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71916",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CE",
+  "name": "Recipe: Swift Drink",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71917",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71918",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Legend_Chemist_Talk_StockAllRecipes:71919",
+  "shop": "GetEnumUnit(), 1, 1"
+ },
+ {
+  "item": "I05F",
+  "name": "Information: Mystical Glyph",
+  "src": "Trig_Storm_Greet_Actions:89959",
+  "if": [
+   "(udg_QuestFlag[3] == false)"
+  ],
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I00H",
+  "name": "Griever",
+  "src": "Trig_Boss_Chaos_Death_Actions:93231",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I0CS",
+  "name": "Life Staff",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93941",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I03I",
+  "name": "Growth Ring",
+  "src": "Trig_Boss_Zalera_Death_Actions:94491",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I02X",
+  "name": "Greater Nectar",
+  "src": "Trig_Fire_Pawn_Nectar_Actions:99898",
+  "if": [
+   "NOT (udg_FirePotionCount[1] < 16)",
+   "(udg_FirePotionCount[1] >= 16)"
+  ],
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Fire_Pawn_SpiritPotion_Actions:99942",
+  "if": [
+   "NOT (udg_FirePotionCount[2] < $A)",
+   "(udg_FirePotionCount[2] >= $A)"
+  ],
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Fire_Pawn_BloodEther_Actions:99986",
+  "if": [
+   "NOT (udg_FirePotionCount[3] < $A)",
+   "(udg_FirePotionCount[3] >= $A)"
+  ],
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "pdiv",
+  "name": "Hero Drink",
+  "src": "Trig_Fire_Pawn_HeroDrink_Actions:100030",
+  "if": [
+   "NOT (udg_FirePotionCount[4] < 7)",
+   "(udg_FirePotionCount[4] >= 7)"
+  ],
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "I03P",
+  "name": "Megalixir",
+  "src": "Trig_Fire_Reward_Megalixir_Actions:100063",
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "I0A5",
+  "name": "Kesha Subscription",
+  "src": "Trig_Kesha_Return_Stones_Actions:148380",
+  "if": [
+   "(udg_ExoticStonesReturned == 5)",
+   "(udg_HardcoreOff)"
+  ],
+  "shop": "GetLastReplacedUnitBJ(), 1, 1"
+ },
+ {
+  "item": "I0J9",
+  "name": "Elixir (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152515",
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JA",
+  "name": "Hero Drink (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152516",
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JB",
+  "name": "Greater Nectar (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152517",
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JC",
+  "name": "Gladiator's Blade (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152520",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JD",
+  "name": "Muramasa (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152521",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JE",
+  "name": "Heady Pipe (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152522",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JF",
+  "name": "Assassin's Dagger (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152524",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JG",
+  "name": "Helm of the Necromancer (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152525",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JH",
+  "name": "Zodiac Helmet (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152526",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01C_0027",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JI",
+  "name": "Zodiac Escutcheon (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152528",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JJ",
+  "name": "Robe of Lords (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152529",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0JK",
+  "name": "Circlet (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152530",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K5",
+  "name": "Golden Skull (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152531",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I0K6",
+  "name": "Crystal Skull (BP)",
+  "src": "Trig_ArenaExpansion_Complete_Actions:152532",
+  "if": [
+   "(udg_ArenaRank >= 2)"
+  ],
+  "shop": "e01D_0026",
+  "shop_name": "Outfitter"
+ },
+ {
+  "item": "I045",
+  "name": "Pram Nut",
+  "src": "Trig_ChocoboRider_Start_Actions:153631",
+  "shop": "n0KE_0072",
+  "shop_name": "Billy"
+ },
+ {
+  "item": "I045",
+  "name": "Pram Nut",
+  "src": "Trig_ChocoboRider_StartWithChocobo_Actions:153679",
+  "shop": "n0KE_0072",
+  "shop_name": "Billy"
+ },
+ {
+  "item": "I07V",
+  "name": "Dead Pepper",
+  "src": "Trig_ChocoboRider_StartWithChocobo_Actions:153680",
+  "shop": "n0KE_0072",
+  "shop_name": "Billy"
+ },
+ {
+  "item": "I07V",
+  "name": "Dead Pepper",
+  "src": "Trig_ChocoboRider_Progress_Actions:153711",
+  "shop": "n0KE_0072",
+  "shop_name": "Billy"
+ },
+ {
+  "item": "I04O",
+  "name": "Chocobo Defending",
+  "src": "Trig_ChocoboRider_Reward_Actions:153762",
+  "shop": "n0KE_0072",
+  "shop_name": "Billy"
+ },
+ {
+  "item": "pres",
+  "name": "Elixir",
+  "src": "Elixir_FireSellsElixir:155427",
+  "shop": "n02K_0073",
+  "shop_name": "Fire's Stock"
+ },
+ {
+  "item": "I0I2",
+  "name": "Tome of Strength",
+  "src": "Trig_HuntFestival_End_Actions:157842",
+  "if": [
+   "(IsPlayerInForce(udg_FestivalWinner, udg_PlayingPlayers))"
+  ],
+  "shop": "h032_0007",
+  "shop_name": "Ma'kenroh"
+ },
+ {
+  "item": "I05C",
+  "name": "Information: Mithril Golem",
+  "src": "Trig_MithrilGolem_Start_Actions:161804",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I04W",
+  "name": "Information: Cursed Link",
+  "src": "Trig_MysteriousCurse_Link_Actions:162075",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I063",
+  "name": "Charming Banner",
+  "src": "Trig_Nimphrodel_Complete_Actions:163751",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I04U",
+  "name": "Information: Arcanium",
+  "src": "QuestArcanium_Started:164012",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0F4",
+  "name": "Longbow",
+  "src": "QuestBeastslayer_Done:164189",
+  "shop": "n00D_0091",
+  "shop_name": "Jessie"
+ },
+ {
+  "item": "I0HN",
+  "name": "Onion Arrows",
+  "src": "QuestBeastslayer_Done:164190",
+  "shop": "n00D_0091",
+  "shop_name": "Jessie"
+ },
+ {
+  "item": "I0HP",
+  "name": "Icecloud Arrows",
+  "src": "QuestBeastslayer_Done:164191",
+  "shop": "n00D_0091",
+  "shop_name": "Jessie"
+ },
+ {
+  "item": "I0B9",
+  "name": "Recipe: Wild Bowl",
+  "src": "Trig_Quest_Cooking_Start_Actions:165193",
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CA",
+  "name": "Recipe: Triton Pot",
+  "src": "Trig_Quest_Cooking_Start_Actions:165195",
+  "if": [
+   "(udg_CookingStage >= 1)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CB",
+  "name": "Recipe: Tropical Dish",
+  "src": "Trig_Quest_Cooking_Start_Actions:165196",
+  "if": [
+   "(udg_CookingStage >= 1)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CC",
+  "name": "Recipe: Fish Soup",
+  "src": "Trig_Quest_Cooking_Start_Actions:165197",
+  "if": [
+   "(udg_CookingStage >= 1)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CD",
+  "name": "Recipe: Energy Brew",
+  "src": "Trig_Quest_Cooking_Start_Actions:165198",
+  "if": [
+   "(udg_CookingStage >= 1)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CE",
+  "name": "Recipe: Swift Drink",
+  "src": "Trig_Quest_Cooking_Start_Actions:165199",
+  "if": [
+   "(udg_CookingStage >= 1)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CF",
+  "name": "Recipe: Spiced Salad",
+  "src": "Trig_Quest_Cooking_Start_Actions:165201",
+  "if": [
+   "(udg_CookingStage >= 1)",
+   "(udg_CookingStage >= 2)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CG",
+  "name": "Recipe: Nebra Bread",
+  "src": "Trig_Quest_Cooking_Start_Actions:165202",
+  "if": [
+   "(udg_CookingStage >= 1)",
+   "(udg_CookingStage >= 2)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CH",
+  "name": "Recipe: First Class Meat Plate",
+  "src": "Trig_Quest_Cooking_Start_Actions:165204",
+  "if": [
+   "(udg_CookingStage >= 1)",
+   "(udg_CookingStage >= 2)",
+   "(udg_CookingStage >= 3)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CI",
+  "name": "Recipe: Adamant Stew",
+  "src": "Trig_Quest_Cooking_Start_Actions:165205",
+  "if": [
+   "(udg_CookingStage >= 1)",
+   "(udg_CookingStage >= 2)",
+   "(udg_CookingStage >= 3)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CA",
+  "name": "Recipe: Triton Pot",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165249",
+  "if": [
+   "(udg_CookingStage <= 0)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CB",
+  "name": "Recipe: Tropical Dish",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165250",
+  "if": [
+   "(udg_CookingStage <= 0)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CC",
+  "name": "Recipe: Fish Soup",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165251",
+  "if": [
+   "(udg_CookingStage <= 0)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CD",
+  "name": "Recipe: Energy Brew",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165252",
+  "if": [
+   "(udg_CookingStage <= 0)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I0CE",
+  "name": "Recipe: Swift Drink",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165253",
+  "if": [
+   "(udg_CookingStage <= 0)"
+  ],
+  "shop": "n0KG_0263",
+  "shop_name": "Fireplace"
+ },
+ {
+  "item": "I03R",
+  "name": "Kalm News",
+  "src": "Trig_Quest_DeliverLetter_Init_Actions:165572",
+  "shop": "h00K_0137",
+  "shop_name": "Wedge"
+ },
+ {
+  "item": "I018",
+  "name": "Absorber",
+  "src": "Trig_Quest_FallenRanger_Complete_Actions:166300",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I02C",
+  "name": "Dragon Wand",
+  "src": "Trig_Quest_Fountain_Complete_Actions:166985",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I05E",
+  "name": "Information: Grand Vampire",
+  "src": "QuestKillElmdor_ElmdorAppears:167698",
+  "if": [
+   "udg_QuestFlag[2] == false"
+  ],
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I04Y",
+  "name": "Information: Setag",
+  "src": "QuestKillSetag_Started:167819",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0GZ",
+  "name": "Nebra Suit",
+  "src": "Trig_Quest_KingOfSea_Reward_Actions:168140",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I0E4",
+  "name": "Information: Memento Ring",
+  "src": "Trig_Quest_LostMemories_Start_Actions:168606",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0E3",
+  "name": "Interceptor Guard",
+  "src": "Trig_Quest_LostMemories_Reunion_Actions:168911",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I0EZ",
+  "name": "Muramata",
+  "src": "QuestNebraAngler_Done:169081",
+  "shop": "n00L_0153",
+  "shop_name": "Ancient of Wonders"
+ },
+ {
+  "item": "I04X",
+  "name": "Information: Phoenix",
+  "src": "QuestPhoenix_Started:169804",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I04V",
+  "name": "Information: Tiara of the Deep",
+  "src": "Trig_Quest_SpiritOfWater_WaterGem_Actions:171259",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I07U",
+  "name": "Information: Dark Eden",
+  "src": "Trig_Quest_StrongestEidolon_Complete_Actions:171446",
+  "if": [
+   "(udg_QuestFlag[4])"
+  ],
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0K2",
+  "name": "Flag of Competition",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178378",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(( TimerGetElapsed(udg_TargetPracticeTimer) < 85. ) and ( udg_TargetRecordHolder != Player(9) ) and ( udg_TargetPracticePlayer != udg_TargetRecordHolder ))"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I0HQ",
+  "name": "Shock Arrows",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178383",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[5])",
+   "(udg_TargetPracticeAreaId > 5)"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I0HR",
+  "name": "Tempest Arrows",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178388",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[5])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[4])",
+   "(udg_TargetPracticeAreaId > 4)"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I0BW",
+  "name": "Phantom Bow",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178398",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[5])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[4])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[3])",
+   "(udg_TargetPracticeAreaId > 3)"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I0HO",
+  "name": "Killer Arrows",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178408",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[5])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[4])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[3])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[2])",
+   "(udg_TargetPracticeAreaId > 2)"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I080",
+  "name": "Artemis Bow",
+  "src": "Trig_TargetPractice_TargetHit_Actions:178420",
+  "if": [
+   "(( GetEventDamageSource() == (udg_PlayerHero[GetPlayerId((udg_TargetPracticePlayer)) + 1]) ) and ( IsUnitInGroup(GetTriggerUnit(), udg_TargetsRemaining) ))",
+   "(CountUnitsInGroup(udg_TargetsRemaining) <= 0)",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[5])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[4])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[3])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[2])",
+   "(TimerGetElapsed(udg_TargetPracticeTimer) < udg_TargetRecordTime[1])",
+   "(udg_TargetPracticeAreaId > 1)",
+   "(udg_HardcoreOff)"
+  ],
+  "shop": "e017_0018",
+  "shop_name": "Aisha"
+ },
+ {
+  "item": "I0HB",
+  "name": "Information: Fishing",
+  "src": "Fishing_UnlockOnce:183847",
+  "shop": "n02Y_0052",
+  "shop_name": "Mae'chen"
+ },
+ {
+  "item": "I0BB",
+  "name": "Result Unknown",
+  "src": "Trig_Forge_Bali_Refresh_Actions:184259",
+  "if": [
+   "NOT (( udg_ForgeGearSlot == null ) and ( udg_ForgeMaterialSlot == null ))",
+   "NOT (( udg_ForgeGearSlot != null ) and ( udg_ForgeMaterialSlot == null ))",
+   "NOT (( udg_ForgeGearSlot == null ) and ( udg_ForgeMaterialSlot != null ))",
+   "(( GetItemUserData(udg_ForgeGearSlot) == 0 ) or ( GetItemUserData(udg_ForgeMaterialSlot) == 0 ) or ( GetItemUserData(udg_ForgeGearSlot) == GetItemUserData(udg_ForgeMaterialSlot) ))",
+   "(GetItemTypeId(udg_ForgeMaterialSlot) == 'I0A8')"
+  ],
+  "shop": "Hmbr_0140",
+  "shop_name": "Smith"
+ }
+]

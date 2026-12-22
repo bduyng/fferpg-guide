@@ -1,0 +1,8229 @@
+{
+ "nftr": {
+  "name": "Forest Goblin",
+  "src": "Trig_MonsterData_Init_1_Actions:77380",
+  "species": 1,
+  "level": null,
+  "drops": [
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06C",
+    "name": "Goblin Warrior's Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "gold",
+    "name": "50 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmrl": {
+  "name": "Forest Triton",
+  "src": "Trig_MonsterData_Init_1_Actions:77387",
+  "species": 2,
+  "level": null,
+  "drops": [
+   {
+    "item": "pman",
+    "name": "Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngnb": {
+  "name": "Forest Gnoll",
+  "src": "Trig_MonsterData_Init_1_Actions:77394",
+  "species": 3,
+  "level": 4,
+  "drops": [
+   {
+    "item": "gold",
+    "name": "50 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nspg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77401",
+  "species": 4,
+  "level": null,
+  "drops": [
+   {
+    "item": "I06F",
+    "name": "Spider Leg",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "gold",
+    "name": "50 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwlt": {
+  "name": "Forest Wolf",
+  "src": "Trig_MonsterData_Init_1_Actions:77408",
+  "species": 5,
+  "level": null,
+  "drops": [
+   {
+    "item": "I08H",
+    "name": "Wolf Fang",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "gold",
+    "name": "50 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nftt": {
+  "name": "Forest Goblin Trapper",
+  "src": "Trig_MonsterData_Init_1_Actions:77415",
+  "species": 1,
+  "level": 2,
+  "drops": [
+   {
+    "item": "I06C",
+    "name": "Goblin Warrior's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "gold",
+    "name": "50 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nfsp": {
+  "name": "Forest Goblin Shaman",
+  "src": "Trig_MonsterData_Init_1_Actions:77422",
+  "species": 1,
+  "level": null,
+  "drops": [
+   {
+    "item": "I06D",
+    "name": "Goblin Wizard's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06E",
+    "name": "Goblin Staff",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pman",
+    "name": "Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nftb": {
+  "name": "Forest Goblin Berserker",
+  "src": "Trig_MonsterData_Init_1_Actions:77429",
+  "species": 1,
+  "level": 5,
+  "drops": [
+   {
+    "item": "I06C",
+    "name": "Goblin Warrior's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nfsh": {
+  "name": "Forest Goblin Great Shaman",
+  "src": "Trig_MonsterData_Init_1_Actions:77436",
+  "species": 1,
+  "level": 5,
+  "drops": [
+   {
+    "item": "I06D",
+    "name": "Goblin Wizard's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06E",
+    "name": "Goblin Staff",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncea": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77443",
+  "species": 6,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01M",
+    "name": "Studded Leather Armor",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncer": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77450",
+  "species": 6,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01M",
+    "name": "Studded Leather Armor",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncim": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77457",
+  "species": 6,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01H",
+    "name": "Iron Helmet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncen": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77464",
+  "species": 6,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01H",
+    "name": "Iron Helmet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncks": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77471",
+  "species": 6,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01D",
+    "name": "Poison Wand",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncnk": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77478",
+  "species": 6,
+  "level": 11,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01A",
+    "name": "Battle Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0MN": {
+  "name": "Centaur Berserker",
+  "src": "Trig_MonsterData_Init_1_Actions:77485",
+  "species": 6,
+  "level": 11,
+  "drops": [
+   {
+    "item": "I06J",
+    "name": "Centaur Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01A",
+    "name": "Battle Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nltl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77492",
+  "species": 7,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I06I",
+    "name": "Lizard Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nthl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77499",
+  "species": 7,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I06I",
+    "name": "Lizard Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nstw": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77506",
+  "species": 7,
+  "level": 12,
+  "drops": [
+   {
+    "item": "I06I",
+    "name": "Lizard Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0IP",
+    "name": "Storm Wyrm Hide",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrzt": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77513",
+  "species": 8,
+  "level": 8,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0F5",
+    "name": "Dagger",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrzs": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77520",
+  "species": 8,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0F5",
+    "name": "Dagger",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nqbh": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77527",
+  "species": 8,
+  "level": 12,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0F5",
+    "name": "Dagger",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrzb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77534",
+  "species": 8,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I012",
+    "name": "Round Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrzm": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77541",
+  "species": 8,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01D",
+    "name": "Poison Wand",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrzg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77548",
+  "species": 8,
+  "level": 11,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I012",
+    "name": "Round Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nowb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77555",
+  "species": 9,
+  "level": 8,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00C",
+    "name": "Blazer Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nowe": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77562",
+  "species": 9,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00C",
+    "name": "Blazer Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nowk": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77569",
+  "species": 9,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00C",
+    "name": "Blazer Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhar": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77576",
+  "species": 10,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhrr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77583",
+  "species": 10,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhrw": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77590",
+  "species": 10,
+  "level": 7,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0DI",
+    "name": "Remedy",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I037",
+    "name": "Magic Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhrh": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77597",
+  "species": 10,
+  "level": 8,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhrq": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77604",
+  "species": 10,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0DI",
+    "name": "Remedy",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I037",
+    "name": "Magic Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0L0": {
+  "name": "Harpy Trickster",
+  "src": "Trig_MonsterData_Init_1_Actions:77611",
+  "species": 10,
+  "level": 12,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nscb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77618",
+  "species": 11,
+  "level": 21,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsc2": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77625",
+  "species": 11,
+  "level": 27,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsc3": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77632",
+  "species": 11,
+  "level": 24,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrel": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77639",
+  "species": 12,
+  "level": 33,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01V",
+    "name": "Magician's Robe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsel": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77646",
+  "species": 12,
+  "level": 37,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01V",
+    "name": "Magician's Robe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsgn": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77653",
+  "species": 13,
+  "level": 32,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsgh": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77660",
+  "species": 13,
+  "level": 34,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01R",
+    "name": "Mithril Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsgb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77667",
+  "species": 13,
+  "level": 39,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01R",
+    "name": "Mithril Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhyh": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77674",
+  "species": 14,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06L",
+    "name": "Hydra Toxin",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhyd": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77681",
+  "species": 14,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06L",
+    "name": "Hydra Toxin",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nehy": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77688",
+  "species": 14,
+  "level": 26,
+  "drops": [
+   {
+    "item": "I06L",
+    "name": "Hydra Toxin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01N",
+    "name": "Reinforced Leather Armor",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nahy": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77695",
+  "species": 14,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I06L",
+    "name": "Hydra Toxin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01N",
+    "name": "Reinforced Leather Armor",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlpr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77702",
+  "species": 11,
+  "level": 4,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Q",
+    "name": "Elven Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlpd": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77709",
+  "species": 11,
+  "level": 6,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Q",
+    "name": "Elven Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nltc": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77716",
+  "species": 11,
+  "level": 24,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Q",
+    "name": "Elven Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlds": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77723",
+  "species": 11,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Q",
+    "name": "Elven Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlsn": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77730",
+  "species": 11,
+  "level": 26,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00Q",
+    "name": "Steel Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlkl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77737",
+  "species": 11,
+  "level": 29,
+  "drops": [
+   {
+    "item": "I06M",
+    "name": "Crab Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00Q",
+    "name": "Steel Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmcf": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77744",
+  "species": 2,
+  "level": 22,
+  "drops": [
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmbg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77751",
+  "species": 2,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmtw": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77758",
+  "species": 2,
+  "level": 24,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmsn": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77765",
+  "species": 2,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmrv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77772",
+  "species": 2,
+  "level": 12,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I04D",
+    "name": "Leather Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmsc": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77779",
+  "species": 2,
+  "level": 27,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I04D",
+    "name": "Leather Gloves",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77786",
+  "species": 15,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0DI",
+    "name": "Remedy",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsrv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77793",
+  "species": 15,
+  "level": 23,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndrv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77800",
+  "species": 15,
+  "level": 27,
+  "drops": [
+   {
+    "item": "I0DI",
+    "name": "Remedy",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02R",
+    "name": "Headgear of the Damned",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nlrv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77807",
+  "species": 15,
+  "level": 29,
+  "drops": [
+   {
+    "item": "ankh",
+    "name": "Dispel Tonic",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02R",
+    "name": "Headgear of the Damned",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrh": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77814",
+  "species": 16,
+  "level": 2,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08J",
+    "name": "Damaged Turtle Tail",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrs": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77821",
+  "species": 16,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08J",
+    "name": "Damaged Turtle Tail",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrt": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77828",
+  "species": 16,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08J",
+    "name": "Damaged Turtle Tail",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrg": {
+  "name": "Adamanchelid",
+  "src": "Trig_MonsterData_Init_1_Actions:77835",
+  "species": 16,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I08J",
+    "name": "Damaged Turtle Tail",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06S",
+    "name": "Damaged Adamantite",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ntrd": {
+  "name": "Adaman Tortoise",
+  "src": "Trig_MonsterData_Init_1_Actions:77842",
+  "species": 16,
+  "level": 45,
+  "drops": [
+   {
+    "item": "I06S",
+    "name": "Damaged Adamantite",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07D",
+    "name": "Turtle Tail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "njg1": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77849",
+  "species": 17,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I014",
+    "name": "Mithril Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "njga": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77856",
+  "species": 17,
+  "level": 27,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I014",
+    "name": "Mithril Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "njgb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_1_Actions:77863",
+  "species": 17,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I014",
+    "name": "Mithril Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndtr": {
+  "name": "Dark Goblin",
+  "src": "Trig_MonsterData_Init_1_Actions:77870",
+  "species": 1,
+  "level": 6,
+  "drops": [
+   {
+    "item": "I0JN",
+    "name": "Dark Goblin's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01A",
+    "name": "Battle Axe",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00L",
+    "name": "Ring of Power",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndtp": {
+  "name": "Dark Goblin Shaman",
+  "src": "Trig_MonsterData_Init_1_Actions:77877",
+  "species": 1,
+  "level": 6,
+  "drops": [
+   {
+    "item": "I0JN",
+    "name": "Dark Goblin's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01D",
+    "name": "Poison Wand",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00L",
+    "name": "Ring of Power",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndtt": {
+  "name": "Dark Goblin Trapper",
+  "src": "Trig_MonsterData_Init_1_Actions:77884",
+  "species": 1,
+  "level": 9,
+  "drops": [
+   {
+    "item": "I0JN",
+    "name": "Dark Goblin's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01A",
+    "name": "Battle Axe",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00L",
+    "name": "Ring of Power",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndth": {
+  "name": "Dark Goblin Great Shaman",
+  "src": "Trig_MonsterData_Init_1_Actions:77891",
+  "species": 1,
+  "level": 11,
+  "drops": [
+   {
+    "item": "I0JN",
+    "name": "Dark Goblin's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01D",
+    "name": "Poison Wand",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00L",
+    "name": "Ring of Power",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ndtb": {
+  "name": "Dark Goblin Berserker",
+  "src": "Trig_MonsterData_Init_1_Actions:77898",
+  "species": 1,
+  "level": 11,
+  "drops": [
+   {
+    "item": "I0JN",
+    "name": "Dark Goblin's Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01A",
+    "name": "Battle Axe",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00L",
+    "name": "Ring of Power",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01O": {
+  "name": "Flan",
+  "src": "Trig_MonsterData_Init_1_Actions:77905",
+  "species": 18,
+  "level": 31,
+  "drops": [
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0JO",
+    "name": "Flan Fluid",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nban": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77917",
+  "species": 19,
+  "level": 11,
+  "drops": [
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nbrg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77924",
+  "species": 19,
+  "level": 14,
+  "drops": [
+   {
+    "item": "pman",
+    "name": "Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FO",
+    "name": "Short Lance",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrog": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77931",
+  "species": 19,
+  "level": 13,
+  "drops": [
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nass": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77938",
+  "species": 19,
+  "level": 13,
+  "drops": [
+   {
+    "item": "phea",
+    "name": "Potion",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FO",
+    "name": "Short Lance",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nenf": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77945",
+  "species": 19,
+  "level": 17,
+  "drops": [
+   {
+    "item": "pman",
+    "name": "Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nbld": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77952",
+  "species": 19,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00V",
+    "name": "Mithril Sword",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhfp": {
+  "name": "Cultist",
+  "src": "Trig_MonsterData_Init_2_Actions:77959",
+  "species": 19,
+  "level": 12,
+  "drops": [
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I073",
+    "name": "Scroll of Shadows",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02G",
+    "name": "Scroll of Rejuvenation",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhdc": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77966",
+  "species": 19,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I073",
+    "name": "Scroll of Shadows",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02G",
+    "name": "Scroll of Rejuvenation",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I070",
+    "name": "Gran Grimoire-Fake",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhhr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77973",
+  "species": 19,
+  "level": 19,
+  "drops": [
+   {
+    "item": "I073",
+    "name": "Scroll of Shadows",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02G",
+    "name": "Scroll of Rejuvenation",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I070",
+    "name": "Gran Grimoire-Fake",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nkob": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77980",
+  "species": 20,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nkog": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77987",
+  "species": 20,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00K",
+    "name": "Blue Amulet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nkot": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:77994",
+  "species": 20,
+  "level": 13,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I013",
+    "name": "Iron Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nkol": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78001",
+  "species": 20,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I013",
+    "name": "Iron Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwiz": {
+  "name": "Apprentice Dark Wizard",
+  "src": "Trig_MonsterData_Init_2_Actions:78008",
+  "species": 19,
+  "level": 10,
+  "drops": [
+   {
+    "item": "I02G",
+    "name": "Scroll of Rejuvenation",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I070",
+    "name": "Gran Grimoire-Fake",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I06Z",
+    "name": "Tome of Cursing",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwzr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78015",
+  "species": 19,
+  "level": 14,
+  "drops": [
+   {
+    "item": "I070",
+    "name": "Gran Grimoire-Fake",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06Z",
+    "name": "Tome of Cursing",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I071",
+    "name": "Power Sphere",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwzg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78022",
+  "species": 19,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I06Z",
+    "name": "Tome of Cursing",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I071",
+    "name": "Power Sphere",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwzd": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78029",
+  "species": 19,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I071",
+    "name": "Power Sphere",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I015",
+    "name": "Aegis Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nogr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78036",
+  "species": 21,
+  "level": 13,
+  "drops": [
+   {
+    "item": "I06Y",
+    "name": "Ogre Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nomg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78043",
+  "species": 21,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I06Y",
+    "name": "Ogre Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nogm": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78050",
+  "species": 21,
+  "level": 17,
+  "drops": [
+   {
+    "item": "I06Y",
+    "name": "Ogre Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01B",
+    "name": "Mithril Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nogl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78057",
+  "species": 21,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I06Y",
+    "name": "Ogre Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01B",
+    "name": "Mithril Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0MO": {
+  "name": "Ogre Berserker",
+  "src": "Trig_MonsterData_Init_2_Actions:78064",
+  "species": 21,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I06Y",
+    "name": "Ogre Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01B",
+    "name": "Mithril Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngna": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78071",
+  "species": 3,
+  "level": 16,
+  "drops": [
+   {
+    "item": "I06Q",
+    "name": "Gnoll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0F4",
+    "name": "Longbow",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngns": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78078",
+  "species": 3,
+  "level": 19,
+  "drops": [
+   {
+    "item": "I06Q",
+    "name": "Gnoll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0F4",
+    "name": "Longbow",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngno": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78085",
+  "species": 3,
+  "level": 19,
+  "drops": [
+   {
+    "item": "I06Q",
+    "name": "Gnoll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngnw": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78092",
+  "species": 3,
+  "level": 23,
+  "drops": [
+   {
+    "item": "I06Q",
+    "name": "Gnoll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pghe",
+    "name": "Hi-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngnv": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78099",
+  "species": 3,
+  "level": 24,
+  "drops": [
+   {
+    "item": "I06Q",
+    "name": "Gnoll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I001",
+    "name": "Mega Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwlg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78106",
+  "species": 5,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I08H",
+    "name": "Wolf Fang",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwld": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78113",
+  "species": 5,
+  "level": 22,
+  "drops": [
+   {
+    "item": "I08H",
+    "name": "Wolf Fang",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nspb": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78120",
+  "species": 4,
+  "level": 23,
+  "drops": [
+   {
+    "item": "I0CJ",
+    "name": "Light Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0DI",
+    "name": "Remedy",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02V",
+    "name": "Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngrk": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78127",
+  "species": 22,
+  "level": 17,
+  "drops": [
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ngst": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78134",
+  "species": 22,
+  "level": 23,
+  "drops": [
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nggr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78141",
+  "species": 22,
+  "level": 24,
+  "drops": [
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "narg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78148",
+  "species": 22,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwrg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78155",
+  "species": 22,
+  "level": 21,
+  "drops": [
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsgg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78162",
+  "species": 22,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I08K",
+    "name": "Sharp Rock",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06O",
+    "name": "Enchanted Rock",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01P": {
+  "name": "Lesser Flan",
+  "src": "Trig_MonsterData_Init_2_Actions:78169",
+  "species": 18,
+  "level": 18,
+  "drops": [
+   {
+    "item": "pgma",
+    "name": "Hi-Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01U",
+    "name": "Wizard's Robe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nnmg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78176",
+  "species": 2,
+  "level": 32,
+  "drops": [
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nwgs": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78183",
+  "species": 24,
+  "level": 37,
+  "drops": [
+   {
+    "item": "I082",
+    "name": "Serpent Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nnsw": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78190",
+  "species": 23,
+  "level": 38,
+  "drops": [
+   {
+    "item": "I0GY",
+    "name": "Naga Hide",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02V",
+    "name": "Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsnp": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78197",
+  "species": 24,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I082",
+    "name": "Serpent Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmyr": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78204",
+  "species": 23,
+  "level": 34,
+  "drops": [
+   {
+    "item": "I0GY",
+    "name": "Naga Hide",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nnrg": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78211",
+  "species": 23,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I0GY",
+    "name": "Naga Hide",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nhyc": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78218",
+  "species": 16,
+  "level": 36,
+  "drops": [
+   {
+    "item": "I08J",
+    "name": "Damaged Turtle Tail",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmpe": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78225",
+  "species": 2,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01Q": {
+  "name": "Aqua Flan",
+  "src": "Trig_MonsterData_Init_2_Actions:78232",
+  "species": 18,
+  "level": 38,
+  "drops": [
+   {
+    "item": "sman",
+    "name": "Mega Ether",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0JO",
+    "name": "Flan Fluid",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0JP",
+    "name": "Slime Oil",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsty": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78239",
+  "species": 25,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I035",
+    "name": "Platinum Dagger",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsat": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78246",
+  "species": 25,
+  "level": 43,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02T",
+    "name": "Unholy Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsts": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78253",
+  "species": 25,
+  "level": 46,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nstl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78260",
+  "species": 25,
+  "level": 45,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I026",
+    "name": "Helm of the Magi",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nsth": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78267",
+  "species": 25,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01V",
+    "name": "Magician's Robe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0ML": {
+  "name": "Satyr Assassin",
+  "src": "Trig_MonsterData_Init_2_Actions:78274",
+  "species": 25,
+  "level": 45,
+  "drops": [
+   {
+    "item": "I0DX",
+    "name": "Satyr's Hoof",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I002",
+    "name": "Turbo Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05T",
+    "name": "Kiku-Ichimonji",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nenp": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78281",
+  "species": 26,
+  "level": 46,
+  "drops": [
+   {
+    "item": "I06V",
+    "name": "Treant Leaves",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pdiv",
+    "name": "Hero Drink",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nenc": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78288",
+  "species": 26,
+  "level": 43,
+  "drops": [
+   {
+    "item": "I06V",
+    "name": "Treant Leaves",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pdiv",
+    "name": "Hero Drink",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nepl": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78295",
+  "species": 26,
+  "level": 44,
+  "drops": [
+   {
+    "item": "I06V",
+    "name": "Treant Leaves",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06U",
+    "name": "Gas of Corruption",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pdiv",
+    "name": "Hero Drink",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n00N": {
+  "name": "Corrupted Ancient of War",
+  "src": "Trig_MonsterData_Init_2_Actions:78302",
+  "species": 26,
+  "level": 46,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I016",
+    "name": "Platinum Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n00O": {
+  "name": "Corrupted Ancient Protector",
+  "src": "Trig_MonsterData_Init_2_Actions:78309",
+  "species": 26,
+  "level": 43,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01K",
+    "name": "Platinum Helmet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n00P": {
+  "name": "Corrupted Tree of Life",
+  "src": "Trig_MonsterData_Init_2_Actions:78316",
+  "species": 26,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I000",
+    "name": "X-Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01T",
+    "name": "Platinum Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n010": {
+  "name": "Mother Spider",
+  "src": "Trig_MonsterData_Init_2_Actions:78323",
+  "species": 4,
+  "level": 49,
+  "drops": [
+   {
+    "item": "I02V",
+    "name": "Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01N": {
+  "name": "Greater Flan",
+  "src": "Trig_MonsterData_Init_2_Actions:78330",
+  "species": 18,
+  "level": 48,
+  "drops": [
+   {
+    "item": "I0JO",
+    "name": "Flan Fluid",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0JP",
+    "name": "Slime Oil",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n028": {
+  "name": "Great Polar Bear",
+  "src": "Trig_MonsterData_Init_2_Actions:78337",
+  "species": 0,
+  "level": 59,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n027": {
+  "name": "Elder Wendigo",
+  "src": "Trig_MonsterData_Init_2_Actions:78344",
+  "species": 17,
+  "level": 57,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05H",
+    "name": "Blood Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n026": {
+  "name": "Wendigo",
+  "src": "Trig_MonsterData_Init_2_Actions:78351",
+  "species": 17,
+  "level": 53,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n025": {
+  "name": "Wendigo Shaman",
+  "src": "Trig_MonsterData_Init_2_Actions:78358",
+  "species": 17,
+  "level": 56,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05H",
+    "name": "Blood Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0MQ": {
+  "name": "Wendigo Berserker",
+  "src": "Trig_MonsterData_Init_2_Actions:78365",
+  "species": 17,
+  "level": 58,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n029": {
+  "name": "Ice Troll",
+  "src": "Trig_MonsterData_Init_2_Actions:78372",
+  "species": 27,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I08G",
+    "name": "Troll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02D": {
+  "name": "Ice Troll Priest",
+  "src": "Trig_MonsterData_Init_2_Actions:78379",
+  "species": 27,
+  "level": 55,
+  "drops": [
+   {
+    "item": "I08G",
+    "name": "Troll Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05H",
+    "name": "Blood Ether",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02A": {
+  "name": "Ice Tusk Warrior",
+  "src": "Trig_MonsterData_Init_2_Actions:78386",
+  "species": 0,
+  "level": 47,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02C": {
+  "name": "Icy Whelp",
+  "src": "Trig_MonsterData_Init_2_Actions:78393",
+  "species": 28,
+  "level": 56,
+  "drops": [
+   {
+    "item": "I08I",
+    "name": "Dragon Snout",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02B": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_2_Actions:78400",
+  "species": 0,
+  "level": 60,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03E": {
+  "name": "Nether Drake",
+  "src": "Trig_MonsterData_Init_2_Actions:78407",
+  "species": 28,
+  "level": 70,
+  "drops": [
+   {
+    "item": "I032",
+    "name": "Flask of Darkness",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03F": {
+  "name": "Marsh Whelp",
+  "src": "Trig_MonsterData_Init_2_Actions:78414",
+  "species": 28,
+  "level": 65,
+  "drops": [
+   {
+    "item": "I032",
+    "name": "Flask of Darkness",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05H",
+    "name": "Blood Ether",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03G": {
+  "name": "Dusk Wyrm",
+  "src": "Trig_MonsterData_Init_2_Actions:78421",
+  "species": 28,
+  "level": 72,
+  "drops": [
+   {
+    "item": "I08I",
+    "name": "Dragon Snout",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05I",
+    "name": "Spirit Potion",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03H": {
+  "name": "Black Dragon",
+  "src": "Trig_MonsterData_Init_2_Actions:78428",
+  "species": 28,
+  "level": 75,
+  "drops": [
+   {
+    "item": "I08I",
+    "name": "Dragon Snout",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pdiv",
+    "name": "Hero Drink",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03I": {
+  "name": "Toxic Triton",
+  "src": "Trig_MonsterData_Init_2_Actions:78435",
+  "species": 2,
+  "level": 66,
+  "drops": [
+   {
+    "item": "I06U",
+    "name": "Gas of Corruption",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03J": {
+  "name": "Marsh Crawler",
+  "src": "Trig_MonsterData_Init_2_Actions:78442",
+  "species": 2,
+  "level": 68,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "uabo": {
+  "name": null,
+  "src": "Trig_MonsterData_Init_3_Actions:78454",
+  "species": null,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I075",
+    "name": "Abomination Eye",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06U",
+    "name": "Gas of Corruption",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "uabc": {
+  "name": "Tainted Cúchulainn",
+  "src": "Trig_MonsterData_Init_3_Actions:78460",
+  "species": null,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I075",
+    "name": "Abomination Eye",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I06U",
+    "name": "Gas of Corruption",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0KZ": {
+  "name": "Harpy Matriarch",
+  "src": "Trig_MonsterData_Init_3_Actions:78465",
+  "species": 10,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I06H",
+    "name": "Harpy Feather",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01U": {
+  "name": "Jungle Predator Elder",
+  "src": "Trig_MonsterData_Init_3_Actions:78471",
+  "species": 17,
+  "level": 28,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01T": {
+  "name": "Thief Elite Guard",
+  "src": "Trig_MonsterData_Init_3_Actions:78478",
+  "species": 19,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I035",
+    "name": "Platinum Dagger",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n016": {
+  "name": "Bloodstone Golem",
+  "src": "Trig_MonsterData_Init_3_Actions:78485",
+  "species": 22,
+  "level": 32,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I076",
+    "name": "Arcanium Imitate",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I076",
+    "name": "Arcanium Imitate",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03B": {
+  "name": "Tonberry",
+  "src": "Trig_MonsterData_Init_3_Actions:78492",
+  "species": 30,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0H8",
+    "name": "Chef's Knife",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0H8",
+    "name": "Chef's Knife",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03U": {
+  "name": "Cactuar",
+  "src": "Trig_MonsterData_Init_3_Actions:78498",
+  "species": 31,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0H9",
+    "name": "Bundle of Needles",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0H9",
+    "name": "Bundle of Needles",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03W": {
+  "name": "Malboro",
+  "src": "Trig_MonsterData_Init_3_Actions:78504",
+  "species": 32,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0HA",
+    "name": "Malboro Tentacle",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0HA",
+    "name": "Malboro Tentacle",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03C": {
+  "name": "Mega-Tonberry",
+  "src": "Trig_MonsterData_Init_3_Actions:78510",
+  "species": 30,
+  "level": 75,
+  "drops": [
+   {
+    "item": "I0H8",
+    "name": "Chef's Knife",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0H8",
+    "name": "Chef's Knife",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0H8",
+    "name": "Chef's Knife",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03V": {
+  "name": "Jumbo Cactuar",
+  "src": "Trig_MonsterData_Init_3_Actions:78517",
+  "species": 31,
+  "level": 65,
+  "drops": [
+   {
+    "item": "I0H9",
+    "name": "Bundle of Needles",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0H9",
+    "name": "Bundle of Needles",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0H9",
+    "name": "Bundle of Needles",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03X": {
+  "name": "Great Malboro",
+  "src": "Trig_MonsterData_Init_3_Actions:78524",
+  "species": 32,
+  "level": 70,
+  "drops": [
+   {
+    "item": "I0HA",
+    "name": "Malboro Tentacle",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0HA",
+    "name": "Malboro Tentacle",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0HA",
+    "name": "Malboro Tentacle",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0B4": {
+  "name": "Big Wolf",
+  "src": "Trig_MonsterData_Init_3_Actions:78531",
+  "species": 5,
+  "level": null,
+  "drops": [
+   {
+    "item": "I08H",
+    "name": "Wolf Fang",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I004",
+    "name": "100 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0B5": {
+  "name": "Angry Wolf",
+  "src": "Trig_MonsterData_Init_3_Actions:78538",
+  "species": 5,
+  "level": null,
+  "drops": [
+   {
+    "item": "I08H",
+    "name": "Wolf Fang",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I005",
+    "name": "150 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CG": {
+  "name": "Bandersnatch",
+  "src": "Trig_MonsterData_Init_3_Actions:78545",
+  "species": 5,
+  "level": 52,
+  "drops": [
+   {
+    "item": "I06W",
+    "name": "Icy Claw",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmrr": {
+  "name": "Triton Huntsman",
+  "src": "Trig_MonsterData_Init_3_Actions:78551",
+  "species": 2,
+  "level": 8,
+  "drops": [
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmrm": {
+  "name": "Triton Nightcrawler",
+  "src": "Trig_MonsterData_Init_3_Actions:78558",
+  "species": 2,
+  "level": 14,
+  "drops": [
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07E",
+    "name": "Triton Head",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "ncpn": {
+  "name": "Corrupted Orc Snaga",
+  "src": "Trig_MonsterData_Init_3_Actions:78565",
+  "species": 0,
+  "level": 18,
+  "drops": [
+   {
+    "item": "I077",
+    "name": "Demon's Blood",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nchg": {
+  "name": "Corrupted Orc Savage",
+  "src": "Trig_MonsterData_Init_3_Actions:78572",
+  "species": 0,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I077",
+    "name": "Demon's Blood",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01C",
+    "name": "Giant Axe",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I016",
+    "name": "Platinum Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nchw": {
+  "name": "Corrupted Orc Warlock",
+  "src": "Trig_MonsterData_Init_3_Actions:78579",
+  "species": 0,
+  "level": 33,
+  "drops": [
+   {
+    "item": "I077",
+    "name": "Demon's Blood",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I017",
+    "name": "Enchanted Shield",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01G",
+    "name": "Ice Wand",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nchr": {
+  "name": "Corrupted Orc Wolf Rider",
+  "src": "Trig_MonsterData_Init_3_Actions:78586",
+  "species": 0,
+  "level": 39,
+  "drops": [
+   {
+    "item": "I077",
+    "name": "Demon's Blood",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Z",
+    "name": "Rune Blade",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01T",
+    "name": "Platinum Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nckb": {
+  "name": "Corrupted Orc Kodo Rider",
+  "src": "Trig_MonsterData_Init_3_Actions:78593",
+  "species": 0,
+  "level": 43,
+  "drops": [
+   {
+    "item": "I077",
+    "name": "Demon's Blood",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01P",
+    "name": "Grandmasterwork Leather",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01K",
+    "name": "Platinum Helmet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n042": {
+  "name": "Dark Flan",
+  "src": "Trig_MonsterData_Init_3_Actions:78600",
+  "species": 18,
+  "level": 55,
+  "drops": [
+   {
+    "item": "I0JP",
+    "name": "Slime Oil",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0JS",
+    "name": "5000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AU": {
+  "name": "Nebra Guard",
+  "src": "Trig_MonsterData_Init_3_Actions:78607",
+  "species": 2,
+  "level": 66,
+  "drops": [
+   {
+    "item": "I0GX",
+    "name": "Nebra Ore",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0GX",
+    "name": "Nebra Ore",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0GX",
+    "name": "Nebra Ore",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02J": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78613",
+  "species": 29,
+  "level": 5,
+  "drops": [
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I003",
+    "name": "200 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02S": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78620",
+  "species": 29,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02T": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78627",
+  "species": 29,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02U": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78634",
+  "species": 29,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n032": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78641",
+  "species": 29,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I045",
+    "name": "Pram Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n033": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78648",
+  "species": 29,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07F",
+    "name": "Luchil Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n04H": {
+  "name": "Trickster",
+  "src": "Trig_MonsterData_Init_3_Actions:78655",
+  "species": 29,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07G",
+    "name": "Carob Nut",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03S": {
+  "name": "Boco the Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78661",
+  "species": 29,
+  "level": 70,
+  "drops": [
+   {
+    "item": "I0CP",
+    "name": "Speed Bracers",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CP",
+    "name": "Speed Bracers",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CP",
+    "name": "Speed Bracers",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n04J": {
+  "name": "Chocobo",
+  "src": "Trig_MonsterData_Init_3_Actions:78667",
+  "species": 29,
+  "level": 99,
+  "drops": [
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08A": {
+  "name": "Fire Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78673",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FQ",
+    "name": "Fire Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FQ",
+    "name": "Fire Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08H": {
+  "name": "Ice Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78680",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FR",
+    "name": "Ice Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FR",
+    "name": "Ice Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08I": {
+  "name": "Thunder Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78687",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FS",
+    "name": "Lightning Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FS",
+    "name": "Lightning Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08J": {
+  "name": "Water Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78694",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FT",
+    "name": "Water Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FT",
+    "name": "Water Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08K": {
+  "name": "Earth Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78701",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FU",
+    "name": "Earth Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FU",
+    "name": "Earth Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n08L": {
+  "name": "Wind Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78708",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FV",
+    "name": "Wind Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FV",
+    "name": "Wind Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AL": {
+  "name": "Holy Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78715",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0G2",
+    "name": "Holy Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0G2",
+    "name": "Holy Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AM": {
+  "name": "Dark Elemental",
+  "src": "Trig_MonsterData_Init_3_Actions:78722",
+  "species": 0,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0G8",
+    "name": "Dark Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0G8",
+    "name": "Dark Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AF": {
+  "name": "Salamander Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78729",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FQ",
+    "name": "Fire Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FQ",
+    "name": "Fire Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FQ",
+    "name": "Fire Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AG": {
+  "name": "Leshach Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78736",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FR",
+    "name": "Ice Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FR",
+    "name": "Ice Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FR",
+    "name": "Ice Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AH": {
+  "name": "Mardu Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78743",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FS",
+    "name": "Lightning Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FS",
+    "name": "Lightning Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FS",
+    "name": "Lightning Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AI": {
+  "name": "Undin Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78750",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FT",
+    "name": "Water Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FT",
+    "name": "Water Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FT",
+    "name": "Water Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AJ": {
+  "name": "Gnoma Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78757",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FU",
+    "name": "Earth Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FU",
+    "name": "Earth Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FU",
+    "name": "Earth Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AK": {
+  "name": "Sylphi Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78764",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0FV",
+    "name": "Wind Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0FV",
+    "name": "Wind Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0FV",
+    "name": "Wind Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AN": {
+  "name": "Diakon Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78771",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0G2",
+    "name": "Holy Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0G2",
+    "name": "Holy Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0G2",
+    "name": "Holy Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0AO": {
+  "name": "Leamonde Entite",
+  "src": "Trig_MonsterData_Init_3_Actions:78778",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I0G8",
+    "name": "Dark Gem",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0G8",
+    "name": "Dark Gem",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0G8",
+    "name": "Dark Gem",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CL": {
+  "name": "Puroboros",
+  "src": "Trig_MonsterData_Init_3_Actions:78785",
+  "species": 0,
+  "level": 80,
+  "drops": [
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0BY",
+    "name": "Hell Gate's Flame",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0BY",
+    "name": "Hell Gate's Flame",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Hpb1": {
+  "name": "Engineer",
+  "src": "Trig_MonsterData_Init_3_Actions:78792",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Nbbc": {
+  "name": "Corrupted Samurai",
+  "src": "Trig_MonsterData_Init_3_Actions:78797",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00I",
+    "name": "Germinas Boots",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00I",
+    "name": "Germinas Boots",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Hgam": {
+  "name": "Warlock",
+  "src": "Trig_MonsterData_Init_3_Actions:78802",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02W",
+    "name": "Necklace of the Sorcerer",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02W",
+    "name": "Necklace of the Sorcerer",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n011": {
+  "name": "Tempest Lizard",
+  "src": "Trig_MonsterData_Init_3_Actions:78807",
+  "species": 7,
+  "level": 14,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0IP",
+    "name": "Storm Wyrm Hide",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0IP",
+    "name": "Storm Wyrm Hide",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n01Z": {
+  "name": "Quezacotl",
+  "src": "Trig_MonsterData_Init_3_Actions:78813",
+  "species": 24,
+  "level": 15,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n00H": {
+  "name": "Gnoll Chieftain",
+  "src": "Trig_MonsterData_Init_3_Actions:78819",
+  "species": 3,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sror",
+    "name": "Spirit of Lowtown",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "sror",
+    "name": "Spirit of Lowtown",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n02V": {
+  "name": "Annoying Monster",
+  "src": "Trig_MonsterData_Init_3_Actions:78825",
+  "species": null,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00F",
+    "name": "Jade Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n00F": {
+  "name": "Fire Golem",
+  "src": "Trig_MonsterData_Init_3_Actions:78830",
+  "species": 22,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "u003": {
+  "name": "Adria",
+  "src": "Trig_MonsterData_Init_3_Actions:78836",
+  "species": null,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "u005": {
+  "name": "Baba Yaga",
+  "src": "Trig_MonsterData_Init_3_Actions:78841",
+  "species": null,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I088",
+    "name": "Magic Scroll",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "u001": {
+  "name": "Link",
+  "src": "Trig_MonsterData_Init_3_Actions:78846",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "h00U": {
+  "name": "Link",
+  "src": "Trig_MonsterData_Init_3_Actions:78851",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I00W",
+    "name": "Ancient Sword",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n015": {
+  "name": "Mithril Golem",
+  "src": "Trig_MonsterData_Init_3_Actions:78856",
+  "species": 22,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I0K0",
+    "name": "Quality Mithril",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0K0",
+    "name": "Quality Mithril",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I06P",
+    "name": "Scarletite",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n019": {
+  "name": "Satyr Farseer",
+  "src": "Trig_MonsterData_Init_3_Actions:78862",
+  "species": 25,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I087",
+    "name": "Book of Suffering",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I087",
+    "name": "Book of Suffering",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U006": {
+  "name": "Necromancer",
+  "src": "Trig_MonsterData_Init_3_Actions:78868",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02T",
+    "name": "Unholy Shield",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02T",
+    "name": "Unholy Shield",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n014": {
+  "name": "Centaur Genghis Khan",
+  "src": "Trig_MonsterData_Init_3_Actions:78873",
+  "species": null,
+  "level": 25,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01C",
+    "name": "Giant Axe",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01C",
+    "name": "Giant Axe",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H00W": {
+  "name": "Ogre Crusher",
+  "src": "Trig_MonsterData_Init_3_Actions:78878",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I031",
+    "name": "Crusher's Collar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I031",
+    "name": "Crusher's Collar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Uvng": {
+  "name": "Vampire",
+  "src": "Trig_MonsterData_Init_3_Actions:78883",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02Q",
+    "name": "Unholy Claw",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02P",
+    "name": "Dark Claw",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Ocbh": {
+  "name": "Brother",
+  "src": "Trig_MonsterData_Init_3_Actions:78888",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I030",
+    "name": "Fur Armor",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I030",
+    "name": "Fur Armor",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Ocb2": {
+  "name": "Brother",
+  "src": "Trig_MonsterData_Init_3_Actions:78893",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07C",
+    "name": "Nethril",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07C",
+    "name": "Nethril",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H01I": {
+  "name": "Friend of Brothers",
+  "src": "Trig_MonsterData_Init_3_Actions:78898",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I03G",
+    "name": "Quake Materia",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I03G",
+    "name": "Quake Materia",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H01K": {
+  "name": "Friend of Brothers",
+  "src": "Trig_MonsterData_Init_3_Actions:78903",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07N",
+    "name": "Aero Materia",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07N",
+    "name": "Aero Materia",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H01J": {
+  "name": "Friend of Brothers",
+  "src": "Trig_MonsterData_Init_3_Actions:78908",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07N",
+    "name": "Aero Materia",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07N",
+    "name": "Aero Materia",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H01L": {
+  "name": "Friend of Brothers",
+  "src": "Trig_MonsterData_Init_3_Actions:78913",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I023",
+    "name": "Water Materia",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I023",
+    "name": "Water Materia",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Hvsh": {
+  "name": "Serpent Witch",
+  "src": "Trig_MonsterData_Init_3_Actions:78918",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n023": {
+  "name": "Vodyan",
+  "src": "Trig_MonsterData_Init_3_Actions:78923",
+  "species": null,
+  "level": 50,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01T",
+    "name": "Platinum Mail",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01T",
+    "name": "Platinum Mail",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H00X": {
+  "name": "Phantom Ranger",
+  "src": "Trig_MonsterData_Init_3_Actions:78928",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H00Y": {
+  "name": "Dark Ranger",
+  "src": "Trig_MonsterData_Init_3_Actions:78933",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0HP",
+    "name": "Icecloud Arrows",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Ewrd": {
+  "name": "Holy Knight",
+  "src": "Trig_MonsterData_Init_3_Actions:78938",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I010",
+    "name": "Save the Queen",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I010",
+    "name": "Save the Queen",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I010",
+    "name": "Save the Queen",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "e009": {
+  "name": "Shadow Queen Lilith",
+  "src": "Trig_MonsterData_Init_3_Actions:78943",
+  "species": null,
+  "level": 60,
+  "drops": [
+   {
+    "item": "I05Q",
+    "name": "Shadow Stone",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05Q",
+    "name": "Shadow Stone",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I05Q",
+    "name": "Shadow Stone",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Opgh": {
+  "name": "Corrupted Orc Chieftain",
+  "src": "Trig_MonsterData_Init_3_Actions:78948",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I07B",
+    "name": "Samurai's Amulet",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I07B",
+    "name": "Samurai's Amulet",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I07B",
+    "name": "Samurai's Amulet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n03L": {
+  "name": "Enkidu",
+  "src": "Trig_MonsterData_Init_3_Actions:78953",
+  "species": null,
+  "level": 80,
+  "drops": [
+   {
+    "item": "sror",
+    "name": "Spirit of Lowtown",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "sror",
+    "name": "Spirit of Lowtown",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "sror",
+    "name": "Spirit of Lowtown",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "N03D": {
+  "name": "Mighty Swordsman",
+  "src": "Trig_MonsterData_Init_3_Actions:78958",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Nman": {
+  "name": "Weapon",
+  "src": "Trig_MonsterData_Init_3_Actions:78963",
+  "species": null,
+  "level": 80,
+  "drops": [
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "N02I": {
+  "name": "Strongest Eidolon",
+  "src": "Trig_MonsterData_Init_3_Actions:78968",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "E018": {
+  "name": "Arbiter of Time",
+  "src": "Trig_MonsterData_Init_3_Actions:78973",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "pres",
+    "name": "Elixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "N022": {
+  "name": "Weapon",
+  "src": "Trig_MonsterData_Init_3_Actions:78978",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I03P",
+    "name": "Megalixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I03P",
+    "name": "Megalixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "E00K": {
+  "name": "Just A Kid?",
+  "src": "Trig_MonsterData_Init_3_Actions:78983",
+  "species": null,
+  "level": 99,
+  "drops": [
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I062",
+    "name": "Aire Tam Enib Moc",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I062",
+    "name": "Aire Tam Enib Moc",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "H01M": {
+  "name": "Northern God",
+  "src": "Trig_MonsterData_Init_3_Actions:78988",
+  "species": null,
+  "level": 99,
+  "drops": [
+   {
+    "item": "I03P",
+    "name": "Megalixir",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I03P",
+    "name": "Megalixir",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I03P",
+    "name": "Megalixir",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Uear": {
+  "name": "Dark Knight",
+  "src": "Trig_MonsterData_Init_3_Actions:78993",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0EQ",
+    "name": "Deathbringer",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0EQ",
+    "name": "Deathbringer",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0EQ",
+    "name": "Deathbringer",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "Uwar": {
+  "name": "Zodiac Brave of Fire",
+  "src": "Trig_MonsterData_Init_3_Actions:78998",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "E002": {
+  "name": "Zodiac Brave of Earth",
+  "src": "Trig_MonsterData_Init_3_Actions:79003",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U000": {
+  "name": "Zodiac Brave of Death",
+  "src": "Trig_MonsterData_Init_3_Actions:79008",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00J": {
+  "name": "Zodiac Brave of Gravity",
+  "src": "Trig_MonsterData_Init_3_Actions:79013",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00N": {
+  "name": "Zodiac Brave of Water",
+  "src": "Trig_MonsterData_Init_3_Actions:79018",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00K": {
+  "name": "Zodiac Brave of Aether",
+  "src": "Trig_MonsterData_Init_3_Actions:79023",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00E": {
+  "name": "Zodiac Brave of Thunder",
+  "src": "Trig_MonsterData_Init_3_Actions:79028",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00O": {
+  "name": "Zodiac Brave of Wind",
+  "src": "Trig_MonsterData_Init_3_Actions:79033",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U019": {
+  "name": "Zodiac Brave of Poison",
+  "src": "Trig_MonsterData_Init_3_Actions:79038",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00I": {
+  "name": "Zodiac Brave of Soul",
+  "src": "Trig_MonsterData_Init_3_Actions:79043",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00L": {
+  "name": "Zodiac Brave of Ice",
+  "src": "Trig_MonsterData_Init_3_Actions:79048",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00M": {
+  "name": "Winter Queen",
+  "src": "Trig_MonsterData_Init_3_Actions:79053",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02X",
+    "name": "Greater Nectar",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00F": {
+  "name": "Zodiac Brave of Holy",
+  "src": "Trig_MonsterData_Init_3_Actions:79058",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I011",
+    "name": "Excalibur",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I011",
+    "name": "Excalibur",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I011",
+    "name": "Excalibur",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U00H": {
+  "name": "Zodiac Brave of Darkness",
+  "src": "Trig_MonsterData_Init_3_Actions:79063",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I08A",
+    "name": "Empyreal Soul",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nrvd": {
+  "name": "Etem",
+  "src": "Trig_MonsterData_Init_4_Actions:79073",
+  "species": null,
+  "level": 30,
+  "drops": [
+   {
+    "item": "I067",
+    "name": "Death Seeker",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I05Q",
+    "name": "Shadow Stone",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0JS",
+    "name": "5000 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nvdg": {
+  "name": "Evil Spirit",
+  "src": "Trig_MonsterData_Init_4_Actions:79079",
+  "species": null,
+  "level": 35,
+  "drops": [
+   {
+    "item": "I067",
+    "name": "Death Seeker",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0JQ",
+    "name": "2500 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I089",
+    "name": "Soul Powder",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nslr": {
+  "name": "Zalamander",
+  "src": "Trig_MonsterData_Init_4_Actions:79085",
+  "species": 7,
+  "level": 38,
+  "drops": [
+   {
+    "item": "I06I",
+    "name": "Lizard Skin",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I006",
+    "name": "250 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CM",
+    "name": "Salamander Fragment",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0L6": {
+  "name": "Bomb",
+  "src": "Trig_MonsterData_Init_4_Actions:79092",
+  "species": 34,
+  "level": 22,
+  "drops": [
+   {
+    "item": "I00X",
+    "name": "500 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CM",
+    "name": "Salamander Fragment",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmgw": {
+  "name": "Behemoth",
+  "src": "Trig_MonsterData_Init_4_Actions:79099",
+  "species": 33,
+  "level": 40,
+  "drops": [
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "nmgr": {
+  "name": "Grand Behemoth",
+  "src": "Trig_MonsterData_Init_4_Actions:79106",
+  "species": 33,
+  "level": 56,
+  "drops": [
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I02Z",
+    "name": "Barbarian's Helmet",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0N1": {
+  "name": "Xiao Long Gui",
+  "src": "Trig_MonsterData_Init_4_Actions:79113",
+  "species": 16,
+  "level": 60,
+  "drops": [
+   {
+    "item": "I07D",
+    "name": "Turtle Tail",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I084",
+    "name": "Adamantite",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0N3": {
+  "name": "Forest Drake",
+  "src": "Trig_MonsterData_Init_4_Actions:79120",
+  "species": 28,
+  "level": 51,
+  "drops": [
+   {
+    "item": "I08I",
+    "name": "Dragon Snout",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I00Y",
+    "name": "1000 Gold Coins",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I021",
+    "name": "1500 Gold Coins",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CB": {
+  "name": "Vulcan",
+  "src": "Trig_MonsterData_Init_4_Actions:79127",
+  "species": 34,
+  "level": 70,
+  "drops": [
+   {
+    "item": "I0CM",
+    "name": "Salamander Fragment",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CM",
+    "name": "Salamander Fragment",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CM",
+    "name": "Salamander Fragment",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n041": {
+  "name": "Ruby Dragon",
+  "src": "Trig_MonsterData_Init_4_Actions:79134",
+  "species": 28,
+  "level": 78,
+  "drops": []
+ },
+ "n0CK": {
+  "name": "Cerberus",
+  "src": "Trig_MonsterData_Init_4_Actions:79137",
+  "species": 5,
+  "level": 66,
+  "drops": [
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CK",
+    "name": "Strong Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CV": {
+  "name": "Hell Shaman",
+  "src": "Trig_MonsterData_Init_4_Actions:79144",
+  "species": 17,
+  "level": 60,
+  "drops": [
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CU": {
+  "name": "Hell Beast",
+  "src": "Trig_MonsterData_Init_4_Actions:79151",
+  "species": 17,
+  "level": 62,
+  "drops": [
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CW": {
+  "name": "Elder Hell Beast",
+  "src": "Trig_MonsterData_Init_4_Actions:79158",
+  "species": 17,
+  "level": 71,
+  "drops": [
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I0CL",
+    "name": "Great Meat",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CJ": {
+  "name": "Kelk",
+  "src": "Trig_MonsterData_Init_4_Actions:79165",
+  "species": 19,
+  "level": 17,
+  "drops": [
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CA": {
+  "name": "Kinoc",
+  "src": "Trig_MonsterData_Init_4_Actions:79171",
+  "species": 19,
+  "level": 20,
+  "drops": [
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "n0CI": {
+  "name": "Mika",
+  "src": "Trig_MonsterData_Init_4_Actions:79177",
+  "species": 19,
+  "level": 22,
+  "drops": [
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I072",
+    "name": "Book of Death",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U01S": {
+  "name": "Night's Terror",
+  "src": "Trig_MonsterData_Init_4_Actions:79183",
+  "species": null,
+  "level": null,
+  "drops": [
+   {
+    "item": "I0A9",
+    "name": "Blank Orb",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ },
+ "U01U": {
+  "name": "Nightmare",
+  "src": "Trig_MonsterData_Init_4_Actions:79188",
+  "species": null,
+  "level": 99,
+  "drops": [
+   {
+    "item": "I0A9",
+    "name": "Blank Orb",
+    "slot": 2,
+    "share_pct": 65,
+    "base_kill_pct": 13.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 3,
+    "share_pct": 25,
+    "base_kill_pct": 5.0
+   },
+   {
+    "item": "I01Z",
+    "name": "Crystal Shard",
+    "slot": 4,
+    "share_pct": 10,
+    "base_kill_pct": 2.0,
+    "bribe": true
+   }
+  ]
+ }
+}

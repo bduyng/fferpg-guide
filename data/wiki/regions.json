@@ -1,0 +1,8052 @@
+{
+ "001": {
+  "rect": [
+   0.0,
+   0.0,
+   128.0,
+   128.0
+  ],
+  "used_in": [
+   "Path_Init",
+   "Path_IsWalkable"
+  ]
+ },
+ "002": {
+  "rect": [
+   0.0,
+   0.0,
+   128.0,
+   128.0
+  ],
+  "used_in": [
+   "Missile_Init"
+  ]
+ },
+ "003": {
+  "rect": [
+   10240.0,
+   -22816.0,
+   10688.0,
+   -20864.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "004": {
+  "rect": [
+   9696.0,
+   -23904.0,
+   10208.0,
+   -22208.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "005": {
+  "rect": [
+   10752.0,
+   -21184.0,
+   12448.0,
+   -20800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "006": {
+  "rect": [
+   11584.0,
+   -22144.0,
+   12128.0,
+   -21184.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "007": {
+  "rect": [
+   11040.0,
+   -24448.0,
+   11392.0,
+   -22368.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "008": {
+  "rect": [
+   10272.0,
+   -24320.0,
+   10848.0,
+   -23936.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "009": {
+  "rect": [
+   11520.0,
+   -23680.0,
+   12544.0,
+   -23232.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "010": {
+  "rect": [
+   12160.0,
+   -23072.0,
+   12704.0,
+   -22112.0
+  ],
+  "used_in": [
+   "Trig_Nimphrodel_Undomiel_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "011": {
+  "rect": [
+   11456.0,
+   -24928.0,
+   12480.0,
+   -24288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "012": {
+  "rect": [
+   12544.0,
+   -25280.0,
+   13632.0,
+   -24608.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "013": {
+  "rect": [
+   13280.0,
+   -25984.0,
+   14080.0,
+   -25280.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "014": {
+  "rect": [
+   14240.0,
+   -25440.0,
+   15168.0,
+   -24736.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "015": {
+  "rect": [
+   13088.0,
+   -24544.0,
+   14176.0,
+   -24000.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "016": {
+  "rect": [
+   13088.0,
+   -23968.0,
+   14272.0,
+   -23552.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "017": {
+  "rect": [
+   12608.0,
+   -22112.0,
+   14080.0,
+   -21312.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "018": {
+  "rect": [
+   13248.0,
+   -23520.0,
+   13664.0,
+   -22176.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "019": {
+  "rect": [
+   14368.0,
+   -22816.0,
+   15680.0,
+   -22016.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "020": {
+  "rect": [
+   14496.0,
+   -23488.0,
+   15552.0,
+   -22944.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "021": {
+  "rect": [
+   15264.0,
+   -24672.0,
+   16480.0,
+   -23584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "022": {
+  "rect": [
+   16480.0,
+   -23648.0,
+   16672.0,
+   -23104.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "023": {
+  "rect": [
+   15232.0,
+   -25440.0,
+   15936.0,
+   -24672.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "024": {
+  "rect": [
+   15968.0,
+   -25184.0,
+   16736.0,
+   -24704.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "025": {
+  "rect": [
+   15648.0,
+   -25920.0,
+   16448.0,
+   -25568.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "026": {
+  "rect": [
+   16544.0,
+   -26080.0,
+   18080.0,
+   -25408.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "027": {
+  "rect": [
+   16448.0,
+   -26912.0,
+   17312.0,
+   -26112.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "028": {
+  "rect": [
+   14784.0,
+   -26976.0,
+   15104.0,
+   -25504.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "029": {
+  "rect": [
+   15264.0,
+   -26976.0,
+   16384.0,
+   -26528.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "030": {
+  "rect": [
+   15552.0,
+   -28608.0,
+   16064.0,
+   -27168.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "031": {
+  "rect": [
+   14176.0,
+   -28288.0,
+   14784.0,
+   -27008.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "032": {
+  "rect": [
+   13440.0,
+   -26944.0,
+   13728.0,
+   -26176.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "033": {
+  "rect": [
+   16192.0,
+   -28640.0,
+   17696.0,
+   -28352.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "034": {
+  "rect": [
+   16096.0,
+   -28224.0,
+   16800.0,
+   -27808.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "035": {
+  "rect": [
+   17824.0,
+   -28672.0,
+   18144.0,
+   -26144.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "036": {
+  "rect": [
+   17248.0,
+   -27616.0,
+   17792.0,
+   -27200.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "037": {
+  "rect": [
+   18304.0,
+   -27392.0,
+   20288.0,
+   -27168.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "038": {
+  "rect": [
+   18624.0,
+   -28672.0,
+   20000.0,
+   -28096.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "039": {
+  "rect": [
+   19072.0,
+   -28064.0,
+   20064.0,
+   -27456.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "040": {
+  "rect": [
+   20256.0,
+   -28608.0,
+   20736.0,
+   -27360.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "041": {
+  "rect": [
+   20736.0,
+   -28064.0,
+   21120.0,
+   -27616.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "042": {
+  "rect": [
+   20736.0,
+   -28640.0,
+   21120.0,
+   -28064.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "043": {
+  "rect": [
+   1152.0,
+   -26304.0,
+   1408.0,
+   -25664.0
+  ],
+  "used_in": [
+   "Register_Zone6_Leash_West",
+   "Register_Arena_GateOpen"
+  ]
+ },
+ "044": {
+  "rect": [
+   -672.0,
+   -25376.0,
+   -480.0,
+   -25184.0
+  ],
+  "used_in": [
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "045": {
+  "rect": [
+   -672.0,
+   -26240.0,
+   -480.0,
+   -26048.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "046": {
+  "rect": [
+   -640.0,
+   -25792.0,
+   -512.0,
+   -25600.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Cup_Won_Actions",
+   "Trig_Arena_Round_Start_Actions",
+   "Trig_AlmightyShinra_Cinematic_Actions",
+   "Trig_Quest_TrialByFire_Countdown_Actions"
+  ]
+ },
+ "047": {
+  "rect": [
+   -1312.0,
+   -24800.0,
+   -1184.0,
+   -24672.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "048": {
+  "rect": [
+   32.0,
+   -24800.0,
+   160.0,
+   -24672.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "049": {
+  "rect": [
+   -1312.0,
+   -26528.0,
+   -1184.0,
+   -26400.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "050": {
+  "rect": [
+   32.0,
+   -26528.0,
+   160.0,
+   -26400.0
+  ],
+  "used_in": [
+   "Trig_Arena_StartBattle_Actions",
+   "Trig_Arena_Round_Start_Actions"
+  ]
+ },
+ "051": {
+  "rect": [
+   25280.0,
+   -16928.0,
+   25792.0,
+   -16288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "052": {
+  "rect": [
+   25792.0,
+   -17024.0,
+   26112.0,
+   -16192.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "053": {
+  "rect": [
+   24768.0,
+   -16896.0,
+   25248.0,
+   -16288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "054": {
+  "rect": [
+   24672.0,
+   -16192.0,
+   25280.0,
+   -15616.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "055": {
+  "rect": [
+   24992.0,
+   -15584.0,
+   25376.0,
+   -14912.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "056": {
+  "rect": [
+   24160.0,
+   -16480.0,
+   24672.0,
+   -15936.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "057": {
+  "rect": [
+   23104.0,
+   -15936.0,
+   23904.0,
+   -15520.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "058": {
+  "rect": [
+   22720.0,
+   -16704.0,
+   24000.0,
+   -16256.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "059": {
+  "rect": [
+   24000.0,
+   -16960.0,
+   24704.0,
+   -16640.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "060": {
+  "rect": [
+   22560.0,
+   -17216.0,
+   23104.0,
+   -16800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "061": {
+  "rect": [
+   21760.0,
+   -16192.0,
+   22080.0,
+   -15936.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "062": {
+  "rect": [
+   19968.0,
+   -16416.0,
+   20256.0,
+   -16160.0
+  ],
+  "used_in": [
+   "QuestFieryWings_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "063": {
+  "rect": [
+   19168.0,
+   -16256.0,
+   19616.0,
+   -15712.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "064": {
+  "rect": [
+   19296.0,
+   -15232.0,
+   19680.0,
+   -14688.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "065": {
+  "rect": [
+   19232.0,
+   -14432.0,
+   19936.0,
+   -13728.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "066": {
+  "rect": [
+   20288.0,
+   -14528.0,
+   20928.0,
+   -13824.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "067": {
+  "rect": [
+   21760.0,
+   -14656.0,
+   22080.0,
+   -14208.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "068": {
+  "rect": [
+   21472.0,
+   -15424.0,
+   21728.0,
+   -14688.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "069": {
+  "rect": [
+   22656.0,
+   -15712.0,
+   23008.0,
+   -15168.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "070": {
+  "rect": [
+   22976.0,
+   -14880.0,
+   23712.0,
+   -14464.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "071": {
+  "rect": [
+   23616.0,
+   -14368.0,
+   24128.0,
+   -13856.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "072": {
+  "rect": [
+   24320.0,
+   -13824.0,
+   24896.0,
+   -13344.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "073": {
+  "rect": [
+   25472.0,
+   -14720.0,
+   25888.0,
+   -13792.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "074": {
+  "rect": [
+   25536.0,
+   -15136.0,
+   25856.0,
+   -14784.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "075": {
+  "rect": [
+   26336.0,
+   -13696.0,
+   26752.0,
+   -13280.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "076": {
+  "rect": [
+   25600.0,
+   -13600.0,
+   25984.0,
+   -13248.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "077": {
+  "rect": [
+   26848.0,
+   -13472.0,
+   27456.0,
+   -12928.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "078": {
+  "rect": [
+   24416.0,
+   -14528.0,
+   25280.0,
+   -14144.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "079": {
+  "rect": [
+   26976.0,
+   -14784.0,
+   27360.0,
+   -14464.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "080": {
+  "rect": [
+   25568.0,
+   -12800.0,
+   26144.0,
+   -12096.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "081": {
+  "rect": [
+   24256.0,
+   -13216.0,
+   24704.0,
+   -12608.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "082": {
+  "rect": [
+   23296.0,
+   -13696.0,
+   24000.0,
+   -12800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "083": {
+  "rect": [
+   22080.0,
+   -14944.0,
+   22976.0,
+   -14048.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "084": {
+  "rect": [
+   20192.0,
+   -12928.0,
+   20672.0,
+   -12288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "085": {
+  "rect": [
+   21024.0,
+   -13312.0,
+   21312.0,
+   -12320.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "086": {
+  "rect": [
+   19168.0,
+   -13248.0,
+   20096.0,
+   -12864.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "087": {
+  "rect": [
+   19328.0,
+   -12064.0,
+   19936.0,
+   -11584.0
+  ],
+  "used_in": [
+   "QuestFieryWings_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "088": {
+  "rect": [
+   20384.0,
+   -12000.0,
+   20704.0,
+   -10720.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "089": {
+  "rect": [
+   19136.0,
+   -12800.0,
+   20128.0,
+   -12320.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "090": {
+  "rect": [
+   20064.0,
+   -11872.0,
+   20320.0,
+   -11584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "091": {
+  "rect": [
+   21216.0,
+   -12064.0,
+   21824.0,
+   -11584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "092": {
+  "rect": [
+   21760.0,
+   -12608.0,
+   22272.0,
+   -12352.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "093": {
+  "rect": [
+   21824.0,
+   -13664.0,
+   22272.0,
+   -12928.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "094": {
+  "rect": [
+   22656.0,
+   -12480.0,
+   22976.0,
+   -11584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "095": {
+  "rect": [
+   22368.0,
+   -11424.0,
+   22720.0,
+   -10848.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "096": {
+  "rect": [
+   23488.0,
+   -10624.0,
+   24096.0,
+   -10112.0
+  ],
+  "used_in": [
+   "QuestFieryWings_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "097": {
+  "rect": [
+   22656.0,
+   -10848.0,
+   23072.0,
+   -10432.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "098": {
+  "rect": [
+   22944.0,
+   -11488.0,
+   23168.0,
+   -10944.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "099": {
+  "rect": [
+   23328.0,
+   -11296.0,
+   23840.0,
+   -11136.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "100": {
+  "rect": [
+   21408.0,
+   -11584.0,
+   21728.0,
+   -10848.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "101": {
+  "rect": [
+   21696.0,
+   -10816.0,
+   22112.0,
+   -10176.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "102": {
+  "rect": [
+   20832.0,
+   -10944.0,
+   21152.0,
+   -10400.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "103": {
+  "rect": [
+   24480.0,
+   -11424.0,
+   25120.0,
+   -10976.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "104": {
+  "rect": [
+   24576.0,
+   -12096.0,
+   24800.0,
+   -11552.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "105": {
+  "rect": [
+   26336.0,
+   -13248.0,
+   26688.0,
+   -12608.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "106": {
+  "rect": [
+   25024.0,
+   -12192.0,
+   25408.0,
+   -11840.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "107": {
+  "rect": [
+   27488.0,
+   -14336.0,
+   28224.0,
+   -13408.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "108": {
+  "rect": [
+   26240.0,
+   -14464.0,
+   26528.0,
+   -13888.0
+  ],
+  "used_in": [
+   "QuestFieryWings_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "109": {
+  "rect": [
+   26336.0,
+   -15264.0,
+   27200.0,
+   -14848.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "110": {
+  "rect": [
+   27648.0,
+   -15776.0,
+   28128.0,
+   -15136.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "111": {
+  "rect": [
+   27040.0,
+   -16704.0,
+   27680.0,
+   -16096.0
+  ],
+  "used_in": [
+   "QuestFieryWings_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "112": {
+  "rect": [
+   26656.0,
+   -16864.0,
+   26944.0,
+   -16544.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "113": {
+  "rect": [
+   26208.0,
+   -16256.0,
+   26464.0,
+   -15904.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "114": {
+  "rect": [
+   18272.0,
+   -13952.0,
+   18784.0,
+   -13440.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "115": {
+  "rect": [
+   19680.0,
+   -16832.0,
+   20416.0,
+   -16544.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "116": {
+  "rect": [
+   19200.0,
+   -6400.0,
+   19296.0,
+   -6304.0
+  ],
+  "used_in": [
+   "Trig_Cid_Berserk_Aftermath_Actions",
+   "Trig_Mid_Freed_Actions",
+   "Story10_Apply"
+  ]
+ },
+ "117": {
+  "rect": [
+   27552.0,
+   -20320.0,
+   28096.0,
+   -19712.0
+  ],
+  "used_in": [
+   "Register_DarkBrothers_Appear"
+  ]
+ },
+ "118": {
+  "rect": [
+   17632.0,
+   -1536.0,
+   17984.0,
+   -832.0
+  ],
+  "used_in": [
+   "Register_DarkEden_Appear"
+  ]
+ },
+ "119": {
+  "rect": [
+   16960.0,
+   -960.0,
+   17056.0,
+   -864.0
+  ],
+  "used_in": [
+   "Trig_DarkEden_Appear_Actions",
+   "Trig_DarkEden_Death_PanCameraToArea"
+  ]
+ },
+ "120": {
+  "rect": [
+   24608.0,
+   -11232.0,
+   25056.0,
+   -10720.0
+  ],
+  "used_in": [
+   "Register_DarkIfrit_Appear"
+  ]
+ },
+ "121": {
+  "rect": [
+   22560.0,
+   -18688.0,
+   23104.0,
+   -18208.0
+  ],
+  "used_in": [
+   "Register_DarkLeviathan_Appear"
+  ]
+ },
+ "122": {
+  "rect": [
+   27936.0,
+   -19872.0,
+   28064.0,
+   -19744.0
+  ],
+  "used_in": []
+ },
+ "123": {
+  "rect": [
+   480.0,
+   -13472.0,
+   1536.0,
+   -12704.0
+  ],
+  "used_in": [
+   "Trig_DarkPhoenix_Appear_InPhoenixRect",
+   "Trig_DarkPhoenix_Appear_Conditions"
+  ]
+ },
+ "124": {
+  "rect": [
+   12864.0,
+   -3296.0,
+   13504.0,
+   -2016.0
+  ],
+  "used_in": [
+   "Trig_DarkQuezacotl_Appear_InQuezacotlRect",
+   "Trig_DarkQuezacotl_Appear_Conditions"
+  ]
+ },
+ "125": {
+  "rect": [
+   27936.0,
+   -20096.0,
+   28064.0,
+   -19968.0
+  ],
+  "used_in": []
+ },
+ "126": {
+  "rect": [
+   25504.0,
+   -4416.0,
+   25888.0,
+   -4064.0
+  ],
+  "used_in": [
+   "Register_DarkShiva_Appear"
+  ]
+ },
+ "127": {
+  "rect": [
+   2912.0,
+   -4480.0,
+   3520.0,
+   -3648.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "128": {
+  "rect": [
+   -1952.0,
+   -1376.0,
+   -1440.0,
+   -832.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "129": {
+  "rect": [
+   -1440.0,
+   -1408.0,
+   -448.0,
+   -576.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "130": {
+  "rect": [
+   -480.0,
+   -1376.0,
+   416.0,
+   -640.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "131": {
+  "rect": [
+   416.0,
+   -1408.0,
+   864.0,
+   -704.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "132": {
+  "rect": [
+   864.0,
+   -1792.0,
+   2208.0,
+   -640.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "133": {
+  "rect": [
+   2432.0,
+   -1728.0,
+   2944.0,
+   -672.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "134": {
+  "rect": [
+   1632.0,
+   -2304.0,
+   2688.0,
+   -1824.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "135": {
+  "rect": [
+   2080.0,
+   -2752.0,
+   2784.0,
+   -2400.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "136": {
+  "rect": [
+   2336.0,
+   -3360.0,
+   3392.0,
+   -2880.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "137": {
+  "rect": [
+   2016.0,
+   -4352.0,
+   2848.0,
+   -3904.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "138": {
+  "rect": [
+   1856.0,
+   -5056.0,
+   2816.0,
+   -4384.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "139": {
+  "rect": [
+   1440.0,
+   -5632.0,
+   2720.0,
+   -5120.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "140": {
+  "rect": [
+   800.0,
+   -6528.0,
+   2272.0,
+   -5824.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "141": {
+  "rect": [
+   608.0,
+   -7136.0,
+   1824.0,
+   -6528.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "142": {
+  "rect": [
+   736.0,
+   -8000.0,
+   1408.0,
+   -7168.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "143": {
+  "rect": [
+   672.0,
+   -8992.0,
+   1280.0,
+   -8032.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "144": {
+  "rect": [
+   704.0,
+   -9856.0,
+   1632.0,
+   -9024.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "145": {
+  "rect": [
+   800.0,
+   -10688.0,
+   1632.0,
+   -9888.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "146": {
+  "rect": [
+   1760.0,
+   -10624.0,
+   2624.0,
+   -9632.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "147": {
+  "rect": [
+   800.0,
+   -11168.0,
+   2368.0,
+   -10752.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "148": {
+  "rect": [
+   1056.0,
+   -11968.0,
+   2080.0,
+   -11488.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "149": {
+  "rect": [
+   1088.0,
+   -12928.0,
+   2080.0,
+   -12160.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "150": {
+  "rect": [
+   1120.0,
+   -13952.0,
+   2048.0,
+   -12928.0
+  ],
+  "used_in": [
+   "QuestAnnoyingMonster_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "151": {
+  "rect": [
+   1152.0,
+   -14688.0,
+   2048.0,
+   -14048.0
+  ],
+  "used_in": [
+   "Trig_Cine_ScryingVision_Actions",
+   "Trig_Boss_Gafgarion_Death_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "152": {
+  "rect": [
+   2272.0,
+   -16384.0,
+   3616.0,
+   -15392.0
+  ],
+  "used_in": [
+   "Trig_Cine_ScryingVision_Actions",
+   "Trig_Boss_Gafgarion_Death_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "153": {
+  "rect": [
+   2272.0,
+   -15360.0,
+   2560.0,
+   -14624.0
+  ],
+  "used_in": [
+   "Trig_Cine_ScryingVision_Actions",
+   "Trig_Boss_Gafgarion_Death_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "154": {
+  "rect": [
+   3776.0,
+   -16448.0,
+   4608.0,
+   -14848.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "155": {
+  "rect": [
+   4736.0,
+   -16512.0,
+   5248.0,
+   -15264.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "156": {
+  "rect": [
+   5344.0,
+   -16448.0,
+   6464.0,
+   -15456.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "157": {
+  "rect": [
+   6656.0,
+   -16512.0,
+   7456.0,
+   -15168.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "158": {
+  "rect": [
+   7904.0,
+   -16576.0,
+   8384.0,
+   -15072.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "159": {
+  "rect": [
+   8896.0,
+   -16512.0,
+   9408.0,
+   -15296.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "160": {
+  "rect": [
+   9536.0,
+   -16544.0,
+   9952.0,
+   -15424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "161": {
+  "rect": [
+   10112.0,
+   -16544.0,
+   10720.0,
+   -15968.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "162": {
+  "rect": [
+   10944.0,
+   -16544.0,
+   11776.0,
+   -15968.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "163": {
+  "rect": [
+   11968.0,
+   -18016.0,
+   13312.0,
+   -16384.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "164": {
+  "rect": [
+   12000.0,
+   -18880.0,
+   13312.0,
+   -18080.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "165": {
+  "rect": [
+   13344.0,
+   -18880.0,
+   14880.0,
+   -17632.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "166": {
+  "rect": [
+   13408.0,
+   -17536.0,
+   14944.0,
+   -16384.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "167": {
+  "rect": [
+   15136.0,
+   -19328.0,
+   15648.0,
+   -16448.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "168": {
+  "rect": [
+   15808.0,
+   -19488.0,
+   16576.0,
+   -18368.0
+  ],
+  "used_in": []
+ },
+ "169": {
+  "rect": [
+   16960.0,
+   -19840.0,
+   17728.0,
+   -18752.0
+  ],
+  "used_in": []
+ },
+ "170": {
+  "rect": [
+   17824.0,
+   -21024.0,
+   19104.0,
+   -19424.0
+  ],
+  "used_in": []
+ },
+ "171": {
+  "rect": [
+   19296.0,
+   -21056.0,
+   21056.0,
+   -19616.0
+  ],
+  "used_in": []
+ },
+ "172": {
+  "rect": [
+   21280.0,
+   -21024.0,
+   22560.0,
+   -19520.0
+  ],
+  "used_in": []
+ },
+ "173": {
+  "rect": [
+   22624.0,
+   -20992.0,
+   23040.0,
+   -19168.0
+  ],
+  "used_in": []
+ },
+ "174": {
+  "rect": [
+   22208.0,
+   -22048.0,
+   23616.0,
+   -21216.0
+  ],
+  "used_in": []
+ },
+ "175": {
+  "rect": [
+   22624.0,
+   -23296.0,
+   23776.0,
+   -22240.0
+  ],
+  "used_in": []
+ },
+ "176": {
+  "rect": [
+   23136.0,
+   -24864.0,
+   23904.0,
+   -23616.0
+  ],
+  "used_in": []
+ },
+ "177": {
+  "rect": [
+   23008.0,
+   -25888.0,
+   23776.0,
+   -25184.0
+  ],
+  "used_in": []
+ },
+ "178": {
+  "rect": [
+   21728.0,
+   -25920.0,
+   22784.0,
+   -25216.0
+  ],
+  "used_in": []
+ },
+ "179": {
+  "rect": [
+   20448.0,
+   -25792.0,
+   21344.0,
+   -25280.0
+  ],
+  "used_in": []
+ },
+ "180": {
+  "rect": [
+   19424.0,
+   -25280.0,
+   20256.0,
+   -24384.0
+  ],
+  "used_in": []
+ },
+ "181": {
+  "rect": [
+   18784.0,
+   -24192.0,
+   19712.0,
+   -23296.0
+  ],
+  "used_in": []
+ },
+ "182": {
+  "rect": [
+   16192.0,
+   -832.0,
+   16320.0,
+   -704.0
+  ],
+  "used_in": [
+   "Trig_Eden_Summon_Actions"
+  ]
+ },
+ "183": {
+  "rect": [
+   11520.0,
+   -10176.0,
+   12864.0,
+   -9536.0
+  ],
+  "used_in": [
+   "Trig_Cid_Talk_FindMid_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "184": {
+  "rect": [
+   16992.0,
+   -11168.0,
+   17568.0,
+   -10688.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "185": {
+  "rect": [
+   13088.0,
+   -10112.0,
+   13984.0,
+   -8544.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "186": {
+  "rect": [
+   14304.0,
+   -11872.0,
+   15424.0,
+   -10432.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "187": {
+  "rect": [
+   13760.0,
+   -13696.0,
+   14624.0,
+   -11872.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "188": {
+  "rect": [
+   12064.0,
+   -12640.0,
+   13536.0,
+   -11904.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "189": {
+  "rect": [
+   15104.0,
+   -14848.0,
+   16128.0,
+   -14016.0
+  ],
+  "used_in": [
+   "Trig_Cine_StoneBreaks_Actions",
+   "Trig_Cine_StoneBreaks_Alt_Actions",
+   "Trig_Turks_Give_Flute_Actions",
+   "Trig_Cid_Talk_AoMadoushi_Actions",
+   "Trig_Quest_EyeOfJenova_PickUp_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "190": {
+  "rect": [
+   16768.0,
+   -12576.0,
+   18016.0,
+   -11872.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "191": {
+  "rect": [
+   15456.0,
+   -11744.0,
+   16960.0,
+   -11232.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "192": {
+  "rect": [
+   16224.0,
+   -10496.0,
+   16576.0,
+   -9792.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "193": {
+  "rect": [
+   14688.0,
+   -10368.0,
+   15616.0,
+   -8512.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "194": {
+  "rect": [
+   13568.0,
+   -8480.0,
+   14464.0,
+   -7840.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "195": {
+  "rect": [
+   17376.0,
+   -10720.0,
+   18176.0,
+   -9760.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "196": {
+  "rect": [
+   16512.0,
+   -9312.0,
+   16768.0,
+   -8448.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "197": {
+  "rect": [
+   18240.0,
+   -11904.0,
+   18816.0,
+   -10016.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "198": {
+  "rect": [
+   12768.0,
+   -13280.0,
+   13344.0,
+   -12800.0
+  ],
+  "used_in": [
+   "Trig_Cid_Talk_MidReturned_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "199": {
+  "rect": [
+   14432.0,
+   -7584.0,
+   15616.0,
+   -7296.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "200": {
+  "rect": [
+   15232.0,
+   -12960.0,
+   16064.0,
+   -12480.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "201": {
+  "rect": [
+   9344.0,
+   -13120.0,
+   10272.0,
+   -12384.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "202": {
+  "rect": [
+   9280.0,
+   -13696.0,
+   10272.0,
+   -13120.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "203": {
+  "rect": [
+   10272.0,
+   -14176.0,
+   10848.0,
+   -12544.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "204": {
+  "rect": [
+   7872.0,
+   -13056.0,
+   8864.0,
+   -12384.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "205": {
+  "rect": [
+   8864.0,
+   -12896.0,
+   9344.0,
+   -12064.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "206": {
+  "rect": [
+   9888.0,
+   -12288.0,
+   10464.0,
+   -11808.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "207": {
+  "rect": [
+   9344.0,
+   -12288.0,
+   9600.0,
+   -11776.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "208": {
+  "rect": [
+   9280.0,
+   -11744.0,
+   10112.0,
+   -10880.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Respawn_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "209": {
+  "rect": [
+   8544.0,
+   -11104.0,
+   9216.0,
+   -10560.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "210": {
+  "rect": [
+   7840.0,
+   -11424.0,
+   8480.0,
+   -10560.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "211": {
+  "rect": [
+   7040.0,
+   -11424.0,
+   7840.0,
+   -10496.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "212": {
+  "rect": [
+   8224.0,
+   -12352.0,
+   8704.0,
+   -11424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "213": {
+  "rect": [
+   7296.0,
+   -11840.0,
+   7648.0,
+   -11424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "214": {
+  "rect": [
+   6336.0,
+   -11168.0,
+   6976.0,
+   -10336.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "215": {
+  "rect": [
+   4320.0,
+   -10752.0,
+   4928.0,
+   -10144.0
+  ],
+  "used_in": [
+   "QuestPhoenix_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "216": {
+  "rect": [
+   4288.0,
+   -11456.0,
+   5024.0,
+   -10752.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "217": {
+  "rect": [
+   4640.0,
+   -12192.0,
+   5440.0,
+   -11424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "218": {
+  "rect": [
+   5216.0,
+   -12992.0,
+   5888.0,
+   -12160.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "219": {
+  "rect": [
+   5888.0,
+   -13440.0,
+   6432.0,
+   -12448.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "220": {
+  "rect": [
+   4384.0,
+   -13280.0,
+   5888.0,
+   -13024.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "221": {
+  "rect": [
+   4608.0,
+   -13536.0,
+   5152.0,
+   -13344.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "222": {
+  "rect": [
+   3840.0,
+   -13024.0,
+   4416.0,
+   -12256.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "223": {
+  "rect": [
+   4416.0,
+   -12992.0,
+   4768.0,
+   -12672.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "224": {
+  "rect": [
+   16160.0,
+   -7328.0,
+   16960.0,
+   -6592.0
+  ],
+  "used_in": [
+   "Register_Zone1_Leash",
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "225": {
+  "rect": [
+   15616.0,
+   -4000.0,
+   16288.0,
+   -3424.0
+  ],
+  "used_in": [
+   "Register_Zone4_Leash",
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "226": {
+  "rect": [
+   17152.0,
+   -7008.0,
+   17984.0,
+   -6368.0
+  ],
+  "used_in": []
+ },
+ "227": {
+  "rect": [
+   18592.0,
+   -9120.0,
+   18720.0,
+   -8992.0
+  ],
+  "used_in": [
+   "Curse_UseItem"
+  ]
+ },
+ "228": {
+  "rect": [
+   16576.0,
+   -4352.0,
+   16672.0,
+   -4256.0
+  ],
+  "used_in": [
+   "Trig_Quest_EidolonChallenge_Count_Actions"
+  ]
+ },
+ "229": {
+  "rect": [
+   7904.0,
+   -20544.0,
+   8096.0,
+   -20352.0
+  ],
+  "used_in": [
+   "Trig_Eidolon_Leviathan_Ambush_Actions"
+  ]
+ },
+ "230": {
+  "rect": [
+   12800.0,
+   -640.0,
+   13024.0,
+   -480.0
+  ],
+  "used_in": []
+ },
+ "231": {
+  "rect": [
+   2496.0,
+   -12960.0,
+   3488.0,
+   -11232.0
+  ],
+  "used_in": [
+   "Register_Eidolon_Leviathan_Ambush"
+  ]
+ },
+ "232": {
+  "rect": [
+   8288.0,
+   -24704.0,
+   8480.0,
+   -24288.0
+  ],
+  "used_in": [
+   "Trig_ArenaResources_Start_Actions",
+   "Trig_ArenaResources_ShipLost_Actions"
+  ]
+ },
+ "233": {
+  "rect": [
+   544.0,
+   -25792.0,
+   672.0,
+   -25664.0
+  ],
+  "used_in": [
+   "Trig_ArenaResources_Complete_Actions"
+  ]
+ },
+ "234": {
+  "rect": [
+   18912.0,
+   -6400.0,
+   19008.0,
+   -6304.0
+  ],
+  "used_in": [
+   "Trig_Mid_Freed_Actions",
+   "Story13_PrepareMid",
+   "Story10_Apply"
+  ]
+ },
+ "235": {
+  "rect": [
+   16160.0,
+   -4224.0,
+   16384.0,
+   -4032.0
+  ],
+  "used_in": [
+   "Trig_Quest_Brothers_Defeated_Actions",
+   "Trig_Quest_Rematch_Complete_Actions"
+  ]
+ },
+ "236": {
+  "rect": [
+   12416.0,
+   256.0,
+   12640.0,
+   448.0
+  ],
+  "used_in": [
+   "Trig_Quest_Brothers_Defeated_Actions",
+   "Trig_Quest_Rematch_Start_Actions",
+   "Trig_Quest_Rematch_Complete_Actions"
+  ]
+ },
+ "237": {
+  "rect": [
+   18496.0,
+   -5024.0,
+   18688.0,
+   -4800.0
+  ],
+  "used_in": [
+   "Trig_MithrilGolem_Prepare_Actions"
+  ]
+ },
+ "238": {
+  "rect": [
+   2848.0,
+   -6560.0,
+   4576.0,
+   -6176.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "239": {
+  "rect": [
+   3360.0,
+   -6080.0,
+   4672.0,
+   -5408.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "240": {
+  "rect": [
+   2912.0,
+   -5280.0,
+   4128.0,
+   -4576.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "241": {
+  "rect": [
+   4256.0,
+   -5152.0,
+   4608.0,
+   -3904.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "242": {
+  "rect": [
+   4416.0,
+   -3200.0,
+   4864.0,
+   -2016.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "243": {
+  "rect": [
+   2976.0,
+   -1984.0,
+   4160.0,
+   -1312.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "244": {
+  "rect": [
+   5056.0,
+   -5696.0,
+   5504.0,
+   -5152.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "245": {
+  "rect": [
+   5376.0,
+   -7200.0,
+   5920.0,
+   -6304.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "246": {
+  "rect": [
+   5472.0,
+   -8000.0,
+   6048.0,
+   -7456.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "247": {
+  "rect": [
+   6304.0,
+   -7680.0,
+   7200.0,
+   -7488.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "248": {
+  "rect": [
+   7360.0,
+   -7776.0,
+   7776.0,
+   -6752.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "249": {
+  "rect": [
+   6400.0,
+   -6976.0,
+   7232.0,
+   -6208.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "250": {
+  "rect": [
+   8224.0,
+   -8096.0,
+   9056.0,
+   -7808.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "251": {
+  "rect": [
+   9248.0,
+   -7584.0,
+   9696.0,
+   -7136.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "252": {
+  "rect": [
+   9536.0,
+   -8096.0,
+   10208.0,
+   -7744.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "253": {
+  "rect": [
+   10688.0,
+   -5728.0,
+   11296.0,
+   -5088.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "254": {
+  "rect": [
+   11008.0,
+   -7488.0,
+   11808.0,
+   -7040.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "255": {
+  "rect": [
+   10240.0,
+   -7104.0,
+   10784.0,
+   -6496.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "256": {
+  "rect": [
+   12128.0,
+   -8288.0,
+   12736.0,
+   -7424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "257": {
+  "rect": [
+   12960.0,
+   -7136.0,
+   13600.0,
+   -5952.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "258": {
+  "rect": [
+   11488.0,
+   -6848.0,
+   12288.0,
+   -6336.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "259": {
+  "rect": [
+   10304.0,
+   -6272.0,
+   11232.0,
+   -5792.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "260": {
+  "rect": [
+   11776.0,
+   -5632.0,
+   12448.0,
+   -4928.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "261": {
+  "rect": [
+   13824.0,
+   -6752.0,
+   14432.0,
+   -6080.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "262": {
+  "rect": [
+   12768.0,
+   -5824.0,
+   13888.0,
+   -5408.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "263": {
+  "rect": [
+   14560.0,
+   -6592.0,
+   15168.0,
+   -5920.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "264": {
+  "rect": [
+   14976.0,
+   -5632.0,
+   15392.0,
+   -4352.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "265": {
+  "rect": [
+   14528.0,
+   -2880.0,
+   15616.0,
+   -1056.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "266": {
+  "rect": [
+   13792.0,
+   -3264.0,
+   14368.0,
+   -1984.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "267": {
+  "rect": [
+   13920.0,
+   -3808.0,
+   14432.0,
+   -3424.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "268": {
+  "rect": [
+   15744.0,
+   -1760.0,
+   16704.0,
+   -1120.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "269": {
+  "rect": [
+   16288.0,
+   224.0,
+   17088.0,
+   1344.0
+  ],
+  "used_in": [
+   "QuestAnnoyingMonster_Started",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "270": {
+  "rect": [
+   15456.0,
+   160.0,
+   15744.0,
+   800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "271": {
+  "rect": [
+   14336.0,
+   704.0,
+   15168.0,
+   1440.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "272": {
+  "rect": [
+   14144.0,
+   -1056.0,
+   14368.0,
+   160.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "273": {
+  "rect": [
+   14720.0,
+   -896.0,
+   15200.0,
+   -576.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "274": {
+  "rect": [
+   15808.0,
+   1824.0,
+   16864.0,
+   2464.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "275": {
+  "rect": [
+   17024.0,
+   2304.0,
+   17504.0,
+   2656.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "276": {
+  "rect": [
+   14336.0,
+   1664.0,
+   15584.0,
+   2656.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "277": {
+  "rect": [
+   13344.0,
+   1888.0,
+   14208.0,
+   2784.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "278": {
+  "rect": [
+   12096.0,
+   1728.0,
+   13120.0,
+   2464.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "279": {
+  "rect": [
+   10944.0,
+   1728.0,
+   11968.0,
+   2432.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "280": {
+  "rect": [
+   9888.0,
+   1696.0,
+   10656.0,
+   2400.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "281": {
+  "rect": [
+   9120.0,
+   1728.0,
+   9632.0,
+   2304.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "282": {
+  "rect": [
+   9536.0,
+   608.0,
+   9824.0,
+   1248.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "283": {
+  "rect": [
+   10112.0,
+   -224.0,
+   10368.0,
+   160.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "284": {
+  "rect": [
+   10848.0,
+   160.0,
+   11200.0,
+   288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "285": {
+  "rect": [
+   11968.0,
+   -512.0,
+   12224.0,
+   288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "286": {
+  "rect": [
+   12512.0,
+   -1280.0,
+   12992.0,
+   -736.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "287": {
+  "rect": [
+   11552.0,
+   -1120.0,
+   12192.0,
+   -768.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "288": {
+  "rect": [
+   10880.0,
+   -1024.0,
+   11296.0,
+   -736.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "289": {
+  "rect": [
+   9952.0,
+   -800.0,
+   10368.0,
+   -576.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "290": {
+  "rect": [
+   8288.0,
+   -1056.0,
+   8704.0,
+   -704.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "291": {
+  "rect": [
+   7840.0,
+   -1376.0,
+   8192.0,
+   -1120.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "292": {
+  "rect": [
+   7232.0,
+   -1504.0,
+   7648.0,
+   -1184.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "293": {
+  "rect": [
+   6816.0,
+   -768.0,
+   7072.0,
+   -192.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "294": {
+  "rect": [
+   7264.0,
+   -96.0,
+   7680.0,
+   800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "295": {
+  "rect": [
+   7456.0,
+   1568.0,
+   7776.0,
+   1888.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "296": {
+  "rect": [
+   8384.0,
+   2176.0,
+   9088.0,
+   2880.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "297": {
+  "rect": [
+   7648.0,
+   2368.0,
+   8064.0,
+   2784.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "298": {
+  "rect": [
+   6528.0,
+   2464.0,
+   7264.0,
+   2848.0
+  ],
+  "used_in": [
+   "Trig_KalmSiege_DemonRecover_Actions",
+   "Trig_KalmSiege1_Fail_Actions",
+   "Trig_KalmSiege2_SouthWave_Actions",
+   "Trig_KalmSiege2_DemonFlee_Actions",
+   "Trig_KalmSiege2_Fail_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "299": {
+  "rect": [
+   5888.0,
+   1952.0,
+   6208.0,
+   2816.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "300": {
+  "rect": [
+   6400.0,
+   1088.0,
+   6688.0,
+   1408.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "301": {
+  "rect": [
+   5312.0,
+   1280.0,
+   5600.0,
+   1952.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "302": {
+  "rect": [
+   5312.0,
+   352.0,
+   5920.0,
+   1152.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "303": {
+  "rect": [
+   6464.0,
+   352.0,
+   6784.0,
+   800.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "304": {
+  "rect": [
+   6752.0,
+   -4768.0,
+   7072.0,
+   -3680.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "305": {
+  "rect": [
+   5824.0,
+   -3264.0,
+   6656.0,
+   -2048.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "306": {
+  "rect": [
+   5984.0,
+   -4256.0,
+   6688.0,
+   -3520.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "307": {
+  "rect": [
+   5440.0,
+   -5056.0,
+   6336.0,
+   -4448.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "308": {
+  "rect": [
+   6624.0,
+   -5792.0,
+   7296.0,
+   -5472.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "309": {
+  "rect": [
+   7744.0,
+   -5856.0,
+   8384.0,
+   -5536.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "310": {
+  "rect": [
+   7648.0,
+   -5024.0,
+   8288.0,
+   -3968.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "311": {
+  "rect": [
+   7520.0,
+   -3808.0,
+   8032.0,
+   -2848.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "312": {
+  "rect": [
+   8352.0,
+   -3744.0,
+   8736.0,
+   -3136.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "313": {
+  "rect": [
+   8928.0,
+   -4352.0,
+   9408.0,
+   -3616.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "314": {
+  "rect": [
+   9024.0,
+   -5376.0,
+   9344.0,
+   -4736.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "315": {
+  "rect": [
+   8512.0,
+   -5728.0,
+   8928.0,
+   -5216.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "316": {
+  "rect": [
+   9760.0,
+   -5824.0,
+   10144.0,
+   -5376.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "317": {
+  "rect": [
+   10144.0,
+   -5152.0,
+   10560.0,
+   -4704.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "318": {
+  "rect": [
+   9824.0,
+   -7232.0,
+   10144.0,
+   -6912.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "319": {
+  "rect": [
+   9184.0,
+   -6720.0,
+   9632.0,
+   -5792.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "320": {
+  "rect": [
+   7008.0,
+   -3360.0,
+   7488.0,
+   -2976.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "321": {
+  "rect": [
+   11776.0,
+   -3072.0,
+   12672.0,
+   -2496.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "322": {
+  "rect": [
+   10848.0,
+   -3232.0,
+   11552.0,
+   -2368.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "323": {
+  "rect": [
+   6048.0,
+   -21664.0,
+   7840.0,
+   -20576.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "324": {
+  "rect": [
+   3712.0,
+   -20352.0,
+   4736.0,
+   -19872.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "325": {
+  "rect": [
+   4736.0,
+   -20608.0,
+   5856.0,
+   -19392.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "326": {
+  "rect": [
+   6272.0,
+   -20576.0,
+   7264.0,
+   -19840.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "327": {
+  "rect": [
+   3264.0,
+   -21664.0,
+   4576.0,
+   -20352.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "328": {
+  "rect": [
+   1920.0,
+   -21760.0,
+   2912.0,
+   -21280.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "329": {
+  "rect": [
+   2400.0,
+   -21216.0,
+   3264.0,
+   -20608.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "330": {
+  "rect": [
+   2656.0,
+   -22944.0,
+   4160.0,
+   -21856.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "331": {
+  "rect": [
+   4992.0,
+   -21920.0,
+   5824.0,
+   -21120.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "332": {
+  "rect": [
+   4960.0,
+   -23584.0,
+   5856.0,
+   -22240.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "333": {
+  "rect": [
+   5792.0,
+   -24256.0,
+   6432.0,
+   -23584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "334": {
+  "rect": [
+   2912.0,
+   -24192.0,
+   4288.0,
+   -23392.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "335": {
+  "rect": [
+   1568.0,
+   -23744.0,
+   2816.0,
+   -23104.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "336": {
+  "rect": [
+   2656.0,
+   -25120.0,
+   3584.0,
+   -24288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "337": {
+  "rect": [
+   1920.0,
+   -25536.0,
+   2240.0,
+   -23840.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "338": {
+  "rect": [
+   1952.0,
+   -26496.0,
+   2752.0,
+   -25536.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "339": {
+  "rect": [
+   2912.0,
+   -26560.0,
+   4096.0,
+   -25376.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "340": {
+  "rect": [
+   4128.0,
+   -27136.0,
+   4672.0,
+   -25696.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "341": {
+  "rect": [
+   5088.0,
+   -26208.0,
+   6272.0,
+   -25632.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "342": {
+  "rect": [
+   5856.0,
+   -25504.0,
+   6944.0,
+   -24448.0
+  ],
+  "used_in": [
+   "Trig_ArenaResources_Escort_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "343": {
+  "rect": [
+   7200.0,
+   -24672.0,
+   8224.0,
+   -23584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "344": {
+  "rect": [
+   7840.0,
+   -23584.0,
+   8480.0,
+   -21248.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "345": {
+  "rect": [
+   7168.0,
+   -26400.0,
+   7552.0,
+   -24704.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "346": {
+  "rect": [
+   6336.0,
+   -26176.0,
+   7136.0,
+   -25632.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "347": {
+  "rect": [
+   6464.0,
+   -27200.0,
+   8416.0,
+   -26560.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "348": {
+  "rect": [
+   7040.0,
+   -28288.0,
+   8032.0,
+   -27584.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "349": {
+  "rect": [
+   5312.0,
+   -27840.0,
+   6176.0,
+   -27072.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "350": {
+  "rect": [
+   4192.0,
+   -27776.0,
+   4928.0,
+   -27200.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "351": {
+  "rect": [
+   2368.0,
+   -28576.0,
+   4800.0,
+   -27808.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "352": {
+  "rect": [
+   2016.0,
+   -27776.0,
+   3104.0,
+   -26592.0
+  ],
+  "used_in": [
+   "Trig_ArenaResources_ShipMove_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "353": {
+  "rect": [
+   4224.0,
+   -23200.0,
+   4928.0,
+   -22464.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "354": {
+  "rect": [
+   11424.0,
+   -27904.0,
+   11584.0,
+   -27744.0
+  ],
+  "used_in": [
+   "Trig_Naisha_ArriveLothlorien_Actions"
+  ]
+ },
+ "355": {
+  "rect": [
+   17536.0,
+   -6304.0,
+   17696.0,
+   -6048.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "356": {
+  "rect": [
+   17600.0,
+   -8320.0,
+   17792.0,
+   -8128.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "357": {
+  "rect": [
+   21184.0,
+   -8736.0,
+   21376.0,
+   -8544.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "358": {
+  "rect": [
+   20320.0,
+   -8064.0,
+   20512.0,
+   -7872.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "359": {
+  "rect": [
+   19328.0,
+   -9184.0,
+   19520.0,
+   -8992.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "360": {
+  "rect": [
+   19392.0,
+   -7424.0,
+   19584.0,
+   -7232.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "361": {
+  "rect": [
+   21088.0,
+   -6336.0,
+   21280.0,
+   -6080.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "362": {
+  "rect": [
+   18752.0,
+   -8064.0,
+   18944.0,
+   -7872.0
+  ],
+  "used_in": [
+   "Trig_Player_Init_Actions"
+  ]
+ },
+ "363": {
+  "rect": [
+   11040.0,
+   -27168.0,
+   11488.0,
+   -26720.0
+  ],
+  "used_in": []
+ },
+ "364": {
+  "rect": [
+   12192.0,
+   -26848.0,
+   12832.0,
+   -26176.0
+  ],
+  "used_in": [
+   "Register_Zone7_Leash",
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "365": {
+  "rect": [
+   9408.0,
+   -24608.0,
+   9600.0,
+   -23904.0
+  ],
+  "used_in": [
+   "Register_Zone6_Leash"
+  ]
+ },
+ "366": {
+  "rect": [
+   19168.0,
+   2560.0,
+   19744.0,
+   3136.0
+  ],
+  "used_in": [
+   "Trig_HauntedTree_GhostRoam_Actions",
+   "Register_HauntedTree_CaptureSpirit"
+  ]
+ },
+ "367": {
+  "rect": [
+   26528.0,
+   -23136.0,
+   26944.0,
+   -22848.0
+  ],
+  "used_in": []
+ },
+ "368": {
+  "rect": [
+   26752.0,
+   -23296.0,
+   27136.0,
+   -23040.0
+  ],
+  "used_in": []
+ },
+ "369": {
+  "rect": [
+   16736.0,
+   -3904.0,
+   16832.0,
+   -3808.0
+  ],
+  "used_in": [
+   "Trig_Quest_EidolonChallenge_Count_Actions"
+  ]
+ },
+ "370": {
+  "rect": [
+   12992.0,
+   -448.0,
+   13152.0,
+   -224.0
+  ],
+  "used_in": []
+ },
+ "371": {
+  "rect": [
+   6816.0,
+   1376.0,
+   7232.0,
+   1760.0
+  ],
+  "used_in": [
+   "Register_Arena_Leash",
+   "Trig_DimensionalBoundary_OpenPortal_Actions"
+  ]
+ },
+ "372": {
+  "rect": [
+   -2016.0,
+   -5056.0,
+   -1856.0,
+   -4896.0
+  ],
+  "used_in": [
+   "Register_ArenaExpansion_GatherDust",
+   "Trig_DimensionalBoundary_OpenPortal_Actions"
+  ]
+ },
+ "373": {
+  "rect": [
+   -1760.0,
+   -27104.0,
+   992.0,
+   -24128.0
+  ],
+  "used_in": [
+   "Trig_Ping_ArenaTarget_Actions",
+   "Arena30_Waiting",
+   "Register_Arena_Enter_Region",
+   "Register_Arena_PlayerLeft",
+   "Trig_Arena_Start_Cup_IsHeroInArena",
+   "Trig_Arena_Start_Cup_AddArenaPlayer",
+   "Trig_Arena_Start_Cup_Actions",
+   "Trig_Arena_StartBattle_HeroInArena",
+   "Trig_Arena_StartBattle_AddArenaPlayer",
+   "Trig_Arena_FreezeNpcs_Actions",
+   "Trig_Wirts_Leg_Club_OutsideTowns",
+   "Trig_Wirts_Leg_Club_Actions"
+  ]
+ },
+ "374": {
+  "rect": [
+   23040.0,
+   -26336.0,
+   23424.0,
+   -25888.0
+  ],
+  "used_in": [
+   "Trig_Portal_Reveal_Actions",
+   "Register_HuntFestival_KeepAway",
+   "Story10_Apply"
+  ]
+ },
+ "375": {
+  "rect": [
+   22400.0,
+   -28512.0,
+   22816.0,
+   -28064.0
+  ],
+  "used_in": [
+   "Trig_Portal_Reveal_Actions",
+   "Story10_Apply"
+  ]
+ },
+ "376": {
+  "rect": [
+   16320.0,
+   -3872.0,
+   16544.0,
+   -3680.0
+  ],
+  "used_in": [
+   "Trig_Quest_Brothers_Defeated_Actions",
+   "Trig_Quest_Rematch_Complete_Actions"
+  ]
+ },
+ "377": {
+  "rect": [
+   12672.0,
+   256.0,
+   12896.0,
+   448.0
+  ],
+  "used_in": [
+   "Trig_Quest_Brothers_Defeated_Actions",
+   "Trig_Quest_Rematch_Start_Actions",
+   "Trig_Quest_Rematch_Complete_Actions"
+  ]
+ },
+ "378": {
+  "rect": [
+   25536.0,
+   -4320.0,
+   27264.0,
+   -3552.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "379": {
+  "rect": [
+   22080.0,
+   -6240.0,
+   22688.0,
+   -3904.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "380": {
+  "rect": [
+   23136.0,
+   -5600.0,
+   23968.0,
+   -4288.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "381": {
+  "rect": [
+   20288.0,
+   -5120.0,
+   21696.0,
+   -4096.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "382": {
+  "rect": [
+   19648.0,
+   -3872.0,
+   20096.0,
+   -1536.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "383": {
+  "rect": [
+   20160.0,
+   -3872.0,
+   20480.0,
+   -2432.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "384": {
+  "rect": [
+   18464.0,
+   -1024.0,
+   19136.0,
+   1120.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "385": {
+  "rect": [
+   24800.0,
+   -3104.0,
+   25568.0,
+   -1248.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "386": {
+  "rect": [
+   26816.0,
+   -832.0,
+   27776.0,
+   640.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "387": {
+  "rect": [
+   23616.0,
+   -192.0,
+   24736.0,
+   160.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "388": {
+  "rect": [
+   23904.0,
+   864.0,
+   24640.0,
+   1280.0
+  ],
+  "used_in": [
+   "Trig_Trickster_Decoy_Spawn_Actions",
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "389": {
+  "rect": [
+   24800.0,
+   -384.0,
+   25376.0,
+   1248.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "390": {
+  "rect": [
+   22752.0,
+   1952.0,
+   24000.0,
+   3072.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "391": {
+  "rect": [
+   23008.0,
+   352.0,
+   23776.0,
+   1024.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "392": {
+  "rect": [
+   24160.0,
+   -5152.0,
+   24864.0,
+   -3392.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "393": {
+  "rect": [
+   1280.0,
+   -27296.0,
+   1472.0,
+   -27072.0
+  ],
+  "used_in": [
+   "Trig_ArenaResources_Escort_Actions",
+   "Trig_ArenaResources_ShipMove_Actions",
+   "Register_ArenaResources_Complete"
+  ]
+ },
+ "394": {
+  "rect": [
+   22496.0,
+   -13952.0,
+   22880.0,
+   -13600.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "395": {
+  "rect": [
+   21856.0,
+   -23360.0,
+   22240.0,
+   -23008.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "396": {
+  "rect": [
+   13600.0,
+   -11328.0,
+   13984.0,
+   -10976.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "397": {
+  "rect": [
+   8992.0,
+   -10432.0,
+   9376.0,
+   -10048.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "398": {
+  "rect": [
+   17984.0,
+   -7776.0,
+   18304.0,
+   -7456.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "399": {
+  "rect": [
+   9696.0,
+   -25344.0,
+   10080.0,
+   -24960.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "400": {
+  "rect": [
+   7904.0,
+   -512.0,
+   8288.0,
+   -128.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "401": {
+  "rect": [
+   4896.0,
+   -28224.0,
+   5280.0,
+   -27872.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "402": {
+  "rect": [
+   -1568.0,
+   -9152.0,
+   -1184.0,
+   -8800.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "403": {
+  "rect": [
+   27200.0,
+   -3008.0,
+   27520.0,
+   -2656.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "404": {
+  "rect": [
+   13568.0,
+   -16000.0,
+   14624.0,
+   -14976.0
+  ],
+  "used_in": [
+   "Trig_Melaniya_Setup_Actions"
+  ]
+ },
+ "405": {
+  "rect": [
+   16512.0,
+   -4096.0,
+   16608.0,
+   -4000.0
+  ],
+  "used_in": [
+   "Trig_Quest_EidolonChallenge_Count_Actions"
+  ]
+ },
+ "406": {
+  "rect": [
+   12992.0,
+   -32.0,
+   13152.0,
+   160.0
+  ],
+  "used_in": []
+ },
+ "407": {
+  "rect": [
+   16736.0,
+   -4160.0,
+   16832.0,
+   -4064.0
+  ],
+  "used_in": [
+   "Trig_Quest_EidolonChallenge_Count_Actions"
+  ]
+ },
+ "408": {
+  "rect": [
+   12992.0,
+   -224.0,
+   13152.0,
+   -32.0
+  ],
+  "used_in": []
+ },
+ "409": {
+  "rect": [
+   1600.0,
+   -16096.0,
+   1824.0,
+   -15808.0
+  ],
+  "used_in": [
+   "Trig_Cine_ScryingVision_Actions",
+   "Register_Cine_Belias_Gafgarion"
+  ]
+ },
+ "410": {
+  "rect": [
+   -2240.0,
+   -28192.0,
+   -1920.0,
+   -27872.0
+  ],
+  "used_in": [
+   "Units_CreateNeutralPassiveBuildings"
+  ]
+ },
+ "411": {
+  "rect": [
+   10592.0,
+   -9312.0,
+   10912.0,
+   -8992.0
+  ],
+  "used_in": [
+   "Units_CreateNeutralPassiveBuildings"
+  ]
+ },
+ "412": {
+  "rect": [
+   19136.0,
+   -23104.0,
+   20288.0,
+   -21696.0
+  ],
+  "used_in": [
+   "Trig_Quest_SaveTimmy_Init_Actions"
+  ]
+ },
+ "413": {
+  "rect": [
+   19072.0,
+   -6496.0,
+   19168.0,
+   -6400.0
+  ],
+  "used_in": [
+   "Trig_KalmSiege_AITick_Actions",
+   "Trig_KalmSiege_DemonRecover_Actions",
+   "Trig_Ending_Wasteland_Actions",
+   "Trig_Cid_Berserk_Start_Actions",
+   "Trig_KalmSiege1_Fail_Actions",
+   "Trig_KalmSiege2_Fail_Actions",
+   "Trig_KalmSiege3_Fail_Actions"
+  ]
+ },
+ "414": {
+  "rect": [
+   10464.0,
+   -2496.0,
+   11008.0,
+   -2080.0
+  ],
+  "used_in": []
+ },
+ "415": {
+  "rect": [
+   3648.0,
+   -8960.0,
+   4384.0,
+   -8224.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search1_Actions",
+   "Register_GuideBook_Search1"
+  ]
+ },
+ "416": {
+  "rect": [
+   4448.0,
+   -15264.0,
+   5184.0,
+   -14528.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search2_Actions",
+   "Register_GuideBook_Search2"
+  ]
+ },
+ "417": {
+  "rect": [
+   6336.0,
+   -19840.0,
+   7072.0,
+   -19104.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search3_Actions",
+   "Register_GuideBook_Search3"
+  ]
+ },
+ "418": {
+  "rect": [
+   1760.0,
+   -19936.0,
+   3200.0,
+   -18272.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search4_Actions",
+   "Register_GuideBook_Search4"
+  ]
+ },
+ "419": {
+  "rect": [
+   24992.0,
+   -20672.0,
+   25728.0,
+   -19936.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search5_Actions",
+   "Register_GuideBook_Search5"
+  ]
+ },
+ "420": {
+  "rect": [
+   7488.0,
+   1280.0,
+   7648.0,
+   1408.0
+  ],
+  "used_in": [
+   "Trig_FrogHead_TurnIn_Actions"
+  ]
+ },
+ "421": {
+  "rect": [
+   19872.0,
+   -5696.0,
+   20000.0,
+   -5600.0
+  ],
+  "used_in": [
+   "Trig_Zeromus_Death_Actions",
+   "Trig_DimensionalBoundary_EmptyEnd_Actions"
+  ]
+ },
+ "422": {
+  "rect": [
+   14368.0,
+   352.0,
+   14496.0,
+   480.0
+  ],
+  "used_in": [
+   "Trig_Materia_Altar_Ritual_NotOnAltar",
+   "Trig_Materia_Altar_Ritual_DemiAltarFree",
+   "Trig_Materia_Altar_Ritual_Actions"
+  ]
+ },
+ "423": {
+  "rect": [
+   14560.0,
+   352.0,
+   14688.0,
+   480.0
+  ],
+  "used_in": [
+   "Trig_Materia_Altar_Ritual_NotOnAltar",
+   "Trig_Materia_Altar_Ritual_WaterAltarFree",
+   "Trig_Materia_Altar_Ritual_Actions"
+  ]
+ },
+ "424": {
+  "rect": [
+   14368.0,
+   224.0,
+   14496.0,
+   352.0
+  ],
+  "used_in": [
+   "Trig_Materia_Altar_Ritual_NotOnAltar",
+   "Trig_Materia_Altar_Ritual_QuakeAltarFree",
+   "Trig_Materia_Altar_Ritual_Actions"
+  ]
+ },
+ "425": {
+  "rect": [
+   14560.0,
+   224.0,
+   14688.0,
+   352.0
+  ],
+  "used_in": [
+   "Trig_Materia_Altar_Ritual_NotOnAltar",
+   "Trig_Materia_Altar_Ritual_AeroAltarFree",
+   "Trig_Materia_Altar_Ritual_Actions"
+  ]
+ },
+ "426": {
+  "rect": [
+   14432.0,
+   64.0,
+   14624.0,
+   192.0
+  ],
+  "used_in": [
+   "Trig_Materia_Altar_Ritual_Actions"
+  ]
+ },
+ "427": {
+  "rect": [
+   12128.0,
+   -14656.0,
+   12800.0,
+   -14208.0
+  ],
+  "used_in": []
+ },
+ "428": {
+  "rect": [
+   26080.0,
+   -3072.0,
+   27840.0,
+   -320.0
+  ],
+  "used_in": []
+ },
+ "429": {
+  "rect": [
+   24224.0,
+   1824.0,
+   25984.0,
+   3232.0
+  ],
+  "used_in": []
+ },
+ "430": {
+  "rect": [
+   20960.0,
+   1408.0,
+   22720.0,
+   2400.0
+  ],
+  "used_in": []
+ },
+ "431": {
+  "rect": [
+   20672.0,
+   2496.0,
+   22432.0,
+   3488.0
+  ],
+  "used_in": []
+ },
+ "432": {
+  "rect": [
+   20160.0,
+   -832.0,
+   21920.0,
+   160.0
+  ],
+  "used_in": []
+ },
+ "433": {
+  "rect": [
+   20832.0,
+   -1632.0,
+   22592.0,
+   -640.0
+  ],
+  "used_in": []
+ },
+ "434": {
+  "rect": [
+   21056.0,
+   -2496.0,
+   22816.0,
+   -1504.0
+  ],
+  "used_in": []
+ },
+ "435": {
+  "rect": [
+   19232.0,
+   1216.0,
+   20992.0,
+   1696.0
+  ],
+  "used_in": []
+ },
+ "436": {
+  "rect": [
+   24256.0,
+   -1280.0,
+   26016.0,
+   -288.0
+  ],
+  "used_in": []
+ },
+ "437": {
+  "rect": [
+   26144.0,
+   -9632.0,
+   28384.0,
+   -3744.0
+  ],
+  "used_in": []
+ },
+ "438": {
+  "rect": [
+   23040.0,
+   -8960.0,
+   25888.0,
+   -5984.0
+  ],
+  "used_in": []
+ },
+ "439": {
+  "rect": [
+   24448.0,
+   -5920.0,
+   26208.0,
+   -4928.0
+  ],
+  "used_in": []
+ },
+ "440": {
+  "rect": [
+   21056.0,
+   -3936.0,
+   22816.0,
+   -2944.0
+  ],
+  "used_in": []
+ },
+ "441": {
+  "rect": [
+   22880.0,
+   -3264.0,
+   24640.0,
+   -2272.0
+  ],
+  "used_in": []
+ },
+ "442": {
+  "rect": [
+   23136.0,
+   -2048.0,
+   24896.0,
+   -1056.0
+  ],
+  "used_in": []
+ },
+ "443": {
+  "rect": [
+   26848.0,
+   2080.0,
+   28608.0,
+   3424.0
+  ],
+  "used_in": []
+ },
+ "444": {
+  "rect": [
+   25536.0,
+   576.0,
+   27296.0,
+   1568.0
+  ],
+  "used_in": []
+ },
+ "445": {
+  "rect": [
+   23040.0,
+   896.0,
+   24800.0,
+   1888.0
+  ],
+  "used_in": []
+ },
+ "446": {
+  "rect": [
+   19104.0,
+   -1792.0,
+   19936.0,
+   -960.0
+  ],
+  "used_in": []
+ },
+ "447": {
+  "rect": [
+   19968.0,
+   -4960.0,
+   20416.0,
+   -2048.0
+  ],
+  "used_in": []
+ },
+ "448": {
+  "rect": [
+   9216.0,
+   -24960.0,
+   9696.0,
+   -24384.0
+  ],
+  "used_in": [
+   "Trig_Statue_Keeper_Anim_Actions"
+  ]
+ },
+ "449": {
+  "rect": [
+   10048.0,
+   -28032.0,
+   10816.0,
+   -27552.0
+  ],
+  "used_in": [
+   "Trig_Statue_Guardian_Anim_Actions"
+  ]
+ },
+ "450": {
+  "rect": [
+   -4096.0,
+   -1344.0,
+   -2240.0,
+   -608.0
+  ],
+  "used_in": []
+ },
+ "451": {
+  "rect": [
+   -4032.0,
+   -1920.0,
+   -2848.0,
+   -1376.0
+  ],
+  "used_in": []
+ },
+ "452": {
+  "rect": [
+   -3360.0,
+   -20032.0,
+   2848.0,
+   -17248.0
+  ],
+  "used_in": []
+ },
+ "453": {
+  "rect": [
+   -3360.0,
+   -23232.0,
+   1216.0,
+   -19968.0
+  ],
+  "used_in": []
+ },
+ "454": {
+  "rect": [
+   -3488.0,
+   -20000.0,
+   2720.0,
+   -17216.0
+  ],
+  "used_in": [
+   "Trig_MagicUrn_Open_Cond_InDarkArea",
+   "Trig_MagicUrn_Open_Cond_InDarkAreaWrap",
+   "Trig_MagicUrn_Open_Actions"
+  ]
+ },
+ "455": {
+  "rect": [
+   -3168.0,
+   -23232.0,
+   1248.0,
+   -19904.0
+  ],
+  "used_in": [
+   "Trig_MagicUrn_Open_Cond_InDarkArea",
+   "Trig_MagicUrn_Open_Cond_InDarkAreaWrap",
+   "Trig_MagicUrn_Open_Actions"
+  ]
+ },
+ "456": {
+  "rect": [
+   -2720.0,
+   -19584.0,
+   -2336.0,
+   -19232.0
+  ],
+  "used_in": [
+   "Trig_Teleporters_Command_Actions",
+   "Travel_InitDestinations"
+  ]
+ },
+ "457": {
+  "rect": [
+   -3840.0,
+   -5632.0,
+   -3584.0,
+   -5376.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "458": {
+  "rect": [
+   -928.0,
+   -3328.0,
+   -736.0,
+   -3136.0
+  ],
+  "used_in": [
+   "Trig_Arena_Leash_Actions",
+   "Trig_Zeromus_Encounter_PullUnitToCenter",
+   "Trig_Zeromus_Encounter_Actions",
+   "Trig_AlmightyShinra_Cinematic_Actions",
+   "Trig_DimensionalBoundary_OpenPortal_Actions"
+  ]
+ },
+ "459": {
+  "rect": [
+   -1312.0,
+   -3712.0,
+   -1120.0,
+   -3520.0
+  ],
+  "used_in": [
+   "Trig_Zeromus_Death_Actions",
+   "Trig_AlmightyShinra_Cinematic_Actions",
+   "Trig_DimensionalBoundary_EmptyEnd_Actions"
+  ]
+ },
+ "460": {
+  "rect": [
+   9088.0,
+   -28672.0,
+   17312.0,
+   -22144.0
+  ],
+  "used_in": []
+ },
+ "461": {
+  "rect": [
+   17216.0,
+   -28672.0,
+   23264.0,
+   -27200.0
+  ],
+  "used_in": []
+ },
+ "462": {
+  "rect": [
+   17248.0,
+   -27168.0,
+   18912.0,
+   -25088.0
+  ],
+  "used_in": []
+ },
+ "463": {
+  "rect": [
+   9152.0,
+   -22304.0,
+   16224.0,
+   -20224.0
+  ],
+  "used_in": []
+ },
+ "464": {
+  "rect": [
+   -1472.0,
+   -17792.0,
+   -704.0,
+   -16512.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "465": {
+  "rect": [
+   -864.0,
+   -18720.0,
+   -96.0,
+   -18112.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "466": {
+  "rect": [
+   128.0,
+   -19456.0,
+   896.0,
+   -18784.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "467": {
+  "rect": [
+   64.0,
+   -21120.0,
+   1024.0,
+   -20512.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "468": {
+  "rect": [
+   -1024.0,
+   -21344.0,
+   -128.0,
+   -20480.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "469": {
+  "rect": [
+   -2208.0,
+   -20896.0,
+   -1184.0,
+   -19680.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "470": {
+  "rect": [
+   -2848.0,
+   -22208.0,
+   -2080.0,
+   -20992.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "471": {
+  "rect": [
+   -1632.0,
+   -22848.0,
+   -480.0,
+   -21952.0
+  ],
+  "used_in": [
+   "Trig_Zone_Rects_Init_Actions"
+  ]
+ },
+ "472": {
+  "rect": [
+   26624.0,
+   -28032.0,
+   26752.0,
+   -27904.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_DigSpot_Nearest_Actions",
+   "Trig_Summon_Item_Dropped_ItemOutsideCircle",
+   "Trig_Summon_Item_Dropped_Actions",
+   "Trig_Boss_Penance_Summon_Actions",
+   "Trig_HolyAnkh_Waygate_Actions"
+  ]
+ },
+ "473": {
+  "rect": [
+   26624.0,
+   -27488.0,
+   26752.0,
+   -27360.0
+  ],
+  "used_in": [
+   "Trig_Boss_BlackDevil_Summon_Actions",
+   "Trig_Boss_DarkFact_Summon_Actions",
+   "Trig_Boss_Gilgamesh_Summon_Actions"
+  ]
+ },
+ "474": {
+  "rect": [
+   25024.0,
+   2656.0,
+   25408.0,
+   3040.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions",
+   "Register_IceCache_Open"
+  ]
+ },
+ "475": {
+  "rect": [
+   21728.0,
+   -24512.0,
+   21984.0,
+   -24256.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions",
+   "Trig_Rabbit_Wander_Actions"
+  ]
+ },
+ "476": {
+  "rect": [
+   6080.0,
+   -15456.0,
+   6368.0,
+   -15200.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "477": {
+  "rect": [
+   7712.0,
+   -28256.0,
+   7936.0,
+   -28000.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "478": {
+  "rect": [
+   5312.0,
+   -11584.0,
+   5696.0,
+   -11232.0
+  ],
+  "used_in": [
+   "Register_Gilgamesh_Appear"
+  ]
+ },
+ "479": {
+  "rect": [
+   5920.0,
+   -11008.0,
+   6304.0,
+   -10656.0
+  ],
+  "used_in": [
+   "Register_Gilgamesh_Appear"
+  ]
+ },
+ "480": {
+  "rect": [
+   22272.0,
+   -24416.0,
+   22400.0,
+   -24128.0
+  ],
+  "used_in": [
+   "Register_Rabbit_Wander"
+  ]
+ },
+ "481": {
+  "rect": [
+   -2880.0,
+   -5408.0,
+   -192.0,
+   -2688.0
+  ],
+  "used_in": [
+   "Trig_AlmightyShinra_Cinematic_Cond_SceneBlocked",
+   "Trig_AlmightyShinra_Cinematic_Cond_PostponeScene",
+   "Trig_AlmightyShinra_Cinematic_Actions"
+  ]
+ },
+ "482": {
+  "rect": [
+   26400.0,
+   -2464.0,
+   26592.0,
+   -2304.0
+  ],
+  "used_in": [
+   "Trig_OakaIV_NorthTreeFelled_Actions",
+   "Trig_OakaIV_SouthTreeFelled_Actions"
+  ]
+ },
+ "483": {
+  "rect": [
+   18784.0,
+   -3744.0,
+   18880.0,
+   -3648.0
+  ],
+  "used_in": [
+   "Trig_Teleport_ToKalm_Actions",
+   "Trig_Arena_Enter_Region_Actions"
+  ]
+ },
+ "484": {
+  "rect": [
+   -1312.0,
+   -24768.0,
+   -1216.0,
+   -24672.0
+  ],
+  "used_in": [
+   "Trig_Teleport_ToArena_Actions"
+  ]
+ },
+ "485": {
+  "rect": [
+   864.0,
+   -26208.0,
+   960.0,
+   -25728.0
+  ],
+  "used_in": [
+   "Register_Arena_GateWrongSide"
+  ]
+ },
+ "486": {
+  "rect": [
+   18944.0,
+   -3776.0,
+   19072.0,
+   -3648.0
+  ],
+  "used_in": []
+ },
+ "487": {
+  "rect": [
+   -896.0,
+   -15968.0,
+   128.0,
+   -15584.0
+  ],
+  "used_in": [
+   "Register_Quest_SaveTimmy_CampFlank"
+  ]
+ },
+ "488": {
+  "rect": [
+   -352.0,
+   -15584.0,
+   800.0,
+   -13792.0
+  ],
+  "used_in": [
+   "Trig_PriestX_Talk1_Actions",
+   "Trig_Quest_SaveTimmy_Init_Actions"
+  ]
+ },
+ "489": {
+  "rect": [
+   23520.0,
+   -26880.0,
+   24512.0,
+   -26048.0
+  ],
+  "used_in": [
+   "Trig_GuideBook_Search6_Actions",
+   "Register_GuideBook_Search6"
+  ]
+ },
+ "490": {
+  "rect": [
+   25760.0,
+   2240.0,
+   25888.0,
+   2368.0
+  ],
+  "used_in": [
+   "Trig_OakaIV_CutTrees_Actions",
+   "Register_OakaIV_ReachNorthTree"
+  ]
+ },
+ "491": {
+  "rect": [
+   24736.0,
+   -5472.0,
+   24864.0,
+   -5344.0
+  ],
+  "used_in": [
+   "Trig_OakaIV_CutTrees_Actions",
+   "Register_OakaIV_ReachSouthTree"
+  ]
+ },
+ "492": {
+  "rect": [
+   23840.0,
+   -9632.0,
+   24128.0,
+   -9408.0
+  ],
+  "used_in": [
+   "Trig_DarkBahamut_Riddle_PunishHero"
+  ]
+ },
+ "493": {
+  "rect": [
+   18112.0,
+   1024.0,
+   18240.0,
+   1792.0
+  ],
+  "used_in": [
+   "Trig_IcyRealm_GateOpened_Setup_Actions"
+  ]
+ },
+ "494": {
+  "rect": [
+   23200.0,
+   -9312.0,
+   23616.0,
+   -8928.0
+  ],
+  "used_in": [
+   "Trig_Boss_Belias_Rescue_Mateus_Actions",
+   "Trig_Gate_WinterKey_Unlock_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "495": {
+  "rect": [
+   23456.0,
+   -9088.0,
+   23840.0,
+   -8768.0
+  ],
+  "used_in": [
+   "Trig_Boss_Belias_Rescue_Mateus_Actions",
+   "Trig_Gate_WinterKey_Unlock_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "496": {
+  "rect": [
+   24864.0,
+   -28672.0,
+   28640.0,
+   -26592.0
+  ],
+  "used_in": [
+   "Trig_Glyph_Area_Enter_Actions",
+   "Register_Glyph_Area_Enter",
+   "Register_Arena_Enter_Eject",
+   "Register_Arena_Leave_Player",
+   "Trig_Spell_GayaRage_Damage_CasterInArena",
+   "Trig_Spell_GayaRage_Damage_Actions",
+   "Trig_Spell_Satellite_Beam_Actions",
+   "Trig_Summon_Item_Dropped_PlayerHeroInArena",
+   "Trig_Summon_Item_Dropped_CollectArenaPlayer",
+   "Trig_Arena_Abandoned_Reset_Actions",
+   "Trig_Boss_DarkFact_FactStrike_Conditions",
+   "Trig_Boss_DemiFiend_Summon_Actions",
+   "Trig_Boss_Penance_JudgmentDay_Damage_CasterInArena",
+   "Trig_Boss_Penance_JudgmentDay_Damage_Actions",
+   "Trig_Wirts_Leg_Club_OutsideTowns",
+   "Trig_Wirts_Leg_Club_Actions"
+  ]
+ },
+ "497": {
+  "rect": [
+   22432.0,
+   -9888.0,
+   28064.0,
+   -5696.0
+  ],
+  "used_in": [
+   "Trig_DarkBahamut_Riddle_HeroInPillarRect",
+   "Trig_DarkBahamut_Riddle_PunishHero"
+  ]
+ },
+ "498": {
+  "rect": [
+   20480.0,
+   -23712.0,
+   20736.0,
+   -23264.0
+  ],
+  "used_in": [
+   "Register_Quest_Caravan_HorsesVulnerable"
+  ]
+ },
+ "499": {
+  "rect": [
+   -1280.0,
+   -26496.0,
+   128.0,
+   -24704.0
+  ],
+  "used_in": [
+   "Trig_Arena_OutOfBounds_PlayerOutside",
+   "Trig_Arena_OutOfBounds_PunishPlayer",
+   "Trig_Spell_Satellite_Beam_InGroup_Actions",
+   "Trig_AlmightyShinra_Cinematic_Cond_SceneBlocked",
+   "Trig_AlmightyShinra_Cinematic_Cond_PostponeScene",
+   "Trig_AlmightyShinra_Cinematic_Actions"
+  ]
+ },
+ "500": {
+  "rect": [
+   21056.0,
+   -8480.0,
+   21184.0,
+   -8352.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "501": {
+  "rect": [
+   17312.0,
+   -4416.0,
+   17440.0,
+   -4288.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "502": {
+  "rect": [
+   14912.0,
+   -8480.0,
+   15040.0,
+   -8352.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "503": {
+  "rect": [
+   17696.0,
+   -9632.0,
+   17824.0,
+   -9504.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "504": {
+  "rect": [
+   12864.0,
+   -8576.0,
+   12992.0,
+   -8448.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "505": {
+  "rect": [
+   15520.0,
+   -12352.0,
+   15648.0,
+   -12224.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "506": {
+  "rect": [
+   13728.0,
+   -3072.0,
+   13856.0,
+   -2944.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "507": {
+  "rect": [
+   19520.0,
+   -13664.0,
+   19648.0,
+   -13536.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "508": {
+  "rect": [
+   21216.0,
+   -16800.0,
+   21344.0,
+   -16672.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "509": {
+  "rect": [
+   22080.0,
+   -11392.0,
+   22208.0,
+   -11264.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "510": {
+  "rect": [
+   23520.0,
+   -17056.0,
+   23648.0,
+   -16928.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "511": {
+  "rect": [
+   27136.0,
+   -14176.0,
+   27264.0,
+   -14048.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "512": {
+  "rect": [
+   25920.0,
+   -11008.0,
+   26048.0,
+   -10880.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "513": {
+  "rect": [
+   19936.0,
+   -24160.0,
+   20064.0,
+   -24032.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "514": {
+  "rect": [
+   9728.0,
+   -4416.0,
+   9856.0,
+   -4288.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "515": {
+  "rect": [
+   13920.0,
+   2912.0,
+   14048.0,
+   3040.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions",
+   "Trig_KalmSiege3_DemonArrive_Actions"
+  ]
+ },
+ "516": {
+  "rect": [
+   9888.0,
+   896.0,
+   10016.0,
+   1024.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "517": {
+  "rect": [
+   5408.0,
+   -2400.0,
+   5536.0,
+   -2272.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "518": {
+  "rect": [
+   5632.0,
+   -6240.0,
+   5760.0,
+   -6112.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "519": {
+  "rect": [
+   2432.0,
+   -7168.0,
+   2560.0,
+   -7040.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "520": {
+  "rect": [
+   19840.0,
+   -19392.0,
+   19968.0,
+   -19264.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "521": {
+  "rect": [
+   3008.0,
+   -864.0,
+   3136.0,
+   -736.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "522": {
+  "rect": [
+   928.0,
+   -11232.0,
+   1056.0,
+   -11104.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "523": {
+  "rect": [
+   11584.0,
+   -17088.0,
+   11712.0,
+   -16960.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "524": {
+  "rect": [
+   7552.0,
+   -15040.0,
+   7680.0,
+   -14912.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "525": {
+  "rect": [
+   2752.0,
+   -14784.0,
+   2880.0,
+   -14656.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "526": {
+  "rect": [
+   9024.0,
+   -12160.0,
+   9152.0,
+   -12032.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "527": {
+  "rect": [
+   5024.0,
+   -12512.0,
+   5152.0,
+   -12384.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "528": {
+  "rect": [
+   10816.0,
+   -25952.0,
+   10944.0,
+   -25824.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "529": {
+  "rect": [
+   5696.0,
+   -25312.0,
+   5824.0,
+   -25184.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "530": {
+  "rect": [
+   3136.0,
+   -27424.0,
+   3264.0,
+   -27296.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "531": {
+  "rect": [
+   7328.0,
+   -28416.0,
+   7456.0,
+   -28288.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "532": {
+  "rect": [
+   14400.0,
+   -26880.0,
+   14528.0,
+   -26752.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "533": {
+  "rect": [
+   21472.0,
+   -28480.0,
+   21600.0,
+   -28352.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "534": {
+  "rect": [
+   17952.0,
+   -25536.0,
+   18080.0,
+   -25408.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "535": {
+  "rect": [
+   16832.0,
+   -23904.0,
+   16960.0,
+   -23776.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "536": {
+  "rect": [
+   2368.0,
+   -22848.0,
+   2496.0,
+   -22720.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "537": {
+  "rect": [
+   4544.0,
+   -19360.0,
+   4672.0,
+   -19232.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "538": {
+  "rect": [
+   6112.0,
+   -22368.0,
+   6240.0,
+   -22240.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "539": {
+  "rect": [
+   8480.0,
+   -22432.0,
+   8608.0,
+   -22304.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "540": {
+  "rect": [
+   12768.0,
+   -23648.0,
+   12896.0,
+   -23520.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "541": {
+  "rect": [
+   13632.0,
+   -21376.0,
+   13760.0,
+   -21248.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "542": {
+  "rect": [
+   10304.0,
+   -20960.0,
+   10432.0,
+   -20832.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "543": {
+  "rect": [
+   11040.0,
+   -23328.0,
+   11168.0,
+   -23200.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "544": {
+  "rect": [
+   544.0,
+   -18592.0,
+   672.0,
+   -18464.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "545": {
+  "rect": [
+   -2016.0,
+   -19264.0,
+   -1888.0,
+   -19136.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "546": {
+  "rect": [
+   23680.0,
+   -6816.0,
+   23808.0,
+   -6688.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "547": {
+  "rect": [
+   27360.0,
+   -4032.0,
+   27488.0,
+   -3904.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "548": {
+  "rect": [
+   20928.0,
+   1472.0,
+   21056.0,
+   1600.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "549": {
+  "rect": [
+   16736.0,
+   -2656.0,
+   16832.0,
+   -2560.0
+  ],
+  "used_in": [
+   "Trig_MysteriousCurse_AdriaReturn_Actions",
+   "Trig_MysteriousCurse_LinkReturn_Actions"
+  ]
+ },
+ "550": {
+  "rect": [
+   1152.0,
+   -16384.0,
+   1792.0,
+   -15904.0
+  ],
+  "used_in": [
+   "Trig_Boss_Gafgarion_Death_Actions",
+   "Register_DeathSeeker_Give"
+  ]
+ },
+ "551": {
+  "rect": [
+   13344.0,
+   -28512.0,
+   13472.0,
+   -28384.0
+  ],
+  "used_in": [
+   "Trig_Quest_LostMemories_ShadowTruth_Actions"
+  ]
+ },
+ "552": {
+  "rect": [
+   -2848.0,
+   -4384.0,
+   -2144.0,
+   -3680.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions",
+   "Trig_Urn_Guardians_Count_Actions"
+  ]
+ },
+ "553": {
+  "rect": [
+   12096.0,
+   -13120.0,
+   12256.0,
+   -12960.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "554": {
+  "rect": [
+   27840.0,
+   -11328.0,
+   28000.0,
+   -11168.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "555": {
+  "rect": [
+   3968.0,
+   -11808.0,
+   4128.0,
+   -11648.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "556": {
+  "rect": [
+   10784.0,
+   512.0,
+   10944.0,
+   672.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "557": {
+  "rect": [
+   14816.0,
+   -24960.0,
+   14976.0,
+   -24800.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "558": {
+  "rect": [
+   -1536.0,
+   -23872.0,
+   -1376.0,
+   -23712.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "559": {
+  "rect": [
+   21280.0,
+   -6976.0,
+   21376.0,
+   -6880.0
+  ],
+  "used_in": [
+   "Trig_Kesha_Stones_Spawn_Actions"
+  ]
+ },
+ "560": {
+  "rect": [
+   21632.0,
+   -8544.0,
+   21728.0,
+   -8448.0
+  ],
+  "used_in": [
+   "Trig_Kesha_Stones_Spawn_Actions"
+  ]
+ },
+ "561": {
+  "rect": [
+   17440.0,
+   -5536.0,
+   17536.0,
+   -5440.0
+  ],
+  "used_in": [
+   "Trig_Kesha_Stones_Spawn_Actions"
+  ]
+ },
+ "562": {
+  "rect": [
+   18432.0,
+   -3008.0,
+   18528.0,
+   -2912.0
+  ],
+  "used_in": [
+   "Trig_Kesha_Stones_Spawn_Actions"
+  ]
+ },
+ "563": {
+  "rect": [
+   18656.0,
+   -2400.0,
+   18752.0,
+   -2304.0
+  ],
+  "used_in": [
+   "Trig_Kesha_Stones_Spawn_Actions"
+  ]
+ },
+ "564": {
+  "rect": [
+   -2912.0,
+   2912.0,
+   -2784.0,
+   3040.0
+  ],
+  "used_in": [
+   "QuestArcanium_Started"
+  ]
+ },
+ "565": {
+  "rect": [
+   26848.0,
+   -17280.0,
+   26976.0,
+   -17152.0
+  ],
+  "used_in": [
+   "Trig_ArenaExpansion_ShadowStoneSpawn_Actions",
+   "Register_ArenaExpansion_ShadowStoneSpawn"
+  ]
+ },
+ "566": {
+  "rect": [
+   28064.0,
+   -28256.0,
+   28192.0,
+   -28128.0
+  ],
+  "used_in": [
+   "Trig_Shadow_Init_Actions"
+  ]
+ },
+ "567": {
+  "rect": [
+   20128.0,
+   160.0,
+   21888.0,
+   1216.0
+  ],
+  "used_in": []
+ },
+ "568": {
+  "rect": [
+   11072.0,
+   -10432.0,
+   11360.0,
+   -10144.0
+  ],
+  "used_in": [
+   "Trig_Shimmerweed_Spawn_Actions"
+  ]
+ },
+ "569": {
+  "rect": [
+   24192.0,
+   -15200.0,
+   24448.0,
+   -14912.0
+  ],
+  "used_in": [
+   "Trig_Thunderbloom_Spawn_Actions",
+   "QuestFieryWings_Started"
+  ]
+ },
+ "570": {
+  "rect": [
+   15872.0,
+   -27936.0,
+   17024.0,
+   -26880.0
+  ],
+  "used_in": [
+   "Trig_ForestSpirit_Spawn_Actions",
+   "Trig_VoiceOfForest_PingCrystal_Actions",
+   "Trig_VoiceOfForest_SummonChaos_NotAtSoulFire",
+   "Trig_VoiceOfForest_SummonChaos_Actions"
+  ]
+ },
+ "571": {
+  "rect": [
+   18272.0,
+   -6144.0,
+   18368.0,
+   -6048.0
+  ],
+  "used_in": [
+   "Trig_Dead_Hero_Item_Drop_DropItemsOnDeath",
+   "Trig_Hero_Death_Revive_Actions"
+  ]
+ },
+ "572": {
+  "rect": [
+   22112.0,
+   -9056.0,
+   22208.0,
+   -8960.0
+  ],
+  "used_in": [
+   "Trig_Ending_FrozenWorld_Actions",
+   "Trig_Bernkastel_Try_Spawn_Actions",
+   "Trig_Bernkastel_Second_Talk_Actions",
+   "Trig_Bernkastel_Hint_Talk_Actions"
+  ]
+ },
+ "573": {
+  "rect": [
+   17312.0,
+   -20000.0,
+   17440.0,
+   -19872.0
+  ],
+  "used_in": [
+   "Trig_Quest_SaveTimmy_GateOpen_Actions"
+  ]
+ },
+ "574": {
+  "rect": [
+   21280.0,
+   320.0,
+   21408.0,
+   448.0
+  ],
+  "used_in": [
+   "Trig_Gafgarion_Leash_Actions",
+   "Trig_Gafgarion_Revive_Actions",
+   "Trig_Boss_Hashmalum_Death_Final_Actions",
+   "Trig_IceAge_FreezeTimeout_Actions"
+  ]
+ },
+ "575": {
+  "rect": [
+   21952.0,
+   2176.0,
+   22688.0,
+   2464.0
+  ],
+  "used_in": [
+   "Register_Gafgarion_Leash",
+   "Register_McBurn_Arena_Return"
+  ]
+ },
+ "576": {
+  "rect": [
+   22432.0,
+   1664.0,
+   22688.0,
+   2208.0
+  ],
+  "used_in": [
+   "Register_Gafgarion_Leash",
+   "Register_McBurn_Arena_Return"
+  ]
+ },
+ "577": {
+  "rect": [
+   21152.0,
+   -23040.0,
+   21760.0,
+   -22784.0
+  ],
+  "used_in": [
+   "Trig_Quest_SaveTimmy_Init_Actions"
+  ]
+ },
+ "578": {
+  "rect": [
+   27680.0,
+   -5568.0,
+   27872.0,
+   -5344.0
+  ],
+  "used_in": [
+   "Trig_Boss_Hashmalum_Death_Final_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "579": {
+  "rect": [
+   27264.0,
+   -6048.0,
+   27424.0,
+   -5888.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions",
+   "Trig_Boss_Hashmalum_Death_Final_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "580": {
+  "rect": [
+   8064.0,
+   -16192.0,
+   8672.0,
+   -15552.0
+  ],
+  "used_in": [
+   "Trig_Quest_DeliverLetter_Init_Actions",
+   "Trig_Quest_LastRites_Start_Actions"
+  ]
+ },
+ "581": {
+  "rect": [
+   21632.0,
+   -26656.0,
+   22080.0,
+   -26496.0
+  ],
+  "used_in": [
+   "Register_Fishing_Pole_Found"
+  ]
+ },
+ "582": {
+  "rect": [
+   1216.0,
+   -16256.0,
+   1344.0,
+   -16128.0
+  ],
+  "used_in": [
+   "Register_Ghost_Despawn",
+   "Trig_Cine_ScryingVision_Actions",
+   "Trig_Cine_Belias_Gafgarion_Actions",
+   "Trig_Boss_Gafgarion_Death_Actions",
+   "Trig_TrueIceAge_Victory_Actions"
+  ]
+ },
+ "583": {
+  "rect": [
+   27520.0,
+   -25120.0,
+   27776.0,
+   -24832.0
+  ],
+  "used_in": [
+   "Register_HolyAnkh_Waygate"
+  ]
+ },
+ "584": {
+  "rect": [
+   16480.0,
+   -4160.0,
+   16608.0,
+   -4032.0
+  ],
+  "used_in": [
+   "Trig_Spawn_KalmDefenders_Actions",
+   "Trig_KalmSiege1_Begin_Actions",
+   "Trig_KalmSiege2_Begin_Actions",
+   "Trig_KalmSiege2_SouthWave_Actions",
+   "Trig_KalmSiege3_DemonArrive_Actions"
+  ]
+ },
+ "585": {
+  "rect": [
+   16128.0,
+   -3936.0,
+   16256.0,
+   -3808.0
+  ],
+  "used_in": [
+   "Trig_Spawn_KalmDefenders_Actions",
+   "Trig_KalmSiege1_Start_Actions"
+  ]
+ },
+ "586": {
+  "rect": [
+   16352.0,
+   -3808.0,
+   16480.0,
+   -3680.0
+  ],
+  "used_in": [
+   "Trig_Spawn_KalmDefenders_Actions"
+  ]
+ },
+ "587": {
+  "rect": [
+   16832.0,
+   -4064.0,
+   16960.0,
+   -3936.0
+  ],
+  "used_in": [
+   "Trig_Spawn_KalmDefenders_Actions"
+  ]
+ },
+ "588": {
+  "rect": [
+   15648.0,
+   -3584.0,
+   15776.0,
+   -3456.0
+  ],
+  "used_in": [
+   "Trig_KalmSiege_FailRespawn_Actions",
+   "Trig_Spawn_KalmDefenders_Actions",
+   "Trig_KalmSiege1_Fail_Actions",
+   "Trig_KalmSiege2_Fail_Actions",
+   "Trig_KalmSiege3_DemonArrive_Actions",
+   "Trig_KalmSiege3_Fail_Actions"
+  ]
+ },
+ "589": {
+  "rect": [
+   16384.0,
+   -4992.0,
+   19104.0,
+   -1760.0
+  ],
+  "used_in": []
+ },
+ "590": {
+  "rect": [
+   -1824.0,
+   -4256.0,
+   -192.0,
+   -2688.0
+  ],
+  "used_in": [
+   "Register_DimensionalBoundary_EmptyEnd"
+  ]
+ },
+ "591": {
+  "rect": [
+   18464.0,
+   -11424.0,
+   18592.0,
+   -11296.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "592": {
+  "rect": [
+   19584.0,
+   -5312.0,
+   25440.0,
+   -832.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "593": {
+  "rect": [
+   18048.0,
+   -864.0,
+   27264.0,
+   3680.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "594": {
+  "rect": [
+   22016.0,
+   -6272.0,
+   23808.0,
+   -5280.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "595": {
+  "rect": [
+   23776.0,
+   -5888.0,
+   25312.0,
+   -5280.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "596": {
+  "rect": [
+   25408.0,
+   -4640.0,
+   28544.0,
+   -2368.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "597": {
+  "rect": [
+   25408.0,
+   -2368.0,
+   28512.0,
+   2528.0
+  ],
+  "used_in": [
+   "Trig_Weather_Snow_Init_Actions",
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions",
+   "Register_ScorchedEarth_EnterRegion"
+  ]
+ },
+ "598": {
+  "rect": [
+   21600.0,
+   -5440.0,
+   21728.0,
+   -5312.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "599": {
+  "rect": [
+   22400.0,
+   -6272.0,
+   22528.0,
+   -6112.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "600": {
+  "rect": [
+   21952.0,
+   -5760.0,
+   22080.0,
+   -5600.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "601": {
+  "rect": [
+   19104.0,
+   -1344.0,
+   19232.0,
+   -1184.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "602": {
+  "rect": [
+   18688.0,
+   -1056.0,
+   18816.0,
+   -896.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "603": {
+  "rect": [
+   18368.0,
+   -896.0,
+   18496.0,
+   -736.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "604": {
+  "rect": [
+   19424.0,
+   -1824.0,
+   19552.0,
+   -1664.0
+  ],
+  "used_in": [
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "605": {
+  "rect": [
+   928.0,
+   -13120.0,
+   1056.0,
+   -12992.0
+  ],
+  "used_in": [
+   "Trig_DarkPhoenix_Appear_Actions"
+  ]
+ },
+ "606": {
+  "rect": [
+   24672.0,
+   -11328.0,
+   24800.0,
+   -11200.0
+  ],
+  "used_in": [
+   "Trig_DarkIfrit_Appear_Actions"
+  ]
+ },
+ "607": {
+  "rect": [
+   27840.0,
+   -13888.0,
+   27968.0,
+   -13760.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "608": {
+  "rect": [
+   -1600.0,
+   -1152.0,
+   -1472.0,
+   -1024.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "609": {
+  "rect": [
+   13440.0,
+   -21920.0,
+   13568.0,
+   -21792.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "610": {
+  "rect": [
+   25536.0,
+   -16512.0,
+   25664.0,
+   -16384.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "611": {
+  "rect": [
+   18784.0,
+   -15840.0,
+   18912.0,
+   -15712.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "612": {
+  "rect": [
+   6048.0,
+   -5952.0,
+   6176.0,
+   -5824.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "613": {
+  "rect": [
+   1504.0,
+   -23712.0,
+   1632.0,
+   -23584.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "614": {
+  "rect": [
+   12640.0,
+   32.0,
+   12768.0,
+   160.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "615": {
+  "rect": [
+   6752.0,
+   -25536.0,
+   6880.0,
+   -25408.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "616": {
+  "rect": [
+   14048.0,
+   -16192.0,
+   14176.0,
+   -16064.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "617": {
+  "rect": [
+   1376.0,
+   -16256.0,
+   1504.0,
+   -16128.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "618": {
+  "rect": [
+   8032.0,
+   -11040.0,
+   8160.0,
+   -10912.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "619": {
+  "rect": [
+   11840.0,
+   -11680.0,
+   11936.0,
+   -11584.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "620": {
+  "rect": [
+   13888.0,
+   -8160.0,
+   13984.0,
+   -8064.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "621": {
+  "rect": [
+   13184.0,
+   2240.0,
+   13312.0,
+   2368.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "622": {
+  "rect": [
+   18144.0,
+   -2208.0,
+   19552.0,
+   -800.0
+  ],
+  "used_in": [
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "623": {
+  "rect": [
+   21280.0,
+   -5952.0,
+   22048.0,
+   -5184.0
+  ],
+  "used_in": [
+   "Trig_InfernalMountain_Hide_Actions",
+   "Trig_Quest_52_Scorching_Actions",
+   "Trig_IcyRealm_Restore_Actions"
+  ]
+ },
+ "624": {
+  "rect": [
+   16512.0,
+   -23936.0,
+   16672.0,
+   -23776.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "625": {
+  "rect": [
+   3392.0,
+   -28160.0,
+   3552.0,
+   -28000.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "626": {
+  "rect": [
+   27008.0,
+   -4064.0,
+   27168.0,
+   -3904.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "627": {
+  "rect": [
+   5792.0,
+   -13088.0,
+   5952.0,
+   -12928.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "628": {
+  "rect": [
+   5984.0,
+   -2688.0,
+   6144.0,
+   -2528.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "629": {
+  "rect": [
+   11744.0,
+   -18144.0,
+   11904.0,
+   -17984.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "630": {
+  "rect": [
+   17536.0,
+   1024.0,
+   18432.0,
+   1760.0
+  ],
+  "used_in": [
+   "Trig_Necro_DeathScreech_IsInNarrowRect",
+   "Trig_Necro_DeathScreech_UseTightCorpseSpread",
+   "Trig_Necro_DeathScreech_Actions",
+   "Trig_Gate_Codeword_Demesne_Cond_NotAtGate",
+   "Trig_Gate_Codeword_Demesne_Cond_ShouldAbort",
+   "Trig_Gate_Codeword_Demesne_Actions",
+   "Register_Quest_ZodiacAge_GateBlocked"
+  ]
+ },
+ "631": {
+  "rect": [
+   23136.0,
+   -9696.0,
+   24128.0,
+   -8704.0
+  ],
+  "used_in": [
+   "Register_Okuu_Leash",
+   "Register_Talon_Leash_Gate",
+   "Trig_Necro_DeathScreech_IsInNarrowRect",
+   "Trig_Necro_DeathScreech_UseTightCorpseSpread",
+   "Trig_Necro_DeathScreech_Actions",
+   "Register_Gate_WinterKey_Unlock"
+  ]
+ },
+ "632": {
+  "rect": [
+   26624.0,
+   -28416.0,
+   26752.0,
+   -28288.0
+  ],
+  "used_in": [
+   "Trig_Boss_DemiFiend_Summon_Actions"
+  ]
+ },
+ "633": {
+  "rect": [
+   25984.0,
+   -28032.0,
+   26112.0,
+   -27904.0
+  ],
+  "used_in": [
+   "Trig_Boss_Penance_Summon_Actions",
+   "Trig_Boss_Shinryu_Warmech_Summon_Actions"
+  ]
+ },
+ "634": {
+  "rect": [
+   27552.0,
+   -24704.0,
+   27712.0,
+   -24544.0
+  ],
+  "used_in": [
+   "Trig_Arena_Enter_Eject_Actions"
+  ]
+ },
+ "635": {
+  "rect": [
+   16832.0,
+   -6656.0,
+   16960.0,
+   -6528.0
+  ],
+  "used_in": [
+   "Trig_Spawn_KalmDefenders_Actions",
+   "Trig_KalmSiege2_SouthWave_Actions",
+   "Trig_KalmSiege2_Fail_Actions",
+   "Trig_KalmSiege3_Fail_Actions"
+  ]
+ },
+ "636": {
+  "rect": [
+   17600.0,
+   1376.0,
+   17696.0,
+   1472.0
+  ],
+  "used_in": [
+   "Trig_Talon_Leash_Gate_Actions",
+   "Trig_Quest_ZodiacAge_ShowPendant_Actions"
+  ]
+ },
+ "637": {
+  "rect": [
+   26304.0,
+   -24224.0,
+   28256.0,
+   -20160.0
+  ],
+  "used_in": [
+   "Trig_Shemhazai_Prepare_Actions"
+  ]
+ },
+ "638": {
+  "rect": [
+   17248.0,
+   992.0,
+   17440.0,
+   1792.0
+  ],
+  "used_in": [
+   "Register_Okuu_Leash",
+   "Register_Talon_Leash_Gate"
+  ]
+ },
+ "639": {
+  "rect": [
+   27264.0,
+   -28032.0,
+   27392.0,
+   -27904.0
+  ],
+  "used_in": [
+   "Trig_Boss_Judges_Summon_Actions",
+   "Trig_Boss_Ozma_Spawn_Actions",
+   "Trig_Boss_Shinryu_Warmech_Summon_Actions"
+  ]
+ },
+ "640": {
+  "rect": [
+   5280.0,
+   -15840.0,
+   5408.0,
+   -15712.0
+  ],
+  "used_in": [
+   "Trig_Ultima_Possession_Actions"
+  ]
+ },
+ "641": {
+  "rect": [
+   11840.0,
+   2720.0,
+   11936.0,
+   2816.0
+  ],
+  "used_in": [
+   "Trig_Boss_Lilith_Death_Actions"
+  ]
+ },
+ "642": {
+  "rect": [
+   16096.0,
+   -17184.0,
+   16768.0,
+   -16576.0
+  ],
+  "used_in": [
+   "Trig_Eidolon_Found_Reveal_Actions",
+   "Trig_Shemhazai_Prepare_Actions"
+  ]
+ },
+ "643": {
+  "rect": [
+   20992.0,
+   0.0,
+   21760.0,
+   224.0
+  ],
+  "used_in": [
+   "Trig_Gafgarion_Join_Party_Actions",
+   "Register_Gafgarion_Join_Summit",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "644": {
+  "rect": [
+   16352.0,
+   -28000.0,
+   16480.0,
+   -27872.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "645": {
+  "rect": [
+   21792.0,
+   -1856.0,
+   21984.0,
+   -1696.0
+  ],
+  "used_in": [
+   "Trig_Boss_Echele_Leash_Actions",
+   "Trig_Ending_FrozenWorld_Actions",
+   "Trig_Boss_Hashmalum_Death_Final_Actions",
+   "Trig_TrueIceAge_Summon_Actions",
+   "Trig_McBurn_Arena_Return_Actions"
+  ]
+ },
+ "646": {
+  "rect": [
+   21440.0,
+   1280.0,
+   22208.0,
+   2144.0
+  ],
+  "used_in": [
+   "Trig_ScorchedEarth_Omen_Actions",
+   "Register_ScorchedEarth_Barrier"
+  ]
+ },
+ "647": {
+  "rect": [
+   -2432.0,
+   -22496.0,
+   -2272.0,
+   -22336.0
+  ],
+  "used_in": [
+   "Trig_Quest_GodDragon_Start_Actions"
+  ]
+ },
+ "648": {
+  "rect": [
+   18304.0,
+   -22848.0,
+   18528.0,
+   -22144.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions",
+   "Trig_Graves_Reveal_Actions",
+   "Trig_Exodus_Prepare_Actions"
+  ]
+ },
+ "649": {
+  "rect": [
+   8288.0,
+   -15712.0,
+   8448.0,
+   -15552.0
+  ],
+  "used_in": [
+   "Trig_Exodus_Stomp_Actions",
+   "Trig_Quest_LastRites_Start_Actions"
+  ]
+ },
+ "650": {
+  "rect": [
+   18432.0,
+   -4640.0,
+   18688.0,
+   -4416.0
+  ],
+  "used_in": [
+   "Trig_HuntFestival_Begin_Actions",
+   "Trig_HuntFestival_End_Actions"
+  ]
+ },
+ "651": {
+  "rect": [
+   22496.0,
+   -18752.0,
+   23104.0,
+   -17312.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "652": {
+  "rect": [
+   16000.0,
+   -19872.0,
+   17856.0,
+   -18048.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "653": {
+  "rect": [
+   16160.0,
+   -15264.0,
+   16544.0,
+   -14720.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "654": {
+  "rect": [
+   11552.0,
+   -15648.0,
+   12032.0,
+   -14912.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "655": {
+  "rect": [
+   7904.0,
+   -9888.0,
+   8512.0,
+   -8640.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "656": {
+  "rect": [
+   5984.0,
+   -8256.0,
+   13184.0,
+   -7200.0
+  ],
+  "used_in": [
+   "Register_HuntFestival_KeepAway"
+  ]
+ },
+ "657": {
+  "rect": [
+   20640.0,
+   -2336.0,
+   22816.0,
+   -544.0
+  ],
+  "used_in": [
+   "Trig_Boss_Echele_Start_Actions",
+   "Register_Boss_Echele_Start",
+   "Trig_TrueIceAge_BossIntro_Actions",
+   "Register_TrueIceAge_BossIntro"
+  ]
+ },
+ "658": {
+  "rect": [
+   20192.0,
+   -2816.0,
+   22912.0,
+   192.0
+  ],
+  "used_in": [
+   "Trig_Boss_Hashmalum_Death_Final_Actions",
+   "Trig_IceAge_FreezeTimeout_Actions",
+   "Trig_TrueIceAge_Summon_Actions",
+   "Trig_TrueIceAge_FreezeTimeout_Actions"
+  ]
+ },
+ "659": {
+  "rect": [
+   20736.0,
+   864.0,
+   21536.0,
+   1344.0
+  ],
+  "used_in": [
+   "Trig_IceAge_FreezeTimeout_MoveToRespawn",
+   "Trig_TrueIceAge_FreezeTimeout_MoveToRespawnArea"
+  ]
+ },
+ "660": {
+  "rect": [
+   19744.0,
+   832.0,
+   21856.0,
+   1408.0
+  ],
+  "used_in": [
+   "Register_Boss_Echele_Leash"
+  ]
+ },
+ "661": {
+  "rect": [
+   1664.0,
+   -20800.0,
+   2208.0,
+   -19680.0
+  ],
+  "used_in": []
+ },
+ "662": {
+  "rect": [
+   12576.0,
+   -11904.0,
+   13216.0,
+   -11200.0
+  ],
+  "used_in": [
+   "Trig_Cid_Talk_FindMid_Actions"
+  ]
+ },
+ "663": {
+  "rect": [
+   20480.0,
+   -18528.0,
+   21376.0,
+   -17888.0
+  ],
+  "used_in": []
+ },
+ "664": {
+  "rect": [
+   17216.0,
+   -20000.0,
+   17920.0,
+   -19232.0
+  ],
+  "used_in": [
+   "Register_Zone4_Leash_North"
+  ]
+ },
+ "665": {
+  "rect": [
+   17632.0,
+   1024.0,
+   17920.0,
+   1696.0
+  ],
+  "used_in": [
+   "Trig_IcyRealm_GateOpened_Setup_Actions"
+  ]
+ },
+ "666": {
+  "rect": [
+   23808.0,
+   -9408.0,
+   24128.0,
+   -9184.0
+  ],
+  "used_in": [
+   "Trig_Boss_Belias_Rescue_Mateus_Actions",
+   "Trig_Gate_WinterKey_Unlock_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "667": {
+  "rect": [
+   23648.0,
+   -9568.0,
+   23872.0,
+   -9312.0
+  ],
+  "used_in": [
+   "Trig_Boss_Belias_Rescue_Mateus_Actions",
+   "Trig_Gate_WinterKey_Unlock_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "668": {
+  "rect": [
+   23520.0,
+   -9760.0,
+   23712.0,
+   -9472.0
+  ],
+  "used_in": [
+   "Trig_Boss_Belias_Rescue_Mateus_Actions",
+   "Trig_Gate_WinterKey_Unlock_Actions",
+   "Trig_TrueIceAge_Summon_Actions"
+  ]
+ },
+ "669": {
+  "rect": [
+   512.0,
+   -10016.0,
+   640.0,
+   -9312.0
+  ],
+  "used_in": [
+   "Trig_Andre_Elysium_Reveal_Actions"
+  ]
+ },
+ "670": {
+  "rect": [
+   -640.0,
+   -9856.0,
+   -512.0,
+   -9472.0
+  ],
+  "used_in": [
+   "Register_Zone4_Leash_Mid",
+   "Trig_Andre_Elysium_Reveal_Actions"
+  ]
+ },
+ "671": {
+  "rect": [
+   -3776.0,
+   -10720.0,
+   -1408.0,
+   -8192.0
+  ],
+  "used_in": [
+   "Trig_Andre_Elysium_Reveal_Actions",
+   "Trig_Elysium_Prepare_Actions"
+  ]
+ },
+ "672": {
+  "rect": [
+   -3008.0,
+   -11200.0,
+   -2112.0,
+   -10976.0
+  ],
+  "used_in": [
+   "Trig_Andre_Elysium_Reveal_Actions"
+  ]
+ },
+ "673": {
+  "rect": [
+   -2848.0,
+   -9824.0,
+   -2336.0,
+   -9408.0
+  ],
+  "used_in": [
+   "Register_Spring_Of_Life_Ritual"
+  ]
+ },
+ "674": {
+  "rect": [
+   -2816.0,
+   -10304.0,
+   -2432.0,
+   -10176.0
+  ],
+  "used_in": [
+   "Trig_Spring_Of_Life_Ritual_Actions"
+  ]
+ },
+ "675": {
+  "rect": [
+   -2624.0,
+   -11008.0,
+   -2496.0,
+   -10880.0
+  ],
+  "used_in": [
+   "Trig_Andre_Elysium_Reveal_Actions"
+  ]
+ },
+ "676": {
+  "rect": [
+   -1344.0,
+   1632.0,
+   -576.0,
+   2432.0
+  ],
+  "used_in": [
+   "Trig_Fafnir_Spawn_Actions",
+   "Register_Fafnir_Patrol_Waypoint1"
+  ]
+ },
+ "677": {
+  "rect": [
+   1696.0,
+   1408.0,
+   2464.0,
+   2176.0
+  ],
+  "used_in": [
+   "Trig_Fafnir_Spawn_Actions",
+   "Register_Fafnir_Patrol_Waypoint2",
+   "Trig_Odin_Leash_Arena_Actions",
+   "Trig_Judgment_Attack_Alberich_Actions",
+   "Trig_Judgment_Spare_Alberich_Actions",
+   "Trig_Quest_DivineOrder_Start_Actions",
+   "Trig_Ziegfried_Arena_Leash_Actions"
+  ]
+ },
+ "678": {
+  "rect": [
+   2304.0,
+   2912.0,
+   3072.0,
+   3712.0
+  ],
+  "used_in": [
+   "Trig_Fafnir_Spawn_Actions",
+   "Register_Fafnir_Patrol_Waypoint3"
+  ]
+ },
+ "679": {
+  "rect": [
+   -416.0,
+   2912.0,
+   256.0,
+   3584.0
+  ],
+  "used_in": [
+   "Trig_Fafnir_Spawn_Actions",
+   "Register_Fafnir_Patrol_Waypoint0"
+  ]
+ },
+ "680": {
+  "rect": [
+   24576.0,
+   -8608.0,
+   24768.0,
+   -7776.0
+  ],
+  "used_in": [
+   "Trig_Ambush_Skeletons_3_Actions",
+   "Register_Ambush_Skeletons_3"
+  ]
+ },
+ "681": {
+  "rect": [
+   24864.0,
+   -7232.0,
+   25632.0,
+   -7040.0
+  ],
+  "used_in": [
+   "Trig_Ambush_Skeletons_1_Actions",
+   "Register_Ambush_Skeletons_1"
+  ]
+ },
+ "682": {
+  "rect": [
+   26400.0,
+   -9696.0,
+   26592.0,
+   -8864.0
+  ],
+  "used_in": [
+   "Trig_Ambush_Skeletons_4_Actions",
+   "Register_Ambush_Skeletons_4"
+  ]
+ },
+ "683": {
+  "rect": [
+   26912.0,
+   -8928.0,
+   27680.0,
+   -8736.0
+  ],
+  "used_in": [
+   "Trig_Ambush_Skeletons_2_Actions",
+   "Register_Ambush_Skeletons_2"
+  ]
+ },
+ "684": {
+  "rect": [
+   2656.0,
+   -8416.0,
+   2784.0,
+   -8288.0
+  ],
+  "used_in": [
+   "Trig_Ziegfried_Mine_Arrive_Actions"
+  ]
+ },
+ "685": {
+  "rect": [
+   3168.0,
+   -8736.0,
+   3296.0,
+   -8608.0
+  ],
+  "used_in": [
+   "Trig_Ziegfried_Mine_Arrive_Actions"
+  ]
+ },
+ "686": {
+  "rect": [
+   -2624.0,
+   -22816.0,
+   -2464.0,
+   -22656.0
+  ],
+  "used_in": [
+   "Trig_DragonEgg_Start_Actions"
+  ]
+ },
+ "687": {
+  "rect": [
+   25280.0,
+   -27104.0,
+   25408.0,
+   -26976.0
+  ],
+  "used_in": [
+   "Trig_RingOfDarkness_Init_Actions"
+  ]
+ },
+ "688": {
+  "rect": [
+   25312.0,
+   -28512.0,
+   25440.0,
+   -28384.0
+  ],
+  "used_in": [
+   "Trig_RingOfDarkness_Init_Actions"
+  ]
+ },
+ "689": {
+  "rect": [
+   28064.0,
+   -27104.0,
+   28192.0,
+   -26976.0
+  ],
+  "used_in": [
+   "Trig_RingOfDarkness_Init_Actions"
+  ]
+ },
+ "690": {
+  "rect": [
+   28064.0,
+   -28512.0,
+   28192.0,
+   -28384.0
+  ],
+  "used_in": [
+   "Trig_RingOfDarkness_Init_Actions"
+  ]
+ },
+ "691": {
+  "rect": [
+   -3520.0,
+   -9312.0,
+   -3360.0,
+   -9152.0
+  ],
+  "used_in": [
+   "Trig_Andre_Elysium_Reveal_Actions"
+  ]
+ },
+ "692": {
+  "rect": [
+   22848.0,
+   -24416.0,
+   23008.0,
+   -24256.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "693": {
+  "rect": [
+   21024.0,
+   -24576.0,
+   22304.0,
+   -23648.0
+  ],
+  "used_in": [
+   "Trig_Rabite_Area_Init_Actions"
+  ]
+ },
+ "694": {
+  "rect": [
+   5408.0,
+   2624.0,
+   5504.0,
+   2720.0
+  ],
+  "used_in": [
+   "Trig_Quest_Cooking_Complete_Actions"
+  ]
+ },
+ "695": {
+  "rect": [
+   26336.0,
+   2624.0,
+   26496.0,
+   2784.0
+  ],
+  "used_in": [
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "696": {
+  "rect": [
+   26912.0,
+   -11968.0,
+   28096.0,
+   -11104.0
+  ],
+  "used_in": [
+   "Register_Quest_DwarfDisappearance_Start"
+  ]
+ },
+ "697": {
+  "rect": [
+   26400.0,
+   2304.0,
+   26528.0,
+   2432.0
+  ],
+  "used_in": [
+   "Trig_Valigarmanda_Wave_Spawn_Actions"
+  ]
+ },
+ "698": {
+  "rect": [
+   19936.0,
+   -6304.0,
+   20032.0,
+   -6208.0
+  ],
+  "used_in": [
+   "Trig_Dwarves_Disappear_Actions"
+  ]
+ },
+ "699": {
+  "rect": [
+   9536.0,
+   -8320.0,
+   9664.0,
+   -8160.0
+  ],
+  "used_in": [
+   "Trig_Merchant_Spawn_Night_Actions"
+  ]
+ },
+ "700": {
+  "rect": [
+   12896.0,
+   2912.0,
+   13024.0,
+   3072.0
+  ],
+  "used_in": [
+   "Trig_Merchant_Spawn_Night_Actions"
+  ]
+ },
+ "701": {
+  "rect": [
+   12032.0,
+   416.0,
+   12160.0,
+   576.0
+  ],
+  "used_in": [
+   "Trig_Merchant_Spawn_Night_Actions"
+  ]
+ },
+ "702": {
+  "rect": [
+   8800.0,
+   -2624.0,
+   8928.0,
+   -2464.0
+  ],
+  "used_in": [
+   "Trig_Merchant_Spawn_Night_Actions"
+  ]
+ },
+ "703": {
+  "rect": [
+   11136.0,
+   -27648.0,
+   11296.0,
+   -27488.0
+  ],
+  "used_in": [
+   "Trig_Ending_FrozenWorld_Actions"
+  ]
+ },
+ "704": {
+  "rect": [
+   27296.0,
+   1984.0,
+   27456.0,
+   2144.0
+  ],
+  "used_in": [
+   "Trig_Valigarmanda_Death_Actions"
+  ]
+ },
+ "705": {
+  "rect": [
+   26528.0,
+   2176.0,
+   26656.0,
+   2304.0
+  ],
+  "used_in": [
+   "Trig_Valigarmanda_Death_Actions"
+  ]
+ },
+ "706": {
+  "rect": [
+   11104.0,
+   -27840.0,
+   11264.0,
+   -27680.0
+  ],
+  "used_in": []
+ },
+ "707": {
+  "rect": [
+   -1472.0,
+   -7744.0,
+   -1216.0,
+   -7488.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "708": {
+  "rect": [
+   -1472.0,
+   -7360.0,
+   -1216.0,
+   -7104.0
+  ],
+  "used_in": [
+   "Trig_Boco_Feed_Greens_Actions"
+  ]
+ },
+ "709": {
+  "rect": [
+   -3008.0,
+   1088.0,
+   3744.0,
+   3744.0
+  ],
+  "used_in": [
+   "Trig_Boss_Odin_Intro_Actions"
+  ]
+ },
+ "710": {
+  "rect": [
+   1760.0,
+   -672.0,
+   2304.0,
+   -480.0
+  ],
+  "used_in": [
+   "Register_Odin_Leash_Arena",
+   "Register_Ziegfried_Arena_Leash"
+  ]
+ },
+ "711": {
+  "rect": [
+   26176.0,
+   -7328.0,
+   26336.0,
+   -7200.0
+  ],
+  "used_in": [
+   "Trig_Quest_PhantomDiary_ShowAlberich_Actions"
+  ]
+ },
+ "712": {
+  "rect": [
+   -3104.0,
+   1984.0,
+   -1856.0,
+   3232.0
+  ],
+  "used_in": [
+   "Trig_Boss_Odin_Intro_Actions"
+  ]
+ },
+ "713": {
+  "rect": [
+   -3904.0,
+   -26816.0,
+   -3648.0,
+   -26560.0
+  ],
+  "used_in": [
+   "Trig_Chocobo_Init_Actions"
+  ]
+ },
+ "714": {
+  "rect": [
+   24064.0,
+   -4480.0,
+   24192.0,
+   -4352.0
+  ],
+  "used_in": [
+   "Trig_Okuu_Leash_Actions",
+   "Trig_Hunt_Setup_Actions"
+  ]
+ },
+ "Shipyard": {
+  "rect": [
+   3040.0,
+   -6016.0,
+   3424.0,
+   -5632.0
+  ],
+  "used_in": [
+   "Travel_InitDestinations"
+  ]
+ },
+ "ArenaDarkness": {
+  "rect": [
+   26176.0,
+   -24608.0,
+   26496.0,
+   -24320.0
+  ],
+  "used_in": [
+   "Travel_InitDestinations"
+  ]
+ }
+}

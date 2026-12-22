@@ -1,1 +1,4 @@
 data/map/
+data/wiki/art/
+data/wiki/*.png
+__pycache__/

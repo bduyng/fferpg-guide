@@ -1,0 +1,3661 @@
+{
+ "Loot_DropEthers": {
+  "killed": [
+   {
+    "unit": "nfh0_0274",
+    "name": "Forest Goblin Hut",
+    "x": 15488,
+    "y": -10816,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0279",
+    "name": null,
+    "x": 5600,
+    "y": -480,
+    "level": 0
+   },
+   {
+    "unit": "ngnh_0289",
+    "name": null,
+    "x": 736,
+    "y": -15392,
+    "level": 0
+   },
+   {
+    "unit": "ngnh_0294",
+    "name": null,
+    "x": 14688,
+    "y": -12960,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0295",
+    "name": null,
+    "x": 19360,
+    "y": -18016,
+    "level": 0
+   },
+   {
+    "unit": "nct2_0297",
+    "name": null,
+    "x": 27296,
+    "y": -18080,
+    "level": 0
+   },
+   {
+    "unit": "nct2_0301",
+    "name": null,
+    "x": 24992,
+    "y": -13984,
+    "level": 0
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 6176,
+    "y": -7584
+   },
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 12192,
+    "y": -10912
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 17888,
+    "y": -12960
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 1824,
+    "y": -7136
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 11680,
+    "y": -8864
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 17792,
+    "y": -12864
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 11584,
+    "y": -8768
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pgma",
+     "name": "Hi-Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropEthers:74661"
+    },
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropEthers:74662"
+    }
+   ]
+  ]
+ },
+ "Loot_DropPotionOrEther": {
+  "killed": [
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 6240,
+    "y": -7584
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 17792,
+    "y": -12928
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 11584,
+    "y": -8832
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropPotionOrEther:74691"
+    },
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropPotionOrEther:74692"
+    }
+   ]
+  ]
+ },
+ "Loot_DropSmallGold": {
+  "killed": [
+   {
+    "unit": "ncnt_0296",
+    "name": null,
+    "x": 28064,
+    "y": -18080,
+    "level": 0
+   },
+   {
+    "unit": "ncnt_0302",
+    "name": null,
+    "x": 23008,
+    "y": -12192,
+    "level": 0
+   },
+   {
+    "unit": "nten_0310",
+    "name": null,
+    "x": 12704,
+    "y": -5088,
+    "level": 0
+   },
+   {
+    "unit": "nten_0312",
+    "name": null,
+    "x": 5088,
+    "y": -7136,
+    "level": 0
+   },
+   {
+    "unit": "nten_0314",
+    "name": null,
+    "x": 15520,
+    "y": 1376,
+    "level": 0
+   },
+   {
+    "unit": "nten_0326",
+    "name": null,
+    "x": 10848,
+    "y": -1312,
+    "level": 0
+   },
+   {
+    "unit": "owtw_0328",
+    "name": null,
+    "x": 26560,
+    "y": -20928,
+    "level": 0
+   },
+   {
+    "unit": "owtw_0329",
+    "name": null,
+    "x": 28032,
+    "y": -20672,
+    "level": 0
+   },
+   {
+    "unit": "owtw_0330",
+    "name": null,
+    "x": 27456,
+    "y": -20800,
+    "level": 0
+   },
+   {
+    "unit": "owtw_0331",
+    "name": null,
+    "x": 26560,
+    "y": -21888,
+    "level": 0
+   },
+   {
+    "unit": "owtw_0333",
+    "name": null,
+    "x": 28096,
+    "y": -24064,
+    "level": 0
+   },
+   {
+    "unit": "nntg_0340",
+    "name": null,
+    "x": 1856,
+    "y": -25600,
+    "level": 0
+   },
+   {
+    "unit": "nntg_0341",
+    "name": null,
+    "x": 1856,
+    "y": -26496,
+    "level": 0
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 11488,
+    "y": -8736
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 6240,
+    "y": -7520
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 17888,
+    "y": -12832
+   },
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 6240,
+    "y": -7456
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 11040,
+    "y": -1248
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 24224,
+    "y": 2976
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 8128,
+    "y": -1536
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 70,
+     "pct": 70.0,
+     "src": "Loot_DropSmallGold:74721"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "Loot_DropSmallGold:74728"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "Loot_DropSmallGold:74729"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "Loot_DropSmallGold:74730"
+    }
+   ]
+  ]
+ },
+ "Loot_DropMediumGold": {
+  "killed": [
+   {
+    "unit": "nct2_0304",
+    "name": null,
+    "x": 27040,
+    "y": -12640,
+    "level": 0
+   },
+   {
+    "unit": "nct2_0305",
+    "name": null,
+    "x": 21152,
+    "y": -15008,
+    "level": 0
+   },
+   {
+    "unit": "nhns_0306",
+    "name": null,
+    "x": 20160,
+    "y": -16064,
+    "level": 0
+   },
+   {
+    "unit": "nct1_0307",
+    "name": null,
+    "x": 21280,
+    "y": -11680,
+    "level": 0
+   },
+   {
+    "unit": "nhns_0308",
+    "name": null,
+    "x": 25472,
+    "y": -17792,
+    "level": 0
+   },
+   {
+    "unit": "nten_0309",
+    "name": null,
+    "x": 16416,
+    "y": -19104,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0311",
+    "name": null,
+    "x": 8544,
+    "y": -7264,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0313",
+    "name": null,
+    "x": 5216,
+    "y": -4384,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0317",
+    "name": null,
+    "x": 13792,
+    "y": -3744,
+    "level": 0
+   },
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 6176,
+    "y": -7648
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 3712,
+    "y": -7744
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 2880,
+    "y": -3648
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_DropMediumGold:74759"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_DropMediumGold:74760"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 24,
+     "pct": 24.0,
+     "src": "Loot_DropMediumGold:74761"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "Loot_DropMediumGold:74762"
+    },
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "Loot_DropMediumGold:74763"
+    },
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "Loot_DropMediumGold:74764"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "Loot_DropMediumGold:74765"
+    }
+   ]
+  ]
+ },
+ "Loot_DropElixirOrGold": {
+  "killed": [
+   {
+    "unit": "ncnt_0322",
+    "name": null,
+    "x": 21664,
+    "y": -14240,
+    "level": 0
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 12896,
+    "y": -1824
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 7072,
+    "y": -6112
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 12064,
+    "y": -14624
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 672,
+    "y": -8928
+   },
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 10976,
+    "y": -1312
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 10944,
+    "y": -1152
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 5632,
+    "y": -20864
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 7616,
+    "y": -10240
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "Loot_DropElixirOrGold:74794"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropElixirOrGold:74795"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_DropElixirOrGold:74796"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_DropElixirOrGold:74797"
+    }
+   ]
+  ]
+ },
+ "Loot_DropPotion": {
+  "killed": [
+   {
+    "unit": "nten_0276",
+    "name": null,
+    "x": 12448,
+    "y": -11168,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropPotion:74826"
+    }
+   ]
+  ]
+ },
+ "Loot_DropCrushersBelt": {
+  "killed": [
+   {
+    "unit": "n00H_0005",
+    "name": "Gnoll Chieftain",
+    "x": 478,
+    "y": -14786,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I031",
+     "name": "Crusher's Collar",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropCrushersBelt:74855"
+    }
+   ],
+   [
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropCrushersBelt:74863"
+    },
+    {
+     "item": "sman",
+     "name": "Mega Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropCrushersBelt:74864"
+    }
+   ]
+  ]
+ },
+ "Loot_DropMolotovShot": {
+  "killed": [
+   {
+    "unit": "ofor_0335",
+    "name": null,
+    "x": 28000,
+    "y": -23328,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I0HL",
+     "name": "Molotov Shot",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropMolotovShot:74893"
+    }
+   ]
+  ]
+ },
+ "Loot_DropKikuIchimonji": {
+  "killed": [
+   {
+    "unit": "nmgv_0318",
+    "name": null,
+    "x": 11200,
+    "y": -21760,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 67,
+     "pct": 67.0,
+     "src": "Loot_DropKikuIchimonji:74922"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropKikuIchimonji:74923"
+    }
+   ],
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropKikuIchimonji:74931"
+    }
+   ],
+   [
+    {
+     "item": "I02V",
+     "name": "Nectar",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_DropKikuIchimonji:74939"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropKikuIchimonji:74940"
+    },
+    {
+     "item": "sman",
+     "name": "Mega Ether",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropKikuIchimonji:74941"
+    }
+   ],
+   [
+    {
+     "item": "I05T",
+     "name": "Kiku-Ichimonji",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropKikuIchimonji:74949"
+    }
+   ]
+  ]
+ },
+ "Loot_Drop500Gold": {
+  "killed": [
+   {
+    "unit": "hbew_0327",
+    "name": null,
+    "x": 21667,
+    "y": -6910,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Drop500Gold:74978"
+    }
+   ]
+  ]
+ },
+ "Loot_DropTotemAndBubbleShot": {
+  "killed": [
+   {
+    "unit": "H01L_0067",
+    "name": "Friend of Brothers",
+    "x": 3367,
+    "y": -11617,
+    "level": 40
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00L",
+     "name": "Ring of Power",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropTotemAndBubbleShot:75007"
+    },
+    {
+     "item": "I00P",
+     "name": "Greater Ring of Power",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropTotemAndBubbleShot:75008"
+    }
+   ],
+   [
+    {
+     "item": "I0HM",
+     "name": "Bubble Shot",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropTotemAndBubbleShot:75016"
+    }
+   ]
+  ]
+ },
+ "Loot_DropRingOfRejuvenation": {
+  "killed": [
+   {
+    "unit": "H01K_0068",
+    "name": "Friend of Brothers",
+    "x": 8864,
+    "y": 133,
+    "level": 25
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRingOfRejuvenation:75045"
+    }
+   ],
+   [
+    {
+     "item": "rma2",
+     "name": "Greater Mana",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRingOfRejuvenation:75053"
+    }
+   ],
+   [
+    {
+     "item": "I0KD",
+     "name": "Ring of Rejuvenation",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRingOfRejuvenation:75061"
+    }
+   ]
+  ]
+ },
+ "Loot_DropWandOfTheWind": {
+  "killed": [
+   {
+    "unit": "H01J_0069",
+    "name": "Friend of Brothers",
+    "x": 10874,
+    "y": 468,
+    "level": 35
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropWandOfTheWind:75090"
+    }
+   ],
+   [
+    {
+     "item": "rma2",
+     "name": "Greater Mana",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropWandOfTheWind:75098"
+    }
+   ],
+   [
+    {
+     "item": "I0KX",
+     "name": "Wand of the Wind",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropWandOfTheWind:75106"
+    }
+   ]
+  ]
+ },
+ "Loot_DropRockShot": {
+  "killed": [
+   {
+    "unit": "H01I_0070",
+    "name": "Friend of Brothers",
+    "x": 15763,
+    "y": -17151,
+    "level": 25
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRockShot:75135"
+    }
+   ],
+   [
+    {
+     "item": "rma2",
+     "name": "Greater Mana",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRockShot:75143"
+    }
+   ],
+   [
+    {
+     "item": "I0HK",
+     "name": "Rock Shot",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropRockShot:75151"
+    }
+   ]
+  ]
+ },
+ "Loot_DropSummonersHorn": {
+  "killed": [
+   {
+    "unit": "nmgv_0323",
+    "name": null,
+    "x": 9856,
+    "y": -1600,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 67,
+     "pct": 67.0,
+     "src": "Loot_DropSummonersHorn:75180"
+    },
+    {
+     "item": "I02X",
+     "name": "Greater Nectar",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropSummonersHorn:75181"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_DropSummonersHorn:75190"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropSummonersHorn:75191"
+    },
+    {
+     "item": "sror",
+     "name": "Spirit of Lowtown",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropSummonersHorn:75192"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_DropSummonersHorn:75200"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropSummonersHorn:75201"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropSummonersHorn:75202"
+    }
+   ],
+   [
+    {
+     "item": "I0CN",
+     "name": "Summoner's Ring",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropSummonersHorn:75210"
+    }
+   ]
+  ]
+ },
+ "Loot_DropWhiteMateria": {
+  "killed": [
+   {
+    "unit": "nmgv_0342",
+    "name": null,
+    "x": 14080,
+    "y": -15104,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropWhiteMateria:75239"
+    }
+   ],
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_DropWhiteMateria:75247"
+    },
+    {
+     "item": null,
+     "name": null,
+     "weight": 80,
+     "pct": 80.0,
+     "src": "Loot_DropWhiteMateria:75248"
+    }
+   ],
+   [
+    {
+     "item": "I0EC",
+     "name": "White Materia",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_DropWhiteMateria:75256"
+    }
+   ],
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropWhiteMateria:75264"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropWhiteMateria:75265"
+    }
+   ],
+   [
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropWhiteMateria:75273"
+    },
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_DropWhiteMateria:75274"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_DropWhiteMateria:75282"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropWhiteMateria:75283"
+    },
+    {
+     "item": null,
+     "name": null,
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_DropWhiteMateria:75284"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Aldebaran": {
+  "killed": [
+   {
+    "unit": "nmgv_0343",
+    "name": null,
+    "x": 14336,
+    "y": -15424,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I0C1",
+     "name": "Aldebaran",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Aldebaran:75313"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75321"
+    },
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75322"
+    }
+   ],
+   [
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75330"
+    },
+    {
+     "item": "I02X",
+     "name": "Greater Nectar",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75331"
+    }
+   ],
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_Aldebaran:75339"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Aldebaran:75340"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Aldebaran:75341"
+    }
+   ],
+   [
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75349"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Aldebaran:75350"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_GoldCache": {
+  "killed": [
+   {
+    "unit": "nmgv_0115",
+    "name": null,
+    "x": 13952,
+    "y": -15424,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_GoldCache:75379"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_GoldCache:75380"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_GoldCache:75388"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_GoldCache:75389"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_GoldCache:75397"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_GoldCache:75398"
+    },
+    {
+     "item": null,
+     "name": null,
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_GoldCache:75399"
+    }
+   ]
+  ]
+ },
+ "Loot_GnollHut_Ether": {
+  "killed": [
+   {
+    "unit": "ngnh_0287",
+    "name": null,
+    "x": 416,
+    "y": -14112,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_GnollHut_Ether:75428"
+    }
+   ]
+  ]
+ },
+ "Loot_GnollHut_Potion": {
+  "killed": [
+   {
+    "unit": "ngt2_0290",
+    "name": null,
+    "x": -96,
+    "y": -14432,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_GnollHut_Potion:75457"
+    }
+   ]
+  ]
+ },
+ "Loot_GnollHut_Gold": {
+  "killed": [
+   {
+    "unit": "ngt2_0291",
+    "name": null,
+    "x": 32,
+    "y": -14112,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_GnollHut_Gold:75486"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_CatsBell": {
+  "killed": [
+   {
+    "unit": "nmgv_0284",
+    "name": null,
+    "x": 4800,
+    "y": 704,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75515"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75516"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75524"
+    },
+    {
+     "item": "I00R",
+     "name": "Cat's Bell",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75525"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75533"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CatsBell:75534"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_Vault_CatsBell:75542"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_Vault_CatsBell:75543"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 40,
+     "pct": 40.0,
+     "src": "Loot_Vault_CatsBell:75544"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Loot_Vault_CatsBell:75545"
+    }
+   ],
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "Loot_Vault_CatsBell:75554"
+    },
+    {
+     "item": null,
+     "name": null,
+     "weight": 90,
+     "pct": 90.0,
+     "src": "Loot_Vault_CatsBell:75555"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Restoration": {
+  "killed": [
+   {
+    "unit": "nmgv_0285",
+    "name": null,
+    "x": 2624,
+    "y": -9216,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75584"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75585"
+    }
+   ],
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75593"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75594"
+    }
+   ],
+   [
+    {
+     "item": "rhe2",
+     "name": "Healara",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75602"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75603"
+    }
+   ],
+   [
+    {
+     "item": "rres",
+     "name": "Restoration",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75611"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Restoration:75612"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_SetzersCoin": {
+  "killed": [
+   {
+    "unit": "nmgv_0280",
+    "name": null,
+    "x": 20032,
+    "y": -10112,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_SetzersCoin:75641"
+    }
+   ],
+   [
+    {
+     "item": "I002",
+     "name": "Turbo Ether",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_SetzersCoin:75649"
+    }
+   ],
+   [
+    {
+     "item": "I0D0",
+     "name": "Setzer's Coin",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_SetzersCoin:75657"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_SprintShoes": {
+  "killed": [
+   {
+    "unit": "nmgv_0281",
+    "name": null,
+    "x": 25600,
+    "y": -11904,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75686"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75687"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75695"
+    },
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75696"
+    }
+   ],
+   [
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75704"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75705"
+    }
+   ],
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75713"
+    },
+    {
+     "item": "I00E",
+     "name": "Sprint Shoes",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_SprintShoes:75714"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_ChimesOfPiercing": {
+  "killed": [
+   {
+    "unit": "nmgv_0282",
+    "name": null,
+    "x": 7232,
+    "y": -4480,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_ChimesOfPiercing:75743"
+    }
+   ],
+   [
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_ChimesOfPiercing:75751"
+    }
+   ],
+   [
+    {
+     "item": "I00J",
+     "name": "Chimes of Piercing",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_ChimesOfPiercing:75759"
+    }
+   ],
+   [
+    {
+     "item": "rres",
+     "name": "Restoration",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_ChimesOfPiercing:75767"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_ChimesOfPiercing:75768"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_TotemOfPower": {
+  "killed": [
+   {
+    "unit": "nmgv_0283",
+    "name": null,
+    "x": 11904,
+    "y": -18880,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_TotemOfPower:75797"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_TotemOfPower:75798"
+    }
+   ],
+   [
+    {
+     "item": "rma2",
+     "name": "Greater Mana",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_TotemOfPower:75806"
+    },
+    {
+     "item": "I00L",
+     "name": "Ring of Power",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_TotemOfPower:75807"
+    }
+   ],
+   [
+    {
+     "item": "rspl",
+     "name": "Growth",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_TotemOfPower:75815"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_TotemOfPower:75816"
+    },
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_TotemOfPower:75817"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_CrystalShard": {
+  "killed": [
+   {
+    "unit": "nmgv_0286",
+    "name": null,
+    "x": 27136,
+    "y": -18624,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75846"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75847"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75855"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75856"
+    }
+   ],
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75864"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75865"
+    }
+   ],
+   [
+    {
+     "item": "I002",
+     "name": "Turbo Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75873"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75874"
+    }
+   ],
+   [
+    {
+     "item": "I002",
+     "name": "Turbo Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75882"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75883"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75891"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75892"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75900"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75901"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75909"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75910"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_CrystalShard:75918"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_CrystalShard:75919"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_CrystalShard:75921"
+    }
+   ]
+  ]
+ },
+ "Loot_OrcCamp_Fortress": {
+  "killed": [
+   {
+    "unit": "ofrt_0334",
+    "name": null,
+    "x": 27968,
+    "y": -22016,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_OrcCamp_Fortress:75950"
+    }
+   ],
+   [
+    {
+     "item": "rres",
+     "name": "Restoration",
+     "weight": 75,
+     "pct": 75.0,
+     "src": "Loot_OrcCamp_Fortress:75958"
+    },
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_OrcCamp_Fortress:75959"
+    }
+   ],
+   [
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_OrcCamp_Fortress:75967"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 75,
+     "pct": 75.0,
+     "src": "Loot_OrcCamp_Fortress:75968"
+    }
+   ],
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_OrcCamp_Fortress:75976"
+    }
+   ]
+  ]
+ },
+ "Loot_OrcCamp_Altar": {
+  "killed": [
+   {
+    "unit": "oalt_0339",
+    "name": null,
+    "x": 27168,
+    "y": -21216,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_OrcCamp_Altar:76005"
+    }
+   ]
+  ]
+ },
+ "Loot_OrcCamp_Barracks1": {
+  "killed": [
+   {
+    "unit": "obar_0336",
+    "name": null,
+    "x": 27008,
+    "y": -21824,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_OrcCamp_Barracks1:76034"
+    }
+   ]
+  ]
+ },
+ "Loot_OrcCamp_Barracks2": {
+  "killed": [
+   {
+    "unit": "obar_0337",
+    "name": null,
+    "x": 28032,
+    "y": -22848,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_OrcCamp_Barracks2:76063"
+    }
+   ]
+  ]
+ },
+ "Loot_OrcCamp_PigFarm": {
+  "killed": [
+   {
+    "unit": "npgf_0338",
+    "name": null,
+    "x": 28064,
+    "y": -21088,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_OrcCamp_PigFarm:76092"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_OrcCamp_PigFarm:76093"
+    }
+   ]
+  ]
+ },
+ "Loot_CentaurTent_Gold": {
+  "killed": [
+   {
+    "unit": "nct2_0298",
+    "name": null,
+    "x": 26400,
+    "y": -17760,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_CentaurTent_Gold:76122"
+    }
+   ]
+  ]
+ },
+ "Loot_CentaurTent_GoldCache": {
+  "killed": [
+   {
+    "unit": "nct1_0300",
+    "name": null,
+    "x": 25952,
+    "y": -14496,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 11,
+     "pct": 11.0,
+     "src": "Loot_CentaurTent_GoldCache:76151"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 55,
+     "pct": 55.0,
+     "src": "Loot_CentaurTent_GoldCache:76152"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 11,
+     "pct": 11.0,
+     "src": "Loot_CentaurTent_GoldCache:76154"
+    },
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 11,
+     "pct": 11.0,
+     "src": "Loot_CentaurTent_GoldCache:76155"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 12,
+     "pct": 12.0,
+     "src": "Loot_CentaurTent_GoldCache:76156"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Potions": {
+  "killed": [
+   {
+    "unit": "nmgv_0315",
+    "name": null,
+    "x": 17344,
+    "y": 2944,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 67,
+     "pct": 67.0,
+     "src": "Loot_Vault_Potions:76188"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Potions:76189"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Potions:76198"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Potions:76199"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_Potions:76207"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Potions:76208"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Potions:76209"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_Potions:76217"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_Potions:76218"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 56,
+     "pct": 56.0,
+     "src": "Loot_Vault_Potions:76219"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 14,
+     "pct": 14.0,
+     "src": "Loot_Vault_Potions:76220"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Scrolls": {
+  "killed": [
+   {
+    "unit": "nmgv_0316",
+    "name": null,
+    "x": 17088,
+    "y": -1536,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "rdis",
+     "name": "Bravega",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_Scrolls:76252"
+    },
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Scrolls:76253"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_Scrolls:76254"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Scrolls:76262"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scrolls:76270"
+    },
+    {
+     "item": "pgma",
+     "name": "Hi-Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scrolls:76271"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_RuneBlade": {
+  "killed": [
+   {
+    "unit": "nmgv_0319",
+    "name": null,
+    "x": 16576,
+    "y": -28544,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_RuneBlade:76300"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76301"
+    },
+    {
+     "item": "rhe3",
+     "name": "Healaga",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76303"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_RuneBlade:76311"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_RuneBlade:76312"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_RuneBlade:76313"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76321"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76322"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76323"
+    },
+    {
+     "item": "I00F",
+     "name": "Jade Collar",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_RuneBlade:76324"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 13,
+     "pct": 13.0,
+     "src": "Loot_Vault_RuneBlade:76332"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 13,
+     "pct": 13.0,
+     "src": "Loot_Vault_RuneBlade:76333"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_RuneBlade:76334"
+    },
+    {
+     "item": "I00Z",
+     "name": "Rune Blade",
+     "weight": 12,
+     "pct": 12.0,
+     "src": "Loot_Vault_RuneBlade:76335"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 12,
+     "pct": 12.0,
+     "src": "Loot_Vault_RuneBlade:76337"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_BlazerGloves": {
+  "killed": [
+   {
+    "unit": "nmgv_0320",
+    "name": null,
+    "x": 3904,
+    "y": -24832,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_BlazerGloves:76368"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76369"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76371"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_BlazerGloves:76379"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 66,
+     "pct": 66.0,
+     "src": "Loot_Vault_BlazerGloves:76380"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76389"
+    },
+    {
+     "item": "I00C",
+     "name": "Blazer Gloves",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76390"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76391"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_BlazerGloves:76392"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_BlazerGloves:76400"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_BlazerGloves:76401"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 70,
+     "pct": 70.0,
+     "src": "Loot_Vault_BlazerGloves:76402"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Stopwatch": {
+  "killed": [
+   {
+    "unit": "nmgv_0321",
+    "name": null,
+    "x": 6976,
+    "y": -21760,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I0GJ",
+     "name": "Stopwatch",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Stopwatch:76435"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Stopwatch:76443"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Stopwatch:76444"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_Stopwatch:76452"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Loot_Vault_Stopwatch:76453"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Stopwatch:76454"
+    }
+   ],
+   [
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_Stopwatch:76463"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Loot_Vault_Stopwatch:76464"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 70,
+     "pct": 70.0,
+     "src": "Loot_Vault_Stopwatch:76465"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_DemonAxe": {
+  "killed": [
+   {
+    "unit": "O00I_0239",
+    "name": "Cow King",
+    "x": 8716,
+    "y": -15482,
+    "level": 60
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I0EW",
+     "name": "Demon Axe",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_DemonAxe:76498"
+    }
+   ],
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_DemonAxe:76506"
+    }
+   ],
+   [
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_DemonAxe:76514"
+    },
+    {
+     "item": "I021",
+     "name": "1500 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_DemonAxe:76515"
+    }
+   ],
+   [
+    {
+     "item": "I05I",
+     "name": "Spirit Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_DemonAxe:76523"
+    },
+    {
+     "item": "I05H",
+     "name": "Blood Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_DemonAxe:76524"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_SpiritOfLowtown": {
+  "killed": [
+   {
+    "unit": "nmgv_0278",
+    "name": null,
+    "x": 1984,
+    "y": -8320,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 67,
+     "pct": 67.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76553"
+    },
+    {
+     "item": "I02X",
+     "name": "Greater Nectar",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76554"
+    }
+   ],
+   [
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76563"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76564"
+    },
+    {
+     "item": "sror",
+     "name": "Spirit of Lowtown",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76565"
+    }
+   ],
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 34,
+     "pct": 34.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76573"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76574"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 33,
+     "pct": 33.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76575"
+    }
+   ],
+   [
+    {
+     "item": "I0DL",
+     "name": "Turtleshell Choker",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_SpiritOfLowtown:76583"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Scarletite": {
+  "killed": [
+   {
+    "unit": "nmgv_0292",
+    "name": null,
+    "x": 2304,
+    "y": 2880,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I0CV",
+     "name": "10000 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Scarletite:76612"
+    }
+   ],
+   [
+    {
+     "item": "I021",
+     "name": "1500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Scarletite:76620"
+    }
+   ],
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Scarletite:76628"
+    }
+   ],
+   [
+    {
+     "item": "I05I",
+     "name": "Spirit Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scarletite:76636"
+    },
+    {
+     "item": "I05H",
+     "name": "Blood Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scarletite:76637"
+    }
+   ],
+   [
+    {
+     "item": "rdis",
+     "name": "Bravega",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scarletite:76645"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Scarletite:76646"
+    }
+   ],
+   [
+    {
+     "item": "I06P",
+     "name": "Scarletite",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Scarletite:76654"
+    }
+   ]
+  ]
+ },
+ "Loot_Vault_Nethril": {
+  "killed": [
+   {
+    "unit": "nmgv_0293",
+    "name": null,
+    "x": -2752,
+    "y": 1472,
+    "level": 0
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Nethril:76683"
+    }
+   ],
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Nethril:76691"
+    }
+   ],
+   [
+    {
+     "item": "I05I",
+     "name": "Spirit Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Nethril:76699"
+    },
+    {
+     "item": "I05H",
+     "name": "Blood Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Nethril:76700"
+    }
+   ],
+   [
+    {
+     "item": "rdis",
+     "name": "Bravega",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Nethril:76708"
+    },
+    {
+     "item": "rsps",
+     "name": "Faithga",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Loot_Vault_Nethril:76709"
+    }
+   ],
+   [
+    {
+     "item": "I07C",
+     "name": "Nethril",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Loot_Vault_Nethril:76717"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_HiPotionHiEther_Actions": {
+  "killed": [
+   {
+    "unit": "ngt2_0288",
+    "name": null,
+    "x": 416,
+    "y": -15520,
+    "level": 0
+   },
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 17952,
+    "y": -12832
+   },
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 11552,
+    "y": -8672
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Trig_Drop_Barrel_HiPotionHiEther_Actions:91626"
+    },
+    {
+     "item": "pgma",
+     "name": "Hi-Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Trig_Drop_Barrel_HiPotionHiEther_Actions:91627"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Potions_Actions": {
+  "killed": [
+   {
+    "unit": "nfh1_0275",
+    "name": "Forest Goblin Hut",
+    "x": 14176,
+    "y": -10272,
+    "level": 0
+   },
+   {
+    "unit": "ntn2_0277",
+    "name": null,
+    "x": 12896,
+    "y": -11040,
+    "level": 0
+   },
+   {
+    "unit": "nhns_0299",
+    "name": null,
+    "x": 27264,
+    "y": -16000,
+    "level": 0
+   },
+   {
+    "unit": "nhns_0303",
+    "name": null,
+    "x": 25472,
+    "y": -10752,
+    "level": 0
+   },
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 13152,
+    "y": -11040
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Trig_Drop_Barrel_Potions_Actions:91656"
+    },
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Trig_Drop_Barrel_Potions_Actions:91657"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Crate_Gold500b_Actions": {
+  "killed": [
+   {
+    "unit": "npgf_0332",
+    "name": null,
+    "x": 26656,
+    "y": -21664,
+    "level": 0
+   },
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 4160,
+    "y": -7616
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Crate_Gold500b_Actions:91686"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Gold200_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 20384,
+    "y": -21728
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Barrel_Gold200_Actions:91715"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_HighPotions2_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 26464,
+    "y": -2592
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I05I",
+     "name": "Spirit Potion",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_HighPotions2_Actions:91744"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 40,
+     "pct": 40.0,
+     "src": "Trig_Drop_Barrel_HighPotions2_Actions:91745"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_HighPotions2_Actions:91746"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 30,
+     "pct": 30.0,
+     "src": "Trig_Drop_Barrel_HighPotions2_Actions:91747"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Ethers_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 26400,
+    "y": -2528
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I002",
+     "name": "Turbo Ether",
+     "weight": 40,
+     "pct": 40.0,
+     "src": "Trig_Drop_Barrel_Ethers_Actions:91776"
+    },
+    {
+     "item": "sman",
+     "name": "Mega Ether",
+     "weight": 30,
+     "pct": 30.0,
+     "src": "Trig_Drop_Barrel_Ethers_Actions:91777"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_Ethers_Actions:91778"
+    },
+    {
+     "item": "I05H",
+     "name": "Blood Ether",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_Ethers_Actions:91779"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Elixir_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 11296,
+    "y": -18272
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Barrel_Elixir_Actions:91808"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_HighPotions_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 27552,
+    "y": 2016
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I05I",
+     "name": "Spirit Potion",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_HighPotions_Actions:91837"
+    },
+    {
+     "item": "I000",
+     "name": "X-Potion",
+     "weight": 40,
+     "pct": 40.0,
+     "src": "Trig_Drop_Barrel_HighPotions_Actions:91838"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 15,
+     "pct": 15.0,
+     "src": "Trig_Drop_Barrel_HighPotions_Actions:91839"
+    },
+    {
+     "item": "I001",
+     "name": "Mega Potion",
+     "weight": 30,
+     "pct": 30.0,
+     "src": "Trig_Drop_Barrel_HighPotions_Actions:91840"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Crate_Equipment_Actions": {
+  "killed": [
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 13440,
+    "y": 384
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00E",
+     "name": "Sprint Shoes",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Trig_Drop_Crate_Equipment_Actions:91869"
+    },
+    {
+     "item": "I00G",
+     "name": "Armguard",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Trig_Drop_Crate_Equipment_Actions:91870"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Trig_Drop_Crate_Equipment_Actions:91871"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 30,
+     "pct": 30.0,
+     "src": "Trig_Drop_Crate_Equipment_Actions:91872"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Crate_CrystalShard_Actions": {
+  "killed": [
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 11392,
+    "y": -18368
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Crate_CrystalShard_Actions:91901"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Crate_Gold500_Actions": {
+  "killed": [
+   {
+    "destructible": "LTcr",
+    "name": "destructible LTcr",
+    "x": 11392,
+    "y": -18240
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Crate_Gold500_Actions:91930"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_PotionOrNothing_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbs_0023",
+    "name": "destructible LTbs_0023"
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "Trig_Drop_Barrel_PotionOrNothing_Actions:91959"
+    },
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Trig_Drop_Barrel_PotionOrNothing_Actions:91960"
+    },
+    {
+     "item": null,
+     "name": null,
+     "weight": 25,
+     "pct": 25.0,
+     "src": "Trig_Drop_Barrel_PotionOrNothing_Actions:91961"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Crate_ShardOrGold_Actions": {
+  "killed": [
+   {
+    "destructible": "LTcr_0027",
+    "name": "destructible LTcr_0027"
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 80,
+     "pct": 80.0,
+     "src": "Trig_Drop_Crate_ShardOrGold_Actions:91990"
+    },
+    {
+     "item": "I021",
+     "name": "1500 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Trig_Drop_Crate_ShardOrGold_Actions:91991"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Gold50_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbr",
+    "name": "destructible LTbr",
+    "x": 6176,
+    "y": -7520
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Barrel_Gold50_Actions:92020"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Igloo_Gold1500_Actions": {
+  "killed": [
+   {
+    "destructible": "ITig",
+    "name": "destructible ITig",
+    "x": 24448,
+    "y": 3008
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I021",
+     "name": "1500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Igloo_Gold1500_Actions:92049"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_CrystalShard_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbx",
+    "name": "destructible LTbx",
+    "x": 25504,
+    "y": -6240
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 80,
+     "pct": 80.0,
+     "src": "Trig_Drop_Barrel_CrystalShard_Actions:92078"
+    },
+    {
+     "item": "I00M",
+     "name": "Poison Spear",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "Trig_Drop_Barrel_CrystalShard_Actions:92079"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Potion_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbs_0046",
+    "name": "destructible LTbs_0046"
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Barrel_Potion_Actions:92108"
+    }
+   ]
+  ]
+ },
+ "Trig_Drop_Barrel_Ether_Actions": {
+  "killed": [
+   {
+    "destructible": "LTbs",
+    "name": "destructible LTbs",
+    "x": 15968,
+    "y": -6944
+   }
+  ],
+  "rolls": [
+   [
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "Trig_Drop_Barrel_Ether_Actions:92137"
+    }
+   ]
+  ]
+ },
+ "ItemTable000000_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "pgma",
+     "name": "Hi-Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000000_DropItems:195918"
+    },
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000000_DropItems:195919"
+    }
+   ]
+  ]
+ },
+ "ItemTable000001_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000001_DropItems:195954"
+    },
+    {
+     "item": "pman",
+     "name": "Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000001_DropItems:195955"
+    }
+   ]
+  ]
+ },
+ "ItemTable000002_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000002_DropItems:195990"
+    },
+    {
+     "item": "pgma",
+     "name": "Hi-Ether",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000002_DropItems:195991"
+    }
+   ]
+  ]
+ },
+ "ItemTable000003_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "pghe",
+     "name": "Hi-Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000003_DropItems:196026"
+    },
+    {
+     "item": "phea",
+     "name": "Potion",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000003_DropItems:196027"
+    }
+   ]
+  ]
+ },
+ "ItemTable000004_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 100,
+     "pct": 100.0,
+     "src": "ItemTable000004_DropItems:196062"
+    }
+   ]
+  ]
+ },
+ "ItemTable000006_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 70,
+     "pct": 70.0,
+     "src": "ItemTable000006_DropItems:196097"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "ItemTable000006_DropItems:196104"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "ItemTable000006_DropItems:196105"
+    },
+    {
+     "item": "I01Z",
+     "name": "Crystal Shard",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "ItemTable000006_DropItems:196106"
+    }
+   ]
+  ]
+ },
+ "ItemTable000007_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "ItemTable000007_DropItems:196141"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "ItemTable000007_DropItems:196142"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 24,
+     "pct": 24.0,
+     "src": "ItemTable000007_DropItems:196143"
+    },
+    {
+     "item": "I003",
+     "name": "200 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "ItemTable000007_DropItems:196144"
+    },
+    {
+     "item": "I006",
+     "name": "250 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "ItemTable000007_DropItems:196145"
+    },
+    {
+     "item": "I00X",
+     "name": "500 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "ItemTable000007_DropItems:196146"
+    },
+    {
+     "item": "I00Y",
+     "name": "1000 Gold Coins",
+     "weight": 9,
+     "pct": 9.0,
+     "src": "ItemTable000007_DropItems:196147"
+    }
+   ]
+  ]
+ },
+ "ItemTable000008_DropItems": {
+  "killed": [],
+  "rolls": [
+   [
+    {
+     "item": "pres",
+     "name": "Elixir",
+     "weight": 10,
+     "pct": 10.0,
+     "src": "ItemTable000008_DropItems:196182"
+    },
+    {
+     "item": "gold",
+     "name": "50 Gold Coins",
+     "weight": 50,
+     "pct": 50.0,
+     "src": "ItemTable000008_DropItems:196183"
+    },
+    {
+     "item": "I004",
+     "name": "100 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "ItemTable000008_DropItems:196184"
+    },
+    {
+     "item": "I005",
+     "name": "150 Gold Coins",
+     "weight": 20,
+     "pct": 20.0,
+     "src": "ItemTable000008_DropItems:196185"
+    }
+   ]
+  ]
+ }
+}

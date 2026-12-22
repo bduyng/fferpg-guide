@@ -1,0 +1,3616 @@
+{
+ "udg_ArenaMonsterItem": [
+  {
+   "index": 0,
+   "item": "I0FF",
+   "name": "Omega Weapon",
+   "src": "Trig_Arena_InitData_Actions:9601"
+  },
+  {
+   "index": 1,
+   "item": "I046",
+   "name": "Steel Bladed Sword",
+   "src": "Trig_Arena_InitData_Actions:9602"
+  },
+  {
+   "index": 2,
+   "item": "I049",
+   "name": "Gunge Lance",
+   "src": "Trig_Arena_InitData_Actions:9603"
+  },
+  {
+   "index": 3,
+   "item": "I047",
+   "name": "Odin's Helmet",
+   "src": "Trig_Arena_InitData_Actions:9604"
+  },
+  {
+   "index": 4,
+   "item": "I048",
+   "name": "Odin's Armor",
+   "src": "Trig_Arena_InitData_Actions:9605"
+  },
+  {
+   "index": 5,
+   "item": "I0KU",
+   "name": "Gram",
+   "src": "Trig_Arena_InitData_Actions:9606"
+  },
+  {
+   "index": 6,
+   "item": "I0D3",
+   "name": "Memento Ring E",
+   "src": "Trig_Arena_InitData_Actions:9607"
+  },
+  {
+   "index": 7,
+   "item": "I0KV",
+   "name": "Primordial Armor",
+   "src": "Trig_Arena_InitData_Actions:9608"
+  },
+  {
+   "index": 8,
+   "item": "I0H3",
+   "name": "Left Arm",
+   "src": "Trig_Arena_InitData_Actions:9609"
+  },
+  {
+   "index": 9,
+   "item": "I0H4",
+   "name": "Right Arm",
+   "src": "Trig_Arena_InitData_Actions:9610"
+  },
+  {
+   "index": 10,
+   "item": "I0HD",
+   "name": "Explosion Sword",
+   "src": "Trig_Arena_InitData_Actions:9611"
+  },
+  {
+   "index": 11,
+   "item": "I0HE",
+   "name": "Sanguine Sword",
+   "src": "Trig_Arena_InitData_Actions:9612"
+  },
+  {
+   "index": 12,
+   "item": "I0HF",
+   "name": "Demi Sword",
+   "src": "Trig_Arena_InitData_Actions:9613"
+  },
+  {
+   "index": 13,
+   "item": "I0IN",
+   "name": "Holy Energy",
+   "src": "Trig_Arena_InitData_Actions:9614"
+  },
+  {
+   "index": 14,
+   "item": "I0H5",
+   "name": "Dark Energy",
+   "src": "Trig_Arena_InitData_Actions:9615"
+  }
+ ],
+ "udg_BazaarGoodItem": [
+  {
+   "index": 1,
+   "item": "I07J",
+   "name": "BAZAAR Ultimate Power",
+   "src": "Trig_Bazaar_Init_Actions:12492"
+  },
+  {
+   "index": 2,
+   "item": "I07K",
+   "name": "BAZAAR Nut of Deliciousness",
+   "src": "Trig_Bazaar_Init_Actions:12493"
+  },
+  {
+   "index": 3,
+   "item": "I07L",
+   "name": "BAZAAR Negative Rock",
+   "src": "Trig_Bazaar_Init_Actions:12494"
+  },
+  {
+   "index": 4,
+   "item": "I08C",
+   "name": "BAZAAR Legendary Katana",
+   "src": "Trig_Bazaar_Init_Actions:12495"
+  },
+  {
+   "index": 5,
+   "item": "I08E",
+   "name": "BAZAAR Shimmering Blue Blade",
+   "src": "Trig_Bazaar_Init_Actions:12496"
+  },
+  {
+   "index": 6,
+   "item": "I08D",
+   "name": "BAZAAR Sunflower",
+   "src": "Trig_Bazaar_Init_Actions:12497"
+  },
+  {
+   "index": 7,
+   "item": "I08T",
+   "name": "BAZAAR Pack of Potions",
+   "src": "Trig_Bazaar_Init_Actions:12498"
+  },
+  {
+   "index": 8,
+   "item": "I08U",
+   "name": "BAZAAR Medicine",
+   "src": "Trig_Bazaar_Init_Actions:12499"
+  },
+  {
+   "index": 9,
+   "item": "I08V",
+   "name": "BAZAAR Anti-Magic Potion",
+   "src": "Trig_Bazaar_Init_Actions:12500"
+  },
+  {
+   "index": 10,
+   "item": "I08W",
+   "name": "BAZAAR Mystic Liquid",
+   "src": "Trig_Bazaar_Init_Actions:12501"
+  },
+  {
+   "index": 11,
+   "item": "I08X",
+   "name": "BAZAAR Tincture",
+   "src": "Trig_Bazaar_Init_Actions:12502"
+  },
+  {
+   "index": 12,
+   "item": "I08Y",
+   "name": "BAZAAR Magic Recovery Pack",
+   "src": "Trig_Bazaar_Init_Actions:12503"
+  },
+  {
+   "index": 13,
+   "item": "I08Z",
+   "name": "BAZAAR Nectar Bottles",
+   "src": "Trig_Bazaar_Init_Actions:12504"
+  },
+  {
+   "index": 14,
+   "item": "I090",
+   "name": "BAZAAR Super Drink",
+   "src": "Trig_Bazaar_Init_Actions:12505"
+  },
+  {
+   "index": 15,
+   "item": "I091",
+   "name": "BAZAAR Ambrosium",
+   "src": "Trig_Bazaar_Init_Actions:12506"
+  },
+  {
+   "index": 16,
+   "item": "I092",
+   "name": "BAZAAR Blood Medicine",
+   "src": "Trig_Bazaar_Init_Actions:12507"
+  },
+  {
+   "index": 17,
+   "item": "I093",
+   "name": "BAZAAR Power Cry",
+   "src": "Trig_Bazaar_Init_Actions:12508"
+  },
+  {
+   "index": 18,
+   "item": "I094",
+   "name": "BAZAAR Toxic Lance",
+   "src": "Trig_Bazaar_Init_Actions:12509"
+  },
+  {
+   "index": 19,
+   "item": "I095",
+   "name": "BAZAAR Spirit of the Wild",
+   "src": "Trig_Bazaar_Init_Actions:12510"
+  },
+  {
+   "index": 20,
+   "item": "I096",
+   "name": "BAZAAR Tropical Might",
+   "src": "Trig_Bazaar_Init_Actions:12511"
+  },
+  {
+   "index": 21,
+   "item": "I097",
+   "name": "BAZAAR Gemsteel",
+   "src": "Trig_Bazaar_Init_Actions:12512"
+  },
+  {
+   "index": 22,
+   "item": "I098",
+   "name": "BAZAAR Greather Mithril",
+   "src": "Trig_Bazaar_Init_Actions:12513"
+  },
+  {
+   "index": 23,
+   "item": "I099",
+   "name": "BAZAAR Unbreakable Metal",
+   "src": "Trig_Bazaar_Init_Actions:12514"
+  },
+  {
+   "index": 24,
+   "item": "I09A",
+   "name": "BAZAAR Premium Ore Pack",
+   "src": "Trig_Bazaar_Init_Actions:12515"
+  },
+  {
+   "index": 25,
+   "item": "I09B",
+   "name": "BAZAAR Ultimate Arrows",
+   "src": "Trig_Bazaar_Init_Actions:12516"
+  },
+  {
+   "index": 26,
+   "item": "I09C",
+   "name": "BAZAAR Gaya's Legendary Material",
+   "src": "Trig_Bazaar_Init_Actions:12517"
+  },
+  {
+   "index": 27,
+   "item": "I09D",
+   "name": "BAZAAR Adamant Pride",
+   "src": "Trig_Bazaar_Init_Actions:12518"
+  },
+  {
+   "index": 28,
+   "item": "I09E",
+   "name": "BAZAAR Health Drops",
+   "src": "Trig_Bazaar_Init_Actions:12519"
+  },
+  {
+   "index": 29,
+   "item": "I09G",
+   "name": "BAZAAR Cursed Book",
+   "src": "Trig_Bazaar_Init_Actions:12520"
+  },
+  {
+   "index": 30,
+   "item": "I09F",
+   "name": "BAZAAR Parchment of Wizardry",
+   "src": "Trig_Bazaar_Init_Actions:12521"
+  },
+  {
+   "index": 31,
+   "item": "I09H",
+   "name": "BAZAAR Damned Spirit",
+   "src": "Trig_Bazaar_Init_Actions:12522"
+  },
+  {
+   "index": 32,
+   "item": "I09I",
+   "name": "BAZAAR Divine Power",
+   "src": "Trig_Bazaar_Init_Actions:12523"
+  },
+  {
+   "index": 33,
+   "item": "I09J",
+   "name": "BAZAAR Nature Stone",
+   "src": "Trig_Bazaar_Init_Actions:12524"
+  },
+  {
+   "index": 34,
+   "item": "I09K",
+   "name": "BAZAAR Final Elixir",
+   "src": "Trig_Bazaar_Init_Actions:12525"
+  },
+  {
+   "index": 35,
+   "item": "I09L",
+   "name": "BAZAAR Firm Belt",
+   "src": "Trig_Bazaar_Init_Actions:12526"
+  },
+  {
+   "index": 36,
+   "item": "I09M",
+   "name": "BAZAAR Expert Fishing Pole",
+   "src": "Trig_Bazaar_Init_Actions:12527"
+  },
+  {
+   "index": 37,
+   "item": "I09N",
+   "name": "BAZAAR Plant of Recovery",
+   "src": "Trig_Bazaar_Init_Actions:12528"
+  },
+  {
+   "index": 38,
+   "item": "I09O",
+   "name": "BAZAAR Mithril Armory",
+   "src": "Trig_Bazaar_Init_Actions:12529"
+  },
+  {
+   "index": 39,
+   "item": "I09P",
+   "name": "BAZAAR Strange Book",
+   "src": "Trig_Bazaar_Init_Actions:12530"
+  },
+  {
+   "index": 40,
+   "item": "I09Q",
+   "name": "BAZAAR Ring of Legend",
+   "src": "Trig_Bazaar_Init_Actions:12531"
+  },
+  {
+   "index": 41,
+   "item": "I09R",
+   "name": "BAZAAR Reinforced Gear",
+   "src": "Trig_Bazaar_Init_Actions:12532"
+  },
+  {
+   "index": 42,
+   "item": "I09S",
+   "name": "BAZAAR Crystal Ammunition",
+   "src": "Trig_Bazaar_Init_Actions:12533"
+  },
+  {
+   "index": 43,
+   "item": "I09T",
+   "name": "BAZAAR Savage Helmet",
+   "src": "Trig_Bazaar_Init_Actions:12534"
+  },
+  {
+   "index": 44,
+   "item": "I0H7",
+   "name": "BAZAAR Mystic Fists of Perception",
+   "src": "Trig_Bazaar_Init_Actions:12535"
+  },
+  {
+   "index": 45,
+   "item": "I09V",
+   "name": "BAZAAR Crystal of Earth",
+   "src": "Trig_Bazaar_Init_Actions:12536"
+  },
+  {
+   "index": 46,
+   "item": "I09W",
+   "name": "BAZAAR Crystal of Water",
+   "src": "Trig_Bazaar_Init_Actions:12537"
+  },
+  {
+   "index": 47,
+   "item": "I09X",
+   "name": "BAZAAR Crystal of Wind",
+   "src": "Trig_Bazaar_Init_Actions:12538"
+  },
+  {
+   "index": 48,
+   "item": "I09Y",
+   "name": "BAZAAR Crystal of Gravity",
+   "src": "Trig_Bazaar_Init_Actions:12539"
+  },
+  {
+   "index": 49,
+   "item": "I0G9",
+   "name": "BAZAAR All-Natural Stone",
+   "src": "Trig_Bazaar_Init_Actions:12540"
+  },
+  {
+   "index": 50,
+   "item": "I0CZ",
+   "name": "BAZAAR Statue Talisman",
+   "src": "Trig_Bazaar_Init_Actions:12541"
+  },
+  {
+   "index": 51,
+   "item": "I0H6",
+   "name": "BAZAAR Elemental Powers",
+   "src": "Trig_Bazaar_Init_Actions:12542"
+  },
+  {
+   "index": 52,
+   "item": "I0CY",
+   "name": "BAZAAR Cool Glasses",
+   "src": "Trig_Bazaar_Init_Actions:12543"
+  },
+  {
+   "index": 53,
+   "item": "I0IQ",
+   "name": "BAZAAR Well-Crafted Armor",
+   "src": "Trig_Bazaar_Init_Actions:12544"
+  },
+  {
+   "index": 54,
+   "item": "I0JZ",
+   "name": "BAZAAR Absorbing Staff",
+   "src": "Trig_Bazaar_Init_Actions:12545"
+  },
+  {
+   "index": 55,
+   "item": "I0C4",
+   "name": "BAZAAR Hollow Orb",
+   "src": "Trig_Bazaar_Init_Actions:12546"
+  },
+  {
+   "index": 56,
+   "item": "I00A",
+   "name": "BAZAAR Fish Exchange",
+   "src": "Trig_Bazaar_Init_Actions:12547"
+  }
+ ],
+ "udg_BazaarResultItem": [
+  {
+   "index": 1,
+   "item": "I05O",
+   "name": "Perfect Mark of Darkness",
+   "src": "Trig_Bazaar_Init_Actions:12548"
+  },
+  {
+   "index": 2,
+   "item": "I07H",
+   "name": "Zeio Nut",
+   "src": "Trig_Bazaar_Init_Actions:12549"
+  },
+  {
+   "index": 3,
+   "item": "I05Q",
+   "name": "Shadow Stone",
+   "src": "Trig_Bazaar_Init_Actions:12550"
+  },
+  {
+   "index": 4,
+   "item": "I019",
+   "name": "Masamune",
+   "src": "Trig_Bazaar_Init_Actions:12551"
+  },
+  {
+   "index": 5,
+   "item": "I066",
+   "name": "Lion Heart",
+   "src": "Trig_Bazaar_Init_Actions:12552"
+  },
+  {
+   "index": 6,
+   "item": "I081",
+   "name": "Tournesol",
+   "src": "Trig_Bazaar_Init_Actions:12553"
+  },
+  {
+   "index": 7,
+   "item": "phea",
+   "name": "Potion",
+   "src": "Trig_Bazaar_Init_Actions:12554"
+  },
+  {
+   "index": 8,
+   "item": "pghe",
+   "name": "Hi-Potion",
+   "src": "Trig_Bazaar_Init_Actions:12555"
+  },
+  {
+   "index": 9,
+   "item": "ankh",
+   "name": "Dispel Tonic",
+   "src": "Trig_Bazaar_Init_Actions:12556"
+  },
+  {
+   "index": 10,
+   "item": "pman",
+   "name": "Ether",
+   "src": "Trig_Bazaar_Init_Actions:12557"
+  },
+  {
+   "index": 11,
+   "item": "pgma",
+   "name": "Hi-Ether",
+   "src": "Trig_Bazaar_Init_Actions:12558"
+  },
+  {
+   "index": 12,
+   "item": "I02V",
+   "name": "Nectar",
+   "src": "Trig_Bazaar_Init_Actions:12559"
+  },
+  {
+   "index": 13,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Bazaar_Init_Actions:12560"
+  },
+  {
+   "index": 14,
+   "item": "pdiv",
+   "name": "Hero Drink",
+   "src": "Trig_Bazaar_Init_Actions:12561"
+  },
+  {
+   "index": 15,
+   "item": "I05I",
+   "name": "Spirit Potion",
+   "src": "Trig_Bazaar_Init_Actions:12562"
+  },
+  {
+   "index": 16,
+   "item": "I05H",
+   "name": "Blood Ether",
+   "src": "Trig_Bazaar_Init_Actions:12563"
+  },
+  {
+   "index": 17,
+   "item": "sror",
+   "name": "Spirit of Lowtown",
+   "src": "Trig_Bazaar_Init_Actions:12564"
+  },
+  {
+   "index": 18,
+   "item": "I00M",
+   "name": "Poison Spear",
+   "src": "Trig_Bazaar_Init_Actions:12565"
+  },
+  {
+   "index": 19,
+   "item": "I085",
+   "name": "Wild Cry",
+   "src": "Trig_Bazaar_Init_Actions:12566"
+  },
+  {
+   "index": 20,
+   "item": "I07C",
+   "name": "Nethril",
+   "src": "Trig_Bazaar_Init_Actions:12567"
+  },
+  {
+   "index": 21,
+   "item": "I06P",
+   "name": "Scarletite",
+   "src": "Trig_Bazaar_Init_Actions:12568"
+  },
+  {
+   "index": 22,
+   "item": "I0LK",
+   "name": "Artemis Arrows",
+   "src": "Trig_Bazaar_Init_Actions:12569"
+  },
+  {
+   "index": 23,
+   "item": "I084",
+   "name": "Adamantite",
+   "src": "Trig_Bazaar_Init_Actions:12570"
+  },
+  {
+   "index": 24,
+   "item": "I087",
+   "name": "Book of Suffering",
+   "src": "Trig_Bazaar_Init_Actions:12571"
+  },
+  {
+   "index": 25,
+   "item": "I088",
+   "name": "Magic Scroll",
+   "src": "Trig_Bazaar_Init_Actions:12572"
+  },
+  {
+   "index": 26,
+   "item": "I089",
+   "name": "Soul Powder",
+   "src": "Trig_Bazaar_Init_Actions:12573"
+  },
+  {
+   "index": 27,
+   "item": "I08A",
+   "name": "Empyreal Soul",
+   "src": "Trig_Bazaar_Init_Actions:12574"
+  },
+  {
+   "index": 28,
+   "item": "I08B",
+   "name": "Serpent Gem",
+   "src": "Trig_Bazaar_Init_Actions:12575"
+  },
+  {
+   "index": 29,
+   "item": "I03P",
+   "name": "Megalixir",
+   "src": "Trig_Bazaar_Init_Actions:12576"
+  },
+  {
+   "index": 30,
+   "item": "I0DR",
+   "name": "Cameo Belt",
+   "src": "Trig_Bazaar_Init_Actions:12577"
+  },
+  {
+   "index": 31,
+   "item": "I08L",
+   "name": "Healing Herb",
+   "src": "Trig_Bazaar_Init_Actions:12578"
+  },
+  {
+   "index": 32,
+   "item": "I00V",
+   "name": "Mithril Sword",
+   "src": "Trig_Bazaar_Init_Actions:12579"
+  },
+  {
+   "index": 33,
+   "item": "I014",
+   "name": "Mithril Shield",
+   "src": "Trig_Bazaar_Init_Actions:12580"
+  },
+  {
+   "index": 34,
+   "item": "I01I",
+   "name": "Mithril Helmet",
+   "src": "Trig_Bazaar_Init_Actions:12581"
+  },
+  {
+   "index": 35,
+   "item": "I01R",
+   "name": "Mithril Mail",
+   "src": "Trig_Bazaar_Init_Actions:12582"
+  },
+  {
+   "index": 36,
+   "item": "I0BN",
+   "name": "Book of Elements",
+   "src": "Trig_Bazaar_Init_Actions:12583"
+  },
+  {
+   "index": 37,
+   "item": "I08F",
+   "name": "Iron Duke",
+   "src": "Trig_Bazaar_Init_Actions:12584"
+  },
+  {
+   "index": 38,
+   "item": "I035",
+   "name": "Platinum Dagger",
+   "src": "Trig_Bazaar_Init_Actions:12585"
+  },
+  {
+   "index": 39,
+   "item": "I016",
+   "name": "Platinum Shield",
+   "src": "Trig_Bazaar_Init_Actions:12586"
+  },
+  {
+   "index": 40,
+   "item": "I01K",
+   "name": "Platinum Helmet",
+   "src": "Trig_Bazaar_Init_Actions:12587"
+  },
+  {
+   "index": 41,
+   "item": "I01T",
+   "name": "Platinum Mail",
+   "src": "Trig_Bazaar_Init_Actions:12588"
+  },
+  {
+   "index": 42,
+   "item": "I0CR",
+   "name": "Crystal Pieces",
+   "src": "Trig_Bazaar_Init_Actions:12589"
+  },
+  {
+   "index": 43,
+   "item": "I02Z",
+   "name": "Barbarian's Helmet",
+   "src": "Trig_Bazaar_Init_Actions:12590"
+  },
+  {
+   "index": 44,
+   "item": "I031",
+   "name": "Crusher's Collar",
+   "src": "Trig_Bazaar_Init_Actions:12591"
+  },
+  {
+   "index": 45,
+   "item": "I0DH",
+   "name": "Strange Vision",
+   "src": "Trig_Bazaar_Init_Actions:12592"
+  },
+  {
+   "index": 46,
+   "item": "I03G",
+   "name": "Quake Materia",
+   "src": "Trig_Bazaar_Init_Actions:12593"
+  },
+  {
+   "index": 47,
+   "item": "I023",
+   "name": "Water Materia",
+   "src": "Trig_Bazaar_Init_Actions:12594"
+  },
+  {
+   "index": 48,
+   "item": "I07N",
+   "name": "Aero Materia",
+   "src": "Trig_Bazaar_Init_Actions:12595"
+  },
+  {
+   "index": 49,
+   "item": "I03L",
+   "name": "Demi Materia",
+   "src": "Trig_Bazaar_Init_Actions:12596"
+  },
+  {
+   "index": 50,
+   "item": "I0CX",
+   "name": "Magic God Token",
+   "src": "Trig_Bazaar_Init_Actions:12597"
+  },
+  {
+   "index": 51,
+   "item": "I0DI",
+   "name": "Remedy",
+   "src": "Trig_Bazaar_Init_Actions:12598"
+  },
+  {
+   "index": 52,
+   "item": "I0G7",
+   "name": "Omni Gem",
+   "src": "Trig_Bazaar_Init_Actions:12599"
+  },
+  {
+   "index": 53,
+   "item": "I0GB",
+   "name": "Matamune",
+   "src": "Trig_Bazaar_Init_Actions:12600"
+  },
+  {
+   "index": 54,
+   "item": "I03H",
+   "name": "Quakera Materia",
+   "src": "Trig_Bazaar_Init_Actions:12601"
+  },
+  {
+   "index": 55,
+   "item": "I024",
+   "name": "Watera Materia",
+   "src": "Trig_Bazaar_Init_Actions:12602"
+  },
+  {
+   "index": 56,
+   "item": "I07O",
+   "name": "Aerora Materia",
+   "src": "Trig_Bazaar_Init_Actions:12603"
+  },
+  {
+   "index": 57,
+   "item": "I03M",
+   "name": "Demira Materia",
+   "src": "Trig_Bazaar_Init_Actions:12604"
+  },
+  {
+   "index": 58,
+   "item": "I0CO",
+   "name": "Silver Glasses",
+   "src": "Trig_Bazaar_Init_Actions:12605"
+  },
+  {
+   "index": 59,
+   "item": "I01O",
+   "name": "Storm Wyrm Hide Armor",
+   "src": "Trig_Bazaar_Init_Actions:12606"
+  },
+  {
+   "index": 60,
+   "item": "I0JW",
+   "name": "Dark Staff",
+   "src": "Trig_Bazaar_Init_Actions:12607"
+  },
+  {
+   "index": 61,
+   "item": "I0BC",
+   "name": "Canister Shot",
+   "src": "Trig_Bazaar_Init_Actions:12608"
+  },
+  {
+   "index": 62,
+   "item": "I0B8",
+   "name": "Pulsar Shot",
+   "src": "Trig_Bazaar_Init_Actions:12609"
+  },
+  {
+   "index": 63,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Bazaar_Init_Actions:12610"
+  },
+  {
+   "index": 64,
+   "item": "I0GT",
+   "name": "Nebra Fish",
+   "src": "Trig_Bazaar_Init_Actions:12611"
+  }
+ ],
+ "udg_ChocoboDigItem": [
+  {
+   "index": 1,
+   "item": "I000",
+   "name": "X-Potion",
+   "src": "Trig_Chocobo_Init_Actions:14344"
+  },
+  {
+   "index": 2,
+   "item": "I002",
+   "name": "Turbo Ether",
+   "src": "Trig_Chocobo_Init_Actions:14346"
+  },
+  {
+   "index": 3,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Chocobo_Init_Actions:14348"
+  },
+  {
+   "index": 4,
+   "item": "I05I",
+   "name": "Spirit Potion",
+   "src": "Trig_Chocobo_Init_Actions:14350"
+  },
+  {
+   "index": 5,
+   "item": "I05H",
+   "name": "Blood Ether",
+   "src": "Trig_Chocobo_Init_Actions:14352"
+  },
+  {
+   "index": 6,
+   "item": "I045",
+   "name": "Pram Nut",
+   "src": "Trig_Chocobo_Init_Actions:14354"
+  },
+  {
+   "index": 7,
+   "item": "sror",
+   "name": "Spirit of Lowtown",
+   "src": "Trig_Chocobo_Init_Actions:14356"
+  },
+  {
+   "index": 8,
+   "item": "I07G",
+   "name": "Carob Nut",
+   "src": "Trig_Chocobo_Init_Actions:14358"
+  },
+  {
+   "index": 9,
+   "item": "I01Z",
+   "name": "Crystal Shard",
+   "src": "Trig_Chocobo_Init_Actions:14360"
+  },
+  {
+   "index": 10,
+   "item": "I00Y",
+   "name": "1000 Gold Coins",
+   "src": "Trig_Chocobo_Init_Actions:14361"
+  },
+  {
+   "index": 11,
+   "item": "I02V",
+   "name": "Nectar",
+   "src": "Trig_Chocobo_Init_Actions:14362"
+  },
+  {
+   "index": 12,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Chocobo_Init_Actions:14364"
+  },
+  {
+   "index": 13,
+   "item": "I07F",
+   "name": "Luchil Nut",
+   "src": "Trig_Chocobo_Init_Actions:14366"
+  },
+  {
+   "index": 14,
+   "item": "pdiv",
+   "name": "Hero Drink",
+   "src": "Trig_Chocobo_Init_Actions:14368"
+  },
+  {
+   "index": 15,
+   "item": "I021",
+   "name": "1500 Gold Coins",
+   "src": "Trig_Chocobo_Init_Actions:14370"
+  },
+  {
+   "index": 16,
+   "item": "I05I",
+   "name": "Spirit Potion",
+   "src": "Trig_Chocobo_Init_Actions:14371"
+  },
+  {
+   "index": 17,
+   "item": "I05H",
+   "name": "Blood Ether",
+   "src": "Trig_Chocobo_Init_Actions:14373"
+  },
+  {
+   "index": 18,
+   "item": "I0DI",
+   "name": "Remedy",
+   "src": "Trig_Chocobo_Init_Actions:14375"
+  },
+  {
+   "index": 19,
+   "item": "I0CR",
+   "name": "Crystal Pieces",
+   "src": "Trig_Chocobo_Init_Actions:14377"
+  },
+  {
+   "index": 20,
+   "item": "I0CV",
+   "name": "10000 Gold Coins",
+   "src": "Trig_Chocobo_Init_Actions:14378"
+  },
+  {
+   "index": 21,
+   "item": "I06G",
+   "name": "Forest Essence",
+   "src": "Trig_Chocobo_Init_Actions:14379"
+  },
+  {
+   "index": 22,
+   "item": "I06K",
+   "name": "Barrens' Sand",
+   "src": "Trig_Chocobo_Init_Actions:14381"
+  },
+  {
+   "index": 23,
+   "item": "I06N",
+   "name": "Tropical Essence",
+   "src": "Trig_Chocobo_Init_Actions:14383"
+  },
+  {
+   "index": 24,
+   "item": "I06R",
+   "name": "Wild Soul",
+   "src": "Trig_Chocobo_Init_Actions:14385"
+  },
+  {
+   "index": 25,
+   "item": "I074",
+   "name": "Mine Mineral",
+   "src": "Trig_Chocobo_Init_Actions:14387"
+  },
+  {
+   "index": 26,
+   "item": "I06T",
+   "name": "Theurgic Water",
+   "src": "Trig_Chocobo_Init_Actions:14389"
+  },
+  {
+   "index": 27,
+   "item": "I068",
+   "name": "Ancient Spirit",
+   "src": "Trig_Chocobo_Init_Actions:14391"
+  },
+  {
+   "index": 28,
+   "item": "I06X",
+   "name": "Unique Ice Shard",
+   "src": "Trig_Chocobo_Init_Actions:14393"
+  },
+  {
+   "index": 29,
+   "item": "I0EE",
+   "name": "Fairy Doll",
+   "src": "Trig_Chocobo_Init_Actions:14395"
+  },
+  {
+   "index": 30,
+   "item": "I027",
+   "name": "Gysahl Greens",
+   "src": "Trig_Chocobo_Init_Actions:14396"
+  },
+  {
+   "index": 31,
+   "item": "I0K8",
+   "name": "Buddha Fist",
+   "src": "Trig_Chocobo_Init_Actions:14397"
+  },
+  {
+   "index": 32,
+   "item": "I0EA",
+   "name": "Black Hole",
+   "src": "Trig_Chocobo_Init_Actions:14398"
+  },
+  {
+   "index": 33,
+   "item": "I0KE",
+   "name": "Silkis Greens",
+   "src": "Trig_Chocobo_Init_Actions:14399"
+  },
+  {
+   "index": 34,
+   "item": "I0D1",
+   "name": "Storm Lance",
+   "src": "Trig_Chocobo_Init_Actions:14400"
+  },
+  {
+   "index": 99,
+   "item": "I0FP",
+   "name": "Wirt's Leg",
+   "src": "Trig_Chocobo_Init_Actions:14401"
+  }
+ ],
+ "udg_RecipeResult": [
+  {
+   "index": 1,
+   "item": "I04E",
+   "name": "Doom Mace",
+   "src": "Recipe_InitTables:21370"
+  },
+  {
+   "index": 2,
+   "item": "I04F",
+   "name": "Shadow Bow",
+   "src": "Recipe_InitTables:21373"
+  },
+  {
+   "index": 3,
+   "item": "I04G",
+   "name": "Death Claw",
+   "src": "Recipe_InitTables:21376"
+  },
+  {
+   "index": 4,
+   "item": "I04H",
+   "name": "Ancient Axe",
+   "src": "Recipe_InitTables:21379"
+  },
+  {
+   "index": 5,
+   "item": "I04I",
+   "name": "Demon Claw",
+   "src": "Recipe_InitTables:21382"
+  },
+  {
+   "index": 6,
+   "item": "I04J",
+   "name": "Reflect Shield",
+   "src": "Recipe_InitTables:21385"
+  },
+  {
+   "index": 7,
+   "item": "I04L",
+   "name": "Necklace of the Necromancer",
+   "src": "Recipe_InitTables:21388"
+  },
+  {
+   "index": 8,
+   "item": "I04M",
+   "name": "Stalwart Collar",
+   "src": "Recipe_InitTables:21391"
+  },
+  {
+   "index": 9,
+   "item": "I04C",
+   "name": "Berserker's Helmet",
+   "src": "Recipe_InitTables:21394"
+  },
+  {
+   "index": 10,
+   "item": "I065",
+   "name": "Ensanguined Shield",
+   "src": "Recipe_InitTables:21397"
+  },
+  {
+   "index": 11,
+   "item": "I0DM",
+   "name": "Masamune C",
+   "src": "Recipe_InitTables:21400"
+  },
+  {
+   "index": 12,
+   "item": "I03O",
+   "name": "Wyrmhero Blade",
+   "src": "Recipe_InitTables:21403"
+  },
+  {
+   "index": 13,
+   "item": "I0ER",
+   "name": "Caladbolg",
+   "src": "Recipe_InitTables:21406"
+  },
+  {
+   "index": 14,
+   "item": "I0JU",
+   "name": "Scourge Wand",
+   "src": "Recipe_InitTables:21409"
+  },
+  {
+   "index": 15,
+   "item": "I02F",
+   "name": "Fire Wand K",
+   "src": "Recipe_InitTables:21412"
+  },
+  {
+   "index": 16,
+   "item": "I0DY",
+   "name": "Ice Wand U",
+   "src": "Recipe_InitTables:21415"
+  },
+  {
+   "index": 17,
+   "item": "I0DZ",
+   "name": "Thunder Wand J",
+   "src": "Recipe_InitTables:21418"
+  },
+  {
+   "index": 18,
+   "item": "I0E6",
+   "name": "Magus Rod A",
+   "src": "Recipe_InitTables:21421"
+  },
+  {
+   "index": 19,
+   "item": "IP17",
+   "name": "Twinstar Pipe",
+   "src": "Recipe_InitTables:21424"
+  },
+  {
+   "index": 20,
+   "item": "I0FD",
+   "name": "Jackboots",
+   "src": "Recipe_InitTables:21427"
+  },
+  {
+   "index": 21,
+   "item": "I0GD",
+   "name": "Death Skull X",
+   "src": "Recipe_InitTables:21430"
+  },
+  {
+   "index": 22,
+   "item": "I0B0",
+   "name": "Genji Gloves",
+   "src": "Recipe_InitTables:21433"
+  },
+  {
+   "index": 23,
+   "item": "I0KF",
+   "name": "Wild Bowl",
+   "src": "Recipe_InitTables:21436"
+  },
+  {
+   "index": 24,
+   "item": "I0KG",
+   "name": "Triton Pot",
+   "src": "Recipe_InitTables:21442"
+  },
+  {
+   "index": 25,
+   "item": "I0KH",
+   "name": "Tropical Dish",
+   "src": "Recipe_InitTables:21448"
+  },
+  {
+   "index": 26,
+   "item": "I0KI",
+   "name": "Fish Soup",
+   "src": "Recipe_InitTables:21454"
+  },
+  {
+   "index": 27,
+   "item": "I0KJ",
+   "name": "Energy Brew",
+   "src": "Recipe_InitTables:21460"
+  },
+  {
+   "index": 28,
+   "item": "I0KK",
+   "name": "Swift Drink",
+   "src": "Recipe_InitTables:21466"
+  },
+  {
+   "index": 29,
+   "item": "I0KL",
+   "name": "Spiced Salad",
+   "src": "Recipe_InitTables:21472"
+  },
+  {
+   "index": 30,
+   "item": "I0KM",
+   "name": "Nebra Bread",
+   "src": "Recipe_InitTables:21478"
+  },
+  {
+   "index": 31,
+   "item": "I0KN",
+   "name": "First Class Meat Plate",
+   "src": "Recipe_InitTables:21484"
+  },
+  {
+   "index": 32,
+   "item": "I0KO",
+   "name": "Adamant Stew",
+   "src": "Recipe_InitTables:21490"
+  }
+ ],
+ "udg_RecipeItem1": [
+  {
+   "index": 1,
+   "item": "I02Y",
+   "name": "Crusher's Mace",
+   "src": "Recipe_InitTables:21371"
+  },
+  {
+   "index": 2,
+   "item": "I036",
+   "name": "Dark Bow",
+   "src": "Recipe_InitTables:21374"
+  },
+  {
+   "index": 3,
+   "item": "I02P",
+   "name": "Dark Claw",
+   "src": "Recipe_InitTables:21377"
+  },
+  {
+   "index": 4,
+   "item": "I00O",
+   "name": "Fel Axe",
+   "src": "Recipe_InitTables:21380"
+  },
+  {
+   "index": 5,
+   "item": "I02Q",
+   "name": "Unholy Claw",
+   "src": "Recipe_InitTables:21383"
+  },
+  {
+   "index": 6,
+   "item": "I02T",
+   "name": "Unholy Shield",
+   "src": "Recipe_InitTables:21386"
+  },
+  {
+   "index": 7,
+   "item": "I02W",
+   "name": "Necklace of the Sorcerer",
+   "src": "Recipe_InitTables:21389"
+  },
+  {
+   "index": 8,
+   "item": "I031",
+   "name": "Crusher's Collar",
+   "src": "Recipe_InitTables:21392"
+  },
+  {
+   "index": 9,
+   "item": "I02Z",
+   "name": "Barbarian's Helmet",
+   "src": "Recipe_InitTables:21395"
+  },
+  {
+   "index": 10,
+   "item": "I064",
+   "name": "Zodiac Escutcheon",
+   "src": "Recipe_InitTables:21398"
+  },
+  {
+   "index": 11,
+   "item": "I019",
+   "name": "Masamune",
+   "src": "Recipe_InitTables:21401"
+  },
+  {
+   "index": 12,
+   "item": "I0C7",
+   "name": "Ryuujin no Ken",
+   "src": "Recipe_InitTables:21404"
+  },
+  {
+   "index": 13,
+   "item": "I00S",
+   "name": "Ultimate Weapon",
+   "src": "Recipe_InitTables:21407"
+  },
+  {
+   "index": 14,
+   "item": "I01D",
+   "name": "Poison Wand",
+   "src": "Recipe_InitTables:21410"
+  },
+  {
+   "index": 15,
+   "item": "I01E",
+   "name": "Fire Wand",
+   "src": "Recipe_InitTables:21413"
+  },
+  {
+   "index": 16,
+   "item": "I01G",
+   "name": "Ice Wand",
+   "src": "Recipe_InitTables:21416"
+  },
+  {
+   "index": 17,
+   "item": "I01F",
+   "name": "Thunder Wand",
+   "src": "Recipe_InitTables:21419"
+  },
+  {
+   "index": 18,
+   "item": "I0E8",
+   "name": "Magus Rod",
+   "src": "Recipe_InitTables:21422"
+  },
+  {
+   "index": 19,
+   "item": "I01X",
+   "name": "Heady Pipe",
+   "src": "Recipe_InitTables:21425"
+  },
+  {
+   "index": 20,
+   "item": "I00I",
+   "name": "Germinas Boots",
+   "src": "Recipe_InitTables:21428"
+  },
+  {
+   "index": 21,
+   "item": "I039",
+   "name": "Death Skull",
+   "src": "Recipe_InitTables:21431"
+  },
+  {
+   "index": 22,
+   "item": "I0GD",
+   "name": "Death Skull X",
+   "src": "Recipe_InitTables:21434"
+  },
+  {
+   "index": 23,
+   "item": "I06Q",
+   "name": "Gnoll Head",
+   "src": "Recipe_InitTables:21437"
+  },
+  {
+   "index": 24,
+   "item": "I07E",
+   "name": "Triton Head",
+   "src": "Recipe_InitTables:21443"
+  },
+  {
+   "index": 25,
+   "item": "I0CK",
+   "name": "Strong Meat",
+   "src": "Recipe_InitTables:21449"
+  },
+  {
+   "index": 26,
+   "item": "I0GS",
+   "name": "Small Fish",
+   "src": "Recipe_InitTables:21455"
+  },
+  {
+   "index": 27,
+   "item": "I0JO",
+   "name": "Flan Fluid",
+   "src": "Recipe_InitTables:21461"
+  },
+  {
+   "index": 28,
+   "item": "I06I",
+   "name": "Lizard Skin",
+   "src": "Recipe_InitTables:21467"
+  },
+  {
+   "index": 29,
+   "item": "I0FN",
+   "name": "Thunderbloom Bulb",
+   "src": "Recipe_InitTables:21473"
+  },
+  {
+   "index": 30,
+   "item": "I0GT",
+   "name": "Nebra Fish",
+   "src": "Recipe_InitTables:21479"
+  },
+  {
+   "index": 31,
+   "item": "I0CL",
+   "name": "Great Meat",
+   "src": "Recipe_InitTables:21485"
+  },
+  {
+   "index": 32,
+   "item": "I07D",
+   "name": "Turtle Tail",
+   "src": "Recipe_InitTables:21491"
+  }
+ ],
+ "udg_RecipeItem2": [
+  {
+   "index": 23,
+   "item": "I0CJ",
+   "name": "Light Meat",
+   "src": "Recipe_InitTables:21438"
+  },
+  {
+   "index": 24,
+   "item": "I06L",
+   "name": "Hydra Toxin",
+   "src": "Recipe_InitTables:21444"
+  },
+  {
+   "index": 25,
+   "item": "I0JN",
+   "name": "Dark Goblin's Head",
+   "src": "Recipe_InitTables:21450"
+  },
+  {
+   "index": 26,
+   "item": "I0GU",
+   "name": "Strong Fish",
+   "src": "Recipe_InitTables:21456"
+  },
+  {
+   "index": 27,
+   "item": "I0FM",
+   "name": "Shimmerweed",
+   "src": "Recipe_InitTables:21462"
+  },
+  {
+   "index": 28,
+   "item": "I082",
+   "name": "Serpent Skin",
+   "src": "Recipe_InitTables:21468"
+  },
+  {
+   "index": 29,
+   "item": "I06V",
+   "name": "Treant Leaves",
+   "src": "Recipe_InitTables:21474"
+  },
+  {
+   "index": 30,
+   "item": "I0JP",
+   "name": "Slime Oil",
+   "src": "Recipe_InitTables:21480"
+  },
+  {
+   "index": 31,
+   "item": "I08I",
+   "name": "Dragon Snout",
+   "src": "Recipe_InitTables:21486"
+  },
+  {
+   "index": 32,
+   "item": "I0CM",
+   "name": "Salamander Fragment",
+   "src": "Recipe_InitTables:21492"
+  }
+ ],
+ "udg_RewardItem": [
+  {
+   "index": 1,
+   "item": "I0AB",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30512"
+  },
+  {
+   "index": 2,
+   "item": "I0AC",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30513"
+  },
+  {
+   "index": 3,
+   "item": "I0AD",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30514"
+  },
+  {
+   "index": 4,
+   "item": "I0AE",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30515"
+  },
+  {
+   "index": 5,
+   "item": "I0AF",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30516"
+  },
+  {
+   "index": 6,
+   "item": "I0AG",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30517"
+  },
+  {
+   "index": 7,
+   "item": "I0AV",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30518"
+  },
+  {
+   "index": 8,
+   "item": "I0AH",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30519"
+  },
+  {
+   "index": 9,
+   "item": "I0AI",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30520"
+  },
+  {
+   "index": 10,
+   "item": "I0AJ",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30521"
+  },
+  {
+   "index": 11,
+   "item": "I0AK",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30522"
+  },
+  {
+   "index": 12,
+   "item": "I0AL",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30523"
+  },
+  {
+   "index": 13,
+   "item": "I0AM",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30524"
+  },
+  {
+   "index": 14,
+   "item": "I0AN",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30525"
+  },
+  {
+   "index": 15,
+   "item": "I0AO",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30526"
+  },
+  {
+   "index": 16,
+   "item": "I0AP",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30527"
+  },
+  {
+   "index": 17,
+   "item": "I0AQ",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30528"
+  },
+  {
+   "index": 18,
+   "item": "I0AR",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30529"
+  },
+  {
+   "index": 19,
+   "item": "I0AS",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30530"
+  },
+  {
+   "index": 20,
+   "item": "I0AT",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30531"
+  },
+  {
+   "index": 21,
+   "item": "I0AU",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30532"
+  },
+  {
+   "index": 22,
+   "item": "I0AW",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30533"
+  },
+  {
+   "index": 23,
+   "item": "I0AX",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30534"
+  },
+  {
+   "index": 24,
+   "item": "I0AY",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30535"
+  },
+  {
+   "index": 25,
+   "item": "I0AZ",
+   "name": "Fading Note",
+   "src": "Trig_FadingNotes_Init_Actions:30536"
+  },
+  {
+   "index": 22,
+   "item": "I0K7",
+   "name": "Fading Note",
+   "src": "Trig_GameMode_Apply_Actions:49157"
+  }
+ ],
+ "udg_HuntRewardItem": [
+  {
+   "index": 1,
+   "item": "I0C0",
+   "name": "Vega",
+   "src": "Trig_Hunt_Setup_Actions:32361"
+  },
+  {
+   "index": 2,
+   "item": "I0HH",
+   "name": "Onion Shot",
+   "src": "Trig_Hunt_Setup_Actions:32362"
+  },
+  {
+   "index": 3,
+   "item": "I0HY",
+   "name": "Tome of the Tortoise",
+   "src": "Trig_Hunt_Setup_Actions:32363"
+  },
+  {
+   "index": 4,
+   "item": "sror",
+   "name": "Spirit of Lowtown",
+   "src": "Trig_Hunt_Setup_Actions:32364"
+  },
+  {
+   "index": 5,
+   "item": "I0HI",
+   "name": "Piercing Shot",
+   "src": "Trig_Hunt_Setup_Actions:32365"
+  },
+  {
+   "index": 6,
+   "item": "I0C2",
+   "name": "Arcturus",
+   "src": "Trig_Hunt_Setup_Actions:32366"
+  },
+  {
+   "index": 7,
+   "item": "I0HJ",
+   "name": "Scattershot",
+   "src": "Trig_Hunt_Setup_Actions:32367"
+  },
+  {
+   "index": 8,
+   "item": "I0IB",
+   "name": "Hunter's Banner",
+   "src": "Trig_Hunt_Setup_Actions:32368"
+  },
+  {
+   "index": 9,
+   "item": "I0I6",
+   "name": "Tome of the Breaker",
+   "src": "Trig_Hunt_Setup_Actions:32369"
+  },
+  {
+   "index": 11,
+   "item": "I0C3",
+   "name": "Formalhaut",
+   "src": "Trig_Hunt_Setup_Actions:32370"
+  }
+ ],
+ "udg_MerchantPotion": [
+  {
+   "index": 0,
+   "item": "I05I",
+   "name": "Spirit Potion",
+   "src": "Trig_Merchant_Stock_Init_Actions:35403"
+  },
+  {
+   "index": 1,
+   "item": "pdiv",
+   "name": "Hero Drink",
+   "src": "Trig_Merchant_Stock_Init_Actions:35404"
+  },
+  {
+   "index": 2,
+   "item": "I05H",
+   "name": "Blood Ether",
+   "src": "Trig_Merchant_Stock_Init_Actions:35405"
+  },
+  {
+   "index": 3,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Merchant_Stock_Init_Actions:35406"
+  },
+  {
+   "index": 4,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Merchant_Stock_Init_Actions:35407"
+  }
+ ],
+ "udg_MerchantAccessory": [
+  {
+   "index": 0,
+   "item": "I00J",
+   "name": "Chimes of Piercing",
+   "src": "Trig_Merchant_Stock_Init_Actions:35408"
+  },
+  {
+   "index": 1,
+   "item": "I0DL",
+   "name": "Turtleshell Choker",
+   "src": "Trig_Merchant_Stock_Init_Actions:35409"
+  },
+  {
+   "index": 2,
+   "item": "I0CO",
+   "name": "Silver Glasses",
+   "src": "Trig_Merchant_Stock_Init_Actions:35410"
+  },
+  {
+   "index": 3,
+   "item": "I0D0",
+   "name": "Setzer's Coin",
+   "src": "Trig_Merchant_Stock_Init_Actions:35411"
+  },
+  {
+   "index": 4,
+   "item": "I0DR",
+   "name": "Cameo Belt",
+   "src": "Trig_Merchant_Stock_Init_Actions:35412"
+  }
+ ],
+ "udg_MerchantRod": [
+  {
+   "index": 0,
+   "item": "I0KZ",
+   "name": "Gaya's Rod",
+   "src": "Trig_Merchant_Stock_Init_Actions:35413"
+  },
+  {
+   "index": 1,
+   "item": "I0BM",
+   "name": "Gravity Staff",
+   "src": "Trig_Merchant_Stock_Init_Actions:35414"
+  },
+  {
+   "index": 2,
+   "item": "I0KY",
+   "name": "Serpent Rod",
+   "src": "Trig_Merchant_Stock_Init_Actions:35415"
+  },
+  {
+   "index": 3,
+   "item": "I0L0",
+   "name": "Aeon Scepter",
+   "src": "Trig_Merchant_Stock_Init_Actions:35416"
+  },
+  {
+   "index": 4,
+   "item": "I0KX",
+   "name": "Wand of the Wind",
+   "src": "Trig_Merchant_Stock_Init_Actions:35417"
+  }
+ ],
+ "udg_MerchantRareGear": [
+  {
+   "index": 0,
+   "item": "I01L",
+   "name": "Grand Helmet",
+   "src": "Trig_Merchant_Stock_Init_Actions:35418"
+  },
+  {
+   "index": 1,
+   "item": "I0EW",
+   "name": "Demon Axe",
+   "src": "Trig_Merchant_Stock_Init_Actions:35419"
+  },
+  {
+   "index": 2,
+   "item": "I0LK",
+   "name": "Artemis Arrows",
+   "src": "Trig_Merchant_Stock_Init_Actions:35420"
+  },
+  {
+   "index": 3,
+   "item": "I0BX",
+   "name": "Grand Armor",
+   "src": "Trig_Merchant_Stock_Init_Actions:35421"
+  },
+  {
+   "index": 4,
+   "item": "I0B8",
+   "name": "Pulsar Shot",
+   "src": "Trig_Merchant_Stock_Init_Actions:35422"
+  }
+ ],
+ "udg_ZoneEssenceItem": [
+  {
+   "index": 8,
+   "item": "I0BY",
+   "name": "Hell Gate's Flame",
+   "src": "Trig_Quest_52_Scorching_Actions:53049"
+  },
+  {
+   "index": 8,
+   "item": "I06X",
+   "name": "Unique Ice Shard",
+   "src": "Trig_IcyRealm_Restore_Actions:71517"
+  },
+  {
+   "index": 1,
+   "item": "I06G",
+   "name": "Forest Essence",
+   "src": "Trig_Loot_Tables_Init_Actions:76948"
+  },
+  {
+   "index": 2,
+   "item": "I06K",
+   "name": "Barrens' Sand",
+   "src": "Trig_Loot_Tables_Init_Actions:76949"
+  },
+  {
+   "index": 3,
+   "item": "I06N",
+   "name": "Tropical Essence",
+   "src": "Trig_Loot_Tables_Init_Actions:76950"
+  },
+  {
+   "index": 4,
+   "item": "I074",
+   "name": "Mine Mineral",
+   "src": "Trig_Loot_Tables_Init_Actions:76951"
+  },
+  {
+   "index": 5,
+   "item": "I06R",
+   "name": "Wild Soul",
+   "src": "Trig_Loot_Tables_Init_Actions:76952"
+  },
+  {
+   "index": 6,
+   "item": "I06T",
+   "name": "Theurgic Water",
+   "src": "Trig_Loot_Tables_Init_Actions:76953"
+  },
+  {
+   "index": 7,
+   "item": "I068",
+   "name": "Ancient Spirit",
+   "src": "Trig_Loot_Tables_Init_Actions:76954"
+  },
+  {
+   "index": 8,
+   "item": "I06X",
+   "name": "Unique Ice Shard",
+   "src": "Trig_Loot_Tables_Init_Actions:76955"
+  },
+  {
+   "index": 9,
+   "item": "I01Z",
+   "name": "Crystal Shard",
+   "src": "Trig_Loot_Tables_Init_Actions:76956"
+  }
+ ],
+ "udg_WandererWantedItem": [
+  {
+   "index": 1,
+   "item": "I06G",
+   "name": "Forest Essence",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55597"
+  },
+  {
+   "index": 2,
+   "item": "I06K",
+   "name": "Barrens' Sand",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55598"
+  },
+  {
+   "index": 3,
+   "item": "I06N",
+   "name": "Tropical Essence",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55599"
+  },
+  {
+   "index": 4,
+   "item": "I074",
+   "name": "Mine Mineral",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55600"
+  },
+  {
+   "index": 5,
+   "item": "I06R",
+   "name": "Wild Soul",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55601"
+  },
+  {
+   "index": 6,
+   "item": "I06T",
+   "name": "Theurgic Water",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55602"
+  },
+  {
+   "index": 7,
+   "item": "I068",
+   "name": "Ancient Spirit",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55603"
+  },
+  {
+   "index": 8,
+   "item": "I06X",
+   "name": "Unique Ice Shard",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55604"
+  },
+  {
+   "index": 9,
+   "item": "I07A",
+   "name": "Fairy Voodoo",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55605"
+  },
+  {
+   "index": 10,
+   "item": "I0H1",
+   "name": "Mina",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55606"
+  },
+  {
+   "index": 11,
+   "item": "I0EE",
+   "name": "Fairy Doll",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55607"
+  },
+  {
+   "index": 12,
+   "item": "I0CR",
+   "name": "Crystal Pieces",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55608"
+  }
+ ],
+ "udg_WandererReward": [
+  {
+   "index": 1,
+   "item": "I01Z",
+   "name": "Crystal Shard",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55609"
+  },
+  {
+   "index": 2,
+   "item": "sror",
+   "name": "Spirit of Lowtown",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55610"
+  },
+  {
+   "index": 3,
+   "item": "I085",
+   "name": "Wild Cry",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55611"
+  },
+  {
+   "index": 4,
+   "item": "I07C",
+   "name": "Nethril",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55612"
+  },
+  {
+   "index": 5,
+   "item": "I08L",
+   "name": "Healing Herb",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55613"
+  },
+  {
+   "index": 6,
+   "item": "I08B",
+   "name": "Serpent Gem",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55614"
+  },
+  {
+   "index": 7,
+   "item": "I010",
+   "name": "Save the Queen",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55615"
+  },
+  {
+   "index": 8,
+   "item": "I089",
+   "name": "Soul Powder",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55616"
+  },
+  {
+   "index": 9,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55617"
+  },
+  {
+   "index": 11,
+   "item": "I03P",
+   "name": "Megalixir",
+   "src": "Trig_Wanderer_Quest_Init_Actions:55618"
+  }
+ ],
+ "udg_MonographItem": [
+  {
+   "index": 0,
+   "item": "I0EI",
+   "name": "Knight's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76957"
+  },
+  {
+   "index": 1,
+   "item": "I0EF",
+   "name": "Hunter's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76958"
+  },
+  {
+   "index": 2,
+   "item": "I0EG",
+   "name": "Traveller's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76959"
+  },
+  {
+   "index": 3,
+   "item": "I0EJ",
+   "name": "Sentinel's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76960"
+  },
+  {
+   "index": 4,
+   "item": "I0EH",
+   "name": "Warmage's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76961"
+  },
+  {
+   "index": 5,
+   "item": "I0EM",
+   "name": "Berserker's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76962"
+  },
+  {
+   "index": 6,
+   "item": "I0EK",
+   "name": "Scholar's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76963"
+  },
+  {
+   "index": 7,
+   "item": "I0EL",
+   "name": "Sage's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76964"
+  },
+  {
+   "index": 8,
+   "item": "I0EO",
+   "name": "Elder's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76965"
+  },
+  {
+   "index": 9,
+   "item": "I0EN",
+   "name": "Dragoon's Monograph",
+   "src": "Trig_Loot_Tables_Init_Actions:76966"
+  }
+ ],
+ "udg_ZonePowerupItem": [
+  {
+   "index": 1,
+   "item": "rhe1",
+   "name": "Heal",
+   "src": "Trig_Loot_Tables_Init_Actions:76967"
+  },
+  {
+   "index": 2,
+   "item": "rman",
+   "name": "Mana",
+   "src": "Trig_Loot_Tables_Init_Actions:76968"
+  },
+  {
+   "index": 3,
+   "item": "rhe2",
+   "name": "Healara",
+   "src": "Trig_Loot_Tables_Init_Actions:76969"
+  },
+  {
+   "index": 4,
+   "item": "rspl",
+   "name": "Growth",
+   "src": "Trig_Loot_Tables_Init_Actions:76970"
+  },
+  {
+   "index": 5,
+   "item": "rspd",
+   "name": "Move Fast",
+   "src": "Trig_Loot_Tables_Init_Actions:76971"
+  },
+  {
+   "index": 6,
+   "item": "rdis",
+   "name": "Bravega",
+   "src": "Trig_Loot_Tables_Init_Actions:76972"
+  },
+  {
+   "index": 7,
+   "item": "rwat",
+   "name": "Watcher",
+   "src": "Trig_Loot_Tables_Init_Actions:76973"
+  },
+  {
+   "index": 8,
+   "item": "rsps",
+   "name": "Faithga",
+   "src": "Trig_Loot_Tables_Init_Actions:76974"
+  },
+  {
+   "index": 9,
+   "item": "rma2",
+   "name": "Greater Mana",
+   "src": "Trig_Loot_Tables_Init_Actions:76975"
+  },
+  {
+   "index": 10,
+   "item": "rhe3",
+   "name": "Healaga",
+   "src": "Trig_Loot_Tables_Init_Actions:76976"
+  },
+  {
+   "index": 11,
+   "item": "rspl",
+   "name": "Growth",
+   "src": "Trig_Loot_Tables_Init_Actions:76977"
+  },
+  {
+   "index": 12,
+   "item": "rres",
+   "name": "Restoration",
+   "src": "Trig_Loot_Tables_Init_Actions:76978"
+  },
+  {
+   "index": 13,
+   "item": "rres",
+   "name": "Restoration",
+   "src": "Trig_Loot_Tables_Init_Actions:76979"
+  },
+  {
+   "index": 14,
+   "item": "rma2",
+   "name": "Greater Mana",
+   "src": "Trig_Loot_Tables_Init_Actions:76980"
+  },
+  {
+   "index": 15,
+   "item": "rdis",
+   "name": "Bravega",
+   "src": "Trig_Loot_Tables_Init_Actions:76981"
+  },
+  {
+   "index": 16,
+   "item": "rsps",
+   "name": "Faithga",
+   "src": "Trig_Loot_Tables_Init_Actions:76982"
+  }
+ ],
+ "udg_ShadowPotion": [
+  {
+   "index": 0,
+   "item": "phea",
+   "name": "Potion",
+   "src": "Trig_Shadow_Init_Actions:88518"
+  },
+  {
+   "index": 1,
+   "item": "pghe",
+   "name": "Hi-Potion",
+   "src": "Trig_Shadow_Init_Actions:88523"
+  },
+  {
+   "index": 2,
+   "item": "I001",
+   "name": "Mega Potion",
+   "src": "Trig_Shadow_Init_Actions:88528"
+  },
+  {
+   "index": 3,
+   "item": "I000",
+   "name": "X-Potion",
+   "src": "Trig_Shadow_Init_Actions:88533"
+  },
+  {
+   "index": 4,
+   "item": "I02V",
+   "name": "Nectar",
+   "src": "Trig_Shadow_Init_Actions:88538"
+  },
+  {
+   "index": 5,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Shadow_Init_Actions:88543"
+  },
+  {
+   "index": 6,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Shadow_Init_Actions:88548"
+  },
+  {
+   "index": 7,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Shadow_Init_Actions:88553"
+  },
+  {
+   "index": 8,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Shadow_Init_Actions:88558"
+  },
+  {
+   "index": 9,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Shadow_Init_Actions:88563"
+  },
+  {
+   "index": 10,
+   "item": "I03P",
+   "name": "Megalixir",
+   "src": "Trig_Shadow_Init_Actions:88568"
+  }
+ ],
+ "udg_ShadowHelmet": [
+  {
+   "index": 1,
+   "item": "I01H",
+   "name": "Iron Helmet",
+   "src": "Trig_Shadow_Init_Actions:88524"
+  },
+  {
+   "index": 2,
+   "item": "I01I",
+   "name": "Mithril Helmet",
+   "src": "Trig_Shadow_Init_Actions:88529"
+  },
+  {
+   "index": 3,
+   "item": "I01I",
+   "name": "Mithril Helmet",
+   "src": "Trig_Shadow_Init_Actions:88534"
+  },
+  {
+   "index": 4,
+   "item": "I01K",
+   "name": "Platinum Helmet",
+   "src": "Trig_Shadow_Init_Actions:88539"
+  },
+  {
+   "index": 5,
+   "item": "I02Z",
+   "name": "Barbarian's Helmet",
+   "src": "Trig_Shadow_Init_Actions:88544"
+  },
+  {
+   "index": 6,
+   "item": "I02Z",
+   "name": "Barbarian's Helmet",
+   "src": "Trig_Shadow_Init_Actions:88549"
+  },
+  {
+   "index": 7,
+   "item": "I0AA",
+   "name": "Genji Mask",
+   "src": "Trig_Shadow_Init_Actions:88554"
+  },
+  {
+   "index": 8,
+   "item": "I0AA",
+   "name": "Genji Mask",
+   "src": "Trig_Shadow_Init_Actions:88559"
+  },
+  {
+   "index": 9,
+   "item": "I0AA",
+   "name": "Genji Mask",
+   "src": "Trig_Shadow_Init_Actions:88564"
+  },
+  {
+   "index": 10,
+   "item": "I0AA",
+   "name": "Genji Mask",
+   "src": "Trig_Shadow_Init_Actions:88569"
+  }
+ ],
+ "udg_ShadowDagger": [
+  {
+   "index": 1,
+   "item": "I0F5",
+   "name": "Dagger",
+   "src": "Trig_Shadow_Init_Actions:88525"
+  },
+  {
+   "index": 2,
+   "item": "I0F5",
+   "name": "Dagger",
+   "src": "Trig_Shadow_Init_Actions:88530"
+  },
+  {
+   "index": 3,
+   "item": "I035",
+   "name": "Platinum Dagger",
+   "src": "Trig_Shadow_Init_Actions:88535"
+  },
+  {
+   "index": 4,
+   "item": "I035",
+   "name": "Platinum Dagger",
+   "src": "Trig_Shadow_Init_Actions:88540"
+  },
+  {
+   "index": 5,
+   "item": "I035",
+   "name": "Platinum Dagger",
+   "src": "Trig_Shadow_Init_Actions:88545"
+  },
+  {
+   "index": 6,
+   "item": "I035",
+   "name": "Platinum Dagger",
+   "src": "Trig_Shadow_Init_Actions:88550"
+  },
+  {
+   "index": 7,
+   "item": "I0CU",
+   "name": "Assassin's Dagger",
+   "src": "Trig_Shadow_Init_Actions:88555"
+  },
+  {
+   "index": 8,
+   "item": "I0CU",
+   "name": "Assassin's Dagger",
+   "src": "Trig_Shadow_Init_Actions:88560"
+  },
+  {
+   "index": 9,
+   "item": "I0BU",
+   "name": "Genji Shield",
+   "src": "Trig_Shadow_Init_Actions:88565"
+  },
+  {
+   "index": 10,
+   "item": "I0BU",
+   "name": "Genji Shield",
+   "src": "Trig_Shadow_Init_Actions:88570"
+  }
+ ],
+ "udg_ShadowKatana": [
+  {
+   "index": 1,
+   "item": "I0F5",
+   "name": "Dagger",
+   "src": "Trig_Shadow_Init_Actions:88526"
+  },
+  {
+   "index": 2,
+   "item": "I00N",
+   "name": "Kotetsu",
+   "src": "Trig_Shadow_Init_Actions:88531"
+  },
+  {
+   "index": 3,
+   "item": "I05T",
+   "name": "Kiku-Ichimonji",
+   "src": "Trig_Shadow_Init_Actions:88536"
+  },
+  {
+   "index": 4,
+   "item": "I05T",
+   "name": "Kiku-Ichimonji",
+   "src": "Trig_Shadow_Init_Actions:88541"
+  },
+  {
+   "index": 5,
+   "item": "I0L9",
+   "name": "Shimmering Katana",
+   "src": "Trig_Shadow_Init_Actions:88546"
+  },
+  {
+   "index": 6,
+   "item": "I0L9",
+   "name": "Shimmering Katana",
+   "src": "Trig_Shadow_Init_Actions:88551"
+  },
+  {
+   "index": 7,
+   "item": "I0L9",
+   "name": "Shimmering Katana",
+   "src": "Trig_Shadow_Init_Actions:88556"
+  },
+  {
+   "index": 8,
+   "item": "I0F7",
+   "name": "Muramasa",
+   "src": "Trig_Shadow_Init_Actions:88561"
+  },
+  {
+   "index": 9,
+   "item": "I0F7",
+   "name": "Muramasa",
+   "src": "Trig_Shadow_Init_Actions:88566"
+  },
+  {
+   "index": 10,
+   "item": "I0DM",
+   "name": "Masamune C",
+   "src": "Trig_Shadow_Init_Actions:88571"
+  }
+ ],
+ "udg_ShadowArmor": [
+  {
+   "index": 1,
+   "item": "I01M",
+   "name": "Studded Leather Armor",
+   "src": "Trig_Shadow_Init_Actions:88527"
+  },
+  {
+   "index": 2,
+   "item": "I01N",
+   "name": "Reinforced Leather Armor",
+   "src": "Trig_Shadow_Init_Actions:88532"
+  },
+  {
+   "index": 3,
+   "item": "I01O",
+   "name": "Storm Wyrm Hide Armor",
+   "src": "Trig_Shadow_Init_Actions:88537"
+  },
+  {
+   "index": 4,
+   "item": "I01O",
+   "name": "Storm Wyrm Hide Armor",
+   "src": "Trig_Shadow_Init_Actions:88542"
+  },
+  {
+   "index": 5,
+   "item": "I0LM",
+   "name": "Shimmering Cloth",
+   "src": "Trig_Shadow_Init_Actions:88547"
+  },
+  {
+   "index": 6,
+   "item": "I0LM",
+   "name": "Shimmering Cloth",
+   "src": "Trig_Shadow_Init_Actions:88552"
+  },
+  {
+   "index": 7,
+   "item": "I01Y",
+   "name": "Genji Armor",
+   "src": "Trig_Shadow_Init_Actions:88557"
+  },
+  {
+   "index": 8,
+   "item": "I01Y",
+   "name": "Genji Armor",
+   "src": "Trig_Shadow_Init_Actions:88562"
+  },
+  {
+   "index": 9,
+   "item": "I01Y",
+   "name": "Genji Armor",
+   "src": "Trig_Shadow_Init_Actions:88567"
+  }
+ ],
+ "udg_FishLoot": [
+  {
+   "index": 90,
+   "item": "I0GW",
+   "name": "Gold Fish",
+   "src": "QuestKingOfSea_Slain:168041"
+  },
+  {
+   "index": 0,
+   "item": "I0FI",
+   "name": "Tiny Fish",
+   "src": "Trig_Fishing_Setup_Actions:183635"
+  },
+  {
+   "index": 1,
+   "item": "I0FI",
+   "name": "Tiny Fish",
+   "src": "Trig_Fishing_Setup_Actions:183636"
+  },
+  {
+   "index": 2,
+   "item": "I0GS",
+   "name": "Small Fish",
+   "src": "Trig_Fishing_Setup_Actions:183637"
+  },
+  {
+   "index": 3,
+   "item": "I0GS",
+   "name": "Small Fish",
+   "src": "Trig_Fishing_Setup_Actions:183638"
+  },
+  {
+   "index": 4,
+   "item": "I0GT",
+   "name": "Nebra Fish",
+   "src": "Trig_Fishing_Setup_Actions:183639"
+  },
+  {
+   "index": 5,
+   "item": "I0GT",
+   "name": "Nebra Fish",
+   "src": "Trig_Fishing_Setup_Actions:183640"
+  },
+  {
+   "index": 6,
+   "item": "I0GU",
+   "name": "Strong Fish",
+   "src": "Trig_Fishing_Setup_Actions:183641"
+  },
+  {
+   "index": 7,
+   "item": "I0GV",
+   "name": "Great Fish",
+   "src": "Trig_Fishing_Setup_Actions:183642"
+  },
+  {
+   "index": 8,
+   "item": "I0GV",
+   "name": "Great Fish",
+   "src": "Trig_Fishing_Setup_Actions:183643"
+  },
+  {
+   "index": 9,
+   "item": "I0GW",
+   "name": "Gold Fish",
+   "src": "Trig_Fishing_Setup_Actions:183644"
+  },
+  {
+   "index": 10,
+   "item": "I02V",
+   "name": "Nectar",
+   "src": "Trig_Fishing_Setup_Actions:183645"
+  },
+  {
+   "index": 11,
+   "item": "I000",
+   "name": "X-Potion",
+   "src": "Trig_Fishing_Setup_Actions:183646"
+  },
+  {
+   "index": 12,
+   "item": "I002",
+   "name": "Turbo Ether",
+   "src": "Trig_Fishing_Setup_Actions:183647"
+  },
+  {
+   "index": 13,
+   "item": "sror",
+   "name": "Spirit of Lowtown",
+   "src": "Trig_Fishing_Setup_Actions:183648"
+  },
+  {
+   "index": 14,
+   "item": "I0DI",
+   "name": "Remedy",
+   "src": "Trig_Fishing_Setup_Actions:183649"
+  },
+  {
+   "index": 15,
+   "item": "I02X",
+   "name": "Greater Nectar",
+   "src": "Trig_Fishing_Setup_Actions:183650"
+  },
+  {
+   "index": 16,
+   "item": "I05I",
+   "name": "Spirit Potion",
+   "src": "Trig_Fishing_Setup_Actions:183651"
+  },
+  {
+   "index": 17,
+   "item": "I05H",
+   "name": "Blood Ether",
+   "src": "Trig_Fishing_Setup_Actions:183652"
+  },
+  {
+   "index": 18,
+   "item": "pdiv",
+   "name": "Hero Drink",
+   "src": "Trig_Fishing_Setup_Actions:183653"
+  },
+  {
+   "index": 19,
+   "item": "pres",
+   "name": "Elixir",
+   "src": "Trig_Fishing_Setup_Actions:183654"
+  },
+  {
+   "index": 20,
+   "item": "I08J",
+   "name": "Damaged Turtle Tail",
+   "src": "Trig_Fishing_Setup_Actions:183655"
+  },
+  {
+   "index": 21,
+   "item": "I07E",
+   "name": "Triton Head",
+   "src": "Trig_Fishing_Setup_Actions:183656"
+  },
+  {
+   "index": 22,
+   "item": "I08J",
+   "name": "Damaged Turtle Tail",
+   "src": "Trig_Fishing_Setup_Actions:183657"
+  },
+  {
+   "index": 23,
+   "item": "I06S",
+   "name": "Damaged Adamantite",
+   "src": "Trig_Fishing_Setup_Actions:183658"
+  },
+  {
+   "index": 24,
+   "item": "I0GY",
+   "name": "Naga Hide",
+   "src": "Trig_Fishing_Setup_Actions:183659"
+  },
+  {
+   "index": 25,
+   "item": "I0GX",
+   "name": "Nebra Ore",
+   "src": "Trig_Fishing_Setup_Actions:183660"
+  },
+  {
+   "index": 26,
+   "item": "I0GX",
+   "name": "Nebra Ore",
+   "src": "Trig_Fishing_Setup_Actions:183661"
+  },
+  {
+   "index": 27,
+   "item": "I082",
+   "name": "Serpent Skin",
+   "src": "Trig_Fishing_Setup_Actions:183662"
+  },
+  {
+   "index": 28,
+   "item": "I07D",
+   "name": "Turtle Tail",
+   "src": "Trig_Fishing_Setup_Actions:183663"
+  },
+  {
+   "index": 29,
+   "item": "I07D",
+   "name": "Turtle Tail",
+   "src": "Trig_Fishing_Setup_Actions:183664"
+  },
+  {
+   "index": 30,
+   "item": "I004",
+   "name": "100 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183665"
+  },
+  {
+   "index": 31,
+   "item": "I004",
+   "name": "100 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183666"
+  },
+  {
+   "index": 32,
+   "item": "I005",
+   "name": "150 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183667"
+  },
+  {
+   "index": 33,
+   "item": "I003",
+   "name": "200 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183668"
+  },
+  {
+   "index": 34,
+   "item": "I006",
+   "name": "250 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183669"
+  },
+  {
+   "index": 35,
+   "item": "I00X",
+   "name": "500 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183670"
+  },
+  {
+   "index": 36,
+   "item": "I00Y",
+   "name": "1000 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183671"
+  },
+  {
+   "index": 37,
+   "item": "I021",
+   "name": "1500 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183672"
+  },
+  {
+   "index": 38,
+   "item": "I0CV",
+   "name": "10000 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183673"
+  },
+  {
+   "index": 39,
+   "item": "I0CV",
+   "name": "10000 Gold Coins",
+   "src": "Trig_Fishing_Setup_Actions:183674"
+  },
+  {
+   "index": 40,
+   "item": "I0FJ",
+   "name": "Angry Tritons",
+   "src": "Trig_Fishing_Setup_Actions:183675"
+  },
+  {
+   "index": 41,
+   "item": "I0FJ",
+   "name": "Angry Tritons",
+   "src": "Trig_Fishing_Setup_Actions:183676"
+  },
+  {
+   "index": 42,
+   "item": "I0GL",
+   "name": "Sneaky Tritons",
+   "src": "Trig_Fishing_Setup_Actions:183677"
+  },
+  {
+   "index": 43,
+   "item": "I0GL",
+   "name": "Sneaky Tritons",
+   "src": "Trig_Fishing_Setup_Actions:183678"
+  },
+  {
+   "index": 44,
+   "item": "I0GN",
+   "name": "Water Flans",
+   "src": "Trig_Fishing_Setup_Actions:183679"
+  },
+  {
+   "index": 45,
+   "item": "I0GO",
+   "name": "Big Pudding",
+   "src": "Trig_Fishing_Setup_Actions:183680"
+  },
+  {
+   "index": 46,
+   "item": "I0GM",
+   "name": "Poisonous Fiends",
+   "src": "Trig_Fishing_Setup_Actions:183681"
+  },
+  {
+   "index": 47,
+   "item": "I0GP",
+   "name": "Black Flan",
+   "src": "Trig_Fishing_Setup_Actions:183682"
+  },
+  {
+   "index": 48,
+   "item": "I0GQ",
+   "name": "a Huge Turtle",
+   "src": "Trig_Fishing_Setup_Actions:183683"
+  },
+  {
+   "index": 49,
+   "item": "I0GQ",
+   "name": "a Huge Turtle",
+   "src": "Trig_Fishing_Setup_Actions:183684"
+  },
+  {
+   "index": 50,
+   "item": "I01Z",
+   "name": "Crystal Shard",
+   "src": "Trig_Fishing_Setup_Actions:183685"
+  },
+  {
+   "index": 60,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Fishing_Setup_Actions:183686"
+  },
+  {
+   "index": 61,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Fishing_Setup_Actions:183687"
+  },
+  {
+   "index": 62,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Fishing_Setup_Actions:183688"
+  },
+  {
+   "index": 63,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Fishing_Setup_Actions:183689"
+  },
+  {
+   "index": 64,
+   "item": "I0G2",
+   "name": "Holy Gem",
+   "src": "Trig_Fishing_Setup_Actions:183690"
+  },
+  {
+   "index": 65,
+   "item": "I0GX",
+   "name": "Nebra Ore",
+   "src": "Trig_Fishing_Setup_Actions:183691"
+  },
+  {
+   "index": 66,
+   "item": "I0G8",
+   "name": "Dark Gem",
+   "src": "Trig_Fishing_Setup_Actions:183692"
+  },
+  {
+   "index": 67,
+   "item": "I0GX",
+   "name": "Nebra Ore",
+   "src": "Trig_Fishing_Setup_Actions:183693"
+  },
+  {
+   "index": 68,
+   "item": "I0GX",
+   "name": "Nebra Ore",
+   "src": "Trig_Fishing_Setup_Actions:183694"
+  },
+  {
+   "index": 69,
+   "item": "I08B",
+   "name": "Serpent Gem",
+   "src": "Trig_Fishing_Setup_Actions:183695"
+  },
+  {
+   "index": 70,
+   "item": "I0FG",
+   "name": "Gilgamesh",
+   "src": "Trig_Fishing_Setup_Actions:183696"
+  },
+  {
+   "index": 80,
+   "item": "I07C",
+   "name": "Nethril",
+   "src": "Trig_Fishing_Setup_Actions:183697"
+  },
+  {
+   "index": 81,
+   "item": "I06P",
+   "name": "Scarletite",
+   "src": "Trig_Fishing_Setup_Actions:183698"
+  },
+  {
+   "index": 82,
+   "item": "I07C",
+   "name": "Nethril",
+   "src": "Trig_Fishing_Setup_Actions:183699"
+  },
+  {
+   "index": 83,
+   "item": "I06P",
+   "name": "Scarletite",
+   "src": "Trig_Fishing_Setup_Actions:183700"
+  },
+  {
+   "index": 84,
+   "item": "I085",
+   "name": "Wild Cry",
+   "src": "Trig_Fishing_Setup_Actions:183701"
+  },
+  {
+   "index": 85,
+   "item": "I085",
+   "name": "Wild Cry",
+   "src": "Trig_Fishing_Setup_Actions:183702"
+  },
+  {
+   "index": 86,
+   "item": "I085",
+   "name": "Wild Cry",
+   "src": "Trig_Fishing_Setup_Actions:183703"
+  },
+  {
+   "index": 87,
+   "item": "I084",
+   "name": "Adamantite",
+   "src": "Trig_Fishing_Setup_Actions:183704"
+  },
+  {
+   "index": 88,
+   "item": "I084",
+   "name": "Adamantite",
+   "src": "Trig_Fishing_Setup_Actions:183705"
+  },
+  {
+   "index": 89,
+   "item": "I084",
+   "name": "Adamantite",
+   "src": "Trig_Fishing_Setup_Actions:183706"
+  },
+  {
+   "index": 90,
+   "item": "I0FH",
+   "name": "The Nebra King",
+   "src": "Trig_Fishing_Setup_Actions:183707"
+  },
+  {
+   "index": 100,
+   "item": "I0BT",
+   "name": "Brotherhood",
+   "src": "Trig_Fishing_Setup_Actions:183708"
+  }
+ ],
+ "udg_ForgeRecipeBase": [
+  {
+   "index": 1,
+   "item": "I0L7",
+   "name": "Shimmering Sword",
+   "src": "Trig_Forge_Bali_Init_Actions:183898"
+  },
+  {
+   "index": 2,
+   "item": "I0L6",
+   "name": "Shimmering Spear",
+   "src": "Trig_Forge_Bali_Init_Actions:183901"
+  },
+  {
+   "index": 3,
+   "item": "I0L6",
+   "name": "Shimmering Spear",
+   "src": "Trig_Forge_Bali_Init_Actions:183904"
+  },
+  {
+   "index": 4,
+   "item": "I0L6",
+   "name": "Shimmering Spear",
+   "src": "Trig_Forge_Bali_Init_Actions:183907"
+  },
+  {
+   "index": 5,
+   "item": "I0L8",
+   "name": "Shimmering Axe",
+   "src": "Trig_Forge_Bali_Init_Actions:183910"
+  },
+  {
+   "index": 6,
+   "item": "I0L8",
+   "name": "Shimmering Axe",
+   "src": "Trig_Forge_Bali_Init_Actions:183913"
+  },
+  {
+   "index": 7,
+   "item": "I0L9",
+   "name": "Shimmering Katana",
+   "src": "Trig_Forge_Bali_Init_Actions:183916"
+  },
+  {
+   "index": 8,
+   "item": "I0L9",
+   "name": "Shimmering Katana",
+   "src": "Trig_Forge_Bali_Init_Actions:183919"
+  },
+  {
+   "index": 9,
+   "item": "I0L8",
+   "name": "Shimmering Axe",
+   "src": "Trig_Forge_Bali_Init_Actions:183922"
+  },
+  {
+   "index": 10,
+   "item": "I0LN",
+   "name": "Shimmering Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183925"
+  },
+  {
+   "index": 11,
+   "item": "I0LN",
+   "name": "Shimmering Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183928"
+  },
+  {
+   "index": 12,
+   "item": "I0LO",
+   "name": "Shimmering Helmet",
+   "src": "Trig_Forge_Bali_Init_Actions:183931"
+  },
+  {
+   "index": 13,
+   "item": "I0LO",
+   "name": "Shimmering Helmet",
+   "src": "Trig_Forge_Bali_Init_Actions:183934"
+  },
+  {
+   "index": 14,
+   "item": "I0LM",
+   "name": "Shimmering Cloth",
+   "src": "Trig_Forge_Bali_Init_Actions:183937"
+  },
+  {
+   "index": 15,
+   "item": "I0LM",
+   "name": "Shimmering Cloth",
+   "src": "Trig_Forge_Bali_Init_Actions:183940"
+  },
+  {
+   "index": 16,
+   "item": "I01S",
+   "name": "Shimmering Mail",
+   "src": "Trig_Forge_Bali_Init_Actions:183943"
+  },
+  {
+   "index": 17,
+   "item": "I01S",
+   "name": "Shimmering Mail",
+   "src": "Trig_Forge_Bali_Init_Actions:183946"
+  },
+  {
+   "index": 18,
+   "item": "I0L4",
+   "name": "Glimmering Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183949"
+  },
+  {
+   "index": 19,
+   "item": "I0L4",
+   "name": "Glimmering Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183952"
+  },
+  {
+   "index": 20,
+   "item": "I0L4",
+   "name": "Glimmering Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183955"
+  },
+  {
+   "index": 21,
+   "item": "I0KQ",
+   "name": "Glimmering Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183958"
+  },
+  {
+   "index": 22,
+   "item": "I0KQ",
+   "name": "Glimmering Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183961"
+  },
+  {
+   "index": 23,
+   "item": "I0KQ",
+   "name": "Glimmering Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183964"
+  },
+  {
+   "index": 24,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183967"
+  },
+  {
+   "index": 25,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183970"
+  },
+  {
+   "index": 26,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183973"
+  },
+  {
+   "index": 27,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183976"
+  },
+  {
+   "index": 28,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183979"
+  },
+  {
+   "index": 29,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183982"
+  },
+  {
+   "index": 30,
+   "item": "I0A9",
+   "name": "Blank Orb",
+   "src": "Trig_Forge_Bali_Init_Actions:183985"
+  },
+  {
+   "index": 31,
+   "item": "I0L7",
+   "name": "Shimmering Sword",
+   "src": "Trig_Forge_Bali_Init_Actions:183988"
+  },
+  {
+   "index": 32,
+   "item": "I0KQ",
+   "name": "Glimmering Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183991"
+  },
+  {
+   "index": 33,
+   "item": "I0LN",
+   "name": "Shimmering Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183994"
+  }
+ ],
+ "udg_ForgeRecipeMaterial": [
+  {
+   "index": 1,
+   "item": "I0FR",
+   "name": "Ice Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183899"
+  },
+  {
+   "index": 2,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183902"
+  },
+  {
+   "index": 3,
+   "item": "I0FQ",
+   "name": "Fire Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183905"
+  },
+  {
+   "index": 4,
+   "item": "I0G2",
+   "name": "Holy Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183908"
+  },
+  {
+   "index": 5,
+   "item": "I0FS",
+   "name": "Lightning Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183911"
+  },
+  {
+   "index": 6,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183914"
+  },
+  {
+   "index": 7,
+   "item": "I0FV",
+   "name": "Wind Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183917"
+  },
+  {
+   "index": 8,
+   "item": "I0G8",
+   "name": "Dark Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183920"
+  },
+  {
+   "index": 9,
+   "item": "I0G7",
+   "name": "Omni Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183923"
+  },
+  {
+   "index": 10,
+   "item": "I0FQ",
+   "name": "Fire Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183926"
+  },
+  {
+   "index": 11,
+   "item": "I0FR",
+   "name": "Ice Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183929"
+  },
+  {
+   "index": 12,
+   "item": "I0FS",
+   "name": "Lightning Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183932"
+  },
+  {
+   "index": 13,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183935"
+  },
+  {
+   "index": 14,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183938"
+  },
+  {
+   "index": 15,
+   "item": "I0G7",
+   "name": "Omni Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183941"
+  },
+  {
+   "index": 16,
+   "item": "I0FV",
+   "name": "Wind Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183944"
+  },
+  {
+   "index": 17,
+   "item": "I084",
+   "name": "Adamantite",
+   "src": "Trig_Forge_Bali_Init_Actions:183947"
+  },
+  {
+   "index": 18,
+   "item": "I0FR",
+   "name": "Ice Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183950"
+  },
+  {
+   "index": 19,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183953"
+  },
+  {
+   "index": 20,
+   "item": "I0FV",
+   "name": "Wind Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183956"
+  },
+  {
+   "index": 21,
+   "item": "I0FQ",
+   "name": "Fire Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183959"
+  },
+  {
+   "index": 22,
+   "item": "I0FS",
+   "name": "Lightning Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183962"
+  },
+  {
+   "index": 23,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183965"
+  },
+  {
+   "index": 24,
+   "item": "I0FQ",
+   "name": "Fire Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183968"
+  },
+  {
+   "index": 25,
+   "item": "I0FR",
+   "name": "Ice Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183971"
+  },
+  {
+   "index": 26,
+   "item": "I0FS",
+   "name": "Lightning Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183974"
+  },
+  {
+   "index": 27,
+   "item": "I0FT",
+   "name": "Water Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183977"
+  },
+  {
+   "index": 28,
+   "item": "I0FU",
+   "name": "Earth Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183980"
+  },
+  {
+   "index": 29,
+   "item": "I0FV",
+   "name": "Wind Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183983"
+  },
+  {
+   "index": 30,
+   "item": "I0G7",
+   "name": "Omni Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183986"
+  },
+  {
+   "index": 31,
+   "item": "I0G2",
+   "name": "Holy Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183989"
+  },
+  {
+   "index": 32,
+   "item": "I0G2",
+   "name": "Holy Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183992"
+  },
+  {
+   "index": 33,
+   "item": "I0G8",
+   "name": "Dark Gem",
+   "src": "Trig_Forge_Bali_Init_Actions:183995"
+  }
+ ],
+ "udg_ForgeRecipeResult": [
+  {
+   "index": 1,
+   "item": "I0F2",
+   "name": "Icebrand",
+   "src": "Trig_Forge_Bali_Init_Actions:183900"
+  },
+  {
+   "index": 2,
+   "item": "I033",
+   "name": "Trident",
+   "src": "Trig_Forge_Bali_Init_Actions:183903"
+  },
+  {
+   "index": 3,
+   "item": "I0F6",
+   "name": "Wildfire Spear",
+   "src": "Trig_Forge_Bali_Init_Actions:183906"
+  },
+  {
+   "index": 4,
+   "item": "I05S",
+   "name": "Holy Lance",
+   "src": "Trig_Forge_Bali_Init_Actions:183909"
+  },
+  {
+   "index": 5,
+   "item": "I0F3",
+   "name": "Mjolnir",
+   "src": "Trig_Forge_Bali_Init_Actions:183912"
+  },
+  {
+   "index": 6,
+   "item": "I00O",
+   "name": "Fel Axe",
+   "src": "Trig_Forge_Bali_Init_Actions:183915"
+  },
+  {
+   "index": 7,
+   "item": "I0F8",
+   "name": "Ame-no-Murakumo",
+   "src": "Trig_Forge_Bali_Init_Actions:183918"
+  },
+  {
+   "index": 8,
+   "item": "I0LQ",
+   "name": "Chunchunmaru",
+   "src": "Trig_Forge_Bali_Init_Actions:183921"
+  },
+  {
+   "index": 9,
+   "item": "I04H",
+   "name": "Ancient Axe",
+   "src": "Trig_Forge_Bali_Init_Actions:183924"
+  },
+  {
+   "index": 10,
+   "item": "I0FA",
+   "name": "Flame Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183927"
+  },
+  {
+   "index": 11,
+   "item": "I03A",
+   "name": "Frost Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183930"
+  },
+  {
+   "index": 12,
+   "item": "I01J",
+   "name": "Diamond Helmet",
+   "src": "Trig_Forge_Bali_Init_Actions:183933"
+  },
+  {
+   "index": 13,
+   "item": "I0FB",
+   "name": "Serpent Helmet",
+   "src": "Trig_Forge_Bali_Init_Actions:183936"
+  },
+  {
+   "index": 14,
+   "item": "I05G",
+   "name": "Gaia Gear",
+   "src": "Trig_Forge_Bali_Init_Actions:183939"
+  },
+  {
+   "index": 15,
+   "item": "I0K9",
+   "name": "Vishnu Vest",
+   "src": "Trig_Forge_Bali_Init_Actions:183942"
+  },
+  {
+   "index": 16,
+   "item": "I0F9",
+   "name": "Windbreaker",
+   "src": "Trig_Forge_Bali_Init_Actions:183945"
+  },
+  {
+   "index": 17,
+   "item": "I0A6",
+   "name": "Adamant Armor",
+   "src": "Trig_Forge_Bali_Init_Actions:183948"
+  },
+  {
+   "index": 18,
+   "item": "I0L1",
+   "name": "Ice Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183951"
+  },
+  {
+   "index": 19,
+   "item": "I0L3",
+   "name": "Earth Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183954"
+  },
+  {
+   "index": 20,
+   "item": "I0L2",
+   "name": "Green Hat",
+   "src": "Trig_Forge_Bali_Init_Actions:183957"
+  },
+  {
+   "index": 21,
+   "item": "I0KR",
+   "name": "Red Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183960"
+  },
+  {
+   "index": 22,
+   "item": "I0KS",
+   "name": "Light Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183963"
+  },
+  {
+   "index": 23,
+   "item": "I0KT",
+   "name": "Azure Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183966"
+  },
+  {
+   "index": 24,
+   "item": "I0FW",
+   "name": "Orb of Fire",
+   "src": "Trig_Forge_Bali_Init_Actions:183969"
+  },
+  {
+   "index": 25,
+   "item": "I0FX",
+   "name": "Orb of Frost",
+   "src": "Trig_Forge_Bali_Init_Actions:183972"
+  },
+  {
+   "index": 26,
+   "item": "I0FY",
+   "name": "Orb of Lightning",
+   "src": "Trig_Forge_Bali_Init_Actions:183975"
+  },
+  {
+   "index": 27,
+   "item": "I0FZ",
+   "name": "Orb of Water",
+   "src": "Trig_Forge_Bali_Init_Actions:183978"
+  },
+  {
+   "index": 28,
+   "item": "I0G0",
+   "name": "Orb of Earth",
+   "src": "Trig_Forge_Bali_Init_Actions:183981"
+  },
+  {
+   "index": 29,
+   "item": "I0G1",
+   "name": "Orb of Wind",
+   "src": "Trig_Forge_Bali_Init_Actions:183984"
+  },
+  {
+   "index": 30,
+   "item": "I0C8",
+   "name": "Orb of Cetra",
+   "src": "Trig_Forge_Bali_Init_Actions:183987"
+  },
+  {
+   "index": 31,
+   "item": "I011",
+   "name": "Excalibur",
+   "src": "Trig_Forge_Bali_Init_Actions:183990"
+  },
+  {
+   "index": 32,
+   "item": "I0D2",
+   "name": "White Robe",
+   "src": "Trig_Forge_Bali_Init_Actions:183993"
+  },
+  {
+   "index": 33,
+   "item": "I0FK",
+   "name": "Invert Shield",
+   "src": "Trig_Forge_Bali_Init_Actions:183996"
+  }
+ ],
+ "udg_CelestialWeapon": [
+  {
+   "index": 0,
+   "item": "I0LC",
+   "name": "Ehrgeiz",
+   "src": "Trig_Forge_Bali_Init_Actions:183997"
+  },
+  {
+   "index": 1,
+   "item": "I0LJ",
+   "name": "Chainsaw",
+   "src": "Trig_Forge_Bali_Init_Actions:183998"
+  },
+  {
+   "index": 2,
+   "item": "I0LE",
+   "name": "Durandal",
+   "src": "Trig_Forge_Bali_Init_Actions:183999"
+  },
+  {
+   "index": 3,
+   "item": "I0LA",
+   "name": "Sagittarius",
+   "src": "Trig_Forge_Bali_Init_Actions:184000"
+  },
+  {
+   "index": 4,
+   "item": "I0LG",
+   "name": "Zwill Crossblade",
+   "src": "Trig_Forge_Bali_Init_Actions:184001"
+  },
+  {
+   "index": 5,
+   "item": "I0LB",
+   "name": "Longinus",
+   "src": "Trig_Forge_Bali_Init_Actions:184002"
+  },
+  {
+   "index": 6,
+   "item": "I0LD",
+   "name": "Scorpio",
+   "src": "Trig_Forge_Bali_Init_Actions:184003"
+  },
+  {
+   "index": 7,
+   "item": "I0LI",
+   "name": "Zanmatou",
+   "src": "Trig_Forge_Bali_Init_Actions:184004"
+  },
+  {
+   "index": 8,
+   "item": "I0LF",
+   "name": "Ragnarok",
+   "src": "Trig_Forge_Bali_Init_Actions:184005"
+  },
+  {
+   "index": 11,
+   "item": "I0LH",
+   "name": "Exeter",
+   "src": "Trig_Forge_Bali_Init_Actions:184006"
+  }
+ ]
+}

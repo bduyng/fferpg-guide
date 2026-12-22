@@ -8,6 +8,8 @@ Data for an optimal play guide of FFERPG (Warcraft 3 map). Source: https://fferp
 
 - `data/crafting.json` / `data/crafting-reverse.json`: two-way crafting tree decompiled from map 0.9.8.0 (`scripts/build_crafting.py`), icons in `data/icons/`. See `docs/STATUS.md`.
 
+- `data/wiki/`: everything extracted from map 0.9.8.0 (`scripts/extract_all.py`), see `docs/EXTRACT.md`.
+
 ## Web version
 
 Searchable mobile page: https://dota-wiki-chi.vercel.app/vi/fferpg (route `/fferpg` in `~/Developer/web/dota-wiki`, Vercel project `dota-wiki`). After editing `GUIDE.md`, run `bun scripts/build-fferpg-guide.ts` in that repo, commit and push (Vercel deploys on push to main).

@@ -1,0 +1,28 @@
+{
+ "src": "war3map.w3e",
+ "bounds": [
+  -4096.0,
+  -28672.0,
+  28672.0,
+  4096.0
+ ],
+ "px_per_cell": 16,
+ "ground_tiles": {
+  "Ldrt": 9861,
+  "Ldro": 4175,
+  "Lrok": 1927,
+  "Lgrs": 28157,
+  "Lgrd": 9019,
+  "cWc1": 6184,
+  "Alvd": 2177,
+  "Agrd": 1196,
+  "cWc2": 2441,
+  "Zdrg": 912
+ },
+ "cliff_tiles": [
+  "CLdi",
+  "CLgr"
+ ],
+ "water_cells": 19024,
+ "note": "tile colours = median minimap colour per tile; stock tile textures are not in the map"
+}

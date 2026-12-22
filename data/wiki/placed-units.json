@@ -1,0 +1,9974 @@
+[
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 826,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 0
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 827,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 1
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 828,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 2
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 829,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 3
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 830,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 4
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 831,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 5
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 832,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 6
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 833,
+  "x": 28352,
+  "y": 3648,
+  "facing": 4.71,
+  "player": 7
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 834,
+  "x": -3392,
+  "y": 3136,
+  "facing": 4.71,
+  "player": 8
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 835,
+  "x": 4480,
+  "y": 1856,
+  "facing": 4.71,
+  "player": 9
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 836,
+  "x": 576,
+  "y": 512,
+  "facing": 4.71,
+  "player": 10
+ },
+ {
+  "type": "sloc",
+  "name": null,
+  "n": 837,
+  "x": -3328,
+  "y": 2368,
+  "facing": 4.71,
+  "player": 11
+ },
+ {
+  "type": "n04U",
+  "name": "Shrine of Individuality",
+  "n": 204,
+  "x": 18496,
+  "y": -2816,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n006",
+  "name": "Shrine of Battle",
+  "n": 63,
+  "x": 19008,
+  "y": -3200,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n000",
+  "name": "Shrine of Magic",
+  "n": 10,
+  "x": 19008,
+  "y": -3456,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n000",
+  "name": "Shrine of Magic",
+  "n": 261,
+  "x": -3840,
+  "y": -9792,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n006",
+  "name": "Shrine of Battle",
+  "n": 66,
+  "x": -3840,
+  "y": -9536,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nfh0",
+  "name": "Forest Goblin Hut",
+  "n": 274,
+  "x": 15488,
+  "y": -10816,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nfh1",
+  "name": "Forest Goblin Hut",
+  "n": 275,
+  "x": 14176,
+  "y": -10272,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 276,
+  "x": 12448,
+  "y": -11168,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 277,
+  "x": 12896,
+  "y": -11040,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 65,
+  "x": -2432,
+  "y": -4096,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 232,
+  "x": 8736,
+  "y": -15840,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AP",
+  "name": "Ring of Light",
+  "n": 240,
+  "x": 27648,
+  "y": -24960,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 244,
+  "x": 22336,
+  "y": -26432,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n04U",
+  "name": "Shrine of Individuality",
+  "n": 189,
+  "x": -2560,
+  "y": -8192,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 249,
+  "x": 2432,
+  "y": -13440,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 250,
+  "x": 4864,
+  "y": -19136,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 251,
+  "x": -1408,
+  "y": -20992,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 16,
+  "x": 1984,
+  "y": -27712,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 173,
+  "x": 13824,
+  "y": -5504,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 177,
+  "x": 10624,
+  "y": -20864,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 212,
+  "x": 9728,
+  "y": -27584,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 213,
+  "x": 8320,
+  "y": -8064,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 214,
+  "x": -2944,
+  "y": -6912,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 215,
+  "x": 6272,
+  "y": -22656,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 216,
+  "x": 6976,
+  "y": -16512,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 217,
+  "x": 13952,
+  "y": -19072,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 218,
+  "x": 576,
+  "y": -7680,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 219,
+  "x": 1472,
+  "y": -5248,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 224,
+  "x": 14336,
+  "y": -13760,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 225,
+  "x": 25856,
+  "y": -24000,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 226,
+  "x": 5184,
+  "y": -26304,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 278,
+  "x": 1984,
+  "y": -8320,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n00X",
+  "name": "Weapon Vendor",
+  "n": 58,
+  "x": 19648,
+  "y": -7936,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n00Y",
+  "name": "Armor Vendor",
+  "n": 161,
+  "x": 19904,
+  "y": -7936,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 241,
+  "x": 26048,
+  "y": -18496,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 242,
+  "x": -1728,
+  "y": -16704,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n0AQ",
+  "name": "Fishing Spot",
+  "n": 245,
+  "x": 15680,
+  "y": -22144,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 279,
+  "x": 5600,
+  "y": -480,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n00Z",
+  "name": "Shield and Helmet Vendor",
+  "n": 55,
+  "x": 19776,
+  "y": -7936,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n00C",
+  "name": "Earth the Pandaren Merchant",
+  "n": 47,
+  "x": 20096,
+  "y": -7936,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 280,
+  "x": 20032,
+  "y": -10112,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 281,
+  "x": 25600,
+  "y": -11904,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 282,
+  "x": 7232,
+  "y": -4480,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 283,
+  "x": 11904,
+  "y": -18880,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 284,
+  "x": 4800,
+  "y": 704,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 285,
+  "x": 2624,
+  "y": -9216,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngol",
+  "name": null,
+  "n": 438,
+  "x": 12352,
+  "y": -27968,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n018",
+  "name": "Big Centaur Tent",
+  "n": 439,
+  "x": 20000,
+  "y": -10848,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 286,
+  "x": 27136,
+  "y": -18624,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngnh",
+  "name": null,
+  "n": 287,
+  "x": 416,
+  "y": -14112,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngt2",
+  "name": null,
+  "n": 288,
+  "x": 416,
+  "y": -15520,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngnh",
+  "name": null,
+  "n": 289,
+  "x": 736,
+  "y": -15392,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngt2",
+  "name": null,
+  "n": 290,
+  "x": -96,
+  "y": -14432,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngt2",
+  "name": null,
+  "n": 291,
+  "x": 32,
+  "y": -14112,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 292,
+  "x": 2304,
+  "y": 2880,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 262,
+  "x": 192,
+  "y": 2880,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 293,
+  "x": -2752,
+  "y": 1472,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nwgt",
+  "name": null,
+  "n": 142,
+  "x": 23232,
+  "y": -26112,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nwgt",
+  "name": null,
+  "n": 141,
+  "x": 22592,
+  "y": -28288,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ngnh",
+  "name": null,
+  "n": 294,
+  "x": 14688,
+  "y": -12960,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 295,
+  "x": 19360,
+  "y": -18016,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n03T",
+  "name": "Ring of Darkness",
+  "n": 8,
+  "x": 26688,
+  "y": -27968,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 440,
+  "x": 5472,
+  "y": 2848,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ncnt",
+  "name": null,
+  "n": 296,
+  "x": 28064,
+  "y": -18080,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct2",
+  "name": null,
+  "n": 297,
+  "x": 27296,
+  "y": -18080,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct2",
+  "name": null,
+  "n": 298,
+  "x": 26400,
+  "y": -17760,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nhns",
+  "name": null,
+  "n": 299,
+  "x": 27264,
+  "y": -16000,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct1",
+  "name": null,
+  "n": 300,
+  "x": 25952,
+  "y": -14496,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct2",
+  "name": null,
+  "n": 301,
+  "x": 24992,
+  "y": -13984,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ncnt",
+  "name": null,
+  "n": 302,
+  "x": 23008,
+  "y": -12192,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nhns",
+  "name": null,
+  "n": 303,
+  "x": 25472,
+  "y": -10752,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct2",
+  "name": null,
+  "n": 304,
+  "x": 27040,
+  "y": -12640,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct2",
+  "name": null,
+  "n": 305,
+  "x": 21152,
+  "y": -15008,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nhns",
+  "name": null,
+  "n": 306,
+  "x": 20160,
+  "y": -16064,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nct1",
+  "name": null,
+  "n": 307,
+  "x": 21280,
+  "y": -11680,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nhns",
+  "name": null,
+  "n": 308,
+  "x": 25472,
+  "y": -17792,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 309,
+  "x": 16416,
+  "y": -19104,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 310,
+  "x": 12704,
+  "y": -5088,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 311,
+  "x": 8544,
+  "y": -7264,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 312,
+  "x": 5088,
+  "y": -7136,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 313,
+  "x": 5216,
+  "y": -4384,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 314,
+  "x": 15520,
+  "y": 1376,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 315,
+  "x": 17344,
+  "y": 2944,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 316,
+  "x": 17088,
+  "y": -1536,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ntn2",
+  "name": null,
+  "n": 317,
+  "x": 13792,
+  "y": -3744,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 318,
+  "x": 11200,
+  "y": -21760,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nwc1",
+  "name": "Strange Cage",
+  "n": 187,
+  "x": 9792,
+  "y": -12608,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 319,
+  "x": 16576,
+  "y": -28544,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 320,
+  "x": 3904,
+  "y": -24832,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 321,
+  "x": 6976,
+  "y": -21760,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "ncnt",
+  "name": null,
+  "n": 322,
+  "x": 21664,
+  "y": -14240,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 323,
+  "x": 9856,
+  "y": -1600,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nbsm",
+  "name": "Tome of Demon Warding",
+  "n": 80,
+  "x": 10816,
+  "y": -2240,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nwgt",
+  "name": null,
+  "n": 324,
+  "x": -2048,
+  "y": -27968,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nwgt",
+  "name": null,
+  "n": 325,
+  "x": 10752,
+  "y": -9152,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n021",
+  "name": "Portal",
+  "n": 126,
+  "x": 7040,
+  "y": 1536,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "o006",
+  "name": "Anti-Cheat Tower",
+  "n": 123,
+  "x": 28608,
+  "y": 3904,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "o007",
+  "name": "Regenerator",
+  "n": 122,
+  "x": 28608,
+  "y": 4032,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n02H",
+  "name": null,
+  "n": 116,
+  "x": -1920,
+  "y": -4992,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "h01O",
+  "name": "Old Cursed Tower",
+  "n": 441,
+  "x": 18432,
+  "y": -9184,
+  "facing": 0.44,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nten",
+  "name": null,
+  "n": 326,
+  "x": 10848,
+  "y": -1312,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n03M",
+  "name": null,
+  "n": 166,
+  "x": -640,
+  "y": -22528,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 442,
+  "x": 15201,
+  "y": -8956,
+  "facing": 5.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 443,
+  "x": 21189,
+  "y": -24263,
+  "facing": 0.48,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 444,
+  "x": 21277,
+  "y": -24249,
+  "facing": 1.32,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 445,
+  "x": 21355,
+  "y": -24256,
+  "facing": 3.41,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 446,
+  "x": 21380,
+  "y": -24372,
+  "facing": 1.94,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 447,
+  "x": 21257,
+  "y": -24334,
+  "facing": 2.16,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 448,
+  "x": 21159,
+  "y": -24309,
+  "facing": 1.1,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 449,
+  "x": 21210,
+  "y": -24431,
+  "facing": 3.07,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 450,
+  "x": 21316,
+  "y": -24386,
+  "facing": 0.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 451,
+  "x": 21364,
+  "y": -24455,
+  "facing": 5.97,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 452,
+  "x": 21306,
+  "y": -24302,
+  "facing": 2.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 453,
+  "x": 21411,
+  "y": -24314,
+  "facing": 1.16,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 454,
+  "x": 21420,
+  "y": -24441,
+  "facing": 0.24,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 455,
+  "x": 21290,
+  "y": -24477,
+  "facing": 6.12,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 456,
+  "x": 21207,
+  "y": -24474,
+  "facing": 3.22,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 457,
+  "x": 21156,
+  "y": -24378,
+  "facing": 2.45,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 458,
+  "x": 21220,
+  "y": -24278,
+  "facing": 3.25,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nshe",
+  "name": null,
+  "n": 459,
+  "x": 21227,
+  "y": -24388,
+  "facing": 3.07,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 460,
+  "x": 21342,
+  "y": -24079,
+  "facing": 5.43,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 461,
+  "x": 21378,
+  "y": -24026,
+  "facing": 5.12,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 462,
+  "x": 21434,
+  "y": -23980,
+  "facing": 2.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 463,
+  "x": 21472,
+  "y": -23946,
+  "facing": 5.3,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 464,
+  "x": 21533,
+  "y": -23872,
+  "facing": 4.56,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 465,
+  "x": 21592,
+  "y": -23846,
+  "facing": 6.12,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 466,
+  "x": 21670,
+  "y": -23890,
+  "facing": 5.08,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 467,
+  "x": 21664,
+  "y": -24057,
+  "facing": 4.17,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 468,
+  "x": 21636,
+  "y": -23997,
+  "facing": 4.31,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 469,
+  "x": 21430,
+  "y": -24057,
+  "facing": 0.52,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 470,
+  "x": 21530,
+  "y": -24121,
+  "facing": 0.89,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 471,
+  "x": 21475,
+  "y": -24104,
+  "facing": 5.91,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 472,
+  "x": 21431,
+  "y": -24158,
+  "facing": 0.3,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 473,
+  "x": 21582,
+  "y": -24075,
+  "facing": 5.81,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 474,
+  "x": 21538,
+  "y": -23994,
+  "facing": 2.82,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 475,
+  "x": 21666,
+  "y": -24118,
+  "facing": 5.59,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 476,
+  "x": 21594,
+  "y": -24173,
+  "facing": 6.23,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 477,
+  "x": 21494,
+  "y": -24223,
+  "facing": 6.15,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 478,
+  "x": 21527,
+  "y": -24258,
+  "facing": 0.07,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 479,
+  "x": 16404,
+  "y": -10050,
+  "facing": 2.86,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 480,
+  "x": 17799,
+  "y": -9892,
+  "facing": 2.87,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 481,
+  "x": 18046,
+  "y": -11533,
+  "facing": 3.17,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 482,
+  "x": 16836,
+  "y": -11716,
+  "facing": 2.64,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 483,
+  "x": 16769,
+  "y": -12984,
+  "facing": 3.67,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 484,
+  "x": 15473,
+  "y": -12236,
+  "facing": 1.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 485,
+  "x": 14544,
+  "y": -11882,
+  "facing": 5.55,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 486,
+  "x": 13546,
+  "y": -12660,
+  "facing": 4.9,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 487,
+  "x": 12562,
+  "y": -11887,
+  "facing": 0.3,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nder",
+  "name": null,
+  "n": 488,
+  "x": 12418,
+  "y": -9752,
+  "facing": 1.14,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nmdm",
+  "name": "Map by ILYAS",
+  "n": 489,
+  "x": 18552,
+  "y": -7328,
+  "facing": 4.77,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "n087",
+  "name": "Homing Pigeon",
+  "n": 53,
+  "x": 28516,
+  "y": 4043,
+  "facing": 4.71,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "hbew",
+  "name": null,
+  "n": 327,
+  "x": 21667,
+  "y": -6910,
+  "facing": 0.35,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 490,
+  "x": 21966,
+  "y": -24450,
+  "facing": 1.43,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 491,
+  "x": 21759,
+  "y": -24343,
+  "facing": 0.0,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 492,
+  "x": 21808,
+  "y": -24376,
+  "facing": 0.72,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 493,
+  "x": 21914,
+  "y": -24425,
+  "facing": 4.56,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 494,
+  "x": 21815,
+  "y": -24420,
+  "facing": 0.25,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 495,
+  "x": 21791,
+  "y": -24468,
+  "facing": 1.51,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 496,
+  "x": 21737,
+  "y": -24464,
+  "facing": 0.07,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 497,
+  "x": 21898,
+  "y": -24364,
+  "facing": 3.89,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 498,
+  "x": 22050,
+  "y": -24354,
+  "facing": 0.97,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 499,
+  "x": 21668,
+  "y": -24470,
+  "facing": 1.03,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 500,
+  "x": 21650,
+  "y": -24422,
+  "facing": 6.18,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 501,
+  "x": 21720,
+  "y": -24412,
+  "facing": 5.2,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 502,
+  "x": 21978,
+  "y": -24368,
+  "facing": 2.78,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 503,
+  "x": 21857,
+  "y": -24452,
+  "facing": 0.73,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 504,
+  "x": 22031,
+  "y": -24429,
+  "facing": 1.21,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 505,
+  "x": 21850,
+  "y": -24338,
+  "facing": 3.81,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 506,
+  "x": 21716,
+  "y": -22617,
+  "facing": 4.82,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 507,
+  "x": 20068,
+  "y": -22698,
+  "facing": 2.96,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 508,
+  "x": 19966,
+  "y": -23561,
+  "facing": 2.64,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 509,
+  "x": 20653,
+  "y": -23023,
+  "facing": 5.16,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 510,
+  "x": 21029,
+  "y": -22735,
+  "facing": 5.82,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 511,
+  "x": 21060,
+  "y": -23268,
+  "facing": 2.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nech",
+  "name": null,
+  "n": 512,
+  "x": 21021,
+  "y": -22045,
+  "facing": 1.42,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 513,
+  "x": 14057,
+  "y": -17955,
+  "facing": 1.06,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 514,
+  "x": 12906,
+  "y": -18231,
+  "facing": 2.36,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 515,
+  "x": 11639,
+  "y": -18176,
+  "facing": 1.58,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 516,
+  "x": 9293,
+  "y": -16118,
+  "facing": 3.29,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nfro",
+  "name": null,
+  "n": 517,
+  "x": 1747,
+  "y": -9923,
+  "facing": 6.18,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 518,
+  "x": 675,
+  "y": -14044,
+  "facing": 3.35,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 519,
+  "x": 12253,
+  "y": -12312,
+  "facing": 2.65,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 520,
+  "x": 12539,
+  "y": -13904,
+  "facing": 1.43,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 521,
+  "x": 14542,
+  "y": -12657,
+  "facing": 4.06,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 522,
+  "x": 14499,
+  "y": -10930,
+  "facing": 0.99,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 523,
+  "x": 13570,
+  "y": -9422,
+  "facing": 1.89,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 524,
+  "x": 15267,
+  "y": -9320,
+  "facing": 2.69,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 525,
+  "x": 14187,
+  "y": -9286,
+  "facing": 4.78,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 526,
+  "x": 12476,
+  "y": -9244,
+  "facing": 1.72,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 527,
+  "x": 13135,
+  "y": -8796,
+  "facing": 6.19,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 528,
+  "x": 14266,
+  "y": -7626,
+  "facing": 1.6,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 529,
+  "x": 14699,
+  "y": -9288,
+  "facing": 1.96,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 530,
+  "x": 15638,
+  "y": -10994,
+  "facing": 2.29,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "necr",
+  "name": null,
+  "n": 531,
+  "x": 15230,
+  "y": -12500,
+  "facing": 0.97,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "nrac",
+  "name": null,
+  "n": 532,
+  "x": 16810,
+  "y": -12496,
+  "facing": 2.63,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 533,
+  "x": 16615,
+  "y": -10528,
+  "facing": 3.25,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "npig",
+  "name": null,
+  "n": 534,
+  "x": 12307,
+  "y": -11153,
+  "facing": 4.47,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "h01P",
+  "name": "Lady Curse",
+  "n": 17,
+  "x": 18669,
+  "y": -9036,
+  "facing": 5.66,
+  "player": 27,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 535,
+  "x": 17280,
+  "y": -6144,
+  "facing": 4.71,
+  "player": 0,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 536,
+  "x": 17472,
+  "y": -8192,
+  "facing": 4.71,
+  "player": 1,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 537,
+  "x": 21504,
+  "y": -8768,
+  "facing": 4.71,
+  "player": 2,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 538,
+  "x": 20416,
+  "y": -7744,
+  "facing": 4.71,
+  "player": 3,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 539,
+  "x": 19520,
+  "y": -8832,
+  "facing": 4.71,
+  "player": 4,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 540,
+  "x": 19520,
+  "y": -7104,
+  "facing": 4.71,
+  "player": 5,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 541,
+  "x": 20992,
+  "y": -6080,
+  "facing": 4.71,
+  "player": 6,
+  "level": 0
+ },
+ {
+  "type": "h006",
+  "name": "House",
+  "n": 542,
+  "x": 18688,
+  "y": -7808,
+  "facing": 4.71,
+  "player": 7,
+  "level": 0
+ },
+ {
+  "type": "nshp",
+  "name": "Shipyard",
+  "n": 543,
+  "x": 3200,
+  "y": -8128,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e01A",
+  "name": "Outfitter",
+  "n": 252,
+  "x": -640,
+  "y": -24448,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0M1",
+  "name": "Fireplace",
+  "n": 544,
+  "x": 16128,
+  "y": -18944,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0KG",
+  "name": "Fireplace",
+  "n": 263,
+  "x": 5312,
+  "y": 2688,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0M1",
+  "name": "Fireplace",
+  "n": 545,
+  "x": 27456,
+  "y": -21696,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "h00Z",
+  "name": "Tower of Summoning",
+  "n": 130,
+  "x": -3712,
+  "y": -28288,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e01B",
+  "name": "Outfitter",
+  "n": 28,
+  "x": -448,
+  "y": -24512,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e01C",
+  "name": "Outfitter",
+  "n": 27,
+  "x": -256,
+  "y": -24448,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e01D",
+  "name": "Outfitter",
+  "n": 26,
+  "x": -64,
+  "y": -24512,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e00F",
+  "name": "Battle Organizer",
+  "n": 172,
+  "x": -1408,
+  "y": -25920,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e00G",
+  "name": "Cup Organizer",
+  "n": 113,
+  "x": -1408,
+  "y": -25792,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e00H",
+  "name": "Battle Organizer",
+  "n": 112,
+  "x": -1421,
+  "y": -25667,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e00I",
+  "name": "Battle Organizer",
+  "n": 111,
+  "x": -1423,
+  "y": -25547,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e00J",
+  "name": "Battle Organizer",
+  "n": 110,
+  "x": -1406,
+  "y": -26057,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n043",
+  "name": "Light Pillar",
+  "n": 21,
+  "x": 27712,
+  "y": -9600,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "net1",
+  "name": null,
+  "n": 546,
+  "x": 17024,
+  "y": -7040,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "net1",
+  "name": null,
+  "n": 547,
+  "x": 16384,
+  "y": -6464,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hwtw",
+  "name": null,
+  "n": 548,
+  "x": 27712,
+  "y": -11072,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n001",
+  "name": "Fire the Pandaren Merchant",
+  "n": 12,
+  "x": 16960,
+  "y": -6272,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "net1",
+  "name": null,
+  "n": 549,
+  "x": 17152,
+  "y": -19904,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "net1",
+  "name": null,
+  "n": 550,
+  "x": 17920,
+  "y": -19136,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "net1",
+  "name": null,
+  "n": 551,
+  "x": 16704,
+  "y": -3648,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nheb",
+  "name": "High Elf Barracks",
+  "n": 552,
+  "x": 18304,
+  "y": -4800,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hars",
+  "name": "Crystal Sanctum",
+  "n": 553,
+  "x": 17920,
+  "y": -2752,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hvlt",
+  "name": null,
+  "n": 162,
+  "x": 17408,
+  "y": -5248,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n007",
+  "name": "Storm the Pandaren Spiritualist",
+  "n": 105,
+  "x": 17280,
+  "y": -2048,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hbla",
+  "name": "Forge",
+  "n": 158,
+  "x": 27456,
+  "y": -11264,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etoe",
+  "name": null,
+  "n": 554,
+  "x": 11904,
+  "y": -27712,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eaom",
+  "name": null,
+  "n": 159,
+  "x": 10880,
+  "y": -27136,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eaoe",
+  "name": null,
+  "n": 555,
+  "x": 10432,
+  "y": -25600,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eshy",
+  "name": null,
+  "n": 556,
+  "x": 11744,
+  "y": -26336,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edob",
+  "name": null,
+  "n": 557,
+  "x": 11520,
+  "y": -28096,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eaow",
+  "name": null,
+  "n": 558,
+  "x": 9856,
+  "y": -26048,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrp",
+  "name": null,
+  "n": 559,
+  "x": 11680,
+  "y": -26848,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrp",
+  "name": null,
+  "n": 560,
+  "x": 12256,
+  "y": -27360,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eate",
+  "name": null,
+  "n": 561,
+  "x": 12704,
+  "y": -28384,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00L",
+  "name": "Ancient of Wonders",
+  "n": 153,
+  "x": 10368,
+  "y": -27264,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nbwd",
+  "name": null,
+  "n": 562,
+  "x": 11648,
+  "y": -28480,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ndfl",
+  "name": "Defiled Fountain of Restoration",
+  "n": 144,
+  "x": 11264,
+  "y": -26944,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n01C",
+  "name": "Kesha's Place",
+  "n": 193,
+  "x": 20288,
+  "y": -8832,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n030",
+  "name": "Bazaar Shop",
+  "n": 30,
+  "x": 16640,
+  "y": -5184,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "haro",
+  "name": null,
+  "n": 178,
+  "x": 27904,
+  "y": 3008,
+  "facing": 4.71,
+  "player": 10,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 563,
+  "x": 27552,
+  "y": -1504,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 564,
+  "x": 26080,
+  "y": -1568,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 565,
+  "x": 24096,
+  "y": -3488,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 566,
+  "x": 25184,
+  "y": -3488,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 567,
+  "x": 24480,
+  "y": -2336,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 568,
+  "x": 26528,
+  "y": -4192,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 569,
+  "x": 24224,
+  "y": -224,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 570,
+  "x": 25440,
+  "y": 864,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 571,
+  "x": 23520,
+  "y": 1120,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 572,
+  "x": 24928,
+  "y": 1888,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 573,
+  "x": 25888,
+  "y": 2720,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 574,
+  "x": 27040,
+  "y": 1568,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 575,
+  "x": 27232,
+  "y": 288,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 576,
+  "x": 26272,
+  "y": -672,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 577,
+  "x": 23072,
+  "y": 2912,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 328,
+  "x": 26560,
+  "y": -20928,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 329,
+  "x": 28032,
+  "y": -20672,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 330,
+  "x": 27456,
+  "y": -20800,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 578,
+  "x": 28064,
+  "y": -21472,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 579,
+  "x": 26848,
+  "y": -21536,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 580,
+  "x": 21280,
+  "y": 2912,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 581,
+  "x": 19360,
+  "y": 1952,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 582,
+  "x": 19872,
+  "y": 2016,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 331,
+  "x": 26560,
+  "y": -21888,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 332,
+  "x": 26656,
+  "y": -21664,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 583,
+  "x": 19488,
+  "y": 2144,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 584,
+  "x": 27392,
+  "y": -23424,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 585,
+  "x": 26752,
+  "y": -22656,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "owtw",
+  "name": null,
+  "n": 333,
+  "x": 28096,
+  "y": -24064,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ofrt",
+  "name": null,
+  "n": 334,
+  "x": 27968,
+  "y": -22016,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ofor",
+  "name": null,
+  "n": 335,
+  "x": 28000,
+  "y": -23328,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "obar",
+  "name": null,
+  "n": 336,
+  "x": 27008,
+  "y": -21824,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "obar",
+  "name": null,
+  "n": 337,
+  "x": 28032,
+  "y": -22848,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 586,
+  "x": 28192,
+  "y": -21280,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 338,
+  "x": 28064,
+  "y": -21088,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "npgf",
+  "name": null,
+  "n": 587,
+  "x": 28192,
+  "y": -21664,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "oalt",
+  "name": null,
+  "n": 339,
+  "x": 27168,
+  "y": -21216,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbfl",
+  "name": null,
+  "n": 170,
+  "x": 27456,
+  "y": -22528,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 588,
+  "x": 19680,
+  "y": 2144,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 589,
+  "x": 23392,
+  "y": -4448,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nntg",
+  "name": null,
+  "n": 340,
+  "x": 1856,
+  "y": -25600,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nntg",
+  "name": null,
+  "n": 341,
+  "x": 1856,
+  "y": -26496,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 590,
+  "x": 22496,
+  "y": -4960,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 342,
+  "x": 14080,
+  "y": -15104,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 343,
+  "x": 14336,
+  "y": -15424,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmgv",
+  "name": null,
+  "n": 115,
+  "x": 13952,
+  "y": -15424,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 591,
+  "x": 22624,
+  "y": -5920,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 592,
+  "x": 21600,
+  "y": -4256,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 593,
+  "x": 20832,
+  "y": -5024,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 594,
+  "x": 20064,
+  "y": -4064,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 595,
+  "x": 20640,
+  "y": -3104,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 596,
+  "x": 20192,
+  "y": -2080,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 597,
+  "x": 19616,
+  "y": -1184,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 598,
+  "x": 19040,
+  "y": 800,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "u009",
+  "name": "Infernal Tower",
+  "n": 599,
+  "x": 18272,
+  "y": -416,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ndmg",
+  "name": null,
+  "n": 124,
+  "x": 27584,
+  "y": -5696,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Othr",
+  "name": "Blue Mage",
+  "n": 106,
+  "x": 16682,
+  "y": -14867,
+  "facing": 3.89,
+  "player": 8,
+  "level": 35,
+  "inventory": [
+   {
+    "id": "I01F",
+    "name": "Thunder Wand"
+   },
+   {
+    "id": "I015",
+    "name": "Aegis Shield"
+   },
+   {
+    "id": "I026",
+    "name": "Helm of the Magi"
+   },
+   {
+    "id": "I01V",
+    "name": "Magician's Robe"
+   },
+   {
+    "id": "I00R",
+    "name": "Cat's Bell"
+   },
+   {
+    "id": "I002",
+    "name": "Turbo Ether"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A020",
+    "level": 5
+   },
+   {
+    "id": "A01Z",
+    "level": 3
+   },
+   {
+    "id": "A003",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "h037",
+  "name": "Alberich",
+  "n": 257,
+  "x": 27057,
+  "y": -11148,
+  "facing": 4.01,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e015",
+  "name": "Talon",
+  "n": 238,
+  "x": 12057,
+  "y": -28174,
+  "facing": 4.66,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e016",
+  "name": "Kiemarl",
+  "n": 19,
+  "x": 7407,
+  "y": -21333,
+  "facing": 4.93,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e019",
+  "name": "Sigroon",
+  "n": 228,
+  "x": 3386,
+  "y": -20322,
+  "facing": 2.83,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "N0N0",
+  "name": "Divine Knight",
+  "n": 267,
+  "x": 27840,
+  "y": -11887,
+  "facing": 3.67,
+  "player": 8,
+  "level": 90
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 233,
+  "x": 8146,
+  "y": -15896,
+  "facing": 0.16,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 234,
+  "x": 8607,
+  "y": -15879,
+  "facing": 3.02,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 235,
+  "x": 8244,
+  "y": -15653,
+  "facing": 5.28,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 236,
+  "x": 8487,
+  "y": -15648,
+  "facing": 4.15,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 237,
+  "x": 8375,
+  "y": -16090,
+  "facing": 1.62,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 600,
+  "x": 17306,
+  "y": 1211,
+  "facing": 2.58,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "H00O",
+  "name": "???",
+  "n": 259,
+  "x": -2548,
+  "y": -11265,
+  "facing": 4.71,
+  "player": 8,
+  "level": 99
+ },
+ {
+  "type": "n01V",
+  "name": "Kadaj",
+  "n": 168,
+  "x": 20095,
+  "y": -7075,
+  "facing": 4.72,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hbsh",
+  "name": null,
+  "n": 344,
+  "x": 4108,
+  "y": -7938,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e017",
+  "name": "Aisha",
+  "n": 18,
+  "x": 2322,
+  "y": -24244,
+  "facing": 4.3,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 601,
+  "x": 2264,
+  "y": -24084,
+  "facing": 3.06,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e011",
+  "name": "Phantom Archer",
+  "n": 602,
+  "x": 2530,
+  "y": -23811,
+  "facing": 0.68,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "h031",
+  "name": "Quincy",
+  "n": 114,
+  "x": 12068,
+  "y": -4738,
+  "facing": 5.69,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hrdh",
+  "name": null,
+  "n": 102,
+  "x": 20628,
+  "y": -23382,
+  "facing": 3.32,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hrdh",
+  "name": null,
+  "n": 103,
+  "x": 20626,
+  "y": -23495,
+  "facing": 3.24,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hrdh",
+  "name": null,
+  "n": 104,
+  "x": 20625,
+  "y": -23616,
+  "facing": 2.96,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 603,
+  "x": -592,
+  "y": -26683,
+  "facing": 1.62,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0AX",
+  "name": "McBurn",
+  "n": 188,
+  "x": 612,
+  "y": -26195,
+  "facing": 2.66,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0BN",
+  "name": "Dana",
+  "n": 171,
+  "x": 4088,
+  "y": -22244,
+  "facing": 3.07,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e011",
+  "name": "Phantom Archer",
+  "n": 604,
+  "x": 2956,
+  "y": -21423,
+  "facing": 6.14,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 605,
+  "x": 3753,
+  "y": -22217,
+  "facing": 4.57,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e011",
+  "name": "Phantom Archer",
+  "n": 606,
+  "x": 3734,
+  "y": -22351,
+  "facing": 1.53,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e011",
+  "name": "Phantom Archer",
+  "n": 607,
+  "x": 3105,
+  "y": -21457,
+  "facing": 2.96,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 608,
+  "x": 2642,
+  "y": -26884,
+  "facing": 0.96,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 609,
+  "x": 2716,
+  "y": -27152,
+  "facing": 5.15,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e011",
+  "name": "Phantom Archer",
+  "n": 610,
+  "x": 5486,
+  "y": -20631,
+  "facing": 2.51,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 611,
+  "x": 4373,
+  "y": -27000,
+  "facing": 5.2,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e014",
+  "name": "Olga",
+  "n": 149,
+  "x": 6756,
+  "y": -25302,
+  "facing": 4.99,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0BM",
+  "name": "Phantom Warden",
+  "n": 612,
+  "x": 6870,
+  "y": -25301,
+  "facing": 4.25,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e013",
+  "name": "Sarai",
+  "n": 176,
+  "x": 2278,
+  "y": -27112,
+  "facing": 2.21,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "e010",
+  "name": "Phantom Wizard",
+  "n": 613,
+  "x": 5477,
+  "y": -20804,
+  "facing": 4.21,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "h02Z",
+  "name": "Bansat",
+  "n": 230,
+  "x": 2381,
+  "y": -7405,
+  "facing": 5.5,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "E004",
+  "name": "Dryad",
+  "n": 190,
+  "x": 13129,
+  "y": -28108,
+  "facing": 3.6,
+  "player": 8,
+  "level": 10,
+  "inventory": [
+   {
+    "id": "I00L",
+    "name": "Ring of Power"
+   }
+  ]
+ },
+ {
+  "type": "h030",
+  "name": "Ward",
+  "n": 243,
+  "x": 17329,
+  "y": 1642,
+  "facing": 4.02,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "E01O",
+  "name": "Divine Queen",
+  "n": 268,
+  "x": 26369,
+  "y": -7586,
+  "facing": 2.66,
+  "player": 8,
+  "level": 95
+ },
+ {
+  "type": "n0M2",
+  "name": "Spiritual Trader",
+  "n": 264,
+  "x": -3397,
+  "y": -8633,
+  "facing": 5.34,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n012",
+  "name": "Reno",
+  "n": 163,
+  "x": 26848,
+  "y": -11132,
+  "facing": 4.75,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n013",
+  "name": "Rude",
+  "n": 164,
+  "x": 2255,
+  "y": -7772,
+  "facing": 5.95,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 614,
+  "x": -1460,
+  "y": -25043,
+  "facing": 5.7,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "Hapm",
+  "name": "Captain",
+  "n": 179,
+  "x": 3064,
+  "y": -7808,
+  "facing": 2.79,
+  "player": 8,
+  "level": 15,
+  "inventory": [
+   {
+    "id": "I0F5",
+    "name": "Dagger"
+   },
+   {
+    "id": "I012",
+    "name": "Round Shield"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I01M",
+    "name": "Studded Leather Armor"
+   },
+   {
+    "id": "I00E",
+    "name": "Sprint Shoes"
+   },
+   {
+    "id": "phea",
+    "name": "Potion"
+   }
+  ]
+ },
+ {
+  "type": "H00S",
+  "name": "Centaur",
+  "n": 181,
+  "x": 19618,
+  "y": -10843,
+  "facing": 4.59,
+  "player": 8,
+  "level": 12,
+  "inventory": [
+   {
+    "id": "I01C",
+    "name": "Giant Axe"
+   }
+  ]
+ },
+ {
+  "type": "E003",
+  "name": "Dryad",
+  "n": 182,
+  "x": 19746,
+  "y": -10839,
+  "facing": 4.74,
+  "player": 8,
+  "level": 5,
+  "inventory": [
+   {
+    "id": "I00P",
+    "name": "Greater Ring of Power"
+   }
+  ]
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 615,
+  "x": -1289,
+  "y": -26640,
+  "facing": 0.98,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "u001",
+  "name": "Link",
+  "n": 195,
+  "x": 12638,
+  "y": -1876,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "u002",
+  "name": "Adria",
+  "n": 196,
+  "x": 2790,
+  "y": -3760,
+  "facing": 5.4,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nemi",
+  "name": "Clemydar",
+  "n": 78,
+  "x": 12246,
+  "y": -4713,
+  "facing": 4.74,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n01S",
+  "name": "Melaniya",
+  "n": 82,
+  "x": 8084,
+  "y": 460,
+  "facing": 3.84,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n01W",
+  "name": "Yazoo",
+  "n": 135,
+  "x": 20994,
+  "y": -22107,
+  "facing": 3.78,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n01X",
+  "name": "Loz",
+  "n": 134,
+  "x": 5209,
+  "y": -7874,
+  "facing": 4.36,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "u007",
+  "name": "Priscilla",
+  "n": 128,
+  "x": 16524,
+  "y": -754,
+  "facing": 4.72,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n020",
+  "name": "Ramuh",
+  "n": 129,
+  "x": -3504,
+  "y": -27206,
+  "facing": 5.32,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "Ewrd",
+  "name": "Holy Knight",
+  "n": 120,
+  "x": 5820,
+  "y": -15304,
+  "facing": 4.71,
+  "player": 8,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I00Z",
+    "name": "Rune Blade"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I00C",
+    "name": "Blazer Gloves"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A04O",
+    "level": 10
+   },
+   {
+    "id": "A067",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "Eill",
+  "name": null,
+  "n": 119,
+  "x": 11883,
+  "y": 2779,
+  "facing": 4.63,
+  "player": 8,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I00Z",
+    "name": "Rune Blade"
+   },
+   {
+    "id": "I00Z",
+    "name": "Rune Blade"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I00F",
+    "name": "Jade Collar"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A039",
+    "level": 10
+   },
+   {
+    "id": "A025",
+    "level": 10
+   },
+   {
+    "id": "A04Q",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "u017",
+  "name": "Haunted Spirit",
+  "n": 107,
+  "x": 19454,
+  "y": 2660,
+  "facing": 3.97,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 616,
+  "x": 223,
+  "y": -24513,
+  "facing": 4.11,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n0D3",
+  "name": "X",
+  "n": 117,
+  "x": 8368,
+  "y": -15484,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "H01M",
+  "name": "Northern God",
+  "n": 71,
+  "x": 2095,
+  "y": 1928,
+  "facing": 4.72,
+  "player": 8,
+  "level": 99,
+  "inventory": [
+   {
+    "id": "I046",
+    "name": "Steel Bladed Sword"
+   },
+   {
+    "id": "I049",
+    "name": "Gunge Lance"
+   },
+   {
+    "id": "I047",
+    "name": "Odin's Helmet"
+   },
+   {
+    "id": "I048",
+    "name": "Odin's Armor"
+   },
+   {
+    "id": "I04A",
+    "name": "Sleipnir"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 617,
+  "x": 87,
+  "y": -26625,
+  "facing": 2.16,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 618,
+  "x": 319,
+  "y": -26383,
+  "facing": 2.44,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 619,
+  "x": 305,
+  "y": -24827,
+  "facing": 3.85,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 620,
+  "x": -1390,
+  "y": -26326,
+  "facing": 0.74,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 621,
+  "x": -262,
+  "y": -26650,
+  "facing": 1.9,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 622,
+  "x": -984,
+  "y": -26627,
+  "facing": 1.21,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 623,
+  "x": 310,
+  "y": -25592,
+  "facing": 3.16,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 624,
+  "x": 309,
+  "y": -25227,
+  "facing": 3.54,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 625,
+  "x": -1189,
+  "y": -24447,
+  "facing": 5.18,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "h02I",
+  "name": "General Leo",
+  "n": 167,
+  "x": -930,
+  "y": -24532,
+  "facing": 5.21,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n02F",
+  "name": "Oaka IV",
+  "n": 108,
+  "x": 26513,
+  "y": -2373,
+  "facing": 0.0,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n039",
+  "name": "Magic Frog",
+  "n": 95,
+  "x": 19192,
+  "y": -4961,
+  "facing": 0.52,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n039",
+  "name": "Magic Frog",
+  "n": 83,
+  "x": 19284,
+  "y": -4740,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n039",
+  "name": "Magic Frog",
+  "n": 175,
+  "x": 19405,
+  "y": -4950,
+  "facing": 2.62,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "n03A",
+  "name": "Qu's Frog",
+  "n": 136,
+  "x": 19296,
+  "y": -4881,
+  "facing": 4.71,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 626,
+  "x": -1432,
+  "y": -25276,
+  "facing": 5.91,
+  "player": 8,
+  "level": 0
+ },
+ {
+  "type": "H036",
+  "name": "Thunder Striker",
+  "n": 254,
+  "x": 27965,
+  "y": -11875,
+  "facing": 3.5,
+  "player": 9,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I01C",
+    "name": "Giant Axe"
+   },
+   {
+    "id": "I0F3",
+    "name": "Mjolnir"
+   },
+   {
+    "id": "I01J",
+    "name": "Diamond Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I00G",
+    "name": "Armguard"
+   },
+   {
+    "id": "I0DI",
+    "name": "Remedy"
+   }
+  ]
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 627,
+  "x": 19804,
+  "y": -22016,
+  "facing": 3.49,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 628,
+  "x": 20074,
+  "y": -22267,
+  "facing": 0.33,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 629,
+  "x": 19628,
+  "y": -22453,
+  "facing": 6.1,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 3,
+  "x": 19429,
+  "y": -22714,
+  "facing": 5.66,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 630,
+  "x": 20743,
+  "y": -22276,
+  "facing": 3.29,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 4,
+  "x": 20741,
+  "y": -22522,
+  "facing": 4.59,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 631,
+  "x": 20621,
+  "y": -22304,
+  "facing": 6.16,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00I",
+  "name": "Katya",
+  "n": 11,
+  "x": 21462,
+  "y": -22692,
+  "facing": 4.73,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hrdh",
+  "name": null,
+  "n": 632,
+  "x": 20473,
+  "y": -22745,
+  "facing": 2.38,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Hpb1",
+  "name": "Engineer",
+  "n": 13,
+  "x": 19121,
+  "y": -6346,
+  "facing": 4.71,
+  "player": 9,
+  "level": 30,
+  "inventory": [
+   {
+    "id": "I01B",
+    "name": "Mithril Axe"
+   },
+   {
+    "id": "I014",
+    "name": "Mithril Shield"
+   },
+   {
+    "id": "I01I",
+    "name": "Mithril Helmet"
+   },
+   {
+    "id": "I01R",
+    "name": "Mithril Mail"
+   },
+   {
+    "id": "I00Q",
+    "name": "Steel Gloves"
+   },
+   {
+    "id": "pgma",
+    "name": "Hi-Ether"
+   }
+  ]
+ },
+ {
+  "type": "H000",
+  "name": "Squire",
+  "n": 633,
+  "x": -2414,
+  "y": -8626,
+  "facing": 4.51,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H002",
+  "name": "Chemist",
+  "n": 634,
+  "x": -2694,
+  "y": -8634,
+  "facing": 4.78,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "e00V",
+  "name": "Relm",
+  "n": 9,
+  "x": 13384,
+  "y": -28318,
+  "facing": 3.09,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "H003",
+  "name": "Knight",
+  "n": 635,
+  "x": -2174,
+  "y": -8722,
+  "facing": 4.27,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H001",
+  "name": "Archer",
+  "n": 636,
+  "x": -1968,
+  "y": -8870,
+  "facing": 4.03,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00A",
+  "name": "Monk",
+  "n": 637,
+  "x": -1788,
+  "y": -9050,
+  "facing": 3.79,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00B",
+  "name": "Thief",
+  "n": 638,
+  "x": -1687,
+  "y": -9310,
+  "facing": 3.52,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00D",
+  "name": "Geomancer",
+  "n": 639,
+  "x": -1592,
+  "y": -9569,
+  "facing": 3.25,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00E",
+  "name": "Samurai",
+  "n": 640,
+  "x": -1670,
+  "y": -9798,
+  "facing": 3.02,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00C",
+  "name": "Dragoon",
+  "n": 641,
+  "x": -1779,
+  "y": -10034,
+  "facing": 2.75,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00F",
+  "name": "Ninja",
+  "n": 642,
+  "x": -1887,
+  "y": -10258,
+  "facing": 2.48,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "h02T",
+  "name": "Thorn",
+  "n": 64,
+  "x": 19004,
+  "y": -3705,
+  "facing": 3.14,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "H00M",
+  "name": "Holy Swordsman",
+  "n": 643,
+  "x": -2079,
+  "y": -10426,
+  "facing": 2.21,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H02X",
+  "name": "Dark Knight",
+  "n": 644,
+  "x": -2335,
+  "y": -10531,
+  "facing": 1.9,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H02Y",
+  "name": "Necromancer",
+  "n": 645,
+  "x": -2842,
+  "y": -10509,
+  "facing": 1.31,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00L",
+  "name": "Sorcerer",
+  "n": 646,
+  "x": -3076,
+  "y": -10403,
+  "facing": 1.01,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00J",
+  "name": "Prophet",
+  "n": 647,
+  "x": -3234,
+  "y": -10242,
+  "facing": 0.74,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00H",
+  "name": "Calculator",
+  "n": 648,
+  "x": -3386,
+  "y": -10033,
+  "facing": 0.43,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00I",
+  "name": "Oracle",
+  "n": 649,
+  "x": -3460,
+  "y": -9771,
+  "facing": 0.1,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H00G",
+  "name": "Mediator",
+  "n": 650,
+  "x": -3490,
+  "y": -9498,
+  "facing": 6.07,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H009",
+  "name": "Summoner",
+  "n": 651,
+  "x": -3340,
+  "y": -9051,
+  "facing": 5.56,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H004",
+  "name": "Wizard",
+  "n": 652,
+  "x": -2937,
+  "y": -8727,
+  "facing": 5.03,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "H005",
+  "name": "Priest",
+  "n": 653,
+  "x": -3178,
+  "y": -8872,
+  "facing": 5.31,
+  "player": 9,
+  "level": 99
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 345,
+  "x": 17313,
+  "y": -20157,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 346,
+  "x": 18122,
+  "y": -19260,
+  "facing": 4.37,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 347,
+  "x": 17739,
+  "y": -19115,
+  "facing": 2.52,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 348,
+  "x": 17119,
+  "y": -19706,
+  "facing": 2.22,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 654,
+  "x": 21561,
+  "y": -6770,
+  "facing": 0.77,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 655,
+  "x": 21616,
+  "y": -6669,
+  "facing": 4.8,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 656,
+  "x": 21687,
+  "y": -6747,
+  "facing": 2.68,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 349,
+  "x": 18825,
+  "y": -2292,
+  "facing": 4.6,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 657,
+  "x": 18822,
+  "y": -2384,
+  "facing": 1.53,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hcth",
+  "name": null,
+  "n": 231,
+  "x": 17778,
+  "y": -19799,
+  "facing": 5.5,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 658,
+  "x": 21240,
+  "y": -22843,
+  "facing": 0.58,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 659,
+  "x": 21433,
+  "y": -22947,
+  "facing": 1.46,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 660,
+  "x": 21657,
+  "y": -22868,
+  "facing": 2.43,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 661,
+  "x": 21335,
+  "y": -22932,
+  "facing": 1.08,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 662,
+  "x": 21566,
+  "y": -22928,
+  "facing": 2.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "H00P",
+  "name": "Forgefire",
+  "n": 260,
+  "x": 27654,
+  "y": -11401,
+  "facing": 4.71,
+  "player": 9,
+  "level": 30
+ },
+ {
+  "type": "h00Q",
+  "name": "Zone and Watts",
+  "n": 255,
+  "x": 27835,
+  "y": -11554,
+  "facing": 4.05,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h00R",
+  "name": "Giott",
+  "n": 256,
+  "x": 27275,
+  "y": -11663,
+  "facing": 4.74,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0KE",
+  "name": "Billy",
+  "n": 72,
+  "x": 20072,
+  "y": -21404,
+  "facing": 3.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 663,
+  "x": 17045,
+  "y": -2448,
+  "facing": 2.04,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 664,
+  "x": 16995,
+  "y": -2396,
+  "facing": 5.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 665,
+  "x": 19148,
+  "y": -9421,
+  "facing": 2.34,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h00K",
+  "name": "Wedge",
+  "n": 137,
+  "x": 19393,
+  "y": -8358,
+  "facing": 2.1,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvk2",
+  "name": "Human Child",
+  "n": 666,
+  "x": 20225,
+  "y": -7247,
+  "facing": 2.27,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 48,
+  "x": 19427,
+  "y": -7765,
+  "facing": 4.76,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 667,
+  "x": 21484,
+  "y": -9155,
+  "facing": 1.5,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 668,
+  "x": 21404,
+  "y": -7743,
+  "facing": 2.93,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 669,
+  "x": 18596,
+  "y": -8507,
+  "facing": 4.58,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 670,
+  "x": 18524,
+  "y": -8564,
+  "facing": 6.01,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 671,
+  "x": 21093,
+  "y": -9157,
+  "facing": 3.27,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 672,
+  "x": 21274,
+  "y": -7709,
+  "facing": 5.98,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 673,
+  "x": 17790,
+  "y": -7294,
+  "facing": 2.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 674,
+  "x": 17365,
+  "y": -7439,
+  "facing": 2.13,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 675,
+  "x": 21511,
+  "y": -8171,
+  "facing": 0.32,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 676,
+  "x": 21022,
+  "y": -9087,
+  "facing": 4.7,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 677,
+  "x": 19926,
+  "y": -7118,
+  "facing": 5.32,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "H00T",
+  "name": "High Priest",
+  "n": 185,
+  "x": 22315,
+  "y": -7723,
+  "facing": 3.7,
+  "player": 9,
+  "level": 20,
+  "inventory": [
+   {
+    "id": "I01F",
+    "name": "Thunder Wand"
+   },
+   {
+    "id": "I015",
+    "name": "Aegis Shield"
+   },
+   {
+    "id": "I01I",
+    "name": "Mithril Helmet"
+   },
+   {
+    "id": "I01U",
+    "name": "Wizard's Robe"
+   },
+   {
+    "id": "I037",
+    "name": "Magic Gloves"
+   },
+   {
+    "id": "sman",
+    "name": "Mega Ether"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A00M",
+    "level": 3
+   },
+   {
+    "id": "A00G",
+    "level": 2
+   },
+   {
+    "id": "A00L",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 678,
+  "x": 19340,
+  "y": -7181,
+  "facing": 3.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n009",
+  "name": "Kollin",
+  "n": 51,
+  "x": 18173,
+  "y": -8582,
+  "facing": 1.69,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 679,
+  "x": 18675,
+  "y": -8565,
+  "facing": 3.1,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 680,
+  "x": 22443,
+  "y": -8488,
+  "facing": 4.03,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 681,
+  "x": 20179,
+  "y": -9661,
+  "facing": 3.47,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvk2",
+  "name": "Human Child",
+  "n": 682,
+  "x": 21394,
+  "y": -6881,
+  "facing": 4.05,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvk2",
+  "name": "Human Child",
+  "n": 683,
+  "x": 20574,
+  "y": -8738,
+  "facing": 4.85,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 684,
+  "x": 19921,
+  "y": -7210,
+  "facing": 1.31,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 685,
+  "x": 19943,
+  "y": -6090,
+  "facing": 4.09,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 686,
+  "x": 17922,
+  "y": -8656,
+  "facing": 2.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 687,
+  "x": 22250,
+  "y": -8468,
+  "facing": 4.92,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 688,
+  "x": 17750,
+  "y": -6199,
+  "facing": 5.59,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 689,
+  "x": 19585,
+  "y": -9013,
+  "facing": 4.52,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 350,
+  "x": 21598,
+  "y": -7565,
+  "facing": 5.06,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 690,
+  "x": 20548,
+  "y": -8815,
+  "facing": 6.03,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 691,
+  "x": 21278,
+  "y": -6882,
+  "facing": 5.78,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 692,
+  "x": 21791,
+  "y": -7586,
+  "facing": 4.55,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 693,
+  "x": 21615,
+  "y": -8188,
+  "facing": 2.5,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 694,
+  "x": 19610,
+  "y": -8328,
+  "facing": 1.87,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 695,
+  "x": 20040,
+  "y": -8461,
+  "facing": 0.51,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 696,
+  "x": 22421,
+  "y": -8676,
+  "facing": 2.44,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 697,
+  "x": 20082,
+  "y": -9674,
+  "facing": 0.39,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 698,
+  "x": 20978,
+  "y": -9171,
+  "facing": 0.24,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 699,
+  "x": 19527,
+  "y": -9566,
+  "facing": 1.65,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 700,
+  "x": 19352,
+  "y": -8654,
+  "facing": 3.78,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 701,
+  "x": 19034,
+  "y": -9329,
+  "facing": 5.4,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 702,
+  "x": 21563,
+  "y": -9062,
+  "facing": 4.9,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00B",
+  "name": "Sam",
+  "n": 54,
+  "x": 19493,
+  "y": -7818,
+  "facing": 3.14,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 703,
+  "x": 19697,
+  "y": -6015,
+  "facing": 0.01,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 704,
+  "x": 17319,
+  "y": -7295,
+  "facing": 5.23,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 705,
+  "x": 18835,
+  "y": -7562,
+  "facing": 1.53,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n008",
+  "name": "Elena",
+  "n": 50,
+  "x": 17792,
+  "y": -7189,
+  "facing": 3.91,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 706,
+  "x": 19829,
+  "y": -6014,
+  "facing": 3.15,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 707,
+  "x": 17822,
+  "y": -8614,
+  "facing": 0.03,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 708,
+  "x": 21325,
+  "y": -6224,
+  "facing": 5.49,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 709,
+  "x": 20497,
+  "y": -6214,
+  "facing": 4.69,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nsw2",
+  "name": "Frakir",
+  "n": 56,
+  "x": 22333,
+  "y": -8588,
+  "facing": 5.72,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ensh",
+  "name": null,
+  "n": 57,
+  "x": 20426,
+  "y": -7475,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hrdh",
+  "name": null,
+  "n": 710,
+  "x": 20393,
+  "y": -9191,
+  "facing": 1.92,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Hant",
+  "name": "Archwizard",
+  "n": 59,
+  "x": 21104,
+  "y": -6836,
+  "facing": 2.62,
+  "player": 9,
+  "level": 10,
+  "inventory": [
+   {
+    "id": "I01E",
+    "name": "Fire Wand"
+   },
+   {
+    "id": "I01U",
+    "name": "Wizard's Robe"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I00L",
+    "name": "Ring of Power"
+   },
+   {
+    "id": "pghe",
+    "name": "Hi-Potion"
+   },
+   {
+    "id": "pgma",
+    "name": "Hi-Ether"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A00O",
+    "level": 2
+   },
+   {
+    "id": "A00Q",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "type": "n0AV",
+  "name": "Anabel",
+  "n": 247,
+  "x": 9722,
+  "y": -27340,
+  "facing": 3.14,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0CE",
+  "name": "Montblanc",
+  "n": 20,
+  "x": 18701,
+  "y": -4386,
+  "facing": 3.95,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h032",
+  "name": "Ma'kenroh",
+  "n": 7,
+  "x": 18544,
+  "y": -4323,
+  "facing": 4.54,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0AW",
+  "name": "Ruksel",
+  "n": 223,
+  "x": 19585,
+  "y": -23577,
+  "facing": 3.8,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 711,
+  "x": 18378,
+  "y": -2297,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 712,
+  "x": 17147,
+  "y": -2215,
+  "facing": 1.45,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 713,
+  "x": 18568,
+  "y": -3610,
+  "facing": 2.62,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 714,
+  "x": 17736,
+  "y": -4984,
+  "facing": 3.05,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 715,
+  "x": 18773,
+  "y": -4616,
+  "facing": 2.37,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 716,
+  "x": 17606,
+  "y": -4990,
+  "facing": 6.23,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 717,
+  "x": 18506,
+  "y": -3548,
+  "facing": 5.41,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 718,
+  "x": 18402,
+  "y": -2373,
+  "facing": 0.8,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 719,
+  "x": 18689,
+  "y": -3956,
+  "facing": 2.15,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 720,
+  "x": 18032,
+  "y": -5232,
+  "facing": 3.61,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 721,
+  "x": 17955,
+  "y": -5268,
+  "facing": 0.52,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 722,
+  "x": 19363,
+  "y": -22284,
+  "facing": 3.49,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 351,
+  "x": 18458,
+  "y": -2297,
+  "facing": 4.57,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 84,
+  "x": 16868,
+  "y": -2514,
+  "facing": 5.34,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 352,
+  "x": 18122,
+  "y": -4016,
+  "facing": 3.65,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 353,
+  "x": 18612,
+  "y": -3828,
+  "facing": 5.23,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 354,
+  "x": 17104,
+  "y": -3023,
+  "facing": 5.39,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 723,
+  "x": 17176,
+  "y": -3115,
+  "facing": 2.15,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 724,
+  "x": 16600,
+  "y": -4631,
+  "facing": 5.7,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 355,
+  "x": 16727,
+  "y": -4694,
+  "facing": 2.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 85,
+  "x": 17510,
+  "y": -4425,
+  "facing": 5.93,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 86,
+  "x": 17628,
+  "y": -4456,
+  "facing": 2.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 356,
+  "x": 17703,
+  "y": -4016,
+  "facing": 4.59,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhem",
+  "name": "High Elf Male",
+  "n": 725,
+  "x": 18462,
+  "y": -3922,
+  "facing": 1.27,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 87,
+  "x": 17382,
+  "y": -3889,
+  "facing": 2.36,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 88,
+  "x": 17134,
+  "y": -4758,
+  "facing": 0.87,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h007",
+  "name": "Biggs",
+  "n": 89,
+  "x": 18136,
+  "y": -4860,
+  "facing": 4.01,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 357,
+  "x": 17923,
+  "y": -6859,
+  "facing": 2.84,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 358,
+  "x": 17857,
+  "y": -7456,
+  "facing": 2.61,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 359,
+  "x": 18853,
+  "y": -7457,
+  "facing": 4.12,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 360,
+  "x": 20005,
+  "y": -9262,
+  "facing": 4.75,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhef",
+  "name": "High Elf Female",
+  "n": 726,
+  "x": 19524,
+  "y": -8266,
+  "facing": 5.37,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 361,
+  "x": 18765,
+  "y": -8673,
+  "facing": 0.88,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 362,
+  "x": 19501,
+  "y": -9437,
+  "facing": 4.77,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 363,
+  "x": 20478,
+  "y": -9657,
+  "facing": 2.8,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 364,
+  "x": 20468,
+  "y": -6854,
+  "facing": 0.87,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 90,
+  "x": 20484,
+  "y": -8596,
+  "facing": 0.64,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 365,
+  "x": 19724,
+  "y": -6858,
+  "facing": 2.52,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 366,
+  "x": 20607,
+  "y": -6227,
+  "facing": 4.74,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 367,
+  "x": 17262,
+  "y": -7078,
+  "facing": 2.09,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 368,
+  "x": 18099,
+  "y": -7985,
+  "facing": 3.08,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 369,
+  "x": 17771,
+  "y": -8475,
+  "facing": 1.02,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 370,
+  "x": 18322,
+  "y": -8560,
+  "facing": 1.33,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00E",
+  "name": "Boco the Chocobo",
+  "n": 138,
+  "x": 16959,
+  "y": -15153,
+  "facing": 4.08,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hkni",
+  "name": "Mounted Knight",
+  "n": 92,
+  "x": 20753,
+  "y": -6238,
+  "facing": 4.12,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 371,
+  "x": 18155,
+  "y": -4483,
+  "facing": 5.05,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 372,
+  "x": 18624,
+  "y": -5522,
+  "facing": 2.07,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hfoo",
+  "name": null,
+  "n": 373,
+  "x": 17097,
+  "y": -2137,
+  "facing": 5.38,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 96,
+  "x": 19036,
+  "y": -2919,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Hdgo",
+  "name": "Blade Knight",
+  "n": 97,
+  "x": 17854,
+  "y": -1857,
+  "facing": 4.71,
+  "player": 9,
+  "level": 25,
+  "inventory": [
+   {
+    "id": "I00V",
+    "name": "Mithril Sword"
+   },
+   {
+    "id": "I013",
+    "name": "Iron Shield"
+   },
+   {
+    "id": "I01I",
+    "name": "Mithril Helmet"
+   },
+   {
+    "id": "I01T",
+    "name": "Platinum Mail"
+   },
+   {
+    "id": "I00G",
+    "name": "Armguard"
+   },
+   {
+    "id": "I001",
+    "name": "Mega Potion"
+   }
+  ]
+ },
+ {
+  "type": "Hvwd",
+  "name": "First Ranger",
+  "n": 98,
+  "x": 16580,
+  "y": -3265,
+  "facing": 0.0,
+  "player": 9,
+  "level": 25,
+  "inventory": [
+   {
+    "id": "I0F4",
+    "name": "Longbow"
+   },
+   {
+    "id": "I0HN",
+    "name": "Onion Arrows"
+   },
+   {
+    "id": "I01I",
+    "name": "Mithril Helmet"
+   },
+   {
+    "id": "I01T",
+    "name": "Platinum Mail"
+   },
+   {
+    "id": "I00Q",
+    "name": "Steel Gloves"
+   },
+   {
+    "id": "pghe",
+    "name": "Hi-Potion"
+   }
+  ]
+ },
+ {
+  "type": "Hjai",
+  "name": "Cleric",
+  "n": 93,
+  "x": 18730,
+  "y": -5142,
+  "facing": 3.92,
+  "player": 9,
+  "level": 15,
+  "inventory": [
+   {
+    "id": "I01D",
+    "name": "Poison Wand"
+   },
+   {
+    "id": "I012",
+    "name": "Round Shield"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I01U",
+    "name": "Wizard's Robe"
+   },
+   {
+    "id": "I04D",
+    "name": "Leather Gloves"
+   },
+   {
+    "id": "pgma",
+    "name": "Hi-Ether"
+   }
+  ]
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 99,
+  "x": 17679,
+  "y": -1912,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "hhes",
+  "name": "Knight",
+  "n": 100,
+  "x": 18027,
+  "y": -1927,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 374,
+  "x": 16524,
+  "y": -3377,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 375,
+  "x": 16553,
+  "y": -3117,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00A",
+  "name": "Dio",
+  "n": 101,
+  "x": 20783,
+  "y": -23481,
+  "facing": 4.73,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0B3",
+  "name": "Caroline",
+  "n": 49,
+  "x": 18400,
+  "y": -8091,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "e012",
+  "name": "Krjn",
+  "n": 227,
+  "x": 11099,
+  "y": -25988,
+  "facing": 4.66,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0BV",
+  "name": "Kiros",
+  "n": 229,
+  "x": 21314,
+  "y": -23342,
+  "facing": 6.22,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00D",
+  "name": "Jessie",
+  "n": 91,
+  "x": 19846,
+  "y": -9192,
+  "facing": 4.07,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n0BW",
+  "name": "Monica",
+  "n": 94,
+  "x": 17216,
+  "y": -4861,
+  "facing": 0.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Hmbr",
+  "name": "Smith",
+  "n": 140,
+  "x": 27172,
+  "y": -11361,
+  "facing": 4.71,
+  "player": 9,
+  "level": 30
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 727,
+  "x": 12532,
+  "y": -28130,
+  "facing": 5.35,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 728,
+  "x": 10938,
+  "y": -25904,
+  "facing": 4.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 729,
+  "x": 9638,
+  "y": -27014,
+  "facing": 2.53,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edot",
+  "name": "Wizard",
+  "n": 730,
+  "x": 9639,
+  "y": -26813,
+  "facing": 2.42,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 731,
+  "x": 12144,
+  "y": -27980,
+  "facing": 4.97,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n00K",
+  "name": "Zack",
+  "n": 150,
+  "x": 20388,
+  "y": -22966,
+  "facing": 0.0,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 732,
+  "x": 9216,
+  "y": -25091,
+  "facing": 1.3,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 733,
+  "x": 9122,
+  "y": -25520,
+  "facing": 2.77,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edes",
+  "name": null,
+  "n": 734,
+  "x": 9207,
+  "y": -25256,
+  "facing": 3.67,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ebsh",
+  "name": null,
+  "n": 376,
+  "x": 9208,
+  "y": -26103,
+  "facing": 1.94,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 735,
+  "x": 9413,
+  "y": -26716,
+  "facing": 4.12,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 736,
+  "x": 9068,
+  "y": -27235,
+  "facing": 4.73,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 737,
+  "x": 15254,
+  "y": -20744,
+  "facing": 3.54,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "etrs",
+  "name": "Night Elf Fishing Ship",
+  "n": 738,
+  "x": 9305,
+  "y": -21415,
+  "facing": 6.08,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 739,
+  "x": 10645,
+  "y": -26763,
+  "facing": 3.36,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 740,
+  "x": 10306,
+  "y": -25266,
+  "facing": 1.83,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 741,
+  "x": 10403,
+  "y": -25283,
+  "facing": 1.96,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 377,
+  "x": 10035,
+  "y": -26072,
+  "facing": 1.69,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 742,
+  "x": 12612,
+  "y": -27933,
+  "facing": 6.04,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 743,
+  "x": 12984,
+  "y": -28367,
+  "facing": 4.01,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 744,
+  "x": 12099,
+  "y": -28367,
+  "facing": 6.27,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 745,
+  "x": 11854,
+  "y": -28252,
+  "facing": 0.66,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 746,
+  "x": 11182,
+  "y": -28220,
+  "facing": 0.7,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 747,
+  "x": 9801,
+  "y": -28068,
+  "facing": 2.37,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "esen",
+  "name": null,
+  "n": 748,
+  "x": 10499,
+  "y": -28286,
+  "facing": 0.77,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "esen",
+  "name": null,
+  "n": 749,
+  "x": 11406,
+  "y": -28347,
+  "facing": 0.57,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "esen",
+  "name": null,
+  "n": 750,
+  "x": 12031,
+  "y": -28563,
+  "facing": 1.42,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edot",
+  "name": "Wizard",
+  "n": 751,
+  "x": 11491,
+  "y": -28280,
+  "facing": 3.88,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 752,
+  "x": 10627,
+  "y": -28200,
+  "facing": 3.87,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edot",
+  "name": "Wizard",
+  "n": 753,
+  "x": 9897,
+  "y": -27345,
+  "facing": 4.9,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edoc",
+  "name": "Monk",
+  "n": 754,
+  "x": 11754,
+  "y": -28306,
+  "facing": 2.17,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edoc",
+  "name": "Monk",
+  "n": 755,
+  "x": 12712,
+  "y": -27918,
+  "facing": 3.14,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "earc",
+  "name": null,
+  "n": 756,
+  "x": 12987,
+  "y": -28475,
+  "facing": 1.46,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 266,
+  "x": 18685,
+  "y": -22528,
+  "facing": 3.14,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "e007",
+  "name": "Feanor",
+  "n": 154,
+  "x": 11293,
+  "y": -27139,
+  "facing": 4.81,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "esen",
+  "name": null,
+  "n": 152,
+  "x": 9780,
+  "y": -28342,
+  "facing": 0.92,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Etyr",
+  "name": "Priestess of Elune",
+  "n": 155,
+  "x": 10900,
+  "y": -27864,
+  "facing": 0.0,
+  "player": 9,
+  "level": 60,
+  "inventory": [
+   {
+    "id": "I0F4",
+    "name": "Longbow"
+   },
+   {
+    "id": "I0HR",
+    "name": "Tempest Arrows"
+   },
+   {
+    "id": "I01K",
+    "name": "Platinum Helmet"
+   },
+   {
+    "id": "I030",
+    "name": "Fur Armor"
+   },
+   {
+    "id": "I00I",
+    "name": "Germinas Boots"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "Emns",
+  "name": "Keeper of the Forest",
+  "n": 156,
+  "x": 10868,
+  "y": -27693,
+  "facing": 0.0,
+  "player": 9,
+  "level": 60,
+  "inventory": [
+   {
+    "id": "I0E8",
+    "name": "Magus Rod"
+   },
+   {
+    "id": "I017",
+    "name": "Enchanted Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01W",
+    "name": "Sorcerer's Robe"
+   },
+   {
+    "id": "I00P",
+    "name": "Greater Ring of Power"
+   },
+   {
+    "id": "I02V",
+    "name": "Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01V",
+    "level": 3
+   },
+   {
+    "id": "A020",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 757,
+  "x": 10983,
+  "y": -28128,
+  "facing": 1.49,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 758,
+  "x": 12613,
+  "y": -27630,
+  "facing": 4.32,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 759,
+  "x": 12449,
+  "y": -28428,
+  "facing": 1.36,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 760,
+  "x": 13053,
+  "y": -28441,
+  "facing": 3.2,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 761,
+  "x": 11685,
+  "y": -28257,
+  "facing": 5.97,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nwat",
+  "name": null,
+  "n": 157,
+  "x": 10193,
+  "y": -27881,
+  "facing": 3.69,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nssn",
+  "name": null,
+  "n": 762,
+  "x": 10268,
+  "y": -26936,
+  "facing": 5.61,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nssn",
+  "name": null,
+  "n": 763,
+  "x": 10268,
+  "y": -26188,
+  "facing": 0.83,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nssn",
+  "name": null,
+  "n": 764,
+  "x": 10357,
+  "y": -26859,
+  "facing": 0.09,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edot",
+  "name": "Wizard",
+  "n": 765,
+  "x": 10721,
+  "y": -25765,
+  "facing": 5.23,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "edoc",
+  "name": "Monk",
+  "n": 766,
+  "x": 10543,
+  "y": -26111,
+  "facing": 5.9,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "eshd",
+  "name": "Lenna",
+  "n": 143,
+  "x": 9732,
+  "y": -25636,
+  "facing": 6.13,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 767,
+  "x": 10604,
+  "y": -26652,
+  "facing": 2.15,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 768,
+  "x": 9948,
+  "y": -27223,
+  "facing": 2.62,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 769,
+  "x": 10295,
+  "y": -28502,
+  "facing": 6.2,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 770,
+  "x": 11268,
+  "y": -28341,
+  "facing": 6.04,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 771,
+  "x": 11822,
+  "y": -28128,
+  "facing": 4.39,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 772,
+  "x": 12829,
+  "y": -28494,
+  "facing": 1.85,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 773,
+  "x": 11549,
+  "y": -26684,
+  "facing": 1.36,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "ewsp",
+  "name": null,
+  "n": 774,
+  "x": 10161,
+  "y": -26154,
+  "facing": 0.76,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Ecen",
+  "name": "Glade Warden",
+  "n": 180,
+  "x": 21992,
+  "y": -27894,
+  "facing": 4.82,
+  "player": 9,
+  "level": 45,
+  "inventory": [
+   {
+    "id": "I0DH",
+    "name": "Strange Vision"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01V",
+    "name": "Magician's Robe"
+   },
+   {
+    "id": "I037",
+    "name": "Magic Gloves"
+   },
+   {
+    "id": "I000",
+    "name": "X-Potion"
+   }
+  ]
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 184,
+  "x": 22196,
+  "y": -7611,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvil",
+  "name": "Human Male",
+  "n": 186,
+  "x": 22122,
+  "y": -7540,
+  "facing": 5.47,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 183,
+  "x": 22290,
+  "y": -7540,
+  "facing": 3.84,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlk",
+  "name": "Human Child",
+  "n": 146,
+  "x": 19595,
+  "y": -6079,
+  "facing": 5.35,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "Nsjs",
+  "name": null,
+  "n": 194,
+  "x": 20225,
+  "y": -9166,
+  "facing": 4.78,
+  "player": 9,
+  "level": 8
+ },
+ {
+  "type": "n01R",
+  "name": "Valera",
+  "n": 81,
+  "x": 17354,
+  "y": -7680,
+  "facing": 0.3,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "e008",
+  "name": "Limma",
+  "n": 132,
+  "x": 11071,
+  "y": -28488,
+  "facing": 0.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n01Y",
+  "name": "Liniel",
+  "n": 131,
+  "x": 10525,
+  "y": -26872,
+  "facing": 4.9,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n02K",
+  "name": "Fire's Stock",
+  "n": 73,
+  "x": 16821,
+  "y": -6262,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n02Y",
+  "name": "Mae'chen",
+  "n": 52,
+  "x": 18736,
+  "y": -2783,
+  "facing": 4.71,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h023",
+  "name": "Holzoff",
+  "n": 29,
+  "x": 16279,
+  "y": -5133,
+  "facing": 2.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n031",
+  "name": "Xu",
+  "n": 775,
+  "x": 16720,
+  "y": -5693,
+  "facing": 3.93,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvl2",
+  "name": "Human Male",
+  "n": 776,
+  "x": 16644,
+  "y": -5771,
+  "facing": 0.79,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "e00E",
+  "name": "Night Elf Supply Ship",
+  "n": 777,
+  "x": 9413,
+  "y": -26353,
+  "facing": 5.26,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "h02G",
+  "name": "Zorn",
+  "n": 160,
+  "x": -1366,
+  "y": -24600,
+  "facing": 5.5,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "n034",
+  "name": "Shinra",
+  "n": 109,
+  "x": 19938,
+  "y": -5654,
+  "facing": 1.75,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nhea",
+  "name": null,
+  "n": 378,
+  "x": 16678,
+  "y": -2894,
+  "facing": 5.34,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "nvlw",
+  "name": "Human Female",
+  "n": 778,
+  "x": 17824,
+  "y": -6206,
+  "facing": 3.84,
+  "player": 9,
+  "level": 0
+ },
+ {
+  "type": "u01M",
+  "name": "Scarecrow",
+  "n": 258,
+  "x": 20782,
+  "y": -25312,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbld",
+  "name": null,
+  "n": 14,
+  "x": 12915,
+  "y": -11674,
+  "facing": 5.15,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nenf",
+  "name": null,
+  "n": 379,
+  "x": 12724,
+  "y": -11613,
+  "facing": 5.07,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nenf",
+  "name": null,
+  "n": 380,
+  "x": 13009,
+  "y": -11466,
+  "facing": 6.16,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nass",
+  "name": null,
+  "n": 15,
+  "x": 12831,
+  "y": -11477,
+  "facing": 5.18,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nrog",
+  "name": null,
+  "n": 381,
+  "x": 12778,
+  "y": -11727,
+  "facing": 5.25,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nrog",
+  "name": null,
+  "n": 382,
+  "x": 13106,
+  "y": -11598,
+  "facing": 5.42,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nban",
+  "name": null,
+  "n": 383,
+  "x": 12964,
+  "y": -11830,
+  "facing": 5.29,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nban",
+  "name": null,
+  "n": 384,
+  "x": 13063,
+  "y": -11786,
+  "facing": 5.3,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 385,
+  "x": 12726,
+  "y": -11470,
+  "facing": 5.06,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 386,
+  "x": 12918,
+  "y": -11271,
+  "facing": 5.58,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nban",
+  "name": null,
+  "n": 779,
+  "x": 11998,
+  "y": -9648,
+  "facing": 0.28,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nban",
+  "name": null,
+  "n": 780,
+  "x": 12089,
+  "y": -9945,
+  "facing": 1.03,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 781,
+  "x": 12071,
+  "y": -9781,
+  "facing": 0.61,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 782,
+  "x": 11883,
+  "y": -9696,
+  "facing": 0.64,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "U00H",
+  "name": "Zodiac Brave of Darkness",
+  "n": 211,
+  "x": -2566,
+  "y": -22828,
+  "facing": 0.79,
+  "player": 11,
+  "level": 90,
+  "inventory": [
+   {
+    "id": "I02C",
+    "name": "Dragon Wand"
+   },
+   {
+    "id": "I018",
+    "name": "Absorber"
+   },
+   {
+    "id": "I06A",
+    "name": "Zodiac Helmet"
+   },
+   {
+    "id": "I01P",
+    "name": "Grandmasterwork Leather"
+   },
+   {
+    "id": "I00H",
+    "name": "Griever"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "O00I",
+  "name": "Cow King",
+  "n": 239,
+  "x": 8716,
+  "y": -15482,
+  "facing": 4.71,
+  "player": 11,
+  "level": 60,
+  "inventory": [
+   {
+    "id": "I0EW",
+    "name": "Demon Axe"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I030",
+    "name": "Fur Armor"
+   },
+   {
+    "id": "I0DR",
+    "name": "Cameo Belt"
+   },
+   {
+    "id": "I000",
+    "name": "X-Potion"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A0TK",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 387,
+  "x": 2052,
+  "y": -387,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 388,
+  "x": 1931,
+  "y": 1043,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 389,
+  "x": 2217,
+  "y": 1060,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 390,
+  "x": -2388,
+  "y": 1802,
+  "facing": 0.0,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 391,
+  "x": -2169,
+  "y": 2156,
+  "facing": 0.0,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Hgam",
+  "name": "Warlock",
+  "n": 60,
+  "x": 19200,
+  "y": -16761,
+  "facing": 0.81,
+  "player": 11,
+  "level": 15,
+  "inventory": [
+   {
+    "id": "I01D",
+    "name": "Poison Wand"
+   },
+   {
+    "id": "I02R",
+    "name": "Headgear of the Damned"
+   },
+   {
+    "id": "I01U",
+    "name": "Wizard's Robe"
+   },
+   {
+    "id": "I00J",
+    "name": "Chimes of Piercing"
+   },
+   {
+    "id": "pghe",
+    "name": "Hi-Potion"
+   },
+   {
+    "id": "pman",
+    "name": "Ether"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 2
+   },
+   {
+    "id": "A00L",
+    "level": 2
+   }
+  ]
+ },
+ {
+  "type": "uabo",
+  "name": null,
+  "n": 61,
+  "x": 19446,
+  "y": -16803,
+  "facing": 0.62,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "uabo",
+  "name": null,
+  "n": 62,
+  "x": 19117,
+  "y": -16547,
+  "facing": 0.8,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "uabo",
+  "name": null,
+  "n": 2,
+  "x": 19319,
+  "y": -16609,
+  "facing": 0.6,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 392,
+  "x": -1035,
+  "y": 1550,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "H02W",
+  "name": "Nebra King",
+  "n": 246,
+  "x": 5516,
+  "y": -19753,
+  "facing": 4.7,
+  "player": 11,
+  "level": 95
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 393,
+  "x": -1199,
+  "y": 3339,
+  "facing": 5.5,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 394,
+  "x": 188,
+  "y": 1467,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "U000",
+  "name": "Zodiac Brave of Death",
+  "n": 248,
+  "x": 1306,
+  "y": -16200,
+  "facing": 0.0,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I02S",
+    "name": "Cursed Wand"
+   },
+   {
+    "id": "I02T",
+    "name": "Unholy Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01V",
+    "name": "Magician's Robe"
+   },
+   {
+    "id": "I00F",
+    "name": "Jade Collar"
+   },
+   {
+    "id": "I0DI",
+    "name": "Remedy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A0KT",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "U00E",
+  "name": "Zodiac Brave of Thunder",
+  "n": 222,
+  "x": 15725,
+  "y": -3541,
+  "facing": 5.27,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I0F3",
+    "name": "Mjolnir"
+   },
+   {
+    "id": "I02T",
+    "name": "Unholy Shield"
+   },
+   {
+    "id": "I01J",
+    "name": "Diamond Helmet"
+   },
+   {
+    "id": "I01P",
+    "name": "Grandmasterwork Leather"
+   },
+   {
+    "id": "I0GJ",
+    "name": "Stopwatch"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 783,
+  "x": 11685,
+  "y": -8641,
+  "facing": 0.64,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nbrg",
+  "name": null,
+  "n": 784,
+  "x": 11801,
+  "y": -8798,
+  "facing": 0.61,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nban",
+  "name": null,
+  "n": 785,
+  "x": 11862,
+  "y": -8652,
+  "facing": 0.28,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 395,
+  "x": 2870,
+  "y": 3577,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Nbbc",
+  "name": "Corrupted Samurai",
+  "n": 6,
+  "x": 5914,
+  "y": -608,
+  "facing": 1.78,
+  "player": 11,
+  "level": 20,
+  "inventory": [
+   {
+    "id": "I00N",
+    "name": "Kotetsu"
+   },
+   {
+    "id": "I012",
+    "name": "Round Shield"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I01Q",
+    "name": "Elven Mail"
+   },
+   {
+    "id": "I00L",
+    "name": "Ring of Power"
+   },
+   {
+    "id": "phea",
+    "name": "Potion"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 2
+   },
+   {
+    "id": "AEsh",
+    "level": 2
+   },
+   {
+    "id": "A02E",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "type": "U00F",
+  "name": "Zodiac Brave of Holy",
+  "n": 221,
+  "x": 5894,
+  "y": -15781,
+  "facing": 1.57,
+  "player": 11,
+  "level": 75,
+  "inventory": [
+   {
+    "id": "I0IN",
+    "name": "Holy Energy"
+   },
+   {
+    "id": "I0I5",
+    "name": "Tome of Crippling"
+   },
+   {
+    "id": "I02U",
+    "name": "Helm of the Necromancer"
+   },
+   {
+    "id": "I01Y",
+    "name": "Genji Armor"
+   },
+   {
+    "id": "I00H",
+    "name": "Griever"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00G",
+  "name": "Blazing Demon",
+  "n": 220,
+  "x": 1363,
+  "y": -13117,
+  "facing": 4.71,
+  "player": 11,
+  "level": 82
+ },
+ {
+  "type": "U00I",
+  "name": "Zodiac Brave of Soul",
+  "n": 210,
+  "x": 27378,
+  "y": -22169,
+  "facing": 4.71,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   },
+   {
+    "id": "I02S",
+    "name": "Cursed Wand"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01P",
+    "name": "Grandmasterwork Leather"
+   },
+   {
+    "id": "I063",
+    "name": "Charming Banner"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00J",
+  "name": "Zodiac Brave of Gravity",
+  "n": 209,
+  "x": -613,
+  "y": -3076,
+  "facing": 3.93,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I04E",
+    "name": "Doom Mace"
+   },
+   {
+    "id": "I014",
+    "name": "Mithril Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I031",
+    "name": "Crusher's Collar"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00K",
+  "name": "Zodiac Brave of Aether",
+  "n": 208,
+  "x": 8428,
+  "y": -16366,
+  "facing": 4.71,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I02S",
+    "name": "Cursed Wand"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I02W",
+    "name": "Necklace of the Sorcerer"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00L",
+  "name": "Zodiac Brave of Ice",
+  "n": 207,
+  "x": 20888,
+  "y": 2966,
+  "facing": 0.0,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I0F2",
+    "name": "Icebrand"
+   },
+   {
+    "id": "I03A",
+    "name": "Frost Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I01X",
+    "name": "Heady Pipe"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00M",
+  "name": "Winter Queen",
+  "n": 206,
+  "x": 20883,
+  "y": 2764,
+  "facing": 0.0,
+  "player": 11,
+  "level": 60,
+  "inventory": [
+   {
+    "id": "I01G",
+    "name": "Ice Wand"
+   },
+   {
+    "id": "I03A",
+    "name": "Frost Shield"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I01W",
+    "name": "Sorcerer's Robe"
+   },
+   {
+    "id": "I00F",
+    "name": "Jade Collar"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00N",
+  "name": "Zodiac Brave of Water",
+  "n": 205,
+  "x": 7400,
+  "y": -19474,
+  "facing": 4.71,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I033",
+    "name": "Trident"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I0FB",
+    "name": "Serpent Helmet"
+   },
+   {
+    "id": "I01S",
+    "name": "Shimmering Mail"
+   },
+   {
+    "id": "I00P",
+    "name": "Greater Ring of Power"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "U00O",
+  "name": "Zodiac Brave of Wind",
+  "n": 191,
+  "x": 16408,
+  "y": -26656,
+  "facing": 4.71,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I0F8",
+    "name": "Ame-no-Murakumo"
+   },
+   {
+    "id": "I0F8",
+    "name": "Ame-no-Murakumo"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I0F9",
+    "name": "Windbreaker"
+   },
+   {
+    "id": "I063",
+    "name": "Charming Banner"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 396,
+  "x": 213,
+  "y": 3575,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "U00Q",
+  "name": "Otherworldly King",
+  "n": 23,
+  "x": 21546,
+  "y": -931,
+  "facing": 1.57,
+  "player": 11,
+  "level": 99,
+  "inventory": [
+   {
+    "id": "I0HU",
+    "name": "Angbar"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "n00F",
+  "name": "Fire Golem",
+  "n": 139,
+  "x": 7712,
+  "y": 2919,
+  "facing": 4.7,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Hvsh",
+  "name": "Serpent Witch",
+  "n": 145,
+  "x": 4067,
+  "y": -21798,
+  "facing": 4.78,
+  "player": 11,
+  "level": 30,
+  "inventory": [
+   {
+    "id": "I0F4",
+    "name": "Longbow"
+   },
+   {
+    "id": "I0HP",
+    "name": "Icecloud Arrows"
+   },
+   {
+    "id": "I026",
+    "name": "Helm of the Magi"
+   },
+   {
+    "id": "I01V",
+    "name": "Magician's Robe"
+   },
+   {
+    "id": "I00I",
+    "name": "Germinas Boots"
+   },
+   {
+    "id": "I02V",
+    "name": "Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A02O",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "n016",
+  "name": "Bloodstone Golem",
+  "n": 397,
+  "x": 3358,
+  "y": 1572,
+  "facing": 3.14,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Ocb2",
+  "name": "Brother",
+  "n": 147,
+  "x": 12528,
+  "y": 389,
+  "facing": 4.71,
+  "player": 11,
+  "level": 30,
+  "inventory": [
+   {
+    "id": "I01B",
+    "name": "Mithril Axe"
+   },
+   {
+    "id": "I014",
+    "name": "Mithril Shield"
+   },
+   {
+    "id": "I01I",
+    "name": "Mithril Helmet"
+   },
+   {
+    "id": "I01R",
+    "name": "Mithril Mail"
+   },
+   {
+    "id": "I00C",
+    "name": "Blazer Gloves"
+   },
+   {
+    "id": "I02V",
+    "name": "Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A03M",
+    "level": 4
+   },
+   {
+    "id": "A025",
+    "level": 4
+   },
+   {
+    "id": "AOr2",
+    "level": 4
+   },
+   {
+    "id": "A05P",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "Ocbh",
+  "name": "Brother",
+  "n": 148,
+  "x": 12777,
+  "y": 369,
+  "facing": 4.71,
+  "player": 11,
+  "level": 15,
+  "inventory": [
+   {
+    "id": "I01B",
+    "name": "Mithril Axe"
+   },
+   {
+    "id": "I012",
+    "name": "Round Shield"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I01N",
+    "name": "Reinforced Leather Armor"
+   },
+   {
+    "id": "I00Q",
+    "name": "Steel Gloves"
+   },
+   {
+    "id": "pghe",
+    "name": "Hi-Potion"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A03B",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "type": "ngno",
+  "name": null,
+  "n": 398,
+  "x": 168,
+  "y": -14500,
+  "facing": 5.98,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngno",
+  "name": null,
+  "n": 399,
+  "x": 261,
+  "y": -14779,
+  "facing": 0.61,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngno",
+  "name": null,
+  "n": 400,
+  "x": 252,
+  "y": -15103,
+  "facing": 0.39,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngna",
+  "name": null,
+  "n": 401,
+  "x": 62,
+  "y": -14689,
+  "facing": 0.09,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngna",
+  "name": null,
+  "n": 402,
+  "x": 126,
+  "y": -15050,
+  "facing": 0.55,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngns",
+  "name": null,
+  "n": 403,
+  "x": 74,
+  "y": -15290,
+  "facing": 0.0,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngns",
+  "name": null,
+  "n": 404,
+  "x": 280,
+  "y": -15341,
+  "facing": 0.0,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngns",
+  "name": null,
+  "n": 405,
+  "x": -37,
+  "y": -15042,
+  "facing": 0.0,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnw",
+  "name": null,
+  "n": 406,
+  "x": 40,
+  "y": -14406,
+  "facing": 0.14,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnw",
+  "name": null,
+  "n": 407,
+  "x": 600,
+  "y": -15340,
+  "facing": 0.52,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnv",
+  "name": null,
+  "n": 408,
+  "x": 353,
+  "y": -15004,
+  "facing": 0.39,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n00H",
+  "name": "Gnoll Chieftain",
+  "n": 5,
+  "x": 478,
+  "y": -14786,
+  "facing": 0.26,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Nman",
+  "name": "Weapon",
+  "n": 151,
+  "x": -3350,
+  "y": -1373,
+  "facing": 0.0,
+  "player": 11,
+  "level": 80,
+  "inventory": [
+   {
+    "id": "I00S",
+    "name": "Ultimate Weapon"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01E",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "H01N",
+  "name": "Dark Eidolon",
+  "n": 35,
+  "x": 13267,
+  "y": -3025,
+  "facing": 2.01,
+  "player": 11,
+  "level": 59,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A0CA",
+    "level": 10
+   },
+   {
+    "id": "A00O",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "ncer",
+  "name": null,
+  "n": 409,
+  "x": 27791,
+  "y": -18154,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n0MC",
+  "name": "Valigarmanda",
+  "n": 265,
+  "x": 26475,
+  "y": 2394,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncpn",
+  "name": "Corrupted Orc Snaga",
+  "n": 786,
+  "x": 27815,
+  "y": -23366,
+  "facing": 4.22,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnv",
+  "name": null,
+  "n": 410,
+  "x": 205,
+  "y": -14636,
+  "facing": 0.39,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngno",
+  "name": null,
+  "n": 411,
+  "x": 244,
+  "y": -14938,
+  "facing": 0.61,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncpn",
+  "name": "Corrupted Orc Snaga",
+  "n": 787,
+  "x": 28060,
+  "y": -23589,
+  "facing": 1.75,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncpn",
+  "name": "Corrupted Orc Snaga",
+  "n": 788,
+  "x": 27578,
+  "y": -23661,
+  "facing": 0.52,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncpn",
+  "name": "Corrupted Orc Snaga",
+  "n": 25,
+  "x": 26210,
+  "y": -23716,
+  "facing": 4.22,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 789,
+  "x": 27861,
+  "y": -22959,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 790,
+  "x": 27591,
+  "y": -22214,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Opgh",
+  "name": "Corrupted Orc Chieftain",
+  "n": 169,
+  "x": 27674,
+  "y": -21387,
+  "facing": 3.92,
+  "player": 11,
+  "level": 45,
+  "inventory": [
+   {
+    "id": "I01C",
+    "name": "Giant Axe"
+   },
+   {
+    "id": "I016",
+    "name": "Platinum Shield"
+   },
+   {
+    "id": "I01K",
+    "name": "Platinum Helmet"
+   },
+   {
+    "id": "I01T",
+    "name": "Platinum Mail"
+   },
+   {
+    "id": "I00B",
+    "name": "Touph Ring"
+   },
+   {
+    "id": "I02V",
+    "name": "Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A023",
+    "level": 5
+   },
+   {
+    "id": "A003",
+    "level": 5
+   },
+   {
+    "id": "A025",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 791,
+  "x": 27852,
+  "y": -22726,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 792,
+  "x": 27917,
+  "y": -22459,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nckb",
+  "name": "Corrupted Orc Kodo Rider",
+  "n": 793,
+  "x": 27203,
+  "y": -22817,
+  "facing": 4.33,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 794,
+  "x": 26744,
+  "y": -21937,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 795,
+  "x": 26956,
+  "y": -22098,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 796,
+  "x": 27201,
+  "y": -22018,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngna",
+  "name": null,
+  "n": 412,
+  "x": 63,
+  "y": -14903,
+  "facing": 0.55,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 797,
+  "x": 27511,
+  "y": -21107,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchr",
+  "name": "Corrupted Orc Wolf Rider",
+  "n": 798,
+  "x": 27577,
+  "y": -22878,
+  "facing": 4.4,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 799,
+  "x": 27056,
+  "y": -22780,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 800,
+  "x": 27165,
+  "y": -22154,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 801,
+  "x": 27373,
+  "y": -23021,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 802,
+  "x": 26828,
+  "y": -22102,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 803,
+  "x": 27723,
+  "y": -22388,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 804,
+  "x": 27745,
+  "y": -21515,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchg",
+  "name": "Corrupted Orc Savage",
+  "n": 805,
+  "x": 27533,
+  "y": -21374,
+  "facing": 4.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nckb",
+  "name": "Corrupted Orc Kodo Rider",
+  "n": 806,
+  "x": 27433,
+  "y": -21869,
+  "facing": 4.33,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchr",
+  "name": "Corrupted Orc Wolf Rider",
+  "n": 807,
+  "x": 27647,
+  "y": -21934,
+  "facing": 4.4,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchr",
+  "name": "Corrupted Orc Wolf Rider",
+  "n": 808,
+  "x": 27246,
+  "y": -21853,
+  "facing": 4.4,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchr",
+  "name": "Corrupted Orc Wolf Rider",
+  "n": 809,
+  "x": 26795,
+  "y": -21131,
+  "facing": 4.4,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchw",
+  "name": "Corrupted Orc Warlock",
+  "n": 810,
+  "x": 27122,
+  "y": -20887,
+  "facing": 3.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnw",
+  "name": null,
+  "n": 413,
+  "x": 192,
+  "y": -14275,
+  "facing": 0.14,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnw",
+  "name": null,
+  "n": 414,
+  "x": 431,
+  "y": -15313,
+  "facing": 0.14,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnv",
+  "name": null,
+  "n": 415,
+  "x": 360,
+  "y": -14512,
+  "facing": 0.39,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngnv",
+  "name": null,
+  "n": 416,
+  "x": 535,
+  "y": -15022,
+  "facing": 0.39,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "N03D",
+  "name": "Mighty Swordsman",
+  "n": 165,
+  "x": 5709,
+  "y": -11112,
+  "facing": 4.71,
+  "player": 11,
+  "level": 40,
+  "inventory": [
+   {
+    "id": "I0A3",
+    "name": "Excalipoor"
+   },
+   {
+    "id": "I0BU",
+    "name": "Genji Shield"
+   },
+   {
+    "id": "I0AA",
+    "name": "Genji Mask"
+   },
+   {
+    "id": "I01Y",
+    "name": "Genji Armor"
+   },
+   {
+    "id": "I00C",
+    "name": "Blazer Gloves"
+   },
+   {
+    "id": "I07B",
+    "name": "Samurai's Amulet"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 10
+   },
+   {
+    "id": "A02B",
+    "level": 10
+   },
+   {
+    "id": "A02E",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "n01U",
+  "name": "Jungle Predator Elder",
+  "n": 811,
+  "x": 14145,
+  "y": -15792,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nchr",
+  "name": "Corrupted Orc Wolf Rider",
+  "n": 812,
+  "x": 27084,
+  "y": -22513,
+  "facing": 4.4,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n014",
+  "name": "Centaur Genghis Khan",
+  "n": 174,
+  "x": 27672,
+  "y": -18436,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncea",
+  "name": null,
+  "n": 417,
+  "x": 27447,
+  "y": -18411,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncea",
+  "name": null,
+  "n": 418,
+  "x": 27901,
+  "y": -18388,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncer",
+  "name": null,
+  "n": 419,
+  "x": 27514,
+  "y": -18135,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncks",
+  "name": null,
+  "n": 420,
+  "x": 27441,
+  "y": -18576,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncks",
+  "name": null,
+  "n": 421,
+  "x": 27578,
+  "y": -18702,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncks",
+  "name": null,
+  "n": 422,
+  "x": 27750,
+  "y": -18725,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ncks",
+  "name": null,
+  "n": 423,
+  "x": 27895,
+  "y": -18562,
+  "facing": 1.57,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "Uwar",
+  "name": "Zodiac Brave of Fire",
+  "n": 192,
+  "x": 3204,
+  "y": -16147,
+  "facing": 3.49,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I0F6",
+    "name": "Wildfire Spear"
+   },
+   {
+    "id": "I0FA",
+    "name": "Flame Shield"
+   },
+   {
+    "id": "I0FC",
+    "name": "Enchanted Helmet"
+   },
+   {
+    "id": "I01V",
+    "name": "Magician's Robe"
+   },
+   {
+    "id": "I04D",
+    "name": "Leather Gloves"
+   },
+   {
+    "id": "sman",
+    "name": "Mega Ether"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 5
+   },
+   {
+    "id": "A00O",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "ncnk",
+  "name": null,
+  "n": 197,
+  "x": 20681,
+  "y": -18248,
+  "facing": 0.15,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nhrq",
+  "name": null,
+  "n": 198,
+  "x": 20826,
+  "y": -17985,
+  "facing": 6.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nstw",
+  "name": null,
+  "n": 199,
+  "x": 20930,
+  "y": -18350,
+  "facing": 0.31,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmrm",
+  "name": "Triton Nightcrawler",
+  "n": 200,
+  "x": 22777,
+  "y": -18419,
+  "facing": 3.9,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmrr",
+  "name": "Triton Huntsman",
+  "n": 424,
+  "x": 22916,
+  "y": -18401,
+  "facing": 2.43,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmrr",
+  "name": "Triton Huntsman",
+  "n": 425,
+  "x": 22669,
+  "y": -18364,
+  "facing": 1.56,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nmrr",
+  "name": "Triton Huntsman",
+  "n": 426,
+  "x": 22664,
+  "y": -18518,
+  "facing": 0.19,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nowk",
+  "name": null,
+  "n": 201,
+  "x": 20984,
+  "y": -18093,
+  "facing": 0.02,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nrzb",
+  "name": null,
+  "n": 427,
+  "x": 21166,
+  "y": -18360,
+  "facing": 0.43,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nrzg",
+  "name": null,
+  "n": 202,
+  "x": 21218,
+  "y": -18071,
+  "facing": 6.27,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nrzm",
+  "name": null,
+  "n": 428,
+  "x": 20676,
+  "y": -18439,
+  "facing": 0.31,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nhrh",
+  "name": null,
+  "n": 429,
+  "x": 20822,
+  "y": -18102,
+  "facing": 0.03,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nggr",
+  "name": null,
+  "n": 203,
+  "x": 17655,
+  "y": -17420,
+  "facing": 2.48,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngst",
+  "name": null,
+  "n": 430,
+  "x": 17562,
+  "y": -17264,
+  "facing": 2.64,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "ngrk",
+  "name": null,
+  "n": 431,
+  "x": 17417,
+  "y": -17323,
+  "facing": 2.29,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "E002",
+  "name": "Zodiac Brave of Earth",
+  "n": 75,
+  "x": 27220,
+  "y": -6113,
+  "facing": 0.87,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I00O",
+    "name": "Fel Axe"
+   },
+   {
+    "id": "I02T",
+    "name": "Unholy Shield"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I05G",
+    "name": "Gaia Gear"
+   },
+   {
+    "id": "I00I",
+    "name": "Germinas Boots"
+   },
+   {
+    "id": "I000",
+    "name": "X-Potion"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A02O",
+    "level": 5
+   },
+   {
+    "id": "A025",
+    "level": 10
+   },
+   {
+    "id": "A04O",
+    "level": 3
+   },
+   {
+    "id": "A05P",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "Uvng",
+  "name": "Vampire",
+  "n": 76,
+  "x": 10654,
+  "y": -2209,
+  "facing": 5.12,
+  "player": 11,
+  "level": 45,
+  "inventory": [
+   {
+    "id": "I02Q",
+    "name": "Unholy Claw"
+   },
+   {
+    "id": "I02P",
+    "name": "Dark Claw"
+   },
+   {
+    "id": "I02R",
+    "name": "Headgear of the Damned"
+   },
+   {
+    "id": "I01R",
+    "name": "Mithril Mail"
+   },
+   {
+    "id": "I00Q",
+    "name": "Steel Gloves"
+   },
+   {
+    "id": "sror",
+    "name": "Spirit of Lowtown"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 10
+   },
+   {
+    "id": "AUav",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "type": "U006",
+  "name": "Necromancer",
+  "n": 77,
+  "x": 12503,
+  "y": -14755,
+  "facing": 1.32,
+  "player": 11,
+  "level": 25,
+  "inventory": [
+   {
+    "id": "I01F",
+    "name": "Thunder Wand"
+   },
+   {
+    "id": "I02T",
+    "name": "Unholy Shield"
+   },
+   {
+    "id": "I02R",
+    "name": "Headgear of the Damned"
+   },
+   {
+    "id": "I01U",
+    "name": "Wizard's Robe"
+   },
+   {
+    "id": "I02W",
+    "name": "Necklace of the Sorcerer"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "AUfn",
+    "level": 3
+   },
+   {
+    "id": "AUfu",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "type": "uabo",
+  "name": null,
+  "n": 432,
+  "x": 12420,
+  "y": -14546,
+  "facing": 0.93,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "uabo",
+  "name": null,
+  "n": 433,
+  "x": 12758,
+  "y": -14640,
+  "facing": 1.1,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "H00W",
+  "name": "Ogre Crusher",
+  "n": 79,
+  "x": 8131,
+  "y": -2513,
+  "facing": 5.12,
+  "player": 11,
+  "level": 30,
+  "inventory": [
+   {
+    "id": "I02Y",
+    "name": "Crusher's Mace"
+   },
+   {
+    "id": "I013",
+    "name": "Iron Shield"
+   },
+   {
+    "id": "I01H",
+    "name": "Iron Helmet"
+   },
+   {
+    "id": "I01N",
+    "name": "Reinforced Leather Armor"
+   },
+   {
+    "id": "I031",
+    "name": "Crusher's Collar"
+   },
+   {
+    "id": "I02V",
+    "name": "Nectar"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 6
+   },
+   {
+    "id": "A01M",
+    "level": 6
+   },
+   {
+    "id": "A0QO",
+    "level": 6
+   },
+   {
+    "id": "A01N",
+    "level": 8
+   },
+   {
+    "id": "A14M",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "nomg",
+  "name": null,
+  "n": 434,
+  "x": 7909,
+  "y": -2510,
+  "facing": 4.2,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nogm",
+  "name": null,
+  "n": 435,
+  "x": 8324,
+  "y": -2492,
+  "facing": 5.79,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nogr",
+  "name": null,
+  "n": 436,
+  "x": 8105,
+  "y": -2721,
+  "facing": 3.91,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "nogr",
+  "name": null,
+  "n": 437,
+  "x": 8291,
+  "y": -2685,
+  "facing": 5.89,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01U",
+  "name": "Jungle Predator Elder",
+  "n": 813,
+  "x": 13911,
+  "y": -15889,
+  "facing": 5.69,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01U",
+  "name": "Jungle Predator Elder",
+  "n": 814,
+  "x": 14384,
+  "y": -15908,
+  "facing": 3.87,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 815,
+  "x": 13800,
+  "y": -15690,
+  "facing": 5.48,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 816,
+  "x": 14295,
+  "y": -15659,
+  "facing": 4.13,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 817,
+  "x": 14545,
+  "y": -15779,
+  "facing": 4.06,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 818,
+  "x": 13896,
+  "y": -15644,
+  "facing": 5.47,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 819,
+  "x": 14015,
+  "y": -15627,
+  "facing": 5.04,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 820,
+  "x": 14224,
+  "y": -15625,
+  "facing": 4.49,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 821,
+  "x": 14462,
+  "y": -15745,
+  "facing": 4.41,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 822,
+  "x": 14374,
+  "y": -15694,
+  "facing": 4.29,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 823,
+  "x": 13680,
+  "y": -15826,
+  "facing": 5.12,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 824,
+  "x": 13737,
+  "y": -15768,
+  "facing": 5.46,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n01T",
+  "name": "Thief Elite Guard",
+  "n": 825,
+  "x": 14124,
+  "y": -15544,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "H00X",
+  "name": "Phantom Ranger",
+  "n": 133,
+  "x": 15070,
+  "y": -24751,
+  "facing": 5.11,
+  "player": 11,
+  "level": 35,
+  "inventory": [
+   {
+    "id": "I036",
+    "name": "Dark Bow"
+   },
+   {
+    "id": "I0HP",
+    "name": "Icecloud Arrows"
+   },
+   {
+    "id": "I01K",
+    "name": "Platinum Helmet"
+   },
+   {
+    "id": "I01T",
+    "name": "Platinum Mail"
+   },
+   {
+    "id": "I0CO",
+    "name": "Silver Glasses"
+   },
+   {
+    "id": "I000",
+    "name": "X-Potion"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 10
+   },
+   {
+    "id": "AHre",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "H00Y",
+  "name": "Dark Ranger",
+  "n": 22,
+  "x": 14478,
+  "y": -24669,
+  "facing": 4.81,
+  "player": 11,
+  "level": 40,
+  "inventory": [
+   {
+    "id": "I036",
+    "name": "Dark Bow"
+   },
+   {
+    "id": "I0HP",
+    "name": "Icecloud Arrows"
+   },
+   {
+    "id": "I01K",
+    "name": "Platinum Helmet"
+   },
+   {
+    "id": "I01T",
+    "name": "Platinum Mail"
+   },
+   {
+    "id": "I0CO",
+    "name": "Silver Glasses"
+   },
+   {
+    "id": "sror",
+    "name": "Spirit of Lowtown"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "n01Z",
+  "name": "Quezacotl",
+  "n": 127,
+  "x": -3091,
+  "y": -27015,
+  "facing": 4.71,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "n023",
+  "name": "Vodyan",
+  "n": 121,
+  "x": 8234,
+  "y": -22943,
+  "facing": 4.69,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "e009",
+  "name": "Shadow Queen Lilith",
+  "n": 118,
+  "x": 6181,
+  "y": -14923,
+  "facing": 4.65,
+  "player": 11,
+  "level": 0
+ },
+ {
+  "type": "N022",
+  "name": "Weapon",
+  "n": 125,
+  "x": -885,
+  "y": -3339,
+  "facing": 3.93,
+  "player": 11,
+  "level": 98,
+  "inventory": [
+   {
+    "id": "I0FF",
+    "name": "Omega Weapon"
+   },
+   {
+    "id": "I0A9",
+    "name": "Blank Orb"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A08E",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "U019",
+  "name": "Zodiac Brave of Poison",
+  "n": 253,
+  "x": 27666,
+  "y": -23141,
+  "facing": 3.95,
+  "player": 11,
+  "level": 50,
+  "inventory": [
+   {
+    "id": "I04E",
+    "name": "Doom Mace"
+   },
+   {
+    "id": "I02T",
+    "name": "Unholy Shield"
+   },
+   {
+    "id": "I02Z",
+    "name": "Barbarian's Helmet"
+   },
+   {
+    "id": "I030",
+    "name": "Fur Armor"
+   },
+   {
+    "id": "I04M",
+    "name": "Stalwart Collar"
+   },
+   {
+    "id": "I02X",
+    "name": "Greater Nectar"
+   }
+  ]
+ },
+ {
+  "type": "N02I",
+  "name": "Strongest Eidolon",
+  "n": 74,
+  "x": 16213,
+  "y": -853,
+  "facing": 5.5,
+  "player": 11,
+  "level": 86,
+  "abilities": [
+   {
+    "id": "A02O",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "E00C",
+  "name": "Dark Eidolon",
+  "n": 46,
+  "x": 25626,
+  "y": -4256,
+  "facing": 1.05,
+  "player": 11,
+  "level": 61,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "H01S",
+  "name": "Dark Eidolon",
+  "n": 45,
+  "x": 25533,
+  "y": -3973,
+  "facing": 0.52,
+  "player": 11,
+  "level": 66,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A0A9",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "H01T",
+  "name": "Dark Eidolon",
+  "n": 44,
+  "x": 25919,
+  "y": -4250,
+  "facing": 1.57,
+  "player": 11,
+  "level": 75,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 5
+   },
+   {
+    "id": "A04Q",
+    "level": 5
+   },
+   {
+    "id": "A04K",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "E00D",
+  "name": "Dark Eidolon",
+  "n": 43,
+  "x": 24899,
+  "y": -10873,
+  "facing": 4.19,
+  "player": 11,
+  "level": 68,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "H01I",
+  "name": "Friend of Brothers",
+  "n": 70,
+  "x": 15763,
+  "y": -17151,
+  "facing": 3.49,
+  "player": 11,
+  "level": 25,
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 5
+   },
+   {
+    "id": "A05P",
+    "level": 5
+   },
+   {
+    "id": "A00G",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "H01J",
+  "name": "Friend of Brothers",
+  "n": 69,
+  "x": 10874,
+  "y": 468,
+  "facing": 4.71,
+  "player": 11,
+  "level": 35,
+  "abilities": [
+   {
+    "id": "A04Q",
+    "level": 5
+   },
+   {
+    "id": "A04K",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "H01K",
+  "name": "Friend of Brothers",
+  "n": 68,
+  "x": 8864,
+  "y": 133,
+  "facing": 0.0,
+  "player": 11,
+  "level": 25,
+  "abilities": [
+   {
+    "id": "A09V",
+    "level": 1
+   },
+   {
+    "id": "A00G",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "H01L",
+  "name": "Friend of Brothers",
+  "n": 67,
+  "x": 3367,
+  "y": -11617,
+  "facing": 3.14,
+  "player": 11,
+  "level": 40,
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 5
+   },
+   {
+    "id": "A09U",
+    "level": 1
+   }
+  ]
+ },
+ {
+  "type": "U00B",
+  "name": "Dark Eidolon",
+  "n": 42,
+  "x": 3267,
+  "y": -2478,
+  "facing": 0.79,
+  "player": 11,
+  "level": 78,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A05P",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "H01V",
+  "name": "Dark Eidolon",
+  "n": 41,
+  "x": 4904,
+  "y": -1839,
+  "facing": 4.1,
+  "player": 11,
+  "level": 73,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "H01U",
+  "name": "Dark Eidolon",
+  "n": 40,
+  "x": 8369,
+  "y": -7382,
+  "facing": 5.24,
+  "player": 11,
+  "level": 83,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01L",
+    "level": 10
+   },
+   {
+    "id": "A00G",
+    "level": 10
+   },
+   {
+    "id": "A0QO",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "H01W",
+  "name": "Dark Eidolon",
+  "n": 39,
+  "x": 27900,
+  "y": -9480,
+  "facing": 2.83,
+  "player": 11,
+  "level": 84,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "H01X",
+  "name": "Dark Eidolon",
+  "n": 38,
+  "x": 27894,
+  "y": -8461,
+  "facing": 2.83,
+  "player": 11,
+  "level": 86,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "H01Y",
+  "name": "Dark Eidolon",
+  "n": 37,
+  "x": 27887,
+  "y": -7996,
+  "facing": 2.83,
+  "player": 11,
+  "level": 89,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A02B",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "H01Z",
+  "name": "Dark Eidolon",
+  "n": 36,
+  "x": 22287,
+  "y": -18501,
+  "facing": 0.0,
+  "player": 11,
+  "level": 65,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A01D",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "H021",
+  "name": "Dark Eidolon",
+  "n": 34,
+  "x": 675,
+  "y": -13113,
+  "facing": 0.0,
+  "player": 11,
+  "level": 77,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A039",
+    "level": 10
+   }
+  ]
+ },
+ {
+  "type": "O00A",
+  "name": "Dark Eidolon",
+  "n": 33,
+  "x": 27993,
+  "y": -19800,
+  "facing": 3.14,
+  "player": 11,
+  "level": 88,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A03M",
+    "level": 10
+   },
+   {
+    "id": "A025",
+    "level": 5
+   },
+   {
+    "id": "AOr2",
+    "level": 4
+   }
+  ]
+ },
+ {
+  "type": "O00B",
+  "name": "Dark Eidolon",
+  "n": 32,
+  "x": 27998,
+  "y": -20029,
+  "facing": 3.14,
+  "player": 11,
+  "level": 85,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A03B",
+    "level": 5
+   }
+  ]
+ },
+ {
+  "type": "N02Z",
+  "name": "Dark Eidolon",
+  "n": 31,
+  "x": 17761,
+  "y": -1187,
+  "facing": 3.14,
+  "player": 11,
+  "level": 96,
+  "inventory": [
+   {
+    "id": "I0H5",
+    "name": "Dark Energy"
+   }
+  ]
+ },
+ {
+  "type": "U00C",
+  "name": "King of the Underworld",
+  "n": 24,
+  "x": -645,
+  "y": -20370,
+  "facing": 4.71,
+  "player": 11,
+  "level": 80,
+  "inventory": [
+   {
+    "id": "I0KW",
+    "name": "Siphoning Staff"
+   },
+   {
+    "id": "I04J",
+    "name": "Reflect Shield"
+   },
+   {
+    "id": "I02U",
+    "name": "Helm of the Necromancer"
+   },
+   {
+    "id": "I01W",
+    "name": "Sorcerer's Robe"
+   },
+   {
+    "id": "I0GD",
+    "name": "Death Skull X"
+   },
+   {
+    "id": "sror",
+    "name": "Spirit of Lowtown"
+   }
+  ],
+  "abilities": [
+   {
+    "id": "A02U",
+    "level": 5
+   },
+   {
+    "id": "A02W",
+    "level": 5
+   },
+   {
+    "id": "A0TY",
+    "level": 10
+   }
+  ]
+ }
+]

@@ -1,0 +1,4458 @@
+{
+ "version": "0.9.8.0",
+ "files": {
+  "done": 910,
+  "skipped": 34
+ },
+ "unhandled": [],
+ "objects": {
+  "units": {
+   "total": 1957,
+   "named": 1496,
+   "name_not_on_wiki": 627
+  },
+  "items": {
+   "total": 1505,
+   "named": 1504,
+   "name_not_on_wiki": 290
+  },
+  "abilities": {
+   "total": 2531,
+   "named": 2229,
+   "name_not_on_wiki": 1335
+  },
+  "buffs": {
+   "total": 411,
+   "named": 173,
+   "name_not_on_wiki": 108
+  },
+  "destructables": {
+   "total": 41,
+   "named": 1,
+   "name_not_on_wiki": 0
+  },
+  "doodads": {
+   "total": 40,
+   "named": 3,
+   "name_not_on_wiki": 2
+  },
+  "upgrades": {
+   "total": 77,
+   "named": 74,
+   "name_not_on_wiki": 54
+  }
+ },
+ "items_without_source": {
+  "tels": "Night Scope",
+  "shwd": "Shimmerweed OLD",
+  "mlst": "Engineer's Hammer",
+  "ledg": "Engineer's Book",
+  "dthb": "Thunderbloom Bulb OLD",
+  "I14D": "Curse: Fel Axe",
+  "I0K4": "Crystal Skull",
+  "I0K3": "Golden Skull",
+  "I0JY": "Heroic Lance",
+  "I0JX": "Rabite's Foot",
+  "I0JT": "5000G",
+  "I0JR": "2500G",
+  "I0IK": "10000G",
+  "I0II": "1000G",
+  "I0IH": "500G",
+  "I0IG": "250G",
+  "I0IF": "200G",
+  "I0IE": "150G",
+  "I0ID": "100G",
+  "I0IC": "50G",
+  "I0I8": "Tome of Agility",
+  "I0I7": "Tome of Phantasm",
+  "I0I4": "Tome of Heresy",
+  "I0I1": "Tome of Banishment",
+  "I0HV": "Prinny",
+  "I0H2": "Curse: Ryuujin no Ken",
+  "I0GF": "Yatagarasu",
+  "I0GC": "Lu Shang",
+  "I0G3": "Omnipotent Orb",
+  "I0FL": "Chaos",
+  "I0EX": "Backstab Bonus",
+  "I0ED": "Curse: Heady Pipe",
+  "I0EB": "Diablos Materia",
+  "I0E7": "Curse: Magus Rod",
+  "I0DW": "Curse: Genji Armor",
+  "I0DV": "Curse: Genji Mask",
+  "I0DU": "Curse: Genji Shield",
+  "I0DK": "Chemist's Remedy",
+  "I0DG": "Gladiator's Blade",
+  "I0CW": "Information: Legendary Weapons",
+  "I0CT": "Main Gauche",
+  "I0CQ": "Information: Ring of Darkness",
+  "I0C9": "Beast Claw",
+  "I0C5": "Rock Punch",
+  "I0BL": "Soul of Thamasa (Currently unobtainable)",
+  "I0BG": "Mirage Vest",
+  "I0BA": "Curse: Death Skull X",
+  "I0B5": "Celestium (Pack)",
+  "I0B4": "2000G",
+  "I0B3": "2000 Gold Coins",
+  "I0B2": "1250 Gold Coins",
+  "I0B1": "1250G",
+  "I0A0": "Hades Materia",
+  "I09Z": "Megalixir (Free!)",
+  "I09U": "BAZAAR Edge of Corruption",
+  "I08O": "Information: Mystery Note",
+  "I08N": "Nirvana",
+  "I08M": "Tonberry Materia",
+  "I083": "Eye of Xhauron",
+  "I07Y": "Information: Perfect Mark of Darkness",
+  "I07W": "Curse: Zodiac Escutcheon",
+  "I079": "Ghoul Claw",
+  "I078": "Energy Crystal",
+  "I06A": "Zodiac Helmet",
+  "I060": "Halberd of Justice",
+  "I05P": "Bazaar",
+  "I05N": "Mark of Darkness: Eden",
+  "I05M": "Mark of Darkness: Minotaur",
+  "I05L": "Mark of Darkness: Sacred",
+  "I05K": "Mark of Darkness: Phoenix",
+  "I05J": "Mark of Darkness: Quezacotl",
+  "I05D": "Information: Chocobo Greens",
+  "I05A": "Information: Kilrog the Mighty",
+  "I059": "Mark of Darkness: Leviathan",
+  "I058": "Mark of Darkness: Titan",
+  "I057": "Mark of Darkness: Cyclops",
+  "I056": "Mark of Darkness: Golem",
+  "I055": "Mark of Darkness: Typhon",
+  "I054": "Mark of Darkness: Pandemona",
+  "I053": "Mark of Darkness: Shiva",
+  "I052": "Mark of Darkness: Ifrit",
+  "I051": "Mark of Darkness: Bahamut",
+  "I050": "Mark of Darkness: Neo-Bahamut",
+  "I04Z": "Mark of Darkness: Bahamut Zero",
+  "I04R": "Greens Information",
+  "I04Q": "Chocobo Information",
+  "I04B": "Boco Materia",
+  "I044": "Odin Materia",
+  "I041": "Sorcerer's Robe (90% off!)",
+  "I03S": "Silkis Greens OLD",
+  "I03Q": "Mimett Greens OLD",
+  "I03K": "Tiara of the Holy Garden",
+  "I03J": "Tiara of the Holy Garden",
+  "I03E": "Unkown Emblem",
+  "I03D": "Gladius",
+  "I03C": "Gran Grimoire",
+  "I03B": "Proof of Ownership",
+  "I00D": "Champion's Belt",
+  "f000": "Champion's Belt",
+  "f046": "Rabite's Foot",
+  "f049": "Golden Skull",
+  "f050": "Crystal Skull",
+  "f059": "Yatagarasu",
+  "f096": "Nirvana",
+  "g096": "Nirvana",
+  "f098": "Main Gauche",
+  "g098": "Main Gauche",
+  "f101": "Gladiator's Blade",
+  "g101": "Gladiator's Blade",
+  "f122": "Lu Shang",
+  "g122": "Lu Shang",
+  "f135": "Heroic Lance",
+  "g135": "Heroic Lance",
+  "f151": "Halberd of Justice",
+  "g151": "Halberd of Justice",
+  "f156": "Rock Punch",
+  "g156": "Rock Punch",
+  "f159": "Beast Claw",
+  "g159": "Beast Claw",
+  "f162": "Gladius",
+  "g162": "Gladius",
+  "f202": "Tome of Agility",
+  "f206": "Tome of Banishment",
+  "f207": "Tome of Heresy",
+  "f209": "Tome of Phantasm",
+  "f237": "Zodiac Helmet",
+  "f274": "Mirage Vest",
+  "q000": "Champion's Belt",
+  "q046": "Rabite's Foot",
+  "q049": "Golden Skull",
+  "q050": "Crystal Skull",
+  "q059": "Yatagarasu",
+  "q096": "Nirvana",
+  "q098": "Main Gauche",
+  "q101": "Gladiator's Blade",
+  "q122": "Lu Shang",
+  "q135": "Heroic Lance",
+  "q151": "Halberd of Justice",
+  "q156": "Rock Punch",
+  "q159": "Beast Claw",
+  "q162": "Gladius",
+  "q202": "Tome of Agility",
+  "q206": "Tome of Banishment",
+  "q207": "Tome of Heresy",
+  "q209": "Tome of Phantasm",
+  "q237": "Zodiac Helmet",
+  "q274": "Mirage Vest"
+ },
+ "placed_units_without_name": [
+  "Eill",
+  "Nsjs",
+  "eaoe",
+  "eaom",
+  "eaow",
+  "earc",
+  "eate",
+  "ebsh",
+  "edes",
+  "edob",
+  "ensh",
+  "esen",
+  "eshy",
+  "etoe",
+  "etrp",
+  "ewsp",
+  "haro",
+  "hbew",
+  "hbsh",
+  "hcth",
+  "hfoo",
+  "hrdh",
+  "hvlt",
+  "hwtw",
+  "n02H",
+  "n03M",
+  "nass",
+  "nban",
+  "nbfl",
+  "nbld",
+  "nbrg",
+  "nbwd",
+  "ncea",
+  "ncer",
+  "ncks",
+  "ncnk",
+  "ncnt",
+  "nct1",
+  "nct2",
+  "nder",
+  "ndmg",
+  "nech",
+  "necr",
+  "nenf",
+  "net1",
+  "nfro",
+  "nggr",
+  "ngna",
+  "ngnh",
+  "ngno",
+  "ngns",
+  "ngnv",
+  "ngnw",
+  "ngol",
+  "ngrk",
+  "ngst",
+  "ngt2",
+  "nhea",
+  "nhns",
+  "nhrh",
+  "nhrq",
+  "nmgv",
+  "nntg",
+  "nogm",
+  "nogr",
+  "nomg",
+  "nowk",
+  "npgf",
+  "npig",
+  "nrac",
+  "nrog",
+  "nrzb",
+  "nrzg",
+  "nrzm",
+  "nshe",
+  "nssn",
+  "nstw",
+  "nten",
+  "ntn2",
+  "nwat",
+  "nwgt",
+  "oalt",
+  "obar",
+  "ofor",
+  "ofrt",
+  "owtw",
+  "uabo"
+ ],
+ "unit_abilities_not_in_map(stock)": {
+  "Avul": 1069,
+  "Aeth": 25,
+  "Asud": 38,
+  "Awan": 5,
+  "ACff": 1,
+  "Ahea": 1,
+  "Acht": 2,
+  "Sch5": 2,
+  "Slo3": 2,
+  "Sdro": 2,
+  "Ahar": 1,
+  "Ahrp": 1,
+  "Aneu": 30,
+  "Apit": 30,
+  "Asid": 40,
+  "Adtn": 1,
+  "Aren": 1,
+  "Awha": 1,
+  "Aent": 1,
+  "Aeat": 2,
+  "Aro1": 2,
+  "Atol": 1,
+  "Arlm": 2,
+  "Ane2": 22,
+  "Aenc": 1,
+  "Slo2": 1,
+  "Adri": 1,
+  "Aegm": 1,
+  "Aall": 1,
+  "Aloc": 858,
+  "Atwa": 2,
+  "ACmi": 6,
+  "Aatk": 11,
+  "Agho": 833,
+  "Apiv": 11,
+  "ACfl": 1,
+  "Awrp": 1,
+  "Ashm": 1,
+  "Abun": 5,
+  "ACtb": 1,
+  "ACls": 1,
+  "ACpu": 1,
+  "Alit": 1,
+  "Ahrl": 1,
+  "Asph": 2
+ },
+ "images_without_reference": [
+  "PathTextures/CityArch.tga",
+  "PathTextures/Gate1Path.tga",
+  "PathTextures/Gate2Path.tga",
+  "PathTextures/StoneWall1Path.tga",
+  "PathTextures/StoneWall2Path.tga",
+  "PathTextures/StoneWall3Path.tga",
+  "PathTextures/StoneWall4Path.tga",
+  "QuickGearTarget.tga",
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_BlessingOfStrength.blp",
+  "ReplaceableTextures/CommandButtons/BTNSpell_Magic_FeatherFall.blp",
+  "ReplaceableTextures/CommandButtons/BTNVanish.blp",
+  "ReplaceableTextures/CommandButtons/BTNWpDragonWhisker.blp",
+  "ReplaceableTextures/CommandButtons/BTNmaximillian.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_BlessingOfStrength.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Magic_FeatherFall.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNVanish.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpDragonWhisker.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNmaximillian.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNAbility_Gouge.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNBigBadVoodooSpell.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNFrostSword.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNMGExchange.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNMoonStone.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNSpiritWalkerMasterTraining.blp",
+  "ReplaceableTextures/CommandButtonsDisabled/FFT_HeavenlyKnight_MaleDISBTN.blp",
+  "ReplaceableTextures/PassiveButtons/PASBTNAbility_Gouge.blp",
+  "ReplaceableTextures/PassiveButtons/PASBTNAnkh.blp",
+  "ReplaceableTextures/PassiveButtons/PASBTNFrostSword.blp",
+  "ReplaceableTextures/PassiveButtons/PASBTNMGExchange.blp",
+  "ReplaceableTextures/PassiveButtons/PASBTNSpiritWalkerMasterTraining.blp",
+  "ReplaceableTextures/PassiveButtons/pasbtnbigbadvoodoospell.blp",
+  "ReplaceableTextures/PassiveButtons/pasbtnmoonstone.blp",
+  "UI/Glues/Loading/Multiplayer/Loading-BotLeft.blp",
+  "UI/Glues/Loading/Multiplayer/Loading-Human-BotRight.blp",
+  "UI/Glues/Loading/Multiplayer/Loading-Human-TopRight.blp",
+  "UI/Glues/Loading/Multiplayer/Loading-TopLeft.blp",
+  "war3mapImported/FFERPG_preview.tga",
+  "war3mapImported/QuickGearDigit0.tga",
+  "war3mapImported/QuickGearDigit1.tga",
+  "war3mapImported/QuickGearDigit2.tga",
+  "war3mapImported/QuickGearDigit3.tga",
+  "war3mapImported/QuickGearDigit4.tga",
+  "war3mapImported/QuickGearDigit5.tga",
+  "war3mapImported/QuickGearDigit6.tga",
+  "war3mapImported/QuickGearDigit7.tga",
+  "war3mapImported/QuickGearDigit8.tga",
+  "war3mapImported/QuickGearDigit9.tga",
+  "war3mapImported/QuickGearNumber0.tga",
+  "war3mapImported/QuickGearNumber1.tga",
+  "war3mapImported/QuickGearNumber10.tga",
+  "war3mapImported/QuickGearNumber100.tga",
+  "war3mapImported/QuickGearNumber101.tga",
+  "war3mapImported/QuickGearNumber102.tga",
+  "war3mapImported/QuickGearNumber103.tga",
+  "war3mapImported/QuickGearNumber104.tga",
+  "war3mapImported/QuickGearNumber105.tga",
+  "war3mapImported/QuickGearNumber106.tga",
+  "war3mapImported/QuickGearNumber107.tga",
+  "war3mapImported/QuickGearNumber108.tga",
+  "war3mapImported/QuickGearNumber109.tga",
+  "war3mapImported/QuickGearNumber11.tga",
+  "war3mapImported/QuickGearNumber110.tga",
+  "war3mapImported/QuickGearNumber111.tga",
+  "war3mapImported/QuickGearNumber112.tga",
+  "war3mapImported/QuickGearNumber113.tga",
+  "war3mapImported/QuickGearNumber114.tga",
+  "war3mapImported/QuickGearNumber115.tga",
+  "war3mapImported/QuickGearNumber116.tga",
+  "war3mapImported/QuickGearNumber117.tga",
+  "war3mapImported/QuickGearNumber118.tga",
+  "war3mapImported/QuickGearNumber119.tga",
+  "war3mapImported/QuickGearNumber12.tga",
+  "war3mapImported/QuickGearNumber120.tga",
+  "war3mapImported/QuickGearNumber121.tga",
+  "war3mapImported/QuickGearNumber122.tga",
+  "war3mapImported/QuickGearNumber123.tga",
+  "war3mapImported/QuickGearNumber124.tga",
+  "war3mapImported/QuickGearNumber125.tga",
+  "war3mapImported/QuickGearNumber126.tga",
+  "war3mapImported/QuickGearNumber127.tga",
+  "war3mapImported/QuickGearNumber128.tga",
+  "war3mapImported/QuickGearNumber129.tga",
+  "war3mapImported/QuickGearNumber13.tga",
+  "war3mapImported/QuickGearNumber130.tga",
+  "war3mapImported/QuickGearNumber131.tga",
+  "war3mapImported/QuickGearNumber132.tga",
+  "war3mapImported/QuickGearNumber133.tga",
+  "war3mapImported/QuickGearNumber134.tga",
+  "war3mapImported/QuickGearNumber135.tga",
+  "war3mapImported/QuickGearNumber136.tga",
+  "war3mapImported/QuickGearNumber137.tga",
+  "war3mapImported/QuickGearNumber138.tga",
+  "war3mapImported/QuickGearNumber139.tga",
+  "war3mapImported/QuickGearNumber14.tga",
+  "war3mapImported/QuickGearNumber140.tga",
+  "war3mapImported/QuickGearNumber141.tga",
+  "war3mapImported/QuickGearNumber142.tga",
+  "war3mapImported/QuickGearNumber143.tga",
+  "war3mapImported/QuickGearNumber144.tga",
+  "war3mapImported/QuickGearNumber145.tga",
+  "war3mapImported/QuickGearNumber146.tga",
+  "war3mapImported/QuickGearNumber147.tga",
+  "war3mapImported/QuickGearNumber148.tga",
+  "war3mapImported/QuickGearNumber149.tga",
+  "war3mapImported/QuickGearNumber15.tga",
+  "war3mapImported/QuickGearNumber150.tga",
+  "war3mapImported/QuickGearNumber151.tga",
+  "war3mapImported/QuickGearNumber152.tga",
+  "war3mapImported/QuickGearNumber153.tga",
+  "war3mapImported/QuickGearNumber154.tga",
+  "war3mapImported/QuickGearNumber155.tga",
+  "war3mapImported/QuickGearNumber156.tga",
+  "war3mapImported/QuickGearNumber157.tga",
+  "war3mapImported/QuickGearNumber158.tga",
+  "war3mapImported/QuickGearNumber159.tga",
+  "war3mapImported/QuickGearNumber16.tga",
+  "war3mapImported/QuickGearNumber160.tga",
+  "war3mapImported/QuickGearNumber161.tga",
+  "war3mapImported/QuickGearNumber162.tga",
+  "war3mapImported/QuickGearNumber163.tga",
+  "war3mapImported/QuickGearNumber164.tga",
+  "war3mapImported/QuickGearNumber165.tga",
+  "war3mapImported/QuickGearNumber166.tga",
+  "war3mapImported/QuickGearNumber167.tga",
+  "war3mapImported/QuickGearNumber168.tga",
+  "war3mapImported/QuickGearNumber169.tga",
+  "war3mapImported/QuickGearNumber17.tga",
+  "war3mapImported/QuickGearNumber170.tga",
+  "war3mapImported/QuickGearNumber171.tga",
+  "war3mapImported/QuickGearNumber172.tga",
+  "war3mapImported/QuickGearNumber173.tga",
+  "war3mapImported/QuickGearNumber174.tga",
+  "war3mapImported/QuickGearNumber175.tga",
+  "war3mapImported/QuickGearNumber176.tga",
+  "war3mapImported/QuickGearNumber177.tga",
+  "war3mapImported/QuickGearNumber178.tga",
+  "war3mapImported/QuickGearNumber179.tga",
+  "war3mapImported/QuickGearNumber18.tga",
+  "war3mapImported/QuickGearNumber180.tga",
+  "war3mapImported/QuickGearNumber181.tga",
+  "war3mapImported/QuickGearNumber182.tga",
+  "war3mapImported/QuickGearNumber183.tga",
+  "war3mapImported/QuickGearNumber184.tga",
+  "war3mapImported/QuickGearNumber185.tga",
+  "war3mapImported/QuickGearNumber186.tga",
+  "war3mapImported/QuickGearNumber187.tga",
+  "war3mapImported/QuickGearNumber188.tga",
+  "war3mapImported/QuickGearNumber189.tga",
+  "war3mapImported/QuickGearNumber19.tga",
+  "war3mapImported/QuickGearNumber190.tga",
+  "war3mapImported/QuickGearNumber191.tga",
+  "war3mapImported/QuickGearNumber192.tga",
+  "war3mapImported/QuickGearNumber193.tga",
+  "war3mapImported/QuickGearNumber194.tga",
+  "war3mapImported/QuickGearNumber195.tga",
+  "war3mapImported/QuickGearNumber196.tga",
+  "war3mapImported/QuickGearNumber197.tga",
+  "war3mapImported/QuickGearNumber198.tga",
+  "war3mapImported/QuickGearNumber199.tga",
+  "war3mapImported/QuickGearNumber2.tga",
+  "war3mapImported/QuickGearNumber20.tga",
+  "war3mapImported/QuickGearNumber200.tga",
+  "war3mapImported/QuickGearNumber201.tga",
+  "war3mapImported/QuickGearNumber202.tga",
+  "war3mapImported/QuickGearNumber203.tga",
+  "war3mapImported/QuickGearNumber204.tga",
+  "war3mapImported/QuickGearNumber205.tga",
+  "war3mapImported/QuickGearNumber206.tga",
+  "war3mapImported/QuickGearNumber207.tga",
+  "war3mapImported/QuickGearNumber208.tga",
+  "war3mapImported/QuickGearNumber209.tga",
+  "war3mapImported/QuickGearNumber21.tga",
+  "war3mapImported/QuickGearNumber210.tga",
+  "war3mapImported/QuickGearNumber211.tga",
+  "war3mapImported/QuickGearNumber212.tga",
+  "war3mapImported/QuickGearNumber213.tga",
+  "war3mapImported/QuickGearNumber214.tga",
+  "war3mapImported/QuickGearNumber215.tga",
+  "war3mapImported/QuickGearNumber216.tga",
+  "war3mapImported/QuickGearNumber217.tga",
+  "war3mapImported/QuickGearNumber218.tga",
+  "war3mapImported/QuickGearNumber219.tga",
+  "war3mapImported/QuickGearNumber22.tga",
+  "war3mapImported/QuickGearNumber220.tga",
+  "war3mapImported/QuickGearNumber221.tga",
+  "war3mapImported/QuickGearNumber222.tga",
+  "war3mapImported/QuickGearNumber223.tga",
+  "war3mapImported/QuickGearNumber224.tga",
+  "war3mapImported/QuickGearNumber225.tga",
+  "war3mapImported/QuickGearNumber226.tga",
+  "war3mapImported/QuickGearNumber227.tga",
+  "war3mapImported/QuickGearNumber228.tga",
+  "war3mapImported/QuickGearNumber229.tga",
+  "war3mapImported/QuickGearNumber23.tga",
+  "war3mapImported/QuickGearNumber230.tga",
+  "war3mapImported/QuickGearNumber231.tga",
+  "war3mapImported/QuickGearNumber232.tga",
+  "war3mapImported/QuickGearNumber233.tga",
+  "war3mapImported/QuickGearNumber234.tga",
+  "war3mapImported/QuickGearNumber235.tga",
+  "war3mapImported/QuickGearNumber236.tga",
+  "war3mapImported/QuickGearNumber237.tga",
+  "war3mapImported/QuickGearNumber238.tga",
+  "war3mapImported/QuickGearNumber239.tga",
+  "war3mapImported/QuickGearNumber24.tga",
+  "war3mapImported/QuickGearNumber240.tga",
+  "war3mapImported/QuickGearNumber241.tga",
+  "war3mapImported/QuickGearNumber242.tga",
+  "war3mapImported/QuickGearNumber243.tga",
+  "war3mapImported/QuickGearNumber244.tga",
+  "war3mapImported/QuickGearNumber245.tga",
+  "war3mapImported/QuickGearNumber246.tga",
+  "war3mapImported/QuickGearNumber247.tga",
+  "war3mapImported/QuickGearNumber248.tga",
+  "war3mapImported/QuickGearNumber249.tga",
+  "war3mapImported/QuickGearNumber25.tga",
+  "war3mapImported/QuickGearNumber250.tga",
+  "war3mapImported/QuickGearNumber251.tga",
+  "war3mapImported/QuickGearNumber252.tga",
+  "war3mapImported/QuickGearNumber253.tga",
+  "war3mapImported/QuickGearNumber254.tga",
+  "war3mapImported/QuickGearNumber255.tga",
+  "war3mapImported/QuickGearNumber256.tga",
+  "war3mapImported/QuickGearNumber257.tga",
+  "war3mapImported/QuickGearNumber258.tga",
+  "war3mapImported/QuickGearNumber259.tga",
+  "war3mapImported/QuickGearNumber26.tga",
+  "war3mapImported/QuickGearNumber260.tga",
+  "war3mapImported/QuickGearNumber261.tga",
+  "war3mapImported/QuickGearNumber262.tga",
+  "war3mapImported/QuickGearNumber263.tga",
+  "war3mapImported/QuickGearNumber264.tga",
+  "war3mapImported/QuickGearNumber265.tga",
+  "war3mapImported/QuickGearNumber266.tga",
+  "war3mapImported/QuickGearNumber267.tga",
+  "war3mapImported/QuickGearNumber268.tga",
+  "war3mapImported/QuickGearNumber269.tga",
+  "war3mapImported/QuickGearNumber27.tga",
+  "war3mapImported/QuickGearNumber270.tga",
+  "war3mapImported/QuickGearNumber271.tga",
+  "war3mapImported/QuickGearNumber272.tga",
+  "war3mapImported/QuickGearNumber273.tga",
+  "war3mapImported/QuickGearNumber274.tga",
+  "war3mapImported/QuickGearNumber275.tga",
+  "war3mapImported/QuickGearNumber276.tga",
+  "war3mapImported/QuickGearNumber277.tga",
+  "war3mapImported/QuickGearNumber278.tga",
+  "war3mapImported/QuickGearNumber279.tga",
+  "war3mapImported/QuickGearNumber28.tga",
+  "war3mapImported/QuickGearNumber280.tga",
+  "war3mapImported/QuickGearNumber281.tga",
+  "war3mapImported/QuickGearNumber282.tga",
+  "war3mapImported/QuickGearNumber283.tga",
+  "war3mapImported/QuickGearNumber284.tga",
+  "war3mapImported/QuickGearNumber285.tga",
+  "war3mapImported/QuickGearNumber286.tga",
+  "war3mapImported/QuickGearNumber287.tga",
+  "war3mapImported/QuickGearNumber288.tga",
+  "war3mapImported/QuickGearNumber289.tga",
+  "war3mapImported/QuickGearNumber29.tga",
+  "war3mapImported/QuickGearNumber290.tga",
+  "war3mapImported/QuickGearNumber291.tga",
+  "war3mapImported/QuickGearNumber292.tga",
+  "war3mapImported/QuickGearNumber293.tga",
+  "war3mapImported/QuickGearNumber294.tga",
+  "war3mapImported/QuickGearNumber295.tga",
+  "war3mapImported/QuickGearNumber296.tga",
+  "war3mapImported/QuickGearNumber297.tga",
+  "war3mapImported/QuickGearNumber298.tga",
+  "war3mapImported/QuickGearNumber299.tga",
+  "war3mapImported/QuickGearNumber3.tga",
+  "war3mapImported/QuickGearNumber30.tga",
+  "war3mapImported/QuickGearNumber300.tga",
+  "war3mapImported/QuickGearNumber31.tga",
+  "war3mapImported/QuickGearNumber32.tga",
+  "war3mapImported/QuickGearNumber33.tga",
+  "war3mapImported/QuickGearNumber34.tga",
+  "war3mapImported/QuickGearNumber35.tga",
+  "war3mapImported/QuickGearNumber36.tga",
+  "war3mapImported/QuickGearNumber37.tga",
+  "war3mapImported/QuickGearNumber38.tga",
+  "war3mapImported/QuickGearNumber39.tga",
+  "war3mapImported/QuickGearNumber4.tga",
+  "war3mapImported/QuickGearNumber40.tga",
+  "war3mapImported/QuickGearNumber41.tga",
+  "war3mapImported/QuickGearNumber42.tga",
+  "war3mapImported/QuickGearNumber43.tga",
+  "war3mapImported/QuickGearNumber44.tga",
+  "war3mapImported/QuickGearNumber45.tga",
+  "war3mapImported/QuickGearNumber46.tga",
+  "war3mapImported/QuickGearNumber47.tga",
+  "war3mapImported/QuickGearNumber48.tga",
+  "war3mapImported/QuickGearNumber49.tga",
+  "war3mapImported/QuickGearNumber5.tga",
+  "war3mapImported/QuickGearNumber50.tga",
+  "war3mapImported/QuickGearNumber51.tga",
+  "war3mapImported/QuickGearNumber52.tga",
+  "war3mapImported/QuickGearNumber53.tga",
+  "war3mapImported/QuickGearNumber54.tga",
+  "war3mapImported/QuickGearNumber55.tga",
+  "war3mapImported/QuickGearNumber56.tga",
+  "war3mapImported/QuickGearNumber57.tga",
+  "war3mapImported/QuickGearNumber58.tga",
+  "war3mapImported/QuickGearNumber59.tga",
+  "war3mapImported/QuickGearNumber6.tga",
+  "war3mapImported/QuickGearNumber60.tga",
+  "war3mapImported/QuickGearNumber61.tga",
+  "war3mapImported/QuickGearNumber62.tga",
+  "war3mapImported/QuickGearNumber63.tga",
+  "war3mapImported/QuickGearNumber64.tga",
+  "war3mapImported/QuickGearNumber65.tga",
+  "war3mapImported/QuickGearNumber66.tga",
+  "war3mapImported/QuickGearNumber67.tga",
+  "war3mapImported/QuickGearNumber68.tga",
+  "war3mapImported/QuickGearNumber69.tga",
+  "war3mapImported/QuickGearNumber7.tga",
+  "war3mapImported/QuickGearNumber70.tga",
+  "war3mapImported/QuickGearNumber71.tga",
+  "war3mapImported/QuickGearNumber72.tga",
+  "war3mapImported/QuickGearNumber73.tga",
+  "war3mapImported/QuickGearNumber74.tga",
+  "war3mapImported/QuickGearNumber75.tga",
+  "war3mapImported/QuickGearNumber76.tga",
+  "war3mapImported/QuickGearNumber77.tga",
+  "war3mapImported/QuickGearNumber78.tga",
+  "war3mapImported/QuickGearNumber79.tga",
+  "war3mapImported/QuickGearNumber8.tga",
+  "war3mapImported/QuickGearNumber80.tga",
+  "war3mapImported/QuickGearNumber81.tga",
+  "war3mapImported/QuickGearNumber82.tga",
+  "war3mapImported/QuickGearNumber83.tga",
+  "war3mapImported/QuickGearNumber84.tga",
+  "war3mapImported/QuickGearNumber85.tga",
+  "war3mapImported/QuickGearNumber86.tga",
+  "war3mapImported/QuickGearNumber87.tga",
+  "war3mapImported/QuickGearNumber88.tga",
+  "war3mapImported/QuickGearNumber89.tga",
+  "war3mapImported/QuickGearNumber9.tga",
+  "war3mapImported/QuickGearNumber90.tga",
+  "war3mapImported/QuickGearNumber91.tga",
+  "war3mapImported/QuickGearNumber92.tga",
+  "war3mapImported/QuickGearNumber93.tga",
+  "war3mapImported/QuickGearNumber94.tga",
+  "war3mapImported/QuickGearNumber95.tga",
+  "war3mapImported/QuickGearNumber96.tga",
+  "war3mapImported/QuickGearNumber97.tga",
+  "war3mapImported/QuickGearNumber98.tga",
+  "war3mapImported/QuickGearNumber99.tga"
+ ],
+ "all_files": {
+  "war3map.w3q": {
+   "status": "done",
+   "by": "objects"
+  },
+  "(attributes)": {
+   "status": "skipped",
+   "why": "archive checksums"
+  },
+  "QuickGearTarget.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3map.imp": {
+   "status": "skipped",
+   "why": "import list"
+  },
+  "war3map.w3d": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3map.w3c": {
+   "status": "skipped",
+   "why": "cutscene cameras"
+  },
+  "star5tga.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "DragoonRune.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "BagEquipOutline.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3map.mmp": {
+   "status": "skipped",
+   "why": "minimap start markers"
+  },
+  "war3map.w3b": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3map.w3e": {
+   "status": "done",
+   "by": "terrain"
+  },
+  "war3map.wpm": {
+   "status": "skipped",
+   "why": "pathing grid"
+  },
+  "war3map.w3l": {
+   "status": "skipped",
+   "why": "empty"
+  },
+  "war3map.shd": {
+   "status": "skipped",
+   "why": "baked shadows"
+  },
+  "war3map.doo": {
+   "status": "done",
+   "by": "placed-doodads"
+  },
+  "dummy.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapSkin.w3a": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3map.wct": {
+   "status": "skipped",
+   "why": "editor copy of the script"
+  },
+  "war3mapSkin.w3h": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3mapSkin.w3t": {
+   "status": "done",
+   "by": "objects"
+  },
+  "FF8TheWinnerShort.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapSkin.w3u": {
+   "status": "done",
+   "by": "objects"
+  },
+  "conversation.json": {
+   "status": "skipped",
+   "why": "empty"
+  },
+  "war3mapExtra.txt": {
+   "status": "skipped",
+   "why": "editor flag"
+  },
+  "DragoonStab.ogg": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapPreview.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "(listfile)": {
+   "status": "skipped",
+   "why": "archive index"
+  },
+  "ZRupee.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapMap.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3map.w3i": {
+   "status": "skipped",
+   "why": "lobby info; map name/description are in war3map.wts"
+  },
+  "war3map.w3u": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3map.w3r": {
+   "status": "done",
+   "by": "regions (from war3map.j; region weather/ambient not read)"
+  },
+  "GearError62.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3map.w3a": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3map.w3h": {
+   "status": "done",
+   "by": "objects"
+  },
+  "FF7-Victory Fanfare.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "GearError61.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "GearTarget61.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3map.w3t": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3mapMisc.txt": {
+   "status": "done",
+   "by": "constants"
+  },
+  "GearError65.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "GearTarget60.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3map.w3grp": {
+   "status": "skipped",
+   "why": "empty"
+  },
+  "BagCast63.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "GearError66.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "GearError62.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapSkin.w3b": {
+   "status": "done",
+   "by": "objects"
+  },
+  "war3mapUnits.doo": {
+   "status": "done",
+   "by": "placed-units"
+  },
+  "DragoonCharge.ogg": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapSkin.w3q": {
+   "status": "done",
+   "by": "objects"
+  },
+  "GearError61.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapSkin.w3d": {
+   "status": "done",
+   "by": "objects"
+  },
+  "GearWaveRune.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3map.wtg": {
+   "status": "skipped",
+   "why": "editor trigger tree"
+  },
+  "GearTarget60.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3map.j": {
+   "status": "done",
+   "by": "script (loot, grants, shops, text, commands, regions)"
+  },
+  "RupeeSkinTGA2.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "GearError65.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapSkin.txt": {
+   "status": "done",
+   "by": "constants"
+  },
+  "war3map.wts": {
+   "status": "done",
+   "by": "objects"
+  },
+  "BagCast63.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "GearError66.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookEarth.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNinv_fishingpole_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFrostSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_Purify.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNPhantomArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHatBlue.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_21.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNRengeki.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFlaskSmall08.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Leather_08.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBladebaneArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNDragonBlade.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNMOBHolySpear.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNinv_fishingpole_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Weapon_Rifle_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Weapon_Bow_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpArtemisArrows.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_17.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdMushroomPot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_PowerWordShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAbility_Gouge.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNLightningArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFrostShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_22.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Leather_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdSwiftDrink.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWarlockShield.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT__Beowulf.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNEarthCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_13.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Mediator_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_LayOnHands.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdAdamantStew.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Weapon_Bow_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWindArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Nature_Strength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAncientKatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSteadyShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNArcaneArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Archer_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCloth_71.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Thief_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Robe_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_SearingLight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCloth_11_1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNInnerRage.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Samurai.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSalamanderLoot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_PrayerOfHealing02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNMStrong.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpSniper.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNPsypher.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAbility_Hunter_RunningShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Calculator_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNForestEmerald.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBlessingOfProtection.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNInv_sword_42.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Wand_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_FistOfJustice.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNGlowKatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Fur.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_TimeMage_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Knight_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookIce.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNInv_sword_41.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHatPurple.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWhite_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_RetributionAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTN_ENIGMA.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookAkashic.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNPiercingArrows.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Plate09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Wand_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNArmorBreaker.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWaterBattleHelmet.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNDarkKnight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Shadow_CurseOfSargeras.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Priest_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Bard_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT__Orlandu.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Letter.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Ninja_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdSpicyHerbMix.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAbility_Hunter_AimedShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNmaximillian.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAxe2.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdTropicalDish.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Jewelry_Necklace_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Magic_FeatherFall.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpecialDagger5.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBullet_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdNebraBread.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNIceArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Misc_Fish_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCrossbow_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Axe_15.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdWildBowl.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Wizard_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAirCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFrostAxe.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNRazor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Misc_Fish_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBullet_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNNatureArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_SealOfProtection.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_BlessingOfStrength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpSagittarius.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Nature_TimeStop.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAbility_Rogue_KidneyShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNThunderArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Mace_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTN_Platinum_Dagger.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Chemist_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Hydra_Egg.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_RighteousnessAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHatGreen.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Monk_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCrossbow_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdEnergyBrew.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBubbles.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNMGreat.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNIceCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Misc_Fish_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Lightning_LightningBolt01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Belt_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Misc_Fish_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFireShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCloth_18_2.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNTrade_Fishing.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSimpleBow.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNAbility_Warrior_WarCry.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpecialDagger1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookWind.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNScrewDriver_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Axe_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Leather_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFlaskSmall02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_15.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Holy_SealOfFury.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_20.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHatRed.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNElementFury.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNemptyFlaskSmall.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNVanish.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_ThrowingKnife_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Weapon_Bow_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFlameBreath.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_21.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Magic_MageArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNChainsaw.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Summoner_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCloth_04_1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_14.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHeroHelmet.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFirePlateArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNMLight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookWater.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookThunder.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Potion_19.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Geomancer_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNMoonchantWisdom.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_17.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFlaskSmall04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_13.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNCrystalBlade.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNTimeStop.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNShamanSword.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpMina.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSpell_Fire_MeteorStorm.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNRaveKick.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Lancer_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpDragonWhisker.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdFCMP.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Oracle_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHolyShield.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Pick_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Chest_Leather_07.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Samurai_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Sword_10.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNBookFire.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Helmet_19.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Squire_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNINV_Misc_Bone_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFFT_Necromancer.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNSamuraiSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/FFT_HeavenlyKnight_MaleBTN.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNHolyArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpDurandal.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNFdFishSoup.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNWpRagnarok.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtons/BTNkatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNAbility_Gouge.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNAttack.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNAnkh.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNBoots.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNLightningStrike.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNMarkOfFire.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNPharmacology.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNINV_Misc_Coin_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNLightningShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNStrengthOfTheMoon.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNOrb.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/pasbtnmoonstone.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNDwarvenLongRifle.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNFeatherAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNRengeki.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNGlove.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/pasbtnbigbadvoodoospell.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNGauntletsOfOgrePower.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNMarksmanship.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNAbility_Warrior_WarCry.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNQuestion.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNSpiritWalkerMasterTraining.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNMGExchange.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNSpell_Holy_BlessingOfStrength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/PassiveButtons/PASBTNFrostSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Nature_Strength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Pick_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Weapon_Bow_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Misc_Bone_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpecialDagger5.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNSpell_Holy_BlessingOfStrength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpSniper.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Samurai_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_LayOnHands.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_SearingLight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Bard_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSimpleBow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFrostSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNThunderarrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNEarthCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdEnergyBrew.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNShamanSword.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCloth_11_1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNQuestion.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Weapon_Rifle_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookThunder.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNFeatherAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNForestEmerald.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWhite_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNinv_fishingpole_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBullet_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNelementfury.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNScrewDriver_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Fur.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSteadyShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpecialDagger1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdNebraBread.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_RighteousnessAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_PowerWordShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpArtemisArrows.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Fire_MeteorStorm.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNMoonStone.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFlameBreath.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBlessingOfProtection.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBullet_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNinv_fishingpole_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFirePlateArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_13.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdAdamantStew.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_10.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Lightning_LightningBolt01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Misc_Fish_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSamuraiSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Misc_Fish_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNGlowKatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAncientKatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Belt_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_RetributionAura.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAirCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFlaskSmall04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHolyArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_13.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Mace_01.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCrystalBlade.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Jewelry_Necklace_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_SealOfProtection.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTN_Platinum_Dagger.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNLightningShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNaxe2.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Chemist_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Priest_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCrossbow_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Leather_08.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNPharmacology.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAbility_Warrior_WarCry.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Misc_Fish_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNDarkKnight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Letter.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAbility_Hunter_RunningShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNIceCrystalElement.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Leather_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/disbtnnaturearmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_17.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Calculator_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFlaskSmall02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_15.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNBoots.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNLightningStrike.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Misc_Fish_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNAbility_Warrior_WarCry.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBubbles.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Knight_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookWater.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCloth_71.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAbility_Gouge.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWarlockShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAbility_Rogue_KidneyShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_14.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCrossbow_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdMushroomPot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_17.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookIce.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWindArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Leather_07.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNMGExchange.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNChainsaw.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNMLight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdWildBowl.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_FistOfJustice.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNmaximillian.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT__Beowulf.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_19.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNGauntletsOfOgrePower.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNLightningArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHatred.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Axe_15.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNMarksmanship.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNInnerRage.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNPsypher.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_TimeMage_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Wand_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNMStrong.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNbladebanearmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNVanish.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookAkashic.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNFrostSword.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_20.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCloth_18_2.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFlaskSmall08.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFireShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNRazor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNRaveKick.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Axe_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNMOBHolySpear.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNAbility_Hunter_AimedShot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNSpiritWalkerMasterTraining.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNTimeStop.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNKatana.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNDwarvenLongRifle.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Magic_FeatherFall.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookEarth.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_22.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Plate09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdSwiftDrink.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_09.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Helmet_21.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWaterBattleHelmet.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSalamanderLoot.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Potion_19.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNRengeki.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Leather_02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTN_Enigma.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Nature_TimeStop.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdFCMP.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNAttack.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNPhantomArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Wand_05.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_ThrowingKnife_04.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookFire.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_21.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Wizard_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpMina.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Hydra_Egg.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpDragonWhisker.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNArcaneArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Oracle_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Lancer_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Thief_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT__Orlandu.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNIceArrow.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_Purify.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNRengeki.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Robe_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Monk_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNspell_holy_prayerofhealing02.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNOrb.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHeroHelmet.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Necromancer.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNCloth_04_1.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHatBlue.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Weapon_Bow_03.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Squire_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNBigBadVoodooSpell.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFrostAxe.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNArmorBreaker.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNTrade_Fishing.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdFishSoup.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpDurandal.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNGlove.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Shadow_CurseOfSargeras.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNdragonblade.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Magic_MageArmor.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNPiercingArrows.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Mediator_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpRagnarok.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNemptyFlaskSmall.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_BlessingOfStrength.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/FFT_HeavenlyKnight_MaleDISBTN.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHatGreen.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Weapon_Bow_06.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFrostShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHolyShield.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNSpell_Holy_SealOfFury.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Sword_41.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Geomancer_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNAbility_Gouge.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISPASBTNStrengthOfTheMoon.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNBookWind.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNHatPurple.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdTropicalDish.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNMoonchantWisdom.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Archer_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Summoner_Female.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFdSpicyHerbMix.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNFFT_Ninja_Male.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNWpSagittarius.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNMGreat.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNINV_Chest_Samurai.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "ReplaceableTextures/CommandButtonsDisabled/DISBTNInv_sword_42.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "UI/Glues/Loading/Multiplayer/Loading-Human-TopRight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "UI/Glues/Loading/Multiplayer/Loading-TopLeft.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "UI/Glues/Loading/Multiplayer/Loading-BotLeft.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "UI/Glues/Loading/Multiplayer/Loading-Human-BotRight.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "TravelUI/TravelDialog.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "TravelUI/TravelDialog.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "BagUI/BagTooltip08.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "BagUI/BagTooltip08.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "PathTextures/Gate2Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/CityArch.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/StoneWall1Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/StoneWall3Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/Gate1Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/StoneWall2Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "PathTextures/StoneWall4Path.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "abilities/Spells/Other/Silence/Silence1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/CommandFunc.txt": {
+   "status": "done",
+   "by": "constants"
+  },
+  "Units/Pit/Avelgoth/Avelgoth.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "Units/Pit/Avelgoth/Avelgoth.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "Units/NightElf/Archer/ArcherReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/NightElf/DruidOfTheClaw/DruidOfTheClawReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/NightElf/DruidOfTheTalon/DruidOfTheTalonReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Undead/HeroDeathKnight/DeathKnightReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Orc/HeroTaurenChieftain/HeroTaurenChieftainReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Orc/headhunter/HeadHunterReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Orc/Grunt/GruntReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Orc/HeroBladeMaster/HeroBlademasterReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Orc/Shaman/ShamanReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/Footman/FootmanReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/kael/kaelready1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/BloodElfSpellThief/SpellbreakerReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/Sorceress/SorceressReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/Rifleman/RiflemanReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/Priest/PriestReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/HeroPaladin/HeroPaladinReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/HeroBloodElf/BloodElfMageReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "Units/Human/Peasant/PeasantReady1.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber52.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber46.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber232.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber226.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber91.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit1.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber85.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD44.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD50.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber178.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber144.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber150.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV6.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber187.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber193.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber192.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV7.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber186.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber151.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber145.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber179.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD51.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD45.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit0.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber84.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber90.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber227.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber233.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber47.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber53.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber45.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber219.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/IcyFireBreathV6.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber51.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber79.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber225.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber231.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber86.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit2.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber92.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD53.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD47.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/alliance-mithrildis.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber153.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber147.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/BazaarPrepare.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapImported/QuickGearNumber190.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber184.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber185.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber191.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber146.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/OmniBreathV5.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber152.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD46.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD52.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber93.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber87.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit3.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber230.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber224.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber78.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber50.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber218.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber44.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber220.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber68.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber234.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber9.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber40.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber54.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber208.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit7.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber83.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber97.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD56.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD42.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber156.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber142.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber195.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber181.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber180.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber194.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber143.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber157.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/armor-holyUP.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD43.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD57.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber96.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit6.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber82.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber209.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber55.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber41.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber235.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber69.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber8.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber221.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FFERPGUltimateMastery.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber237.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber223.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/attack-holyUP.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber57.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber43.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber94.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber80.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit4.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD41.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD55.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber141.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber155.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber169.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber182.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber196.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/EvasiveGreen.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber197.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber183.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber168.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber154.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber140.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD54.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD40.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber81.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit5.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber95.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber42.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber56.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber222.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber236.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/AbyssalPurple.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber31.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber25.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber279.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber251.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FFERPGMastery.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber19.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber245.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber292.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber286.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD27.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD33.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber127.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber133.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/OmniBreathV5-1.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/OmniBreathV5-0.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber132.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber126.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD32.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD26.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber287.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber293.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber244.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber18.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber250.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber278.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber24.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber30.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/NoAuraV2.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber26.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber32.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber246.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber252.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/armor-holyATK.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/AbyssalPurple.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  },
+  "war3mapImported/QuickGearNumber285.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber291.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD30.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD24.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/EvasiveGreen.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD18.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber118.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber130.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber124.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber125.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber131.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber119.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD19.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD25.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD31.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber290.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber284.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber253.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber247.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber33.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber27.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/BazaarPrepare.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapImported/QuickGearNumber243.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber257.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber23.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber37.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber280.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber294.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD09.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD35.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD21.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber135.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber121.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber109.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber108.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber120.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber134.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD20.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD34.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD08.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber295.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber281.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber36.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber22.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber256.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber242.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/Zantetsuken.wav": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/attack-holyATK.BLP": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FF7GameOver.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber254.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber240.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber34.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber268.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber20.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber297.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber283.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD22.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD36.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber122.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber136.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber137.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber123.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD37.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD23.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber282.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber296.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber21.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber269.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber35.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber241.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber255.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FF7Prelude.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/DarkSwarmBreathV6-2.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber10.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber258.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber270.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber38.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber264.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD06.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD12.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber106.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber112.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber113.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber107.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD13.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD07.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber265.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber39.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber271.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber259.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber11.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV6-3.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FFERPG_preview.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV6-1.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber13.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber267.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber273.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber298.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD11.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD05.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD39.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber139.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber111.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber105.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber104.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber110.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber138.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD38.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD04.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD10.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber299.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber272.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber266.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber12.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV6-0.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/DarkSwarmBreathV6-4.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber262.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber276.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber16.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber289.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD28.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD14.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD00.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGear.fdf": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapImported/QuickGearNumber114.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber100.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber128.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber129.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber101.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber115.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD01.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD15.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD29.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber288.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FF9-Victory.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber17.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber277.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber263.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber29.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber275.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber261.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber15.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber249.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD03.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD17.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber103.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber117.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber116.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber102.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD16.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD02.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber300.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber248.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber14.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber260.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber274.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber28.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber73.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber6.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber67.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber213.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber207.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit8.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber98.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/IcyFireBreathV6-1.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD59.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber159.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber165.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber171.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber170.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber164.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/alliance-mithril.blp": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber158.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD58.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD64.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/IcyFireBreathV6-0.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber99.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearDigit9.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber206.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber212.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber7.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber66.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber72.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber64.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber238.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber5.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber70.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber58.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber204.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber210.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber172.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber166.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber199.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber198.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber167.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber173.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber211.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber205.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber59.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber71.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber239.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber65.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber4.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber201.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber49.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber215.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber0.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber61.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber75.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber229.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD63.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/FFX-Victory.mp3": {
+   "status": "done",
+   "by": "audio manifest"
+  },
+  "war3mapImported/QuickGearNumber177.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber163.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber188.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber189.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber162.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber176.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD62.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGear.toc": {
+   "status": "skipped",
+   "why": "custom UI frame layout"
+  },
+  "war3mapImported/QuickGearNumber228.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber74.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber1.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber60.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber214.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber48.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber200.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber216.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber202.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber76.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber62.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber3.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber89.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD48.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD60.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber160.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber174.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber148.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber149.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber175.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber161.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD61.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearWheelCD49.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber88.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber63.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber2.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber77.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber203.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "war3mapImported/QuickGearNumber217.tga": {
+   "status": "done",
+   "by": "art"
+  },
+  "ThiefDaggers/BloodiedBlade-StillSilent.mdx": {
+   "status": "done",
+   "by": "model manifest (geometry not rendered)"
+  }
+ }
+}

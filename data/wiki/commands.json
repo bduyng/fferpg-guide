@@ -1,0 +1,1252 @@
+[
+ {
+  "command": "-bazaarreveal",
+  "trigger": "command#21",
+  "src": "Bazaar_RegisterReveal:13354"
+ },
+ {
+  "command": "-pvp",
+  "trigger": "gg_trg_Pvp_Command",
+  "src": "Register_Pvp_Command:21038"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21630"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21631"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21632"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21633"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21634"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21635"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21636"
+ },
+ {
+  "command": "-roll",
+  "trigger": "gg_trg_Roll_Command",
+  "src": "Register_Roll_Command:21637"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21816"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21817"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21818"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21819"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21820"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21821"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21822"
+ },
+ {
+  "command": "-sdebug",
+  "trigger": "gg_trg_SaveDebug_Command",
+  "src": "Register_SaveDebug_Command:21823"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23718"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23719"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23720"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23721"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23722"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23723"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23724"
+ },
+ {
+  "command": "-instant",
+  "trigger": "gg_trg_TextInstant_Command",
+  "src": "Register_TextInstant_Command:23725"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23752"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23753"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23754"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23755"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23756"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23757"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23758"
+ },
+ {
+  "command": "-skip",
+  "trigger": "gg_trg_TextSkip_Command",
+  "src": "Register_TextSkip_Command:23759"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23821"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23822"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23823"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23824"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23825"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23826"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23827"
+ },
+ {
+  "command": "-text",
+  "trigger": "gg_trg_TextSpeed_Command",
+  "src": "Register_TextSpeed_Command:23828"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25120"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25121"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25122"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25123"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25124"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25125"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25126"
+ },
+ {
+  "command": "-abilitytext",
+  "trigger": "gg_trg_AbilityText_Command",
+  "src": "Register_AbilityText_Command:25127"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26968"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26969"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26970"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26971"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26972"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26973"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26974"
+ },
+ {
+  "command": "-atkspd",
+  "trigger": "gg_trg_AtkSpd_Command",
+  "src": "Register_AtkSpd_Command:26975"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27043"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27044"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27045"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27046"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27047"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27048"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27049"
+ },
+ {
+  "command": "-autosave",
+  "trigger": "gg_trg_Autosave_Command",
+  "src": "Register_Autosave_Command:27050"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27373"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27374"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27375"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27376"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27377"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27378"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27379"
+ },
+ {
+  "command": "-battlelog",
+  "trigger": "gg_trg_Battlelog_Command",
+  "src": "Register_Battlelog_Command:27380"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27815"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27816"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27817"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27818"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27819"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27820"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27821"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27822"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27823"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27824"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27825"
+ },
+ {
+  "command": "-cam ",
+  "trigger": "gg_trg_Cam_Command",
+  "src": "Register_Cam_Command:27826"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28899"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28900"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28901"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28902"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28903"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28904"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28905"
+ },
+ {
+  "command": "-claim",
+  "trigger": "gg_trg_Claim_Command",
+  "src": "Register_Claim_Command:28906"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28937"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28938"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28939"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28940"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28941"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28942"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28943"
+ },
+ {
+  "command": "-clear",
+  "trigger": "gg_trg_Clear_Command",
+  "src": "Register_Clear_Command:28944"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29274"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29275"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29276"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29277"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29278"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29279"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29280"
+ },
+ {
+  "command": "-damagetext",
+  "trigger": "gg_trg_DamageText_Command",
+  "src": "Register_DamageText_Command:29281"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32187"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32188"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32189"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32190"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32191"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32192"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32193"
+ },
+ {
+  "command": "-handicap",
+  "trigger": "gg_trg_Handicap_Command",
+  "src": "Register_Handicap_Command:32194"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34603"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34604"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34605"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34606"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34607"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34608"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34609"
+ },
+ {
+  "command": "-magdef",
+  "trigger": "gg_trg_MagDef_Command",
+  "src": "Register_MagDef_Command:34610"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36550"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36551"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36552"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36553"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36554"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36555"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36556"
+ },
+ {
+  "command": "-news title ",
+  "trigger": "gg_trg_News_SetTitle",
+  "src": "Register_News_SetTitle:36557"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36565"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36566"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36567"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36568"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36569"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36570"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36571"
+ },
+ {
+  "command": "-news entry ",
+  "trigger": "gg_trg_News_SetEntry",
+  "src": "Register_News_SetEntry:36572"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37549"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37550"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37551"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37552"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37553"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37554"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37555"
+ },
+ {
+  "command": "-number",
+  "trigger": "gg_trg_Number_Command",
+  "src": "Register_Number_Command:37556"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38408"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38409"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38410"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38411"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38412"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38413"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38414"
+ },
+ {
+  "command": "-peace",
+  "trigger": "gg_trg_Peace_Command",
+  "src": "Register_Peace_Command:38415"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41353"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41354"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41355"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41356"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41357"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41358"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41359"
+ },
+ {
+  "command": "-suicide",
+  "trigger": "gg_trg_Suicide_Command",
+  "src": "Register_Suicide_Command:41360"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41558"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41559"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41560"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41561"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41562"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41563"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41564"
+ },
+ {
+  "command": "-teleporters",
+  "trigger": "gg_trg_Teleporters_Command",
+  "src": "Register_Teleporters_Command:41565"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43922"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43923"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43924"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43925"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43926"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43927"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43928"
+ },
+ {
+  "command": "-war",
+  "trigger": "gg_trg_War_Command",
+  "src": "Register_War_Command:43929"
+ },
+ {
+  "command": "-exp",
+  "trigger": "command#789",
+  "src": "RegisterTriggers_Exp:67374"
+ },
+ {
+  "command": "-legendary",
+  "trigger": "command#838",
+  "src": "Legend_InitCommand:74076"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74259"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74260"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74261"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74262"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74263"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74264"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74265"
+ },
+ {
+  "command": "-levels",
+  "trigger": "gg_trg_Levels_Command",
+  "src": "Register_Levels_Command:74266"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90647"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90648"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90649"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90650"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90651"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90652"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90653"
+ },
+ {
+  "command": "-unstuck",
+  "trigger": "gg_trg_Unstuck_Command",
+  "src": "Register_Unstuck_Command:90654"
+ },
+ {
+  "command": "-bagdebug",
+  "trigger": "ForsakenBackpackDebugEvents#1171",
+  "src": "Forsaken_RegisterBackpackActivity:109576"
+ },
+ {
+  "command": "-gearhotkey",
+  "trigger": "QuickGearBindings#1185",
+  "src": "QuickGear_Init:112310"
+ },
+ {
+  "command": "-forsaken",
+  "trigger": "gg_trg_Forsaken_Equipment",
+  "src": "Register_Forsaken_Equipment:135152"
+ },
+ {
+  "command": "-forsaken-equip",
+  "trigger": "gg_trg_Forsaken_TestEquip",
+  "src": "Register_Forsaken_TestEquip:135192"
+ },
+ {
+  "command": "-gearcheck",
+  "trigger": "QuickGearDiagnostics#1195",
+  "src": "QuickGear_InitDiagnostics:135327"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139516"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139517"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139518"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139519"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139520"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139521"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139522"
+ },
+ {
+  "command": "-music",
+  "trigger": "gg_trg_Cmd_Music",
+  "src": "Register_Cmd_Music:139523"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139530"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139531"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139532"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139533"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139534"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139535"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139536"
+ },
+ {
+  "command": "-load ",
+  "trigger": "gg_trg_Cmd_Load_Code",
+  "src": "Register_Cmd_Load_Code:139537"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139543"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139544"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139545"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139546"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139547"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139548"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139549"
+ },
+ {
+  "command": "-loada",
+  "trigger": "gg_trg_Cmd_Load_Armory",
+  "src": "Register_Cmd_Load_Armory:139550"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147236"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147237"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147238"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147239"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147240"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147241"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147242"
+ },
+ {
+  "command": "Demesne",
+  "trigger": "gg_trg_Gate_Codeword_Demesne",
+  "src": "Register_Gate_Codeword_Demesne:147243"
+ },
+ {
+  "command": "-save",
+  "trigger": "udg_SaveCommandTrig#1283",
+  "src": "Save_InitCommands:150631"
+ },
+ {
+  "command": "-savef",
+  "trigger": "udg_SaveToFileTrig#1284",
+  "src": "Save_InitCommands:150640"
+ },
+ {
+  "command": "-newgameplus",
+  "trigger": "udg_NewGamePlusTrig#1286",
+  "src": "Save_InitCommands:150654"
+ },
+ {
+  "command": "-newgameminus",
+  "trigger": "udg_NewGameMinusTrig#1287",
+  "src": "Save_InitCommands:150664"
+ },
+ {
+  "command": "-loadf",
+  "trigger": "udg_LoadFileTrigger#1423",
+  "src": "Load_InitFileCommands:161634"
+ },
+ {
+  "command": "-loadx",
+  "trigger": "udg_LoadFileTrigger#1423",
+  "src": "Load_InitFileCommands:161635"
+ },
+ {
+  "command": "-spellcalculations",
+  "trigger": "command#1580",
+  "src": "SpellCalc_Register:177220"
+ },
+ {
+  "command": "-load",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188609"
+ },
+ {
+  "command": "-savepage ",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188610"
+ },
+ {
+  "command": "-newsave",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188611"
+ },
+ {
+  "command": "-newload",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188612"
+ },
+ {
+  "command": "-newcleanup",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188613"
+ },
+ {
+  "command": "-newretrycheck",
+  "trigger": "gg_trg_Forsaken_FreshLoad",
+  "src": "InitTrig_ForsakenFreshLoad:188614"
+ }
+]

@@ -1,0 +1,498 @@
+{
+ "ZSas": {
+  "name": null,
+  "base": "ZSas",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "ZSab": {
+  "name": null,
+  "base": "ZSab",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "YScd": {
+  "name": null,
+  "base": "YScd",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 1.2,
+   "dmis": 0.8
+  }
+ },
+ "YSc5": {
+  "name": null,
+  "base": "YSc5",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 10.0
+  }
+ },
+ "YSc2": {
+  "name": null,
+  "base": "YSc2",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0,
+   "dmis": 0.01
+  }
+ },
+ "YSaw": {
+  "name": null,
+  "base": "YSaw",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0,
+   "dmis": 0.01
+  }
+ },
+ "YS15": {
+  "name": null,
+  "base": "YS15",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS14": {
+  "name": null,
+  "base": "YS14",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS13": {
+  "name": null,
+  "base": "YS13",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS12": {
+  "name": null,
+  "base": "YS12",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS11": {
+  "name": null,
+  "base": "YS11",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS10": {
+  "name": null,
+  "base": "YS10",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS09": {
+  "name": null,
+  "base": "YS09",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS08": {
+  "name": null,
+  "base": "YS08",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS07": {
+  "name": null,
+  "base": "YS07",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS06": {
+  "name": null,
+  "base": "YS06",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS05": {
+  "name": null,
+  "base": "YS05",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS04": {
+  "name": null,
+  "base": "YS04",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS03": {
+  "name": null,
+  "base": "YS03",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS02": {
+  "name": null,
+  "base": "YS02",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS01": {
+  "name": null,
+  "base": "YS01",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YS00": {
+  "name": null,
+  "base": "YS00",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "YPpp": {
+  "name": null,
+  "base": "YPpp",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmis": 0.5
+  }
+ },
+ "VSvb": {
+  "name": null,
+  "base": "VSvb",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "OOsk": {
+  "name": null,
+  "base": "OOsk",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dwlk": 1
+  }
+ },
+ "NSra": {
+  "name": null,
+  "base": "NSra",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "LZth": {
+  "name": null,
+  "base": "LZth",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 3.0
+  }
+ },
+ "LSwm": {
+  "name": null,
+  "base": "LSwm",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "LSin": {
+  "name": null,
+  "base": "LSin",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "LSba": {
+  "name": null,
+  "base": "LSba",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0,
+   "dptx": "PathTextures\\8x8Default.tga"
+  }
+ },
+ "LOsk": {
+  "name": null,
+  "base": "LOsk",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dptx": ""
+  }
+ },
+ "JSr6": {
+  "name": null,
+  "base": "JSr6",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 5.0
+  }
+ },
+ "GSar": {
+  "name": null,
+  "base": "GSar",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "DSar": {
+  "name": null,
+  "base": "DSar",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "DOas": {
+  "name": null,
+  "base": "DOas",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 4.0
+  }
+ },
+ "CSra": {
+  "name": null,
+  "base": "CSra",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 25.0
+  }
+ },
+ "AOgs": {
+  "name": null,
+  "base": "AOgs",
+  "custom": false,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dmas": 3.0
+  }
+ },
+ "DW02": {
+  "name": "Waterfall Nrthn Mountain",
+  "base": "LWw0",
+  "custom": true,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dnam": "Waterfall Nrthn Mountain",
+   "dvb11": 155,
+   "dvg11": 125,
+   "dvr11": 100
+  }
+ },
+ "DB01": {
+  "name": "Banner Long Blue Flying",
+  "base": "YObb",
+  "custom": true,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "danf": 1,
+   "dflt": 1,
+   "dnam": "Banner Long Blue Flying",
+   "dshf": 1,
+   "dsmm": 1
+  }
+ },
+ "D000": {
+  "name": "Spring of Life",
+  "base": "DOas",
+  "custom": true,
+  "src": [
+   "war3map.w3d",
+   "war3mapSkin.w3d"
+  ],
+  "fields": {
+   "dfil": "buildings\\other\\FountainOfMana\\FountainOfMana.mdl",
+   "dfxr": 270.0,
+   "dmas": 5.0,
+   "dmis": 5.0,
+   "dnam": "Spring of Life",
+   "dptx": ""
+  }
+ }
+}

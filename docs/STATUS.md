@@ -52,3 +52,9 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Shared kit `src/components/wc3.tsx` in dota-wiki (Wc3Page/Panel/Tooltip/Button/IconButton/CommandCard/Gold/EditBox) + `.wc3-*` CSS in `src/styles.css`; textures in `public/fferpg/ui/`.
 - Skills page: 4x3 command card (QWER row 1, Innate slot 6, Ult slot 7, extras row 3), fixed-height tooltip (no flicker), hero bar fixed at bottom, no scroll on job change. Quests + crafting restyled, gold shown with the tooltip coin.
 - Open: Friz Quadrata may lack Vietnamese glyphs in headings (browser falls back per glyph; check); crafting page still shows the EN/VI switcher; only 21/94 quests have icons.
+
+## Done: full map extraction, stage 1 of the datamined wiki (2026-12-22)
+- `python3 -I scripts/extract_all.py` -> `data/wiki/` (files, known gaps and the prompt for the next stages: `docs/EXTRACT.md`).
+- Monster drops found: `udg_MonsterDataHash` (Trig_MonsterData_Init_1..4), index -> item through `Item_IdFromIndex`. Base 20% per kill, then slot 2/3/4 = 65/25/10% (wiki text states the same split). This closes the open "enemy drop tables" item of the crafting section, except the link to areas.
+- Binary formats: w3e v12 = 8 bytes per point (6-bit tile, 16-bit flags); both .doo files are v13 (skin id at +36).
+- Next: stage 2 (stock base data, merge id copies, join units with areas).

@@ -1,0 +1,5393 @@
+[
+ {
+  "item": "I0HX",
+  "name": "Tome of Life",
+  "src": "Trig_Boss_Drop_TomeOfLife_Actions:13700",
+  "killed": [
+   {
+    "unit": "U006_0077",
+    "name": "Necromancer",
+    "x": 12503,
+    "y": -14755,
+    "level": 25
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Drop_TomeOfLife_Actions:13701",
+  "killed": [
+   {
+    "unit": "U006_0077",
+    "name": "Necromancer",
+    "x": 12503,
+    "y": -14755,
+    "level": 25
+   }
+  ]
+ },
+ {
+  "item": "I02Y",
+  "name": "Crusher's Mace",
+  "src": "Trig_Boss_Drop_CrushersMace_Actions:13712",
+  "killed": [
+   {
+    "unit": "H00W_0079",
+    "name": "Ogre Crusher",
+    "x": 8131,
+    "y": -2513,
+    "level": 30
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Drop_CrushersMace_Actions:13713",
+  "killed": [
+   {
+    "unit": "H00W_0079",
+    "name": "Ogre Crusher",
+    "x": 8131,
+    "y": -2513,
+    "level": 30
+   }
+  ]
+ },
+ {
+  "item": "I030",
+  "name": "Fur Armor",
+  "src": "Trig_Boss_Drop_FurArmor_Actions:13724",
+  "killed": [
+   {
+    "unit": "n014_0174",
+    "name": "Centaur Genghis Khan",
+    "x": 27672,
+    "y": -18436,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Drop_FurArmor_Actions:13725",
+  "killed": [
+   {
+    "unit": "n014_0174",
+    "name": "Centaur Genghis Khan",
+    "x": 27672,
+    "y": -18436,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I00B",
+  "name": "Touph Ring",
+  "src": "Trig_Boss_OrcChieftain_Death_Actions:13769",
+  "killed": [
+   {
+    "unit": "Opgh_0169",
+    "name": "Corrupted Orc Chieftain",
+    "x": 27674,
+    "y": -21387,
+    "level": 45
+   }
+  ]
+ },
+ {
+  "item": "I027",
+  "name": "Gysahl Greens",
+  "src": "Trig_Chocobo_DeadPepper_Dig_Actions:14126",
+  "if": [
+   "(DistanceBetweenPoints(udg_TempPoint, udg_ChocoboNearestDigSpot) < 256.)",
+   "(udg_ChocoboDigSpotIndex <= 20)",
+   "(ModuloInteger(udg_ChocoboDigCount, 3) == 0)",
+   "(udg_ChocoboGreensStage <= 0)"
+  ]
+ },
+ {
+  "item": "I0KE",
+  "name": "Silkis Greens",
+  "src": "Trig_Chocobo_DeadPepper_Dig_Actions:14129",
+  "if": [
+   "(DistanceBetweenPoints(udg_TempPoint, udg_ChocoboNearestDigSpot) < 256.)",
+   "(udg_ChocoboDigSpotIndex <= 20)",
+   "(ModuloInteger(udg_ChocoboDigCount, 3) == 0)",
+   "NOT (udg_ChocoboGreensStage <= 0)",
+   "(( ModuloInteger(udg_ChocoboDigCount, $F) == 0 ) and ( udg_ChocoboGreensStage >= 2 ))"
+  ]
+ },
+ {
+  "item": "I07Q",
+  "name": "Mimett Greens",
+  "src": "Trig_Chocobo_DeadPepper_Dig_Actions:14132",
+  "if": [
+   "(DistanceBetweenPoints(udg_TempPoint, udg_ChocoboNearestDigSpot) < 256.)",
+   "(udg_ChocoboDigSpotIndex <= 20)",
+   "(ModuloInteger(udg_ChocoboDigCount, 3) == 0)",
+   "NOT (udg_ChocoboGreensStage <= 0)",
+   "NOT (( ModuloInteger(udg_ChocoboDigCount, $F) == 0 ) and ( udg_ChocoboGreensStage >= 2 ))",
+   "(( ( ModuloInteger(udg_ChocoboDigCount, $F) / 3 ) == 2 ) or ( ( ModuloInteger(udg_ChocoboDigCount, $F) / 3 ) == 3 ))"
+  ]
+ },
+ {
+  "item": "I027",
+  "name": "Gysahl Greens",
+  "src": "Trig_Chocobo_DeadPepper_Dig_Actions:14134",
+  "if": [
+   "(DistanceBetweenPoints(udg_TempPoint, udg_ChocoboNearestDigSpot) < 256.)",
+   "(udg_ChocoboDigSpotIndex <= 20)",
+   "(ModuloInteger(udg_ChocoboDigCount, 3) == 0)",
+   "NOT (udg_ChocoboGreensStage <= 0)",
+   "NOT (( ModuloInteger(udg_ChocoboDigCount, $F) == 0 ) and ( udg_ChocoboGreensStage >= 2 ))",
+   "NOT (( ( ModuloInteger(udg_ChocoboDigCount, $F) / 3 ) == 2 ) or ( ( ModuloInteger(udg_ChocoboDigCount, $F) / 3 ) == 3 ))"
+  ]
+ },
+ {
+  "item": "I07H",
+  "name": "Zeio Nut",
+  "src": "Trig_Chocobo_Drop_Nut_Actions:14252"
+ },
+ {
+  "item": "I0KE",
+  "name": "Silkis Greens",
+  "src": "Trig_Chocobo_Drop_Nut_Actions:14253"
+ },
+ {
+  "item": "I0JV",
+  "name": "Curse: Poison Wand",
+  "src": "Trig_Cuchulainn_Soul_Death_Actions:14697",
+  "killed": [
+   {
+    "unit": "U019_0253",
+    "name": "Zodiac Brave of Poison",
+    "x": 27666,
+    "y": -23141,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Cuchulainn_Soul_Death_Actions:14698",
+  "killed": [
+   {
+    "unit": "U019_0253",
+    "name": "Zodiac Brave of Poison",
+    "x": 27666,
+    "y": -23141,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Cuchulainn_Soul_Death_Actions:14700",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U019_0253",
+    "name": "Zodiac Brave of Poison",
+    "x": 27666,
+    "y": -23141,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Cuchulainn_Soul_Death_Actions:14702",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U019_0253",
+    "name": "Zodiac Brave of Poison",
+    "x": 27666,
+    "y": -23141,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Demon_Drop_Magatama_Actions:15004",
+  "if": [
+   "(udg_DemonKillCount < 5)",
+   "(ModuloInteger(udg_DemonKillCount, 2) == 0)"
+  ]
+ },
+ {
+  "item": "I0F0",
+  "name": "Magatama",
+  "src": "Trig_Demon_Drop_Magatama_Actions:15009",
+  "if": [
+   "NOT (udg_DemonKillCount < 5)"
+  ]
+ },
+ {
+  "item": "I07M",
+  "name": "Excalibur II",
+  "src": "Trig_ExcaliburII_Drop_Actions:15353",
+  "killed": [
+   {
+    "destructible": "LTcr_0019",
+    "name": "destructible LTcr_0019"
+   }
+  ]
+ },
+ {
+  "item": "I0EV",
+  "name": "Spirit Scroll",
+  "src": "Trig_Exdeath_Drop_Scroll_Actions:15399"
+ },
+ {
+  "item": "I0ZB",
+  "name": "Fix slot filler",
+  "src": "Fix_ItemSlot_Add:15856",
+  "if": [
+   "UnitItemInSlot(u, i) == null"
+  ]
+ },
+ {
+  "item": "sehr",
+  "name": "Mysterious Artifact",
+  "src": "Trig_GoblinChief_Death_Actions:17637",
+  "if": [
+   "(( udg_HashmalumStage <= 0 ) and ( IsQuestDiscovered(udg_MainQuest[20]) == false ))"
+  ]
+ },
+ {
+  "item": "I02P",
+  "name": "Dark Claw",
+  "src": "Trig_GrandVampire_Death_Actions:17732",
+  "if": [
+   "(GetRandomInt(1, 2) == 1)"
+  ],
+  "killed": [
+   {
+    "unit": "Uvng_0076",
+    "name": "Vampire",
+    "x": 10654,
+    "y": -2209,
+    "level": 45
+   }
+  ]
+ },
+ {
+  "item": "I02Q",
+  "name": "Unholy Claw",
+  "src": "Trig_GrandVampire_Death_Actions:17734",
+  "if": [
+   "NOT (GetRandomInt(1, 2) == 1)"
+  ],
+  "killed": [
+   {
+    "unit": "Uvng_0076",
+    "name": "Vampire",
+    "x": 10654,
+    "y": -2209,
+    "level": 45
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_GrandVampire_Death_Actions:17736",
+  "killed": [
+   {
+    "unit": "Uvng_0076",
+    "name": "Vampire",
+    "x": 10654,
+    "y": -2209,
+    "level": 45
+   }
+  ]
+ },
+ {
+  "item": "I004",
+  "name": "100 Gold Coins",
+  "src": "Trig_Help_Unit_Death_Drop_Actions:17885"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Hunt_Shard_Drop_Actions:18231",
+  "if": [
+   "(udg_CrystalShardCount < 3)"
+  ]
+ },
+ {
+  "item": "I06X",
+  "name": "Unique Ice Shard",
+  "src": "Trig_IceCache_Open_Actions:18346"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_IceCache_Open_Actions:18347"
+ },
+ {
+  "item": "I021",
+  "name": "1500 Gold Coins",
+  "src": "Trig_IceCache_Open_Actions:18348"
+ },
+ {
+  "item": "I07Z",
+  "name": "Zodiac Spear",
+  "src": "Trig_IceCache_Open_Actions:18350",
+  "if": [
+   "(udg_MonographDropped == false)"
+  ]
+ },
+ {
+  "item": "I024",
+  "name": "Watera Materia",
+  "src": "Trig_Item_Upgrade_Watera_Actions:18516"
+ },
+ {
+  "item": "I025",
+  "name": "Wateraga Materia",
+  "src": "Trig_Item_Upgrade_Wateraga_Actions:18525"
+ },
+ {
+  "item": "I03H",
+  "name": "Quakera Materia",
+  "src": "Trig_Item_Upgrade_Quakera_Actions:18534"
+ },
+ {
+  "item": "I03F",
+  "name": "Quakeraga Materia",
+  "src": "Trig_Item_Upgrade_Quakeraga_Actions:18543"
+ },
+ {
+  "item": "I03M",
+  "name": "Demira Materia",
+  "src": "Trig_Item_Upgrade_Demira_Actions:18552"
+ },
+ {
+  "item": "I03N",
+  "name": "Demiga Materia",
+  "src": "Trig_Item_Upgrade_Demiga_Actions:18561"
+ },
+ {
+  "item": "I07O",
+  "name": "Aerora Materia",
+  "src": "Trig_Item_Upgrade_Aerora_Actions:18570"
+ },
+ {
+  "item": "I07P",
+  "name": "Aeroga Materia",
+  "src": "Trig_Item_Upgrade_Aeroga_Actions:18579"
+ },
+ {
+  "item": "I0F1",
+  "name": "Lion Heart Bonus",
+  "src": "Trig_LionHeart_LowLifeBonus_Actions:18762"
+ },
+ {
+  "item": "I0IO",
+  "name": "Seitengrat",
+  "src": "Trig_MagicVault_Death_Actions:19472",
+  "killed": [
+   {
+    "unit": "n03M_0166",
+    "name": null,
+    "x": -640,
+    "y": -22528,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0BJ",
+  "name": "Miner's Pickaxe",
+  "src": "Trig_Mimic_Death_Loot_Actions:19715"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Mimic_Death_Loot_Actions:19716"
+ },
+ {
+  "item": "I0JS",
+  "name": "5000 Gold Coins",
+  "src": "Trig_Mimic_Death_Loot_Actions:19717"
+ },
+ {
+  "item": "rdis",
+  "name": "Bravega",
+  "src": "Trig_Mimic_Death_Loot_Actions:19719",
+  "if": [
+   "(GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "rsps",
+  "name": "Faithga",
+  "src": "Trig_Mimic_Death_Loot_Actions:19721",
+  "if": [
+   "NOT (GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Mimic_Death_Loot_Actions:19724",
+  "if": [
+   "(GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Mimic_Death_Loot_Actions:19726",
+  "if": [
+   "NOT (GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I0EK",
+  "name": "Scholar's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19875",
+  "if": [
+   "(GetDyingDestructable() == gg_dest_B001_0047)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EJ",
+  "name": "Sentinel's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19878",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "(GetDyingDestructable() == gg_dest_B001_0048)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EL",
+  "name": "Sage's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19881",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "(GetDyingDestructable() == gg_dest_B001_0049)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EF",
+  "name": "Hunter's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19884",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "(GetDyingDestructable() == gg_dest_B001_0050)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EG",
+  "name": "Traveller's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19887",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "(GetDyingDestructable() == gg_dest_B001_0051)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EH",
+  "name": "Warmage's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19890",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0051)",
+   "(GetDyingDestructable() == gg_dest_B001_0053)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EM",
+  "name": "Berserker's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19893",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0051)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0053)",
+   "(GetDyingDestructable() == gg_dest_B001_0054)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EN",
+  "name": "Dragoon's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19896",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0051)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0053)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0054)",
+   "(GetDyingDestructable() == gg_dest_B001_0055)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EO",
+  "name": "Elder's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19899",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0051)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0053)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0054)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0055)",
+   "(GetDyingDestructable() == gg_dest_B001_0056)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "I0EI",
+  "name": "Knight's Monograph",
+  "src": "Trig_Monograph_Drop_Actions:19902",
+  "if": [
+   "NOT (GetDyingDestructable() == gg_dest_B001_0047)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0048)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0049)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0050)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0051)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0053)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0054)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0055)",
+   "NOT (GetDyingDestructable() == gg_dest_B001_0056)",
+   "(GetDyingDestructable() == gg_dest_B001_0057)"
+  ],
+  "killed": [
+   {
+    "destructible": "B001_0047",
+    "name": "destructible B001_0047"
+   },
+   {
+    "destructible": "B001_0048",
+    "name": "destructible B001_0048"
+   },
+   {
+    "destructible": "B001_0049",
+    "name": "destructible B001_0049"
+   },
+   {
+    "destructible": "B001_0050",
+    "name": "destructible B001_0050"
+   },
+   {
+    "destructible": "B001_0051",
+    "name": "destructible B001_0051"
+   },
+   {
+    "destructible": "B001_0053",
+    "name": "destructible B001_0053"
+   },
+   {
+    "destructible": "B001_0054",
+    "name": "destructible B001_0054"
+   },
+   {
+    "destructible": "B001_0055",
+    "name": "destructible B001_0055"
+   },
+   {
+    "destructible": "B001_0056",
+    "name": "destructible B001_0056"
+   },
+   {
+    "destructible": "B001_0057",
+    "name": "destructible B001_0057"
+   }
+  ]
+ },
+ {
+  "item": "ciri",
+  "name": "Meta Fragment",
+  "src": "Path_Init:20529"
+ },
+ {
+  "item": "I00V",
+  "name": "Mithril Sword",
+  "src": "Trig_Sale_MithrilSword_Actions:21656"
+ },
+ {
+  "item": "I01B",
+  "name": "Mithril Axe",
+  "src": "Trig_Sale_MithrilAxe_Actions:21665"
+ },
+ {
+  "item": "I014",
+  "name": "Mithril Shield",
+  "src": "Trig_Sale_MithrilShield_Actions:21674"
+ },
+ {
+  "item": "I01R",
+  "name": "Mithril Mail",
+  "src": "Trig_Sale_MithrilMail_Actions:21683"
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Sale_MithrilHelmet_Actions:21692"
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_Sale_Nectar_Actions:21701"
+ },
+ {
+  "item": "I0FM",
+  "name": "Shimmerweed",
+  "src": "Trig_Shimmerweed_Spawn_Actions:21969"
+ },
+ {
+  "item": "I0BD",
+  "name": "Stealth Bonus",
+  "src": "Trig_Stealth_Break_OnAttack_Actions:22898",
+  "if": [
+   "(IsUnitInvisible(GetAttacker(), GetOwningPlayer(GetTriggerUnit())))"
+  ]
+ },
+ {
+  "item": "kygh",
+  "name": "Strange Key",
+  "src": "Trig_StrangeKey_Drop_Actions:23032"
+ },
+ {
+  "item": "I0FN",
+  "name": "Thunderbloom Bulb",
+  "src": "Trig_Thunderbloom_Spawn_Actions:23845"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Urn_Guardians_Count_Actions:24075",
+  "if": [
+   "(udg_GuardiansKilled >= 4)"
+  ],
+  "killed": [
+   {
+    "unit": "n014_0174",
+    "name": "Centaur Genghis Khan",
+    "x": 27672,
+    "y": -18436,
+    "level": 0
+   },
+   {
+    "unit": "U006_0077",
+    "name": "Necromancer",
+    "x": 12503,
+    "y": -14755,
+    "level": 25
+   },
+   {
+    "unit": "H00W_0079",
+    "name": "Ogre Crusher",
+    "x": 8131,
+    "y": -2513,
+    "level": 30
+   },
+   {
+    "unit": "U00J_0209",
+    "name": "Zodiac Brave of Gravity",
+    "x": -613,
+    "y": -3076,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "bzbe",
+  "name": null,
+  "src": "Trig_Vial_EmptyOnUse_Actions:24135"
+ },
+ {
+  "item": "I038",
+  "name": "Tiara of the Deep",
+  "src": "Trig_Vodyan_Death_DropTiara_Actions:24171",
+  "killed": [
+   {
+    "unit": "n023_0121",
+    "name": "Vodyan",
+    "x": 8234,
+    "y": -22943,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0K1",
+  "name": "Bag of Tricks",
+  "src": "Trig_BagOfTricks_Progress_Actions:27198",
+  "if": [
+   "(IsUnitGroupEmptyBJ(udg_BagOfTricksTargets))"
+  ]
+ },
+ {
+  "item": "I036",
+  "name": "Dark Bow",
+  "src": "Trig_Boss_DarkRanger_Death_Actions:27499",
+  "killed": [
+   {
+    "unit": "H00Y_0022",
+    "name": "Dark Ranger",
+    "x": 14478,
+    "y": -24669,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0EV",
+  "name": "Spirit Scroll",
+  "src": "Trig_Boss_DarkRanger_Death_Actions:27500",
+  "killed": [
+   {
+    "unit": "H00Y_0022",
+    "name": "Dark Ranger",
+    "x": 14478,
+    "y": -24669,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0A8",
+  "name": "Celestial Psypher",
+  "src": "Trig_Celestium_Trade_Actions:27879",
+  "if": [
+   "NOT (udg_TempBoolean == false)"
+  ]
+ },
+ {
+  "item": "I02B",
+  "name": "Crystal Ball",
+  "src": "Trig_CrystalBall_Drop_Actions:29132"
+ },
+ {
+  "item": "I02S",
+  "name": "Cursed Wand",
+  "src": "Trig_CrystalBall_Drop_Actions:29134"
+ },
+ {
+  "item": "I0EV",
+  "name": "Spirit Scroll",
+  "src": "Trig_CrystalBall_Drop_Actions:29135"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Elemental_Death_Actions:30247",
+  "if": [
+   "(GetKillingUnitBJ() != null)",
+   "NOT (GetUnitLevel(GetTriggerUnit()) <= 50)",
+   "(GetUnitPointValue(GetTriggerUnit()) == 9)",
+   "(GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I0CV",
+  "name": "10000 Gold Coins",
+  "src": "Trig_Elemental_Death_Actions:30249",
+  "if": [
+   "(GetKillingUnitBJ() != null)",
+   "NOT (GetUnitLevel(GetTriggerUnit()) <= 50)",
+   "(GetUnitPointValue(GetTriggerUnit()) == 9)",
+   "NOT (GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I021",
+  "name": "1500 Gold Coins",
+  "src": "Trig_Elemental_Death_Actions:30260",
+  "if": [
+   "(GetKillingUnitBJ() != null)",
+   "NOT (GetUnitLevel(GetTriggerUnit()) <= 50)",
+   "NOT (GetUnitPointValue(GetTriggerUnit()) == 9)"
+  ]
+ },
+ {
+  "item": "I0BK",
+  "name": "Horn of Madain Sari",
+  "src": "Trig_Elemental_Death_Actions:30265",
+  "if": [
+   "(GetKillingUnitBJ() != null)",
+   "NOT (GetUnitLevel(GetTriggerUnit()) <= 50)",
+   "(udg_ElementalKilledOnce[GetUnitPointValue(GetTriggerUnit())] == false)",
+   "(( udg_ElementalKilledOnce[2] ) and ( udg_ElementalKilledOnce[3] ) and ( udg_ElementalKilledOnce[4] ) and ( udg_ElementalKilledOnce[5] ) and ( udg_ElementalKilledOnce[6] ) and ( udg_ElementalKilledOnce[7] ) and ( udg_ElementalKilledOnce[8] ) and ( udg_ElementalKilledOnce[9] ))"
+  ]
+ },
+ {
+  "item": "I0GW",
+  "name": "Gold Fish",
+  "src": "Trig_Fishing_Catch_Actions:31111",
+  "if": [
+   "(( GetItemTypeId(udg_GatherItem[udg_TempInteger]) == 'I0FH' ) and ( (( IsQuestCompleted(udg_SideQuest[48]) ) or ( IsUnitHiddenBJ(gg_unit_H02W_0246) == false )) ))"
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Fishing_Catch_Actions:31115",
+  "if": [
+   "(( GetItemTypeId(udg_GatherItem[udg_TempInteger]) == 'I0FG' ) and ( (( udg_GilgameshDefeated == false ) or ( udg_FishedGilgamesh != null )) ))"
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_GodDragon_Death_Actions:31868"
+ },
+ {
+  "item": "I0L5",
+  "name": "Dragon Remains",
+  "src": "Trig_GodDragon_Death_Actions:31869"
+ },
+ {
+  "item": "I0KW",
+  "name": "Siphoning Staff",
+  "src": "Trig_Hunt_BlackPearl_Setup_Actions:32748"
+ },
+ {
+  "item": "I0H5",
+  "name": "Dark Energy",
+  "src": "Trig_Hunt_BlackPearl_Setup_Actions:32749"
+ },
+ {
+  "item": "I02U",
+  "name": "Helm of the Necromancer",
+  "src": "Trig_Hunt_BlackPearl_Setup_Actions:32750"
+ },
+ {
+  "item": "I0K9",
+  "name": "Vishnu Vest",
+  "src": "Trig_Hunt_BlackPearl_Setup_Actions:32751"
+ },
+ {
+  "item": "I063",
+  "name": "Charming Banner",
+  "src": "Trig_Hunt_BlackPearl_Setup_Actions:32752"
+ },
+ {
+  "item": "I0A1",
+  "name": "Magic Urn",
+  "src": "Trig_MagicUrn_Drop_Actions:34699",
+  "killed": [
+   {
+    "unit": "nmgv_0065",
+    "name": null,
+    "x": -2432,
+    "y": -4096,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0GE",
+  "name": "Curse: Death Skull",
+  "src": "Trig_MagicUrn_Boss_Death_Actions:34770",
+  "killed": [
+   {
+    "unit": "U00C_0024",
+    "name": "King of the Underworld",
+    "x": -645,
+    "y": -20370,
+    "level": 80
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_MagicUrn_Boss_Death_Actions:34771",
+  "killed": [
+   {
+    "unit": "U00C_0024",
+    "name": "King of the Underworld",
+    "x": -645,
+    "y": -20370,
+    "level": 80
+   }
+  ]
+ },
+ {
+  "item": "I062",
+  "name": "Aire Tam Enib Moc",
+  "src": "Trig_Materia_Altar_Ritual_Actions:35085"
+ },
+ {
+  "item": "I0BP",
+  "name": "Executioner Sword",
+  "src": "Trig_Nightmare_Death_Actions:36768",
+  "if": [
+   "(udg_Difficulty >= 6)"
+  ]
+ },
+ {
+  "item": "I0EQ",
+  "name": "Deathbringer",
+  "src": "Trig_Nightmare_Death_Actions:36772",
+  "if": [
+   "NOT (udg_Difficulty >= 6)",
+   "(udg_DeathbringerDropped == false)"
+  ]
+ },
+ {
+  "item": "I072",
+  "name": "Book of Death",
+  "src": "Trig_Nightmare_Death_Actions:36776"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Nightmare_Death_Actions:36777"
+ },
+ {
+  "item": "I07I",
+  "name": "Qu's Frog Head",
+  "src": "Trig_QuFrog_Death_Actions:38914",
+  "killed": [
+   {
+    "unit": "n03A_0136",
+    "name": "Qu's Frog",
+    "x": 19296,
+    "y": -4881,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0DN",
+  "name": "Genji Shield L",
+  "src": "Trig_Shadow_Hire_Actions:40107",
+  "if": [
+   "NOT (( GetUnitTypeId(GetSoldUnit()) == udg_ShadowHireOffer[udg_ShadowOfferTier] ) and ( udg_ShadowLoyalty < ( udg_TempInteger / CountPlayersInForceBJ(udg_PlayingPlayers) ) ))",
+   "(GetUnitTypeId(GetSoldUnit()) == 'n085')"
+  ]
+ },
+ {
+  "item": "I0DO",
+  "name": "Genji Mask Y",
+  "src": "Trig_Shadow_Hire_Actions:40110",
+  "if": [
+   "NOT (( GetUnitTypeId(GetSoldUnit()) == udg_ShadowHireOffer[udg_ShadowOfferTier] ) and ( udg_ShadowLoyalty < ( udg_TempInteger / CountPlayersInForceBJ(udg_PlayingPlayers) ) ))",
+   "(GetUnitTypeId(GetSoldUnit()) == 'n085')"
+  ]
+ },
+ {
+  "item": "I0DP",
+  "name": "Genji Armor D",
+  "src": "Trig_Shadow_Hire_Actions:40113",
+  "if": [
+   "NOT (( GetUnitTypeId(GetSoldUnit()) == udg_ShadowHireOffer[udg_ShadowOfferTier] ) and ( udg_ShadowLoyalty < ( udg_TempInteger / CountPlayersInForceBJ(udg_PlayingPlayers) ) ))",
+   "(GetUnitTypeId(GetSoldUnit()) == 'n085')"
+  ]
+ },
+ {
+  "item": "I0D3",
+  "name": "Memento Ring E",
+  "src": "Trig_Shadow_Hire_Actions:40116",
+  "if": [
+   "NOT (( GetUnitTypeId(GetSoldUnit()) == udg_ShadowHireOffer[udg_ShadowOfferTier] ) and ( udg_ShadowLoyalty < ( udg_TempInteger / CountPlayersInForceBJ(udg_PlayingPlayers) ) ))",
+   "(GetUnitTypeId(GetSoldUnit()) == 'n085')"
+  ]
+ },
+ {
+  "item": "I0HT",
+  "name": "Prominent Banner",
+  "src": "Trig_Ultros_Death_Actions:42553"
+ },
+ {
+  "item": "fGap",
+  "name": "Temporary bag spacer",
+  "src": "Forsaken_TransferSharedInventory:51736",
+  "if": [
+   "NOT carried != null"
+  ]
+ },
+ {
+  "item": "ciri",
+  "name": "Meta Fragment",
+  "src": "Missile_Init:52690"
+ },
+ {
+  "item": "I07R",
+  "name": "Phantom Diary Page 1",
+  "src": "Trig_PhantomDiary_Open_Actions:52796"
+ },
+ {
+  "item": "I040",
+  "name": "Phantom Diary Page 2",
+  "src": "Trig_PhantomDiary_Open_Actions:52801"
+ },
+ {
+  "item": "I0BR",
+  "name": "Phantom Diary Page 3",
+  "src": "Trig_PhantomDiary_Open_Actions:52806"
+ },
+ {
+  "item": "I0BS",
+  "name": "Phantom Diary Page 4",
+  "src": "Trig_PhantomDiary_Open_Actions:52811"
+ },
+ {
+  "item": "I0EQ",
+  "name": "Deathbringer",
+  "src": "Trig_Spawn_Gafgarion_Actions:53878"
+ },
+ {
+  "item": "I016",
+  "name": "Platinum Shield",
+  "src": "Trig_Spawn_Gafgarion_Actions:53879"
+ },
+ {
+  "item": "I01K",
+  "name": "Platinum Helmet",
+  "src": "Trig_Spawn_Gafgarion_Actions:53880"
+ },
+ {
+  "item": "I01T",
+  "name": "Platinum Mail",
+  "src": "Trig_Spawn_Gafgarion_Actions:53881"
+ },
+ {
+  "item": "I00G",
+  "name": "Armguard",
+  "src": "Trig_Spawn_Gafgarion_Actions:53882"
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_Spawn_Gafgarion_Actions:53883"
+ },
+ {
+  "item": "I0F4",
+  "name": "Longbow",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54066"
+ },
+ {
+  "item": "I0HN",
+  "name": "Onion Arrows",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54067"
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54068"
+ },
+ {
+  "item": "I01T",
+  "name": "Platinum Mail",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54069"
+ },
+ {
+  "item": "I00Q",
+  "name": "Steel Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54070"
+ },
+ {
+  "item": "pghe",
+  "name": "Hi-Potion",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54071"
+ },
+ {
+  "item": "I01D",
+  "name": "Poison Wand",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54100",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I012",
+  "name": "Round Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54101",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I01H",
+  "name": "Iron Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54102",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I01U",
+  "name": "Wizard's Robe",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54103",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I04D",
+  "name": "Leather Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54104",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "pgma",
+  "name": "Hi-Ether",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54105",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Hjai_0093, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I01F",
+  "name": "Thunder Wand",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54115"
+ },
+ {
+  "item": "I015",
+  "name": "Aegis Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54116"
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54117"
+ },
+ {
+  "item": "I01U",
+  "name": "Wizard's Robe",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54118"
+ },
+ {
+  "item": "I037",
+  "name": "Magic Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54119"
+ },
+ {
+  "item": "sman",
+  "name": "Mega Ether",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54120"
+ },
+ {
+  "item": "I00V",
+  "name": "Mithril Sword",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54170"
+ },
+ {
+  "item": "I013",
+  "name": "Iron Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54171"
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54172"
+ },
+ {
+  "item": "I01T",
+  "name": "Platinum Mail",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54173"
+ },
+ {
+  "item": "I00G",
+  "name": "Armguard",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54174"
+ },
+ {
+  "item": "I001",
+  "name": "Mega Potion",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54175"
+ },
+ {
+  "item": "I01B",
+  "name": "Mithril Axe",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54219",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I012",
+  "name": "Round Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54220",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01H",
+  "name": "Iron Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54221",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01N",
+  "name": "Reinforced Leather Armor",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54222",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I00Q",
+  "name": "Steel Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54223",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "pghe",
+  "name": "Hi-Potion",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54224",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01B",
+  "name": "Mithril Axe",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54239",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I014",
+  "name": "Mithril Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54240",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54241",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01R",
+  "name": "Mithril Mail",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54242",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I00C",
+  "name": "Blazer Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54243",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54244",
+  "if": [
+   "NOT (IsUnitInGroup(gg_unit_Ocbh_0148, udg_RecruitedAllies) == false)"
+  ]
+ },
+ {
+  "item": "I01B",
+  "name": "Mithril Axe",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54311",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "I014",
+  "name": "Mithril Shield",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54312",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "I01I",
+  "name": "Mithril Helmet",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54313",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "I01R",
+  "name": "Mithril Mail",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54314",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "I00Q",
+  "name": "Steel Gloves",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54315",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "pghe",
+  "name": "Hi-Potion",
+  "src": "Trig_Spawn_KalmDefenders_Actions:54316",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[9]))"
+  ]
+ },
+ {
+  "item": "I0E9",
+  "name": "Eiko's Flute",
+  "src": "Trig_Turks_Give_Flute_Actions:54746",
+  "if": [
+   "NOT (udg_FluteHolder == null)"
+  ]
+ },
+ {
+  "item": "I0GK",
+  "name": "Two-Handed Bonus",
+  "src": "Trig_TwoHanded_Check_Actions:54826",
+  "if": [
+   "Forsaken_TwoHandedWeapon(GetAttacker()) != null"
+  ]
+ },
+ {
+  "item": "I0C6",
+  "name": "Edgar's Drill",
+  "src": "Trig_Arena_Duel_Victory_Actions:56954",
+  "if": [
+   "(GetTriggerUnit() == udg_WarmechUnit)"
+  ]
+ },
+ {
+  "item": "I0C7",
+  "name": "Ryuujin no Ken",
+  "src": "Trig_Arena_Duel_Victory_Actions:56957",
+  "if": [
+   "NOT (GetTriggerUnit() == udg_WarmechUnit)",
+   "(GetTriggerUnit() == udg_ShinryuUnit)"
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Arena_Duel_Victory_Actions:56960"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Arena_Duel_Victory_Actions:56961"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Arena_Duel_Victory_Actions:56962"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Arena_Duel_Victory_Actions:56963"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Arena_Duel_Victory_Actions:56964"
+ },
+ {
+  "item": "I0E0",
+  "name": "Curse: Fire Wand",
+  "src": "Trig_Boss_Belias_Death_Final_Actions:58721",
+  "killed": [
+   {
+    "unit": "Uwar_0192",
+    "name": "Zodiac Brave of Fire",
+    "x": 3204,
+    "y": -16147,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Belias_Death_Final_Actions:58722",
+  "killed": [
+   {
+    "unit": "Uwar_0192",
+    "name": "Zodiac Brave of Fire",
+    "x": 3204,
+    "y": -16147,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Belias_Death_Final_Actions:58724",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "Uwar_0192",
+    "name": "Zodiac Brave of Fire",
+    "x": 3204,
+    "y": -16147,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Belias_Death_Final_Actions:58726",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "Uwar_0192",
+    "name": "Zodiac Brave of Fire",
+    "x": 3204,
+    "y": -16147,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0H5",
+  "name": "Dark Energy",
+  "src": "Trig_Boss_BlackDevil_Summon_Actions:58819"
+ },
+ {
+  "item": "I0H5",
+  "name": "Dark Energy",
+  "src": "Trig_Boss_BlackDevil_Summon_Actions:58820"
+ },
+ {
+  "item": "I0BM",
+  "name": "Gravity Staff",
+  "src": "Trig_Boss_BlackDevil_Death_Actions:58869"
+ },
+ {
+  "item": "I0GA",
+  "name": "Final Wand",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58975"
+ },
+ {
+  "item": "I0HZ",
+  "name": "Tome of Time",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58976"
+ },
+ {
+  "item": "I069",
+  "name": "Circlet",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58977"
+ },
+ {
+  "item": "I07X",
+  "name": "Robe of Lords",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58978"
+ },
+ {
+  "item": "I037",
+  "name": "Magic Gloves",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58979"
+ },
+ {
+  "item": "I02X",
+  "name": "Greater Nectar",
+  "src": "Trig_Boss_DarkFact_Summon_Actions:58980"
+ },
+ {
+  "item": "I0GA",
+  "name": "Final Wand",
+  "src": "Trig_Boss_DarkFact_Death_Actions:59032"
+ },
+ {
+  "item": "I0G5",
+  "name": "Masakados",
+  "src": "Trig_Boss_DemiFiend_Death_Actions:59782",
+  "if": [
+   "(CountPlayersInForceBJ(udg_PlayingPlayers) == 1)"
+  ]
+ },
+ {
+  "item": "I0G5",
+  "name": "Masakados",
+  "src": "Trig_Boss_DemiFiend_Death_Actions:59789",
+  "if": [
+   "NOT (CountPlayersInForceBJ(udg_PlayingPlayers) == 1)"
+  ]
+ },
+ {
+  "item": "I02S",
+  "name": "Cursed Wand",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60091",
+  "if": [
+   "(udg_EchelePhase == 1)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02T",
+  "name": "Unholy Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60092",
+  "if": [
+   "(udg_EchelePhase == 1)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FC",
+  "name": "Enchanted Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60093",
+  "if": [
+   "(udg_EchelePhase == 1)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01V",
+  "name": "Magician's Robe",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60094",
+  "if": [
+   "(udg_EchelePhase == 1)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I00F",
+  "name": "Jade Collar",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60095",
+  "if": [
+   "(udg_EchelePhase == 1)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I033",
+  "name": "Trident",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60104",
+  "if": [
+   "(udg_EchelePhase == 2)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I016",
+  "name": "Platinum Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60105",
+  "if": [
+   "(udg_EchelePhase == 2)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FB",
+  "name": "Serpent Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60106",
+  "if": [
+   "(udg_EchelePhase == 2)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01S",
+  "name": "Shimmering Mail",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60107",
+  "if": [
+   "(udg_EchelePhase == 2)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I00P",
+  "name": "Greater Ring of Power",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60108",
+  "if": [
+   "(udg_EchelePhase == 2)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02S",
+  "name": "Cursed Wand",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60117",
+  "if": [
+   "(udg_EchelePhase == 3)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I016",
+  "name": "Platinum Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60118",
+  "if": [
+   "(udg_EchelePhase == 3)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02Z",
+  "name": "Barbarian's Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60119",
+  "if": [
+   "(udg_EchelePhase == 3)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01S",
+  "name": "Shimmering Mail",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60120",
+  "if": [
+   "(udg_EchelePhase == 3)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02W",
+  "name": "Necklace of the Sorcerer",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60121",
+  "if": [
+   "(udg_EchelePhase == 3)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F3",
+  "name": "Mjolnir",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60130",
+  "if": [
+   "(udg_EchelePhase == 4)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02T",
+  "name": "Unholy Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60131",
+  "if": [
+   "(udg_EchelePhase == 4)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01J",
+  "name": "Diamond Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60132",
+  "if": [
+   "(udg_EchelePhase == 4)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01P",
+  "name": "Grandmasterwork Leather",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60133",
+  "if": [
+   "(udg_EchelePhase == 4)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0GJ",
+  "name": "Stopwatch",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60134",
+  "if": [
+   "(udg_EchelePhase == 4)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F2",
+  "name": "Icebrand",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60143",
+  "if": [
+   "(udg_EchelePhase == 5)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I03A",
+  "name": "Frost Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60144",
+  "if": [
+   "(udg_EchelePhase == 5)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FC",
+  "name": "Enchanted Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60145",
+  "if": [
+   "(udg_EchelePhase == 5)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01S",
+  "name": "Shimmering Mail",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60146",
+  "if": [
+   "(udg_EchelePhase == 5)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FX",
+  "name": "Orb of Frost",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60147",
+  "if": [
+   "(udg_EchelePhase == 5)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F6",
+  "name": "Wildfire Spear",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60156",
+  "if": [
+   "(udg_EchelePhase == 6)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FA",
+  "name": "Flame Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60157",
+  "if": [
+   "(udg_EchelePhase == 6)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FC",
+  "name": "Enchanted Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60158",
+  "if": [
+   "(udg_EchelePhase == 6)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01V",
+  "name": "Magician's Robe",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60159",
+  "if": [
+   "(udg_EchelePhase == 6)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I04D",
+  "name": "Leather Gloves",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60160",
+  "if": [
+   "(udg_EchelePhase == 6)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I00O",
+  "name": "Fel Axe",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60169",
+  "if": [
+   "(udg_EchelePhase == 7)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02T",
+  "name": "Unholy Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60170",
+  "if": [
+   "(udg_EchelePhase == 7)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02Z",
+  "name": "Barbarian's Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60171",
+  "if": [
+   "(udg_EchelePhase == 7)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I05G",
+  "name": "Gaia Gear",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60172",
+  "if": [
+   "(udg_EchelePhase == 7)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I00I",
+  "name": "Germinas Boots",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60173",
+  "if": [
+   "(udg_EchelePhase == 7)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I04E",
+  "name": "Doom Mace",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60182",
+  "if": [
+   "(udg_EchelePhase == 8)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02T",
+  "name": "Unholy Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60183",
+  "if": [
+   "(udg_EchelePhase == 8)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02Z",
+  "name": "Barbarian's Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60184",
+  "if": [
+   "(udg_EchelePhase == 8)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I030",
+  "name": "Fur Armor",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60185",
+  "if": [
+   "(udg_EchelePhase == 8)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I04M",
+  "name": "Stalwart Collar",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60186",
+  "if": [
+   "(udg_EchelePhase == 8)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0H5",
+  "name": "Dark Energy",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60195",
+  "if": [
+   "(udg_EchelePhase == 9)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02S",
+  "name": "Cursed Wand",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60196",
+  "if": [
+   "(udg_EchelePhase == 9)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02Z",
+  "name": "Barbarian's Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60197",
+  "if": [
+   "(udg_EchelePhase == 9)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01P",
+  "name": "Grandmasterwork Leather",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60198",
+  "if": [
+   "(udg_EchelePhase == 9)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I063",
+  "name": "Charming Banner",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60199",
+  "if": [
+   "(udg_EchelePhase == 9)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I04E",
+  "name": "Doom Mace",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60208",
+  "if": [
+   "(udg_EchelePhase == $A)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I014",
+  "name": "Mithril Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60209",
+  "if": [
+   "(udg_EchelePhase == $A)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FC",
+  "name": "Enchanted Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60210",
+  "if": [
+   "(udg_EchelePhase == $A)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01S",
+  "name": "Shimmering Mail",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60211",
+  "if": [
+   "(udg_EchelePhase == $A)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I031",
+  "name": "Crusher's Collar",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60212",
+  "if": [
+   "(udg_EchelePhase == $A)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F8",
+  "name": "Ame-no-Murakumo",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60221",
+  "if": [
+   "(udg_EchelePhase == $B)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F8",
+  "name": "Ame-no-Murakumo",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60222",
+  "if": [
+   "(udg_EchelePhase == $B)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0FC",
+  "name": "Enchanted Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60223",
+  "if": [
+   "(udg_EchelePhase == $B)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0F9",
+  "name": "Windbreaker",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60224",
+  "if": [
+   "(udg_EchelePhase == $B)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I063",
+  "name": "Charming Banner",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60225",
+  "if": [
+   "(udg_EchelePhase == $B)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0IN",
+  "name": "Holy Energy",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60234",
+  "if": [
+   "(udg_EchelePhase == $C)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0I5",
+  "name": "Tome of Crippling",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60235",
+  "if": [
+   "(udg_EchelePhase == $C)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I02U",
+  "name": "Helm of the Necromancer",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60236",
+  "if": [
+   "(udg_EchelePhase == $C)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I01Y",
+  "name": "Genji Armor",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60237",
+  "if": [
+   "(udg_EchelePhase == $C)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I00H",
+  "name": "Griever",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60238",
+  "if": [
+   "(udg_EchelePhase == $C)",
+   "(udg_BossDefeated[udg_EchelePhase])"
+  ]
+ },
+ {
+  "item": "I0LP",
+  "name": "True Ice Axe",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60259",
+  "if": [
+   "(udg_EchelePhase >= $D)"
+  ]
+ },
+ {
+  "item": "I03A",
+  "name": "Frost Shield",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60260",
+  "if": [
+   "(udg_EchelePhase >= $D)"
+  ]
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60262",
+  "if": [
+   "(udg_EchelePhase >= $D)",
+   "(IsQuestDiscovered(udg_MainQuest[20]))"
+  ]
+ },
+ {
+  "item": "I0E5",
+  "name": "Maximillian",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60263",
+  "if": [
+   "(udg_EchelePhase >= $D)",
+   "(IsQuestDiscovered(udg_MainQuest[20]))"
+  ]
+ },
+ {
+  "item": "I02Z",
+  "name": "Barbarian's Helmet",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60276",
+  "if": [
+   "(udg_EchelePhase >= $D)",
+   "NOT (IsQuestDiscovered(udg_MainQuest[20]))"
+  ]
+ },
+ {
+  "item": "I01P",
+  "name": "Grandmasterwork Leather",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60277",
+  "if": [
+   "(udg_EchelePhase >= $D)",
+   "NOT (IsQuestDiscovered(udg_MainQuest[20]))"
+  ]
+ },
+ {
+  "item": "I00J",
+  "name": "Chimes of Piercing",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60279",
+  "if": [
+   "(udg_EchelePhase >= $D)"
+  ]
+ },
+ {
+  "item": "I02X",
+  "name": "Greater Nectar",
+  "src": "Trig_Boss_Echele_SpawnForm_Actions:60280",
+  "if": [
+   "(udg_EchelePhase >= $D)"
+  ]
+ },
+ {
+  "item": "I011",
+  "name": "Excalibur",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60680"
+ },
+ {
+  "item": "I0DN",
+  "name": "Genji Shield L",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60681"
+ },
+ {
+  "item": "I0DO",
+  "name": "Genji Mask Y",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60682"
+ },
+ {
+  "item": "I0DP",
+  "name": "Genji Armor D",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60683"
+ },
+ {
+  "item": "I00G",
+  "name": "Armguard",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60684"
+ },
+ {
+  "item": "sror",
+  "name": "Spirit of Lowtown",
+  "src": "Trig_Boss_Gilgamesh_Summon_Actions:60685"
+ },
+ {
+  "item": "sror",
+  "name": "Spirit of Lowtown",
+  "src": "Trig_Boss_Gilgamesh_NextSword_Actions:60749"
+ },
+ {
+  "item": "I0HD",
+  "name": "Explosion Sword",
+  "src": "Trig_Boss_Gilgamesh_NextSword_Actions:60753",
+  "if": [
+   "(udg_GilgameshSwordStage == 1)"
+  ]
+ },
+ {
+  "item": "I0HE",
+  "name": "Sanguine Sword",
+  "src": "Trig_Boss_Gilgamesh_NextSword_Actions:60757",
+  "if": [
+   "NOT (udg_GilgameshSwordStage == 1)",
+   "(udg_GilgameshSwordStage == 2)"
+  ]
+ },
+ {
+  "item": "I0HF",
+  "name": "Demi Sword",
+  "src": "Trig_Boss_Gilgamesh_NextSword_Actions:60761",
+  "if": [
+   "NOT (udg_GilgameshSwordStage == 1)",
+   "NOT (udg_GilgameshSwordStage == 2)",
+   "(udg_GilgameshSwordStage == 3)"
+  ]
+ },
+ {
+  "item": "I0HG",
+  "name": "Joker Sword",
+  "src": "Trig_Boss_Gilgamesh_NextSword_Actions:60764",
+  "if": [
+   "NOT (udg_GilgameshSwordStage == 1)",
+   "NOT (udg_GilgameshSwordStage == 2)",
+   "NOT (udg_GilgameshSwordStage == 3)"
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60862"
+ },
+ {
+  "item": "I07B",
+  "name": "Samurai's Amulet",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60863"
+ },
+ {
+  "item": "I0DT",
+  "name": "Curse: Masamune",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60864"
+ },
+ {
+  "item": "I0B0",
+  "name": "Genji Gloves",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60865"
+ },
+ {
+  "item": "I01Y",
+  "name": "Genji Armor",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60867",
+  "if": [
+   "(GetRandomInt(1, 3) <= 2)"
+  ]
+ },
+ {
+  "item": "I0BU",
+  "name": "Genji Shield",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60869",
+  "if": [
+   "(GetRandomInt(1, 3) <= 2)",
+   "(GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I0AA",
+  "name": "Genji Mask",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60871",
+  "if": [
+   "(GetRandomInt(1, 3) <= 2)",
+   "NOT (GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I0BU",
+  "name": "Genji Shield",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60874",
+  "if": [
+   "NOT (GetRandomInt(1, 3) <= 2)"
+  ]
+ },
+ {
+  "item": "I0AA",
+  "name": "Genji Mask",
+  "src": "Trig_Boss_Gilgamesh_Death_Actions:60875",
+  "if": [
+   "NOT (GetRandomInt(1, 3) <= 2)"
+  ]
+ },
+ {
+  "item": "I03P",
+  "name": "Megalixir",
+  "src": "Trig_Boss_Judges_Summon_ActivateJudge:60956"
+ },
+ {
+  "item": "I0D6",
+  "name": "Innocence",
+  "src": "Trig_Boss_Judges_Summon_Actions:60982"
+ },
+ {
+  "item": "I0D7",
+  "name": "Guilt",
+  "src": "Trig_Boss_Judges_Summon_Actions:60983"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Summon_Actions:60984"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Boss_Judges_Summon_Actions:60985"
+ },
+ {
+  "item": "I08R",
+  "name": "Pocket of Chemist's Elixirs",
+  "src": "Trig_Boss_Judges_Summon_Actions:60986"
+ },
+ {
+  "item": "I0D8",
+  "name": "Nethicite Blade",
+  "src": "Trig_Boss_Judges_Summon_Actions:60998"
+ },
+ {
+  "item": "I0D9",
+  "name": "Kiltias Slayer",
+  "src": "Trig_Boss_Judges_Summon_Actions:60999"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Summon_Actions:61000"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Boss_Judges_Summon_Actions:61001"
+ },
+ {
+  "item": "I0DR",
+  "name": "Cameo Belt",
+  "src": "Trig_Boss_Judges_Summon_Actions:61002"
+ },
+ {
+  "item": "I0DD",
+  "name": "Archadian Axe",
+  "src": "Trig_Boss_Judges_Summon_Actions:61014"
+ },
+ {
+  "item": "I0DC",
+  "name": "Halberd of Truth",
+  "src": "Trig_Boss_Judges_Summon_Actions:61015"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Summon_Actions:61016"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Boss_Judges_Summon_Actions:61017"
+ },
+ {
+  "item": "I08R",
+  "name": "Pocket of Chemist's Elixirs",
+  "src": "Trig_Boss_Judges_Summon_Actions:61018"
+ },
+ {
+  "item": "I0DA",
+  "name": "Treacherous Sword",
+  "src": "Trig_Boss_Judges_Summon_Actions:61032"
+ },
+ {
+  "item": "I0DB",
+  "name": "Razor Fan",
+  "src": "Trig_Boss_Judges_Summon_Actions:61033"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Summon_Actions:61034"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Boss_Judges_Summon_Actions:61035"
+ },
+ {
+  "item": "I0EP",
+  "name": "Pocket of Elixirs",
+  "src": "Trig_Boss_Judges_Summon_Actions:61036"
+ },
+ {
+  "item": "I0DE",
+  "name": "Staff of Justice",
+  "src": "Trig_Boss_Judges_Summon_Actions:61048"
+ },
+ {
+  "item": "I0DF",
+  "name": "Final Sentence",
+  "src": "Trig_Boss_Judges_Summon_Actions:61049"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Summon_Actions:61050"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Boss_Judges_Summon_Actions:61051"
+ },
+ {
+  "item": "I08R",
+  "name": "Pocket of Chemist's Elixirs",
+  "src": "Trig_Boss_Judges_Summon_Actions:61052"
+ },
+ {
+  "item": "I03P",
+  "name": "Megalixir",
+  "src": "Trig_Boss_Judges_Death_Actions:61346"
+ },
+ {
+  "item": "I0D4",
+  "name": "Helm of Divine Judgement",
+  "src": "Trig_Boss_Judges_Death_Actions:61381",
+  "if": [
+   "NOT (IsUnitGroupEmptyBJ(udg_JudgeGroup) == false)"
+  ]
+ },
+ {
+  "item": "I0IM",
+  "name": "Winter Key",
+  "src": "Trig_Boss_Mateus_Death_Actions:61770",
+  "if": [
+   "(GetUnitAbilityLevelSwapped('A0MS', GetTriggerUnit()) <= 0)"
+  ],
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0E1",
+  "name": "Curse: Ice Wand",
+  "src": "Trig_Boss_Mateus_Death_Actions:61773",
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Mateus_Death_Actions:61774",
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Mateus_Death_Actions:61776",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Mateus_Death_Actions:61778",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0E1",
+  "name": "Curse: Ice Wand",
+  "src": "Trig_Boss_Mateus_Death_Final_Actions:61838",
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Mateus_Death_Final_Actions:61839",
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Mateus_Death_Final_Actions:61841",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Mateus_Death_Final_Actions:61843",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00L_0207",
+    "name": "Zodiac Brave of Ice",
+    "x": 20888,
+    "y": 2966,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I03P",
+  "name": "Megalixir",
+  "src": "Trig_Boss_Odin_Death_Actions:62050",
+  "killed": [
+   {
+    "unit": "H01M_0071",
+    "name": "Northern God",
+    "x": 2095,
+    "y": 1928,
+    "level": 99
+   }
+  ]
+ },
+ {
+  "item": "I04A",
+  "name": "Sleipnir",
+  "src": "Trig_Boss_Odin_Death_Actions:62053",
+  "if": [
+   "(CountPlayersInForceBJ(udg_PlayingPlayers) == 1)"
+  ],
+  "killed": [
+   {
+    "unit": "H01M_0071",
+    "name": "Northern God",
+    "x": 2095,
+    "y": 1928,
+    "level": 99
+   }
+  ]
+ },
+ {
+  "item": "I04A",
+  "name": "Sleipnir",
+  "src": "Trig_Boss_Odin_Death_Actions:62060",
+  "if": [
+   "NOT (CountPlayersInForceBJ(udg_PlayingPlayers) == 1)"
+  ],
+  "killed": [
+   {
+    "unit": "H01M_0071",
+    "name": "Northern God",
+    "x": 2095,
+    "y": 1928,
+    "level": 99
+   }
+  ]
+ },
+ {
+  "item": "I0G6",
+  "name": "Force of Nature",
+  "src": "Trig_Boss_Ozma_Death_Actions:62415"
+ },
+ {
+  "item": "I0H3",
+  "name": "Left Arm",
+  "src": "Trig_Boss_Penance_Summon_Actions:62530"
+ },
+ {
+  "item": "I0H4",
+  "name": "Right Arm",
+  "src": "Trig_Boss_Penance_Summon_Actions:62531"
+ },
+ {
+  "item": "I0E5",
+  "name": "Maximillian",
+  "src": "Trig_Boss_Penance_Death_Actions:62878"
+ },
+ {
+  "item": "I0I9",
+  "name": "Shimmering Pendant",
+  "src": "Trig_Dana_Death_Actions:63775",
+  "if": [
+   "(udg_DanaQuestStage == 5)"
+  ],
+  "killed": [
+   {
+    "unit": "n0BN_0171",
+    "name": "Dana",
+    "x": 4088,
+    "y": -22244,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0G7",
+  "name": "Omni Gem",
+  "src": "Trig_DarkEden_Death_Actions:64484",
+  "killed": [
+   {
+    "unit": "N02Z_0031",
+    "name": "Dark Eidolon",
+    "x": 17761,
+    "y": -1187,
+    "level": 96
+   }
+  ]
+ },
+ {
+  "item": "I0KP",
+  "name": "Letter from Mid",
+  "src": "Trig_Epilogue_Kalm_Actions:66623"
+ },
+ {
+  "item": "I0I9",
+  "name": "Shimmering Pendant",
+  "src": "Trig_Epilogue_Dana_Actions:66878"
+ },
+ {
+  "item": "I0KA",
+  "name": "Firefly",
+  "src": "Trig_Firefly_Drops_Actions:67447",
+  "if": [
+   "(udg_FireflyDestCount >= 16)"
+  ],
+  "killed": [
+   {
+    "destructible": "LTbx_0008",
+    "name": "destructible LTbx_0008"
+   },
+   {
+    "destructible": "LTbx_0017",
+    "name": "destructible LTbx_0017"
+   },
+   {
+    "destructible": "LTcr_0002",
+    "name": "destructible LTcr_0002"
+   },
+   {
+    "destructible": "LTcr_0003",
+    "name": "destructible LTcr_0003"
+   },
+   {
+    "destructible": "LTbx_0004",
+    "name": "destructible LTbx_0004"
+   },
+   {
+    "destructible": "LTbs_0060",
+    "name": "destructible LTbs_0060"
+   },
+   {
+    "destructible": "LTcr_0062",
+    "name": "destructible LTcr_0062"
+   },
+   {
+    "destructible": "LTcr_0061",
+    "name": "destructible LTcr_0061"
+   },
+   {
+    "destructible": "LTbs_0006",
+    "name": "destructible LTbs_0006"
+   },
+   {
+    "destructible": "LTbs_0063",
+    "name": "destructible LTbs_0063"
+   },
+   {
+    "destructible": "LTcr_0064",
+    "name": "destructible LTcr_0064"
+   },
+   {
+    "destructible": "LTcr_0065",
+    "name": "destructible LTcr_0065"
+   },
+   {
+    "destructible": "LTbr_0009",
+    "name": "destructible LTbr_0009"
+   },
+   {
+    "destructible": "LTbx_0015",
+    "name": "destructible LTbx_0015"
+   },
+   {
+    "destructible": "LTcr_0066",
+    "name": "destructible LTcr_0066"
+   },
+   {
+    "destructible": "LTcr_0067",
+    "name": "destructible LTcr_0067"
+   }
+  ]
+ },
+ {
+  "item": "I0KA",
+  "name": "Firefly",
+  "src": "Trig_Firefly_Drops_Actions:67453",
+  "if": [
+   "NOT (udg_FireflyDestCount >= 16)",
+   "(( ModuloInteger(udg_FireflyDestCount, 2) == 0 ) and ( CountPlayersInForceBJ(udg_PlayingPlayers) >= ( 9 - ( udg_FireflyDestCount / 2 ) ) ))"
+  ],
+  "killed": [
+   {
+    "destructible": "LTbx_0008",
+    "name": "destructible LTbx_0008"
+   },
+   {
+    "destructible": "LTbx_0017",
+    "name": "destructible LTbx_0017"
+   },
+   {
+    "destructible": "LTcr_0002",
+    "name": "destructible LTcr_0002"
+   },
+   {
+    "destructible": "LTcr_0003",
+    "name": "destructible LTcr_0003"
+   },
+   {
+    "destructible": "LTbx_0004",
+    "name": "destructible LTbx_0004"
+   },
+   {
+    "destructible": "LTbs_0060",
+    "name": "destructible LTbs_0060"
+   },
+   {
+    "destructible": "LTcr_0062",
+    "name": "destructible LTcr_0062"
+   },
+   {
+    "destructible": "LTcr_0061",
+    "name": "destructible LTcr_0061"
+   },
+   {
+    "destructible": "LTbs_0006",
+    "name": "destructible LTbs_0006"
+   },
+   {
+    "destructible": "LTbs_0063",
+    "name": "destructible LTbs_0063"
+   },
+   {
+    "destructible": "LTcr_0064",
+    "name": "destructible LTcr_0064"
+   },
+   {
+    "destructible": "LTcr_0065",
+    "name": "destructible LTcr_0065"
+   },
+   {
+    "destructible": "LTbr_0009",
+    "name": "destructible LTbr_0009"
+   },
+   {
+    "destructible": "LTbx_0015",
+    "name": "destructible LTbx_0015"
+   },
+   {
+    "destructible": "LTcr_0066",
+    "name": "destructible LTcr_0066"
+   },
+   {
+    "destructible": "LTcr_0067",
+    "name": "destructible LTcr_0067"
+   }
+  ]
+ },
+ {
+  "item": "rspl",
+  "name": "Growth",
+  "src": "Trig_Food_Effects_Actions:67627",
+  "if": [
+   "else if ( l_spellId == 'A168' )"
+  ]
+ },
+ {
+  "item": "I00M",
+  "name": "Poison Spear",
+  "src": "Trig_Loot_Cuchulainn_EyeDrop_Actions:77095"
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Loot_Cuchulainn_EyeDrop_Actions:77097",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Loot_Cuchulainn_EyeDrop_Actions:77099",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ]
+ },
+ {
+  "item": "gmfr",
+  "name": "Eye of Jenova",
+  "src": "Trig_Loot_Cuchulainn_EyeDrop_Actions:77101"
+ },
+ {
+  "item": "iC20",
+  "name": "Shadow Double proxy wand",
+  "src": "C20_ShadowCopy:85943"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Oversoul_OnMonsterDeath_Actions:87347",
+  "if": [
+   "(LoadIntegerBJ(1, udg_DropTempInt, udg_MonsterDataHash) > 0)",
+   "(GetUnitAbilityLevelSwapped('A134', GetTriggerUnit()) > 0)",
+   "(GetRandomInt(1, 2) == 1)"
+  ]
+ },
+ {
+  "item": "I042",
+  "name": "Engineering Advice",
+  "src": "Trig_Quest_Engineer_GetAdvice_Actions:88012"
+ },
+ {
+  "item": "I0IM",
+  "name": "Winter Key",
+  "src": "Trig_Steal_Cast_Actions:89872",
+  "if": [
+   "(( GetSpellTargetUnit() == gg_unit_U00L_0207 ) and ( GetUnitAbilityLevelSwapped('A0MS', GetSpellTargetUnit()) <= 0 ))"
+  ]
+ },
+ {
+  "item": "I07F",
+  "name": "Luchil Nut",
+  "src": "Trig_Arena_BuyPrize_Actions:91043",
+  "if": [
+   "NOT (udg_BattlePoints[GetConvertedPlayerId(GetOwningPlayer(GetBuyingUnit()))] < R2I(GetItemLifeBJ(GetSoldItem())))",
+   "(udg_BattlePoints[0] == 0)"
+  ]
+ },
+ {
+  "item": "I0E8",
+  "name": "Magus Rod",
+  "src": "Trig_Boss_Chaos_Death_Actions:93196",
+  "killed": [
+   {
+    "unit": "U00O_0191",
+    "name": "Zodiac Brave of Wind",
+    "x": 16408,
+    "y": -26656,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Chaos_Death_Actions:93197",
+  "killed": [
+   {
+    "unit": "U00O_0191",
+    "name": "Zodiac Brave of Wind",
+    "x": 16408,
+    "y": -26656,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Chaos_Death_Actions:93199",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00O_0191",
+    "name": "Zodiac Brave of Wind",
+    "x": 16408,
+    "y": -26656,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Chaos_Death_Actions:93201",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00O_0191",
+    "name": "Zodiac Brave of Wind",
+    "x": 16408,
+    "y": -26656,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I02U",
+  "name": "Helm of the Necromancer",
+  "src": "Trig_Boss_Exodus_Death_Actions:93309",
+  "killed": [
+   {
+    "unit": "U00K_0208",
+    "name": "Zodiac Brave of Aether",
+    "x": 8428,
+    "y": -16366,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Exodus_Death_Actions:93310",
+  "killed": [
+   {
+    "unit": "U00K_0208",
+    "name": "Zodiac Brave of Aether",
+    "x": 8428,
+    "y": -16366,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Exodus_Death_Actions:93312",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00K_0208",
+    "name": "Zodiac Brave of Aether",
+    "x": 8428,
+    "y": -16366,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Exodus_Death_Actions:93314",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00K_0208",
+    "name": "Zodiac Brave of Aether",
+    "x": 8428,
+    "y": -16366,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0KY",
+  "name": "Serpent Rod",
+  "src": "Trig_Boss_Famfrit_Death_Actions:93409",
+  "killed": [
+   {
+    "unit": "U00N_0205",
+    "name": "Zodiac Brave of Water",
+    "x": 7400,
+    "y": -19474,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Famfrit_Death_Actions:93410",
+  "killed": [
+   {
+    "unit": "U00N_0205",
+    "name": "Zodiac Brave of Water",
+    "x": 7400,
+    "y": -19474,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Famfrit_Death_Actions:93412",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00N_0205",
+    "name": "Zodiac Brave of Water",
+    "x": 7400,
+    "y": -19474,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Famfrit_Death_Actions:93414",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00N_0205",
+    "name": "Zodiac Brave of Water",
+    "x": 7400,
+    "y": -19474,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I08B",
+  "name": "Serpent Gem",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93533",
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93534",
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93535",
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93536",
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I0D5",
+  "name": "Judge's Helm",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93538",
+  "if": [
+   "(IsQuestCompleted(udg_MainQuest[20]))"
+  ],
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I01L",
+  "name": "Grand Helmet",
+  "src": "Trig_Boss_GodDragon_Death_Actions:93543",
+  "if": [
+   "NOT (IsQuestCompleted(udg_MainQuest[20]))"
+  ],
+  "killed": [
+   {
+    "unit": "U00H_0211",
+    "name": "Zodiac Brave of Darkness",
+    "x": -2566,
+    "y": -22828,
+    "level": 90
+   }
+  ]
+ },
+ {
+  "item": "I0KZ",
+  "name": "Gaya's Rod",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93886",
+  "if": [
+   "(udg_CinematicsDisabled == false)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93887",
+  "if": [
+   "(udg_CinematicsDisabled == false)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93889",
+  "if": [
+   "(udg_CinematicsDisabled == false)",
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93891",
+  "if": [
+   "(udg_CinematicsDisabled == false)",
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0KZ",
+  "name": "Gaya's Rod",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93905",
+  "if": [
+   "NOT (udg_CinematicsDisabled == false)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93906",
+  "if": [
+   "NOT (udg_CinematicsDisabled == false)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93908",
+  "if": [
+   "NOT (udg_CinematicsDisabled == false)",
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Hashmalum_Death_Final_Actions:93910",
+  "if": [
+   "NOT (udg_CinematicsDisabled == false)",
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "E002_0075",
+    "name": "Zodiac Brave of Earth",
+    "x": 27220,
+    "y": -6113,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0KW",
+  "name": "Siphoning Staff",
+  "src": "Trig_Boss_Lilith_Death_Actions:94011",
+  "killed": [
+   {
+    "unit": "e009_0118",
+    "name": "Shadow Queen Lilith",
+    "x": 6181,
+    "y": -14923,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0KC",
+  "name": "Rosetta Stone",
+  "src": "Trig_Boss_Shemhazai_Death_Actions:94102",
+  "killed": [
+   {
+    "unit": "U00I_0210",
+    "name": "Zodiac Brave of Soul",
+    "x": 27378,
+    "y": -22169,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Shemhazai_Death_Actions:94103",
+  "killed": [
+   {
+    "unit": "U00I_0210",
+    "name": "Zodiac Brave of Soul",
+    "x": 27378,
+    "y": -22169,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Shemhazai_Death_Actions:94105",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00I_0210",
+    "name": "Zodiac Brave of Soul",
+    "x": 27378,
+    "y": -22169,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Shemhazai_Death_Actions:94107",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00I_0210",
+    "name": "Zodiac Brave of Soul",
+    "x": 27378,
+    "y": -22169,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0D5",
+  "name": "Judge's Helm",
+  "src": "Trig_Boss_Ultima_Death_Actions:94236",
+  "killed": [
+   {
+    "unit": "U00F_0221",
+    "name": "Zodiac Brave of Holy",
+    "x": 5894,
+    "y": -15781,
+    "level": 75
+   }
+  ]
+ },
+ {
+  "item": "I0I3",
+  "name": "Holy Book of Galbados",
+  "src": "Trig_Boss_Ultima_Death_Actions:94238",
+  "killed": [
+   {
+    "unit": "U00F_0221",
+    "name": "Zodiac Brave of Holy",
+    "x": 5894,
+    "y": -15781,
+    "level": 75
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Ultima_Death_Actions:94239",
+  "killed": [
+   {
+    "unit": "U00F_0221",
+    "name": "Zodiac Brave of Holy",
+    "x": 5894,
+    "y": -15781,
+    "level": 75
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Ultima_Death_Actions:94240",
+  "killed": [
+   {
+    "unit": "U00F_0221",
+    "name": "Zodiac Brave of Holy",
+    "x": 5894,
+    "y": -15781,
+    "level": 75
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Ultima_Death_Actions:94241",
+  "killed": [
+   {
+    "unit": "U00F_0221",
+    "name": "Zodiac Brave of Holy",
+    "x": 5894,
+    "y": -15781,
+    "level": 75
+   }
+  ]
+ },
+ {
+  "item": "I039",
+  "name": "Death Skull",
+  "src": "Trig_Boss_Zalera_Death_Actions:94431",
+  "killed": [
+   {
+    "unit": "U000_0248",
+    "name": "Zodiac Brave of Death",
+    "x": 1306,
+    "y": -16200,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Boss_Zalera_Death_Actions:94432",
+  "killed": [
+   {
+    "unit": "U000_0248",
+    "name": "Zodiac Brave of Death",
+    "x": 1306,
+    "y": -16200,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I067",
+  "name": "Death Seeker",
+  "src": "Trig_Boss_Zalera_Death_Actions:94433",
+  "killed": [
+   {
+    "unit": "U000_0248",
+    "name": "Zodiac Brave of Death",
+    "x": 1306,
+    "y": -16200,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Boss_Zalera_Death_Actions:94435",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U000_0248",
+    "name": "Zodiac Brave of Death",
+    "x": 1306,
+    "y": -16200,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Boss_Zalera_Death_Actions:94437",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U000_0248",
+    "name": "Zodiac Brave of Death",
+    "x": 1306,
+    "y": -16200,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0BZ",
+  "name": "Holy Ankh",
+  "src": "Trig_Zeromus_Death_Actions:97099",
+  "killed": [
+   {
+    "unit": "U00J_0209",
+    "name": "Zodiac Brave of Gravity",
+    "x": -613,
+    "y": -3076,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Zeromus_Death_Actions:97101",
+  "killed": [
+   {
+    "unit": "U00J_0209",
+    "name": "Zodiac Brave of Gravity",
+    "x": -613,
+    "y": -3076,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Zeromus_Death_Actions:97103",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00J_0209",
+    "name": "Zodiac Brave of Gravity",
+    "x": -613,
+    "y": -3076,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Zeromus_Death_Actions:97105",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00J_0209",
+    "name": "Zodiac Brave of Gravity",
+    "x": -613,
+    "y": -3076,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I0A4",
+  "name": "Spawn Protection",
+  "src": "Trig_Hero_Death_Revive_Actions:97560"
+ },
+ {
+  "item": "fGap",
+  "name": "Temporary bag spacer",
+  "src": "Forsaken_PrepareWeaponHand:124889",
+  "if": [
+   "slot < 6 and UnitItemInSlot(holder, slot) == null ) or ( slot >= 6 and BlzUnitItemInBagSlot(holder, slot - 6) == null"
+  ]
+ },
+ {
+  "item": "fGap",
+  "name": "Temporary bag spacer",
+  "src": "BagB17_Place:124945",
+  "if": [
+   "BagB1_Item(hero , slot) == null"
+  ]
+ },
+ {
+  "item": "fGap",
+  "name": "Temporary bag spacer",
+  "src": "Forsaken_RebindBag:126999",
+  "if": [
+   "UnitItemInSlot(holder, slot) == null"
+  ]
+ },
+ {
+  "item": "fGap",
+  "name": "Temporary bag spacer",
+  "src": "Forsaken_RebindBag:127010",
+  "if": [
+   "carried == null"
+  ]
+ },
+ {
+  "item": "I02L",
+  "name": "Chemist's Potion",
+  "src": "Trig_Chemist_Brew_Actions:141487",
+  "if": [
+   "(GetSpellAbilityId() == 'A18U')"
+  ]
+ },
+ {
+  "item": "I02E",
+  "name": "Chemist's Ether",
+  "src": "Trig_Chemist_Brew_Actions:141491",
+  "if": [
+   "(GetSpellAbilityId() == 'A18X')"
+  ]
+ },
+ {
+  "item": "I02J",
+  "name": "Chemist's Hi-Potion",
+  "src": "Trig_Chemist_Brew_Actions:141495",
+  "if": [
+   "(GetSpellAbilityId() == 'A18Z')"
+  ]
+ },
+ {
+  "item": "I02I",
+  "name": "Chemist's Hi-Ether",
+  "src": "Trig_Chemist_Brew_Actions:141499",
+  "if": [
+   "(GetSpellAbilityId() == 'A191')"
+  ]
+ },
+ {
+  "item": "I02H",
+  "name": "Chemist's Hero Drink",
+  "src": "Trig_Chemist_Brew_Actions:141503",
+  "if": [
+   "(( GetSpellAbilityId() == 'A195' ) or ( GetSpellAbilityId() == 'A196' ))"
+  ]
+ },
+ {
+  "item": "I02M",
+  "name": "Chemist's Mega Potion",
+  "src": "Trig_Chemist_Brew_Actions:141507",
+  "if": [
+   "(GetSpellAbilityId() == 'A193')"
+  ]
+ },
+ {
+  "item": "I02K",
+  "name": "Chemist's Mega Ether",
+  "src": "Trig_Chemist_Brew_Actions:141511",
+  "if": [
+   "(GetSpellAbilityId() == 'A194')"
+  ]
+ },
+ {
+  "item": "I0EU",
+  "name": "Chemist's Greater Nectar",
+  "src": "Trig_Chemist_Brew_Actions:141516",
+  "if": [
+   "(( GetSpellAbilityId() == 'A18Q' ) or ( GetSpellAbilityId() == 'A192' ))",
+   "(( (( GetSpellAbilityId() == 'A192' ) or ( GetRandomInt(1, 2) == 1 )) ) and ( GetRandomInt(1, 600) <= GetHeroStatBJ(bj_HEROSTAT_INT, GetTriggerUnit(), true) ))"
+  ]
+ },
+ {
+  "item": "I0ET",
+  "name": "Chemist's Nectar",
+  "src": "Trig_Chemist_Brew_Actions:141518",
+  "if": [
+   "(( GetSpellAbilityId() == 'A18Q' ) or ( GetSpellAbilityId() == 'A192' ))",
+   "NOT (( (( GetSpellAbilityId() == 'A192' ) or ( GetRandomInt(1, 2) == 1 )) ) and ( GetRandomInt(1, 600) <= GetHeroStatBJ(bj_HEROSTAT_INT, GetTriggerUnit(), true) ))"
+  ]
+ },
+ {
+  "item": "I02O",
+  "name": "Chemist's X-Potion",
+  "src": "Trig_Chemist_Brew_Actions:141523",
+  "if": [
+   "(GetSpellAbilityId() == 'A18R')"
+  ]
+ },
+ {
+  "item": "I02N",
+  "name": "Chemist's Turbo Ether",
+  "src": "Trig_Chemist_Brew_Actions:141527",
+  "if": [
+   "(GetSpellAbilityId() == 'A18S')"
+  ]
+ },
+ {
+  "item": "I02D",
+  "name": "Chemist's Elixir",
+  "src": "Trig_Chemist_Brew_Actions:141531",
+  "if": [
+   "(GetSpellAbilityId() == 'A18T')"
+  ]
+ },
+ {
+  "item": "I0JL",
+  "name": "Filled Vial",
+  "src": "Trig_FillVial_Cast_Actions:146762",
+  "if": [
+   "(( GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nfnp' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nbfl' ))",
+   "(GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl')"
+  ]
+ },
+ {
+  "item": "bzbf",
+  "name": "Filled Vial",
+  "src": "Trig_FillVial_Cast_Actions:146765",
+  "if": [
+   "(( GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nfnp' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nbfl' ))",
+   "NOT (GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl')",
+   "(GetUnitTypeId(GetSpellTargetUnit()) == 'nfnp')"
+  ]
+ },
+ {
+  "item": "I0JM",
+  "name": "Filled Vial",
+  "src": "Trig_FillVial_Cast_Actions:146768",
+  "if": [
+   "(( GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nfnp' ) or ( GetUnitTypeId(GetSpellTargetUnit()) == 'nbfl' ))",
+   "NOT (GetUnitTypeId(GetSpellTargetUnit()) == 'ndfl')",
+   "NOT (GetUnitTypeId(GetSpellTargetUnit()) == 'nfnp')",
+   "(GetUnitTypeId(GetSpellTargetUnit()) == 'nbfl')"
+  ]
+ },
+ {
+  "item": "I011",
+  "name": "Excalibur",
+  "src": "Trig_Gilgamesh_Phase2_Actions:147777",
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0A3",
+  "name": "Excalipoor",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147874",
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147876",
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I07B",
+  "name": "Samurai's Amulet",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147877",
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0BU",
+  "name": "Genji Shield",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147880",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "(GetRandomInt(1, 3) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0AA",
+  "name": "Genji Mask",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147881",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "(GetRandomInt(1, 3) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0AA",
+  "name": "Genji Mask",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147884",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I01Y",
+  "name": "Genji Armor",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147885",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0BU",
+  "name": "Genji Shield",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147887",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I01Y",
+  "name": "Genji Armor",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147888",
+  "if": [
+   "(udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0BU",
+  "name": "Genji Shield",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147893",
+  "if": [
+   "NOT (udg_Difficulty >= 4)",
+   "(GetRandomInt(1, 3) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0AA",
+  "name": "Genji Mask",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147896",
+  "if": [
+   "NOT (udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I01Y",
+  "name": "Genji Armor",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147898",
+  "if": [
+   "NOT (udg_Difficulty >= 4)",
+   "NOT (GetRandomInt(1, 3) <= 1)",
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0B0",
+  "name": "Genji Gloves",
+  "src": "Trig_Gilgamesh_Defeat_Actions:147903",
+  "if": [
+   "(GetRandomInt(1, 4) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "N03D_0165",
+    "name": "Mighty Swordsman",
+    "x": 5709,
+    "y": -11112,
+    "level": 40
+   }
+  ]
+ },
+ {
+  "item": "I0BV",
+  "name": "Hero Drink (HHM)",
+  "src": "Trig_HeroMedicine_Refill_GiveDrinkToPlayer:148138",
+  "if": [
+   "(Carry_Worn((udg_PlayerHero[GetPlayerId((GetEnumPlayer())) + 1]) , 'I0A7'))",
+   "(TimerGetRemaining(udg_SpellCooldownTimer[GetConvertedPlayerId(GetEnumPlayer())]) <= .01)"
+  ]
+ },
+ {
+  "item": "I03Y",
+  "name": "Exotic Stone",
+  "src": "Trig_Kesha_Stones_Spawn_Actions:148286"
+ },
+ {
+  "item": "I03Y",
+  "name": "Exotic Stone",
+  "src": "Trig_Kesha_Stones_Spawn_Actions:148290"
+ },
+ {
+  "item": "I03Y",
+  "name": "Exotic Stone",
+  "src": "Trig_Kesha_Stones_Spawn_Actions:148294"
+ },
+ {
+  "item": "I03Y",
+  "name": "Exotic Stone",
+  "src": "Trig_Kesha_Stones_Spawn_Actions:148298"
+ },
+ {
+  "item": "I03Y",
+  "name": "Exotic Stone",
+  "src": "Trig_Kesha_Stones_Spawn_Actions:148302"
+ },
+ {
+  "item": "I0LL",
+  "name": "Celestium",
+  "src": "Trig_Spring_Of_Life_Ritual_Actions:150895",
+  "if": [
+   "(( ( (( udg_TempInteger >= 0 ) or ( GetUnitName(GetTriggerUnit()) == \"Freelancer\" )) ) and ( IsUnitType(GetTriggerUnit(), UNIT_TYPE_HERO) ) and ( udg_InCinematicMode == false ) ) != null)",
+   "(( GetUnitAbilityLevelSwapped('A02F', GetTriggerUnit()) == 3 ) and ( IsPlayerInForce(GetOwningPlayer(GetTriggerUnit()), udg_JobMasterForce[udg_TempInteger]) ) and ( IsPlayerInForce(GetOwningPlayer(GetTriggerUnit()), udg_QuestForce[udg_TempInteger]) ) and ( (Carry_Find((GetTriggerUnit() ) , ( 'I0B7')) != null) ))",
+   "(( udg_TempInteger <= 9 ) or ( udg_TempInteger == 20 ))",
+   "(IsPlayerInForce(udg_TempPlayer, udg_TitleForce[44]) == false)"
+  ]
+ },
+ {
+  "item": "I0LL",
+  "name": "Celestium",
+  "src": "Trig_Spring_Of_Life_Ritual_Actions:150912",
+  "if": [
+   "(( ( (( udg_TempInteger >= 0 ) or ( GetUnitName(GetTriggerUnit()) == \"Freelancer\" )) ) and ( IsUnitType(GetTriggerUnit(), UNIT_TYPE_HERO) ) and ( udg_InCinematicMode == false ) ) != null)",
+   "(( GetUnitAbilityLevelSwapped('A02F', GetTriggerUnit()) == 3 ) and ( IsPlayerInForce(GetOwningPlayer(GetTriggerUnit()), udg_JobMasterForce[udg_TempInteger]) ) and ( IsPlayerInForce(GetOwningPlayer(GetTriggerUnit()), udg_QuestForce[udg_TempInteger]) ) and ( (Carry_Find((GetTriggerUnit() ) , ( 'I0B7')) != null) ))",
+   "NOT (( udg_TempInteger <= 9 ) or ( udg_TempInteger == 20 ))",
+   "(( udg_TempInteger >= $A ) and ( udg_TempInteger != 22 ))",
+   "(IsPlayerInForce(GetOwningPlayer(GetTriggerUnit()), udg_TitleForce[46]) == false)"
+  ]
+ },
+ {
+  "item": "I0A7",
+  "name": "Hidden Hero Medicine",
+  "src": "Trig_AlmightyShinra_Defeat_Actions:152115"
+ },
+ {
+  "item": "I05Q",
+  "name": "Shadow Stone",
+  "src": "Trig_ArenaExpansion_ShadowStoneSpawn_Actions:152394"
+ },
+ {
+  "item": "I05R",
+  "name": "Dimension Dust",
+  "src": "Trig_ArenaExpansion_GatherDust_Actions:152417",
+  "if": [
+   "(( UnitItemInSlotBJ(GetTriggerUnit(), 1) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 2) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 3) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 4) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 5) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 6) == null ))"
+  ]
+ },
+ {
+  "item": "I05R",
+  "name": "Dimension Dust",
+  "src": "Trig_ArenaExpansion_GatherDust_Actions:152421",
+  "if": [
+   "NOT (( UnitItemInSlotBJ(GetTriggerUnit(), 1) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 2) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 3) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 4) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 5) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 6) == null ))"
+  ]
+ },
+ {
+  "item": "I067",
+  "name": "Death Seeker",
+  "src": "Trig_DeathSeeker_Give_Actions:154786",
+  "if": [
+   "(( UnitItemInSlotBJ(GetTriggerUnit(), 1) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 2) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 3) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 4) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 5) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 6) == null ))"
+  ]
+ },
+ {
+  "item": "I067",
+  "name": "Death Seeker",
+  "src": "Trig_DeathSeeker_Give_Actions:154793",
+  "if": [
+   "NOT (( UnitItemInSlotBJ(GetTriggerUnit(), 1) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 2) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 3) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 4) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 5) == null ) or ( UnitItemInSlotBJ(GetTriggerUnit(), 6) == null ))"
+  ]
+ },
+ {
+  "item": "I0I0",
+  "name": "Dragon Egg",
+  "src": "Trig_DragonEgg_Start_Actions:155215"
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search1_Actions:156462",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search2_Actions:156496",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search3_Actions:156530",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search4_Actions:156564",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search5_Actions:156598",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I06B",
+  "name": "Guide Book",
+  "src": "Trig_GuideBook_Search6_Actions:156632",
+  "if": [
+   "(udg_GuideBookSearches < udg_Difficulty)",
+   "(udg_GuideBookSearches >= udg_Difficulty)"
+  ]
+ },
+ {
+  "item": "I08S",
+  "name": "Spirit Pendant",
+  "src": "Trig_HauntedTree_CaptureSpirit_Actions:156855"
+ },
+ {
+  "item": "bzbe",
+  "name": null,
+  "src": "Trig_HealingWaters_Start_Actions:156968"
+ },
+ {
+  "item": "bzbe",
+  "name": null,
+  "src": "Trig_HealingWaters_DefiledVial_Actions:157026"
+ },
+ {
+  "item": "thle",
+  "name": "Hydra Egg",
+  "src": "Trig_HydraEgg_Drop_Actions:158070"
+ },
+ {
+  "item": "I023",
+  "name": "Water Materia",
+  "src": "Trig_HydraEgg_Deliver_GiveWaterMateria:158123"
+ },
+ {
+  "item": "I0LP",
+  "name": "True Ice Axe",
+  "src": "Trig_IceAge_Victory_Actions:158559",
+  "if": [
+   "(GetHeroLevel(GetTriggerUnit()) == 50)"
+  ]
+ },
+ {
+  "item": "I0KB",
+  "name": "Hero's Badge",
+  "src": "Trig_IceAge_Victory_Actions:158561"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_IceAge_Victory_Actions:158562"
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_IceAge_Victory_Actions:158563"
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_IceAge_Victory_Actions:158564"
+ },
+ {
+  "item": "I01C",
+  "name": "Giant Axe",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160840",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I016",
+  "name": "Platinum Shield",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160841",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I01K",
+  "name": "Platinum Helmet",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160842",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I01T",
+  "name": "Platinum Mail",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160843",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I00G",
+  "name": "Armguard",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160844",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I02V",
+  "name": "Nectar",
+  "src": "Trig_KalmSiege3_DemonArrive_Actions:160845",
+  "if": [
+   "(IsUnitInGroup(gg_unit_Opgh_0169, udg_RecruitedAllies))"
+  ]
+ },
+ {
+  "item": "I0E2",
+  "name": "Curse: Thunder Wand",
+  "src": "Trig_KalmSiege3_Complete_Actions:161139",
+  "killed": [
+   {
+    "unit": "U00E_0222",
+    "name": "Zodiac Brave of Thunder",
+    "x": 15725,
+    "y": -3541,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_KalmSiege3_Complete_Actions:161140",
+  "killed": [
+   {
+    "unit": "U00E_0222",
+    "name": "Zodiac Brave of Thunder",
+    "x": 15725,
+    "y": -3541,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_KalmSiege3_Complete_Actions:161142",
+  "if": [
+   "(GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00E_0222",
+    "name": "Zodiac Brave of Thunder",
+    "x": 15725,
+    "y": -3541,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_KalmSiege3_Complete_Actions:161144",
+  "if": [
+   "NOT (GetRandomInt(1, 2) <= 1)"
+  ],
+  "killed": [
+   {
+    "unit": "U00E_0222",
+    "name": "Zodiac Brave of Thunder",
+    "x": 15725,
+    "y": -3541,
+    "level": 50
+   }
+  ]
+ },
+ {
+  "item": "I022",
+  "name": "Mithril Golem's Heart",
+  "src": "Trig_MithrilGolem_Death_Actions:161813"
+ },
+ {
+  "item": "I07N",
+  "name": "Aero Materia",
+  "src": "Trig_MithrilGolem_Activate_GiveAeroMateria:161842"
+ },
+ {
+  "item": "I01G",
+  "name": "Ice Wand",
+  "src": "Trig_MysteriousCurse_AdriaWitchDead_Actions:162383"
+ },
+ {
+  "item": "I01G",
+  "name": "Ice Wand",
+  "src": "Trig_MysteriousCurse_AdriaRestored_Actions:162443"
+ },
+ {
+  "item": "I01G",
+  "name": "Ice Wand",
+  "src": "Trig_MysteriousCurse_LinkRestored_Actions:162541"
+ },
+ {
+  "item": "I01G",
+  "name": "Ice Wand",
+  "src": "Trig_MysteriousCurse_BabaYagaDead_Actions:162681"
+ },
+ {
+  "item": "gopr",
+  "name": "Mystical Glyph",
+  "src": "Trig_MysticalGlyph_Drop_Actions:162990"
+ },
+ {
+  "item": "I0IA",
+  "name": "Name Diary",
+  "src": "Trig_NameDiary_Start_Actions:163227"
+ },
+ {
+  "item": "ktrm",
+  "name": "A Lady's Belongings",
+  "src": "QuestAnnoyingMonster_DropBelongings:163832"
+ },
+ {
+  "item": "mgtk",
+  "name": "Arcanium",
+  "src": "QuestArcanium_Started:164008"
+ },
+ {
+  "item": "I0KU",
+  "name": "Gram",
+  "src": "Trig_Quest_Arcanium_Complete_Actions:164110"
+ },
+ {
+  "item": "I0KV",
+  "name": "Primordial Armor",
+  "src": "Trig_Quest_Arcanium_Complete_Actions:164111"
+ },
+ {
+  "item": "I00T",
+  "name": "Beastslayer",
+  "src": "QuestBeastslayer_ArrowDropped:164161"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_EndWeak_Actions:164326",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_EndWeak_Actions:164327",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_EndWeak_Actions:164328",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_EndWeak_Actions:164329",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_EndWeak_Actions:164330",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_End_Actions:164379",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_End_Actions:164380",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_End_Actions:164381",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_End_Actions:164382",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Quest_BlazingDemon_End_Actions:164383",
+  "killed": [
+   {
+    "unit": "U00G_0220",
+    "name": "Blazing Demon",
+    "x": 1363,
+    "y": -13117,
+    "level": 82
+   }
+  ]
+ },
+ {
+  "item": "mort",
+  "name": "Delivery Confirmation",
+  "src": "Trig_Quest_Caravan_Deliver_Actions:165014"
+ },
+ {
+  "item": "I0BE",
+  "name": "Firewood",
+  "src": "Trig_Quest_Cooking_Complete_Actions:165256"
+ },
+ {
+  "item": "k3m2",
+  "name": "Letter to Zack",
+  "src": "QuestDeliverLetter_Started:165501"
+ },
+ {
+  "item": "phlt",
+  "name": "Letter to Wedge",
+  "src": "QuestDeliverLetter_ZackAnswers:165506"
+ },
+ {
+  "item": "I005",
+  "name": "150 Gold Coins",
+  "src": "QuestDeliverLetter_ZackAnswers:165507"
+ },
+ {
+  "item": "I03L",
+  "name": "Demi Materia",
+  "src": "Trig_Quest_EyeOfJenova_Deliver_GiveDemiMateria:166162"
+ },
+ {
+  "item": "jpnt",
+  "name": "Fire Golem's Heart",
+  "src": "QuestFireGolem_HeartDropped:166471"
+ },
+ {
+  "item": "I01E",
+  "name": "Fire Wand",
+  "src": "QuestFireGolem_HeartDropped:166473"
+ },
+ {
+  "item": "I034",
+  "name": "Portal Stone",
+  "src": "QuestGreedIsGood_DropStone:167154"
+ },
+ {
+  "item": "I0BX",
+  "name": "Grand Armor",
+  "src": "Trig_Quest_ImperviousBeast_Complete_Actions:167626"
+ },
+ {
+  "item": "I00N",
+  "name": "Kotetsu",
+  "src": "QuestKillElmdor_ElmdorSlain:167706"
+ },
+ {
+  "item": "I02R",
+  "name": "Headgear of the Damned",
+  "src": "Trig_Quest_KillSetag_Complete_Actions:167950",
+  "killed": [
+   {
+    "unit": "Hgam_0060",
+    "name": "Warlock",
+    "x": 19200,
+    "y": -16761,
+    "level": 15
+   }
+  ]
+ },
+ {
+  "item": "I0GR",
+  "name": "Nebra King Head",
+  "src": "QuestKingOfSea_Slain:168043"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "QuestKingOfSea_Slain:168045"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "QuestKingOfSea_Slain:168046"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "QuestKingOfSea_Slain:168047"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "QuestKingOfSea_Slain:168048"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "QuestKingOfSea_Slain:168049"
+ },
+ {
+  "item": "I0BO",
+  "name": "Grattheos Charm",
+  "src": "QuestLadyNashj_Started:168174"
+ },
+ {
+  "item": "I00I",
+  "name": "Germinas Boots",
+  "src": "QuestLadyNashj_Slain:168187"
+ },
+ {
+  "item": "I0HS",
+  "name": "Maiden's Eye",
+  "src": "QuestLadyNashj_Slain:168188"
+ },
+ {
+  "item": "I0DQ",
+  "name": "Memento Ring",
+  "src": "Trig_Quest_LostMemories_Start_Actions:168604"
+ },
+ {
+  "item": "I0DS",
+  "name": "Memento Ring",
+  "src": "Trig_Quest_LostMemories_Fail_Actions:168658"
+ },
+ {
+  "item": "I0BF",
+  "name": "Slither Shield",
+  "src": "QuestMonstrum_Slain:169018"
+ },
+ {
+  "item": "I0ES",
+  "name": "Curse: Ultimate Weapon",
+  "src": "QuestOmegaWeapon_Slain:169555"
+ },
+ {
+  "item": "I0K0",
+  "name": "Quality Mithril",
+  "src": "Trig_Quest_OreSupplies_Deliver_Actions:169752"
+ },
+ {
+  "item": "kybl",
+  "name": "Phoenix Egg",
+  "src": "QuestPhoenix_Started:169802"
+ },
+ {
+  "item": "I03G",
+  "name": "Quake Materia",
+  "src": "Trig_Quest_Rematch_Complete_Enum_GiveMateria:170001"
+ },
+ {
+  "item": "I0HU",
+  "name": "Angbar",
+  "src": "Trig_Quest_ScorchedEarth_End_Actions:170854",
+  "killed": [
+   {
+    "unit": "U00Q_0023",
+    "name": "Otherworldly King",
+    "x": 21546,
+    "y": -931,
+    "level": 99
+   }
+  ]
+ },
+ {
+  "item": "I0HZ",
+  "name": "Tome of Time",
+  "src": "Trig_Quest_SeekDestroy_Count_Actions:171029",
+  "if": [
+   "(IsUnitGroupEmptyBJ(udg_SeekerLeaders))"
+  ]
+ },
+ {
+  "item": "I0L0",
+  "name": "Aeon Scepter",
+  "src": "Trig_Quest_StrongestEidolon_Complete_Actions:171415",
+  "killed": [
+   {
+    "unit": "N02I_0074",
+    "name": "Strongest Eidolon",
+    "x": 16213,
+    "y": -853,
+    "level": 86
+   }
+  ]
+ },
+ {
+  "item": "I01F",
+  "name": "Thunder Wand",
+  "src": "Trig_Quest_TowerSummoning_Complete_Actions:171655",
+  "killed": [
+   {
+    "unit": "n01Z_0127",
+    "name": "Quezacotl",
+    "x": -3091,
+    "y": -27015,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I00S",
+  "name": "Ultimate Weapon",
+  "src": "QuestUltimaWeapon_Slain:171974"
+ },
+ {
+  "item": "I0LL",
+  "name": "Celestium",
+  "src": "Trig_Quest_WorldLiberation_Reward_GiveCelestium:172161"
+ },
+ {
+  "item": "I0BQ",
+  "name": "Prototype Crossbow",
+  "src": "QuestYoungEngineer_Started:172234"
+ },
+ {
+  "item": "I0BQ",
+  "name": "Prototype Crossbow",
+  "src": "Trig_Quest_YoungEngineer_Complete_Actions:172421",
+  "if": [
+   "(IsQuestItemCompleted(udg_QuestReq[9]) == false)",
+   "NOT (udg_CrossbowAdviceGiven)",
+   "(( udg_QuestItem[28] == null ) or ( IsItemOwned(udg_QuestItem[28]) == false ))",
+   "(udg_QuestItem[28] == null)"
+  ]
+ },
+ {
+  "item": "I061",
+  "name": "Auto-Crossbow",
+  "src": "Trig_Quest_YoungEngineer_Complete_Actions:172455",
+  "if": [
+   "(( IsQuestItemCompleted(udg_QuestReq[9]) ) and ( IsQuestItemCompleted(udg_QuestReq[$A]) ))"
+  ]
+ },
+ {
+  "item": "I0I9",
+  "name": "Shimmering Pendant",
+  "src": "Trig_Quest_ZodiacAge_GetPendant_Actions:172839"
+ },
+ {
+  "item": "I0HS",
+  "name": "Maiden's Eye",
+  "src": "Trig_TrueIceAge_Summon_Actions:180408",
+  "if": [
+   "(udg_DanaQuestStage >= 4)",
+   "(IsQuestDiscovered(udg_MainQuest[$F]))",
+   "NOT (IsUnitHiddenBJ(gg_unit_U00N_0205) == false)",
+   "(GetUnitAbilityLevelSwapped('Apiv', gg_unit_n0BN_0171) <= 0)"
+  ]
+ },
+ {
+  "item": "I0H0",
+  "name": "Paladin Shield",
+  "src": "Trig_TrueIceAge_Victory_Actions:180985"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_TrueIceAge_Victory_Actions:180986"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_TrueIceAge_Victory_Actions:180987"
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_TrueIceAge_Victory_Actions:180988"
+ },
+ {
+  "item": "I03P",
+  "name": "Megalixir",
+  "src": "Trig_TrueIceAge_Victory_Actions:180989"
+ },
+ {
+  "item": "I00Y",
+  "name": "1000 Gold Coins",
+  "src": "Trig_Valigarmanda_Death_Actions:181561",
+  "killed": [
+   {
+    "unit": "n0MC_0265",
+    "name": "Valigarmanda",
+    "x": 26475,
+    "y": 2394,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I01Z",
+  "name": "Crystal Shard",
+  "src": "Trig_Valigarmanda_Death_Actions:181562",
+  "killed": [
+   {
+    "unit": "n0MC_0265",
+    "name": "Valigarmanda",
+    "x": 26475,
+    "y": 2394,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I05I",
+  "name": "Spirit Potion",
+  "src": "Trig_Valigarmanda_Death_Actions:181563",
+  "killed": [
+   {
+    "unit": "n0MC_0265",
+    "name": "Valigarmanda",
+    "x": 26475,
+    "y": 2394,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I05H",
+  "name": "Blood Ether",
+  "src": "Trig_Valigarmanda_Death_Actions:181564",
+  "killed": [
+   {
+    "unit": "n0MC_0265",
+    "name": "Valigarmanda",
+    "x": 26475,
+    "y": 2394,
+    "level": 0
+   }
+  ]
+ },
+ {
+  "item": "I0DJ",
+  "name": "Essence Crystal",
+  "src": "Trig_VoiceOfForest_Start_Actions:181782"
+ },
+ {
+  "item": "I0G4",
+  "name": "Miracle Piece",
+  "src": "Trig_Bernkastel_Second_Talk_Actions:183273"
+ },
+ {
+  "item": "I0G4",
+  "name": "Miracle Piece",
+  "src": "Trig_Bernkastel_Hint_Talk_Actions:183393",
+  "if": [
+   "NOT (udg_MiracleStage[GetConvertedPlayerId(GetTriggerPlayer())] != 3)",
+   "(( udg_CinematicsDisabled == false ) and ( GetRandomInt(1, 2) == 1 ))"
+  ]
+ },
+ {
+  "item": "I0EY",
+  "name": "Fishing Pole",
+  "src": "Trig_Fishing_Pole_Found_Actions:183777"
+ },
+ {
+  "item": "I01A",
+  "name": "Battle Axe",
+  "src": "Trig_Mid_Freed_Actions:189234",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "I013",
+  "name": "Iron Shield",
+  "src": "Trig_Mid_Freed_Actions:189235",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "I01O",
+  "name": "Storm Wyrm Hide Armor",
+  "src": "Trig_Mid_Freed_Actions:189236",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "I01H",
+  "name": "Iron Helmet",
+  "src": "Trig_Mid_Freed_Actions:189237",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "I00L",
+  "name": "Ring of Power",
+  "src": "Trig_Mid_Freed_Actions:189238",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "pghe",
+  "name": "Hi-Potion",
+  "src": "Trig_Mid_Freed_Actions:189239",
+  "killed": [
+   {
+    "destructible": "LOcg_0010",
+    "name": "destructible LOcg_0010"
+   }
+  ]
+ },
+ {
+  "item": "I0KP",
+  "name": "Letter from Mid",
+  "src": "Trig_Mid_Letter_Give_Actions:189347"
+ },
+ {
+  "item": "I01A",
+  "name": "Battle Axe",
+  "src": "Story13_PrepareMid:190404",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ },
+ {
+  "item": "I013",
+  "name": "Iron Shield",
+  "src": "Story13_PrepareMid:190405",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ },
+ {
+  "item": "I01O",
+  "name": "Storm Wyrm Hide Armor",
+  "src": "Story13_PrepareMid:190406",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ },
+ {
+  "item": "I01H",
+  "name": "Iron Helmet",
+  "src": "Story13_PrepareMid:190407",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ },
+ {
+  "item": "I00L",
+  "name": "Ring of Power",
+  "src": "Story13_PrepareMid:190408",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ },
+ {
+  "item": "pghe",
+  "name": "Hi-Potion",
+  "src": "Story13_PrepareMid:190409",
+  "if": [
+   "udg_Mid == null or GetUnitTypeId(udg_Mid) == 0"
+  ]
+ }
+]

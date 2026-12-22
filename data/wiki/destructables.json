@@ -1,0 +1,516 @@
+{
+ "ZTtw": {
+  "name": null,
+  "base": "ZTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ZTtc": {
+  "name": null,
+  "base": "ZTtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ZTsg": {
+  "name": null,
+  "base": "ZTsg",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 1500.0
+  }
+ },
+ "ZTr2": {
+  "name": null,
+  "base": "ZTr2",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bmas": 0.75,
+   "bmis": 0.75
+  }
+ },
+ "ZTr1": {
+  "name": null,
+  "base": "ZTr1",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bmas": 0.8,
+   "bmis": 0.8
+  }
+ },
+ "YTwt": {
+  "name": null,
+  "base": "YTwt",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "YTst": {
+  "name": null,
+  "base": "YTst",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "YTft": {
+  "name": null,
+  "base": "YTft",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "YTct": {
+  "name": null,
+  "base": "YTct",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "XTvt": {
+  "name": null,
+  "base": "XTvt",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "btar": ""
+  }
+ },
+ "XTbd": {
+  "name": null,
+  "base": "XTbd",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bmis": 0.1
+  }
+ },
+ "WTtw": {
+  "name": null,
+  "base": "WTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "WTst": {
+  "name": null,
+  "base": "WTst",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "VTlt": {
+  "name": null,
+  "base": "VTlt",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "OTtw": {
+  "name": null,
+  "base": "OTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "NTtw": {
+  "name": null,
+  "base": "NTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "NTtc": {
+  "name": null,
+  "base": "NTtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "LTw3": {
+  "name": null,
+  "base": "LTw3",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "boch": 230.0
+  }
+ },
+ "LTw2": {
+  "name": null,
+  "base": "LTw2",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "boch": 230.0
+  }
+ },
+ "LTw1": {
+  "name": null,
+  "base": "LTw1",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "boch": 230.0
+  }
+ },
+ "LTw0": {
+  "name": null,
+  "base": "LTw0",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "boch": 230.0
+  }
+ },
+ "LTlt": {
+  "name": null,
+  "base": "LTlt",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0,
+   "bmas": 1.4,
+   "bmis": 1.0
+  }
+ },
+ "LTba": {
+  "name": null,
+  "base": "LTba",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 500.0,
+   "bmis": 1.2
+  }
+ },
+ "KTtw": {
+  "name": null,
+  "base": "KTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "JTtw": {
+  "name": null,
+  "base": "JTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "JTct": {
+  "name": null,
+  "base": "JTct",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ITtw": {
+  "name": null,
+  "base": "ITtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ITtc": {
+  "name": null,
+  "base": "ITtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "GTsh": {
+  "name": null,
+  "base": "GTsh",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "FTtw": {
+  "name": null,
+  "base": "FTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "Dofw": {
+  "name": null,
+  "base": "Dofw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bptx": ""
+  }
+ },
+ "DTsh": {
+  "name": null,
+  "base": "DTsh",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "CTtr": {
+  "name": null,
+  "base": "CTtr",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "CTtc": {
+  "name": null,
+  "base": "CTtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "BTtw": {
+  "name": null,
+  "base": "BTtw",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "BTtc": {
+  "name": null,
+  "base": "BTtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ATtr": {
+  "name": null,
+  "base": "ATtr",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "ATtc": {
+  "name": null,
+  "base": "ATtc",
+  "custom": false,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 99999.0
+  }
+ },
+ "B002": {
+  "name": null,
+  "base": "ITtw",
+  "custom": true,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 5.0,
+   "bsuf": "(Destructible)"
+  }
+ },
+ "B001": {
+  "name": "Secret Barrel",
+  "base": "LTbr",
+  "custom": true,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bhps": 5.0,
+   "bnam": "Secret Barrel",
+   "bvcr": 40,
+   "bvcg": 90,
+   "bvcb": 90,
+   "bshd": "",
+   "bmas": 0.8,
+   "bmis": 0.8,
+   "bcpr": 0,
+   "bsuf": "",
+   "bfil": "Buildings\\Other\\BarrelsUnit1\\BarrelsUnit1.mdl",
+   "bgpm": "Buildings\\Other\\BarrelsUnit1\\BarrelsUnit1.mdl",
+   "bptx": "",
+   "bsmm": 0,
+   "bsel": 40.0,
+   "bgsc": 40.0
+  }
+ },
+ "B000": {
+  "name": null,
+  "base": "Volc",
+  "custom": true,
+  "src": [
+   "war3map.w3b",
+   "war3mapSkin.w3b"
+  ],
+  "fields": {
+   "bsuf": "[custom]",
+   "bmas": 3.0
+  }
+ }
+}
