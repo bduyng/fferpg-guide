@@ -86,3 +86,9 @@ Goal (user, 2026-12-20): list every quest, how quests relate, and which job coun
 - Not linked on purpose: ordinary words that are also names (Weapon, Heal, Mana, Bomb, Link...), headings, citations. One-word skill names only inside their own job's text. No map for jobs, skills, items with unknown source, and quests without giver or boss.
 - Gotcha: React 19 rebuilds inline `dangerouslySetInnerHTML` on every render; use `Html` from `wc3.tsx`.
 - Open: the crafting page has no linked names; "Ultima" as a skill name links to the boss.
+
+## Done: WC3 console on /fferpg/skills (2026-12-22)
+- dota-wiki 765ccb6 (pushed): fixed bottom console in the in-game layout the user sent: minimap (shrines that offer the job) | page buttons | portrait + HP/MP | name, level bar (drag, 1-99), stats | jobs in the inventory slot | command card. `src/components/FferpgConsole.tsx` (replaces FferpgHeroStats), CSS `.wc3-console*`. Skill text and search are above it.
+- Layouts: >= 1220 px one row; 820-1219 minimap + jobs as a row; 700-819 no minimap; < 700 stacked (365 px high); viewport under 600 px high: not fixed.
+- The bone frame is drawn with CSS gradients: the original UndeadUITile textures were not found in a public source. With the user's own WC3 files they could replace `--bone`, `::before` and the pillars.
+- Gaps: Freelancer has no stats or icon in the data; Dark Knight and Necromancer are not sold at any shrine.
